@@ -1,0 +1,132 @@
+# -*- coding: utf-8 -*-
+"""
+post-queue の投稿役（GitHub Actions で15分ごとに動く）
+queue/<フォルダ>/post.json を読み、予定時刻を過ぎたものを Instagram に投稿する。
+"""
+import os, sys, json, time, shutil, datetime, subprocess, urllib.request, urllib.parse, urllib.error
+from pathlib import Path
+
+TOKEN = os.environ.get("IG_TOKEN", "").strip()
+UID = os.environ.get("IG_USER_ID", "").strip()
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
+BRANCH = os.environ.get("GITHUB_REF_NAME", "main") or "main"
+ROOT = Path(__file__).resolve().parent
+QUEUE, DONE, FAILED = ROOT / "queue", ROOT / "done", ROOT / "failed"
+HOST = "https://graph.instagram.com" if TOKEN.startswith("IG") else "https://graph.facebook.com"
+MAX_TRY = 3
+
+
+def api(method, path, params=None):
+    params = dict(params or {})
+    params["access_token"] = TOKEN
+    url = f"{HOST}/{path}"
+    data = None
+    if method == "GET":
+        url += "?" + urllib.parse.urlencode(params)
+    else:
+        data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url, data=data, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")
+        raise RuntimeError(f"{e.code} {body}") from None
+
+
+def wait_ready(cid, limit):
+    t0 = time.time()
+    while time.time() - t0 < limit:
+        st = api("GET", cid, {"fields": "status_code,status"})
+        code = st.get("status_code")
+        if code == "FINISHED":
+            return
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"メディアの準備に失敗：{st}")
+        time.sleep(5)
+    raise RuntimeError("メディアの準備が時間内に終わりませんでした")
+
+
+def url_of(folder, name):
+    return f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/queue/{urllib.parse.quote(folder)}/{urllib.parse.quote(name)}"
+
+
+def publish(folder, post):
+    ai = "true" if post.get("ai_label", True) else "false"
+    cap = post.get("caption", "")
+    kind, media = post["type"], post["media"]
+    if kind == "reel":
+        cid = api("POST", f"{UID}/media", {"media_type": "REELS", "video_url": url_of(folder, media[0]),
+                                            "caption": cap, "share_to_feed": "true", "is_ai_generated": ai})["id"]
+        wait_ready(cid, 600)
+    elif kind == "image" or len(media) == 1:
+        cid = api("POST", f"{UID}/media", {"image_url": url_of(folder, media[0]), "caption": cap,
+                                            "is_ai_generated": ai})["id"]
+        wait_ready(cid, 120)
+    else:
+        kids = []
+        for m in media[:10]:
+            k = api("POST", f"{UID}/media", {"image_url": url_of(folder, m), "is_carousel_item": "true"})["id"]
+            wait_ready(k, 120)
+            kids.append(k)
+        cid = api("POST", f"{UID}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
+                                            "caption": cap, "is_ai_generated": ai})["id"]
+        wait_ready(cid, 120)
+    res = api("POST", f"{UID}/media_publish", {"creation_id": cid})
+    mid = res.get("id", "")
+    link = ""
+    try:
+        link = api("GET", mid, {"fields": "permalink"}).get("permalink", "")
+    except Exception:
+        pass
+    return mid, link
+
+
+def main():
+    if not TOKEN or not UID:
+        print("IG_TOKEN / IG_USER_ID が Secrets にありません")
+        sys.exit(1)
+    now = datetime.datetime.now(datetime.timezone.utc)
+    changed = False
+    for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()) if QUEUE.exists() else []:
+        pj = d / "post.json"
+        if not pj.exists():
+            continue
+        post = json.loads(pj.read_text(encoding="utf-8"))
+        when = datetime.datetime.fromisoformat(post["when"])
+        if when > now:
+            print(f"まだ：{d.name}（{post['when']}）")
+            continue
+        print(f"投稿します：{d.name}")
+        rec = {"folder": d.name, "type": post["type"], "when": post["when"], "caption": post.get("caption", "")}
+        try:
+            mid, link = publish(d.name, post)
+            rec.update(ok=True, media_id=mid, permalink=link,
+                       posted_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
+            DONE.mkdir(exist_ok=True)
+            (DONE / f"{d.name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
+            shutil.rmtree(d)
+            print(f"  できました：{link}")
+        except Exception as e:
+            post["tries"] = post.get("tries", 0) + 1
+            post["last_error"] = str(e)[:1500]
+            print(f"  失敗（{post['tries']}回目）：{e}")
+            if post["tries"] >= MAX_TRY:
+                FAILED.mkdir(exist_ok=True)
+                rec.update(ok=False, error=post["last_error"])
+                (FAILED / f"{d.name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
+                shutil.rmtree(d)
+            else:
+                pj.write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
+        changed = True
+    if changed:
+        subprocess.run(["git", "config", "user.name", "post-bot"], check=True)
+        subprocess.run(["git", "config", "user.email", "post-bot@users.noreply.github.com"], check=True)
+        subprocess.run(["git", "add", "-A"], check=True)
+        subprocess.run(["git", "commit", "-m", "投稿の記録"], check=False)
+        subprocess.run(["git", "pull", "--rebase"], check=False)
+        subprocess.run(["git", "push"], check=True)
+
+
+if __name__ == "__main__":
+    main()
