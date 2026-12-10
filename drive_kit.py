@@ -25,6 +25,7 @@ IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 VID_EXT = {".mp4", ".mov"}
 FOLDER = "application/vnd.google-apps.folder"
 STATE = ROOT / "state" / "drive_state.json"
+KIT_VER = "2"  # 直したら上げる。エラーで止めた曜日は、版が変わると自動でやり直す
 QUEUE = ROOT / "queue"
 
 
@@ -104,9 +105,10 @@ class Drive:
         return self.call("POST", f"{self.API}/files", body={"name": name, "mimeType": FOLDER, "parents": [parent]})["id"]
 
     def download(self, fid, dest):
-        r = self.call("GET", f"{self.API}/files/{fid}", {"alt": "media"}, want="raw")
-        with open(dest, "wb") as f:
-            shutil.copyfileobj(r, f)
+        data = self.call("GET", f"{self.API}/files/{fid}", {"alt": "media"}, want="bytes")
+        if not data:
+            raise RuntimeError(f"ドライブから空のファイルが届きました（{fid}）")
+        Path(dest).write_bytes(data)
 
     def upload(self, path, parent, name=None, mime="application/octet-stream"):
         path = Path(path)
@@ -198,7 +200,8 @@ def save_state(st):
 
 def find_jobs(dr, ids, now):
     """入れてから待ち時間がたった曜日フォルダを返す（相談中で中身が変わっていないものは除く）"""
-    st = load_state().get("hold", {})
+    S = load_state()
+    st, er = S.get("hold2", {}), S.get("err", {})
     wait = datetime.timedelta(minutes=int(DC.get("入れてから待つ分", 10)))
     jobs = []
     for i, w in enumerate(WD):
@@ -212,6 +215,9 @@ def find_jobs(dr, ids, now):
         sig = signature(files)
         if st.get(w) == sig:
             print(f"{w}：相談中（中身が変わったら動きます）")
+            continue
+        if er.get(w) == sig + ":" + KIT_VER:
+            print(f"{w}：エラーで止めています（入れ直すか、キットを直すと動きます）")
             continue
         put_at = max(ts(f["createdTime"]) for f in files).astimezone(JST)
         jobs.append({"wd": w, "wi": i, "files": files, "sig": sig, "put_at": put_at})
@@ -403,7 +409,9 @@ def main():
         print("仕事なし")
         return
     state = load_state()
-    hold = state.setdefault("hold", {})
+    state.pop("hold", None)
+    hold = state.setdefault("hold2", {})
+    err = state.setdefault("err", {})
     log, done = [], []
     for job in jobs:
         w = job["wd"]
@@ -411,7 +419,7 @@ def main():
         try:
             res = process(dr, ids, job, work)
         except Exception as e:
-            hold[w] = job["sig"]
+            err[w] = job["sig"] + ":" + KIT_VER
             notify(f"⚠ {w}曜フォルダの仕上げでエラー", f"エラーの内容：\n```\n{str(e)[:1500]}\n```\n\n"
                    "画像はフォルダに残しています。入れ直すか、このお知らせを Claude に見せてください。", close=False)
             log.append(f"■ {w}曜フォルダ：エラー（{str(e)[:200]}）")
@@ -425,6 +433,7 @@ def main():
             log.append(f"■ {w}曜フォルダ：相談（{res['reason']}）")
             continue
         hold.pop(w, None)
+        err.pop(w, None)
         lines = [f"- {p}" for p in res["posts"]] or ["- （投稿なし）"]
         if res["ng"]:
             lines.append("\n露出チェックで外して「要確認」に移した画像：\n" + "\n".join(f"- {n}" for n in res["ng"]))
