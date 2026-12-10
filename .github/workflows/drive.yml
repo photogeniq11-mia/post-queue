@@ -1,0 +1,36 @@
+name: drive-kit
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: drive-kit
+  cancel-in-progress: false
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-kit.txt
+      - name: check
+        id: check
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python drive_kit.py --check
+      - name: install
+        if: steps.check.outputs.work == '1'
+        run: pip install -r requirements-kit.txt
+      - name: make
+        if: steps.check.outputs.work == '1'
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python drive_kit.py
