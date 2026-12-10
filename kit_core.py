@@ -83,7 +83,10 @@ def check(img):
 # ---------- 画像の読み書き ----------
 def load(path):
     import cv2, numpy as np
-    return cv2.imdecode(np.fromfile(str(path), dtype=np.uint8), cv2.IMREAD_COLOR)
+    buf = np.fromfile(str(path), dtype=np.uint8)
+    if buf.size == 0:
+        return None
+    return cv2.imdecode(buf, cv2.IMREAD_COLOR)
 
 
 def save_jpg(img, path):
