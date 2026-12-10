@@ -1,0 +1,236 @@
+# -*- coding: utf-8 -*-
+"""
+投稿キットの中身の処理（PC 版 make_kit.py と同じ処理を、ドライブ版でも使えるように切り出したもの）
+  キャラ・場所の判定／露出チェック／4:5 の写真／肌補正／9:16 のリール／キャプション
+"""
+import json, random, re, subprocess
+from pathlib import Path
+
+CONF = {}
+CHARS = ["mia", "lei", "hina"]
+IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
+VID_EXT = {".mp4", ".mov"}
+
+
+def set_conf(conf):
+    CONF.clear()
+    CONF.update(conf)
+
+
+# ---------- 画像の中のプロンプト ----------
+def read_prompt(path):
+    try:
+        from PIL import Image
+        info = Image.open(path).info
+    except Exception:
+        return ""
+    if "generation_data" in info:
+        try:
+            return json.loads(info["generation_data"]).get("prompt", "")
+        except Exception:
+            pass
+    return str(info.get("parameters", ""))
+
+
+def who_from(prompt, name):
+    p = (prompt or "").lower()
+    if p.startswith("leijp") or "leijp" in p[:40]:
+        return "lei"
+    if p.startswith("hinajp") or "hinajp" in p[:40]:
+        return "hina"
+    if re.match(r"\s*mia\b", p):
+        return "mia"
+    n = name.lower()
+    for c in CHARS:
+        if c in n:
+            return c
+    return None
+
+
+def is_swim(prompt):
+    return bool(re.search(r"bikini|swimsuit|tankini", (prompt or "").lower()))
+
+
+def scene_of(prompt):
+    p = (prompt or "").lower() + " "
+    for name, pat in CONF.get("場所の見分け方", {}).items():
+        if re.search(pat, p):
+            return name
+    return None
+
+
+# ---------- 露出チェック ----------
+_detector = None
+NG = {"FEMALE_BREAST_EXPOSED", "FEMALE_GENITALIA_EXPOSED", "BUTTOCKS_EXPOSED", "ANUS_EXPOSED", "MALE_GENITALIA_EXPOSED"}
+
+
+def check(img):
+    """(露出あり?, 顔の中心) を返す"""
+    global _detector
+    if _detector is None:
+        from nudenet import NudeDetector
+        _detector = NudeDetector()
+    res = _detector.detect(img)
+    ng = [r for r in res if r["class"] in NG and r["score"] >= CONF.get("露出チェックのしきい値", 0.45)]
+    faces = [r for r in res if r["class"].startswith("FACE")]
+    face = None
+    if faces:
+        x, y, w, h = max(faces, key=lambda r: r["score"])["box"]
+        face = (x + w / 2, y + h / 2)
+    return bool(ng), face
+
+
+# ---------- 画像の読み書き ----------
+def load(path):
+    import cv2, numpy as np
+    return cv2.imdecode(np.fromfile(str(path), dtype=np.uint8), cv2.IMREAD_COLOR)
+
+
+def save_jpg(img, path):
+    import cv2
+    cv2.imencode(".jpg", img, [cv2.IMWRITE_JPEG_QUALITY, 95])[1].tofile(str(path))
+
+
+def crop_to(img, ratio, face):
+    h, w = img.shape[:2]
+    cw, ch = (int(h * ratio), h) if w / h > ratio else (w, int(w / ratio))
+    fx, fy = face if face else (w / 2, h * 0.3)
+    x = int(min(max(fx - cw / 2, 0), w - cw))
+    y = int(min(max(fy - ch * 0.3, 0), h - ch))
+    return img[y:y + ch, x:x + cw]
+
+
+# ---------- 肌補正 ----------
+def smooth_skin(img, strength):
+    import cv2
+    if strength <= 0:
+        return img
+    ycc = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
+    cr, cb = ycc[:, :, 1], ycc[:, :, 2]
+    mask = ((cr > 135) & (cr < 180) & (cb > 80) & (cb < 135)).astype("float32")
+    mask = cv2.GaussianBlur(mask, (0, 0), 6)[:, :, None] * strength
+    sm = cv2.bilateralFilter(cv2.bilateralFilter(img, 9, 40, 9), 9, 30, 9)
+    out = (img.astype("float32") * (1 - mask) + sm.astype("float32") * mask).clip(0, 255).astype("uint8")
+    return even_tone(out, mask / max(strength, 1e-6), CONF.get("黒ずみ補正の強さ", 0.7))
+
+
+def even_tone(img, mask, k):
+    """肌の中で、まわりより暗いムラ（黒ずみ・セルライトの影）だけを明るくならす"""
+    import cv2, numpy as np
+    if k <= 0:
+        return img
+    ycc = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb).astype("float32")
+    y = ycc[:, :, 0]
+    s = max(img.shape[:2]) / 25.0
+    base = cv2.GaussianBlur(y, (0, 0), s)
+    dark = np.clip(base - y, 0, 40)
+    m = np.clip(mask[:, :, 0] if mask.ndim == 3 else mask, 0, 1)
+    ycc[:, :, 0] = y + dark * k * m
+    for c in (1, 2):
+        ch = ycc[:, :, c]
+        ycc[:, :, c] = ch * (1 - 0.35 * k * m) + cv2.GaussianBlur(ch, (0, 0), s) * (0.35 * k * m)
+    return cv2.cvtColor(ycc.clip(0, 255).astype("uint8"), cv2.COLOR_YCrCb2BGR)
+
+
+# ---------- 動画 ----------
+def video_9x16(src, dst, strength):
+    """動画を 9:16 に切りそろえ（顔を中心に）、肌を1コマずつなめらかにする。音があれば残す"""
+    import cv2, numpy as np, imageio_ffmpeg
+    rd = imageio_ffmpeg.read_frames(str(src))
+    meta = rd.__next__()
+    W, H = meta["size"]
+    fps = meta.get("fps", 24) or 24
+    first = None
+    frames_iter = iter(rd)
+    try:
+        raw0 = next(frames_iter)
+    except StopIteration:
+        raise RuntimeError("動画にコマがありません")
+    first = cv2.cvtColor(np.frombuffer(raw0, np.uint8).reshape(H, W, 3), cv2.COLOR_RGB2BGR)
+    need_crop = abs(W / H - 9 / 16) > 0.02
+    face = None
+    if need_crop:
+        try:
+            _, face = check(first)
+        except Exception:
+            face = None
+    def fix(bgr):
+        if need_crop:
+            bgr = crop_to(bgr, 9 / 16, face)
+        h, w = bgr.shape[:2]
+        if w < 1080:  # Instagram のリールは 1080×1920 が基本なので、小さい動画は広げる
+            size = (1080, 1920) if abs(w / h - 9 / 16) < 0.03 else (1080, int(round(h * 1080 / w / 2)) * 2)
+            bgr = cv2.resize(bgr, size, interpolation=cv2.INTER_LANCZOS4)
+            h, w = bgr.shape[:2]
+        if w % 2 or h % 2:
+            bgr = bgr[:h - h % 2, :w - w % 2]
+        return smooth_skin(bgr, strength)
+    out0 = fix(first)
+    oh, ow = out0.shape[:2]
+    tmp = Path(dst).with_name(Path(dst).stem + "_tmp.mp4")
+    wr = imageio_ffmpeg.write_frames(str(tmp), (ow, oh), fps=fps, codec="libx264", pix_fmt_in="rgb24",
+                                     pix_fmt_out="yuv420p", macro_block_size=1, output_params=["-crf", "17"])
+    wr.send(None)
+    wr.send(cv2.cvtColor(out0, cv2.COLOR_BGR2RGB).tobytes())
+    for raw in frames_iter:
+        fr = cv2.cvtColor(np.frombuffer(raw, np.uint8).reshape(H, W, 3), cv2.COLOR_RGB2BGR)
+        wr.send(cv2.cvtColor(fix(fr), cv2.COLOR_BGR2RGB).tobytes())
+    wr.close()
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    r = subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(src), "-map", "0:v:0",
+                        "-map", "1:a:0?", "-c:v", "copy", "-c:a", "aac", "-shortest", str(dst)])
+    if r.returncode == 0 and Path(dst).exists():
+        tmp.unlink(missing_ok=True)
+    else:
+        tmp.replace(dst)
+
+
+def make_reel(frames, path, sec=2.5, fade=0.4, fps=30):
+    """写真からリール（1080×1920、ゆっくりズーム、0.4秒のクロスフェード、音なし）"""
+    import cv2, imageio_ffmpeg
+    W, H, n, k = 1080, 1920, int(sec * fps), int(fade * fps)
+    out = []
+    for ci, f in enumerate(frames):
+        big = cv2.resize(f, (W, H), interpolation=cv2.INTER_LANCZOS4)
+        seq = []
+        for i in range(n):
+            z = 1 + 0.06 * i / n
+            cw, ch = int(W / z), int(H / z)
+            x, y = (W - cw) // 2, (H - ch) // 2
+            seq.append(cv2.resize(big[y:y + ch, x:x + cw], (W, H)))
+        if ci:
+            tail = out[-k:]
+            del out[-k:]
+            for i in range(k):
+                a = (i + 1) / (k + 1)
+                out.append(cv2.addWeighted(tail[i], 1 - a, seq[i], a, 0))
+            seq = seq[k:]
+        out.extend(seq)
+    wr = imageio_ffmpeg.write_frames(str(path), (W, H), fps=fps, codec="libx264", pix_fmt_in="rgb24",
+                                     pix_fmt_out="yuv420p", macro_block_size=1, output_params=["-crf", "19"])
+    wr.send(None)
+    for fr in out:
+        wr.send(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB).tobytes())
+    wr.close()
+
+
+# ---------- キャプション ----------
+def caption(who, swim, prompt=""):
+    caps, tags = CONF["キャプション"], CONF["ハッシュタグ"]
+    scene = scene_of(prompt)
+    if who != "mia" and CONF.get("lei_hina_はmiaの口調", False):
+        pool = caps.get("mia_から_" + who, [])
+        tg = tags["mia"][:1] + tags.get(who, [])[:1] + tags["mia"][1:]
+    else:
+        pool = CONF.get("キャプション_場所", {}).get(who, {}).get(scene, []) if scene else []
+        pool = pool or (caps.get(who + "_水着", []) if swim else []) or caps.get(who, [])
+        tg = tags.get(who, [])
+    line = random.choice(pool) if pool else ""
+    limit = int(CONF.get("ハッシュタグの上限", 5))
+    own = list(dict.fromkeys(tg))
+    common = [t for t in tags["共通"] if t not in own]
+    if len(own) + len(common) > limit:
+        keep_c = common[:1] if limit > 1 else []
+        own = own[:limit - len(keep_c)]
+        common = keep_c
+    return line + "\n\n" + " ".join(own + common)
