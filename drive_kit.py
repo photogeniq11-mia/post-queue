@@ -1,0 +1,445 @@
+# -*- coding: utf-8 -*-
+"""
+ドライブ版の投稿キット（GitHub Actions で15分ごとに動く）
+
+  ドライブの「mia投稿／月〜日」フォルダを見て、入れてから10分たったものを投稿にする。
+  ・その曜日の 20:00 にリール、3日後の 20:00 にフィード（写真のとき）
+  ・当日は 19:00 までに入れたら当日、それより後は翌週
+  ・同じキャラは全部で1本にまとめる。違うキャラが混ざっていたら投稿せずに相談のお知らせ
+  ・できあがりはドライブの「できあがり」、元の画像は「済み」、露出で外れたものは「要確認」へ
+  ・予約は queue/ に置く（投稿は publish.py の役目）
+
+  python drive_kit.py --check   … 仕事があるかだけ調べる（ライブラリ不要）
+  python drive_kit.py           … 仕上げて予約する
+"""
+import os, sys, json, time, random, re, hashlib, shutil, tempfile, datetime, subprocess
+import urllib.request, urllib.parse, urllib.error
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+CONF = json.loads((ROOT / "kit_settings.json").read_text(encoding="utf-8"))
+DC = CONF.get("ドライブ", {})
+JST = datetime.timezone(datetime.timedelta(hours=9))
+WD = "月火水木金土日"
+IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
+VID_EXT = {".mp4", ".mov"}
+FOLDER = "application/vnd.google-apps.folder"
+STATE = ROOT / "state" / "drive_state.json"
+QUEUE = ROOT / "queue"
+
+
+# =====================================================================
+# Google ドライブ（標準ライブラリだけで REST を呼ぶ）
+# =====================================================================
+class Drive:
+    API = "https://www.googleapis.com/drive/v3"
+    UP = "https://www.googleapis.com/upload/drive/v3"
+
+    def __init__(self, auth):
+        self.auth = auth
+        self._tok, self._exp = None, 0
+
+    def token(self):
+        if self._tok and time.time() < self._exp - 60:
+            return self._tok
+        data = urllib.parse.urlencode({
+            "client_id": self.auth["client_id"], "client_secret": self.auth["client_secret"],
+            "refresh_token": self.auth["refresh_token"], "grant_type": "refresh_token"}).encode()
+        with urllib.request.urlopen("https://oauth2.googleapis.com/token", data, timeout=60) as r:
+            j = json.loads(r.read().decode())
+        self._tok, self._exp = j["access_token"], time.time() + int(j.get("expires_in", 3600))
+        return self._tok
+
+    def call(self, method, url, params=None, body=None, headers=None, want="json"):
+        if params:
+            url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+        h = {"Authorization": f"Bearer {self.token()}"}
+        h.update(headers or {})
+        data = body
+        if isinstance(body, (dict, list)):
+            data = json.dumps(body).encode()
+            h["Content-Type"] = "application/json; charset=UTF-8"
+        req = urllib.request.Request(url, data=data, method=method, headers=h)
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    if want == "raw":
+                        return r
+                    if want == "headers":
+                        return r.headers
+                    txt = r.read().decode() if want == "json" else r.read()
+                    return json.loads(txt or "{}") if want == "json" else txt
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors="replace")[:500]
+                if e.code in (429, 500, 502, 503, 504) and attempt < 3:
+                    time.sleep(3 * (attempt + 1))
+                    continue
+                raise RuntimeError(f"Drive {e.code}: {msg}") from None
+
+    def children(self, parent):
+        out, page = [], None
+        while True:
+            p = {"q": f"'{parent}' in parents and trashed=false", "pageSize": 1000,
+                 "fields": "nextPageToken,files(id,name,mimeType,createdTime,modifiedTime,size)"}
+            if page:
+                p["pageToken"] = page
+            j = self.call("GET", f"{self.API}/files", p)
+            out += j.get("files", [])
+            page = j.get("nextPageToken")
+            if not page:
+                return out
+
+    def find(self, name, parent, folder=None):
+        q = f"name='{name.replace(chr(39), chr(92) + chr(39))}' and '{parent}' in parents and trashed=false"
+        if folder is True:
+            q += f" and mimeType='{FOLDER}'"
+        j = self.call("GET", f"{self.API}/files", {"q": q, "fields": "files(id,name,mimeType)"})
+        f = j.get("files", [])
+        return f[0]["id"] if f else None
+
+    def folder(self, name, parent):
+        fid = self.find(name, parent, folder=True)
+        if fid:
+            return fid
+        return self.call("POST", f"{self.API}/files", body={"name": name, "mimeType": FOLDER, "parents": [parent]})["id"]
+
+    def download(self, fid, dest):
+        r = self.call("GET", f"{self.API}/files/{fid}", {"alt": "media"}, want="raw")
+        with open(dest, "wb") as f:
+            shutil.copyfileobj(r, f)
+
+    def upload(self, path, parent, name=None, mime="application/octet-stream"):
+        path = Path(path)
+        hd = self.call("POST", f"{self.UP}/files", {"uploadType": "resumable"},
+                       body={"name": name or path.name, "parents": [parent]},
+                       headers={"X-Upload-Content-Type": mime}, want="headers")
+        loc = hd["Location"]
+        req = urllib.request.Request(loc, data=path.read_bytes(), method="PUT",
+                                     headers={"Content-Type": mime, "Authorization": f"Bearer {self.token()}"})
+        with urllib.request.urlopen(req, timeout=600) as r:
+            return json.loads(r.read().decode())["id"]
+
+    def move(self, fid, new_parent, old_parent):
+        self.call("PATCH", f"{self.API}/files/{fid}", {"addParents": new_parent, "removeParents": old_parent}, body={})
+
+    def put_text(self, name, parent, text):
+        raw = text.encode("utf-8")
+        fid = self.find(name, parent)
+        if fid:
+            self.call("PATCH", f"{self.UP}/files/{fid}", {"uploadType": "media"}, body=raw,
+                      headers={"Content-Type": "text/plain; charset=UTF-8"})
+        else:
+            tmp = Path(tempfile.mkdtemp()) / name
+            tmp.write_bytes(raw)
+            self.upload(tmp, parent, name, "text/plain")
+
+    def get_text(self, name, parent):
+        fid = self.find(name, parent)
+        if not fid:
+            return ""
+        return self.call("GET", f"{self.API}/files/{fid}", {"alt": "media"}, want="bytes").decode("utf-8", "replace")
+
+
+def layout(dr):
+    """mia投稿／月〜日・できあがり・済み・要確認 をそろえて、その ID を返す"""
+    root = os.environ.get("GDRIVE_ROOT_ID") or dr.folder(DC.get("親フォルダ名", "mia投稿"), "root")
+    ids = {"root": root}
+    for n in list(WD) + ["できあがり", "済み", "要確認"]:
+        ids[n] = dr.folder(n, root)
+    return ids
+
+
+# =====================================================================
+# 時間のルール
+# =====================================================================
+def ts(s):
+    return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def hm(s):
+    h, m = s.split(":")
+    return datetime.time(int(h), int(m))
+
+
+def target_day(wd_index, put_at_jst):
+    """入れた日時から、その曜日の投稿日を決める（当日は締め切りまでなら当日）"""
+    d = put_at_jst.date()
+    delta = (wd_index - d.weekday()) % 7
+    if delta == 0 and put_at_jst.time() >= hm(DC.get("当日の締め切り", "19:00")):
+        delta = 7
+    return d + datetime.timedelta(days=delta)
+
+
+def order_key(f):
+    m = re.match(r"(\d{1,3})[_\-\s]", f["name"])
+    return (int(m[1]) if m else 10 ** 6, f["createdTime"], f["name"])
+
+
+def media_files(items):
+    return sorted([f for f in items if f.get("mimeType") != FOLDER and Path(f["name"]).suffix.lower() in IMG_EXT | VID_EXT],
+                  key=order_key)
+
+
+def signature(files):
+    return hashlib.sha1(",".join(sorted(f["id"] + f.get("modifiedTime", "") for f in files)).encode()).hexdigest()[:16]
+
+
+def load_state():
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save_state(st):
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def find_jobs(dr, ids, now):
+    """入れてから待ち時間がたった曜日フォルダを返す（相談中で中身が変わっていないものは除く）"""
+    st = load_state().get("hold", {})
+    wait = datetime.timedelta(minutes=int(DC.get("入れてから待つ分", 10)))
+    jobs = []
+    for i, w in enumerate(WD):
+        files = media_files(dr.children(ids[w]))
+        if not files:
+            continue
+        latest = max(max(ts(f["createdTime"]), ts(f["modifiedTime"])) for f in files)
+        if now - latest < wait:
+            print(f"{w}：入れてから{int(DC.get('入れてから待つ分', 10))}分たっていないので、次の見回りで")
+            continue
+        sig = signature(files)
+        if st.get(w) == sig:
+            print(f"{w}：相談中（中身が変わったら動きます）")
+            continue
+        put_at = max(ts(f["createdTime"]) for f in files).astimezone(JST)
+        jobs.append({"wd": w, "wi": i, "files": files, "sig": sig, "put_at": put_at})
+    return jobs
+
+
+# =====================================================================
+# 仕上げ
+# =====================================================================
+def tag_of(day, t, who, kind):
+    return f'{day:%Y%m%d}-{t.replace(":", "")}-{who}-{kind}-{random.randint(1000, 9999)}'
+
+
+def queue_post(day, t, who, kind, files, cap):
+    """queue/<tag>/ に素材と post.json を置く（publish.py が投稿する）"""
+    tag = tag_of(day, t, who, "reel" if kind == "reel" else "feed")
+    d = QUEUE / tag
+    d.mkdir(parents=True)
+    media = []
+    if kind == "reel":
+        shutil.copy2(files[0], d / "reel.mp4")
+        media = ["reel.mp4"]
+    else:
+        for i, f in enumerate(files, 1):
+            shutil.copy2(f, d / f"{i:02d}.jpg")
+            media.append(f"{i:02d}.jpg")
+        kind = "carousel" if len(media) > 1 else "image"
+    post = {"when": f"{day:%Y-%m-%d}T{t}:00+09:00", "type": kind, "media": media,
+            "caption": cap, "ai_label": CONF.get("AIラベル", True)}
+    (d / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
+    return tag
+
+
+def label(day, t):
+    return f"{day:%m/%d}({WD[day.weekday()]}) {t}"
+
+
+def process(dr, ids, job, work):
+    """1つの曜日フォルダを仕上げる。結果のお知らせ用の dict を返す"""
+    import kit_core as K
+    K.set_conf(CONF)
+    w, files = job["wd"], job["files"]
+    t = DC.get("投稿時間", "20:00")
+    local = []
+    for f in files:
+        p = work / f'{len(local):02d}_{f["name"]}'
+        dr.download(f["id"], p)
+        is_vid = p.suffix.lower() in VID_EXT
+        pr = "" if is_vid else K.read_prompt(p)
+        local.append({"f": f, "path": p, "video": is_vid, "prompt": pr, "who": K.who_from(pr, f["name"])})
+
+    known = {x["who"] for x in local if x["who"]}
+    if len(known) > 1:
+        return {"hold": True, "wd": w, "reason": f"違うキャラが混ざっています（{'・'.join(sorted(known))}）",
+                "names": [f'{x["f"]["name"]}：{x["who"] or "不明"}' for x in local]}
+    if not known:
+        return {"hold": True, "wd": w, "reason": "誰の画像かわかりませんでした（TensorArt のダウンロードボタンで保存した PNG か、ファイル名に mia／lei／hina を入れてください）",
+                "names": [x["f"]["name"] for x in local]}
+    who = known.pop()
+    for x in local:
+        x["who"] = who  # キャラ不明の動画などは、同じフォルダのキャラに合わせる
+
+    day = target_day(job["wi"], job["put_at"])
+    feed_day = day + datetime.timedelta(days=int(DC.get("フィードは何日後", 3)))
+    imgs = [x for x in local if not x["video"]]
+    vids = [x for x in local if x["video"]]
+    strength = CONF.get("肌補正の強さ", 0.45)
+    out = work / "out"
+    out.mkdir()
+    ok, ng = [], []
+    import cv2
+    for x in imgs:
+        img = K.load(x["path"])
+        if img is None:
+            ng.append(x["f"]["name"] + "（読めない画像）")
+            dr.move(x["f"]["id"], ids["要確認"], ids[w])
+            continue
+        bad, face = K.check(img)
+        if bad:
+            ng.append(x["f"]["name"])
+            dr.move(x["f"]["id"], ids["要確認"], ids[w])
+            continue
+        ok.append((x, img, face))
+
+    name = f'{day:%m%d}({WD[day.weekday()]})_{t.replace(":", "")}_{who}'
+    made, posts = [], []
+    prompt0 = ok[0][0]["prompt"] if ok else ""
+    swim = any(K.is_swim(x["prompt"]) for x, _, _ in ok)
+    cap = K.caption(who, swim, prompt0)
+    if ok:
+        jpgs = []
+        for i, (x, img, face) in enumerate(ok[:int(DC.get("カルーセルの最大枚数", 10))], 1):
+            post = K.smooth_skin(K.crop_to(img, 4 / 5, face), strength)
+            p = out / f"{i:02d}_4x5.jpg"
+            K.save_jpg(cv2.resize(post, (1080, 1350), interpolation=cv2.INTER_LANCZOS4), p)
+            jpgs.append(p)
+        frames = [K.smooth_skin(K.crop_to(img, 9 / 16, face), strength) for _, img, face in ok[:int(DC.get("リールに使う枚数", 6))]]
+        reel = out / "リール_9x16.mp4"
+        K.make_reel(frames, reel, sec=2.5 if len(frames) > 1 else 5.0)
+        queue_post(day, t, who, "reel", [reel], cap)
+        queue_post(feed_day, t, who, "feed", jpgs, cap)
+        posts += [f"{label(day, t)} リール（写真{len(frames)}枚から）", f"{label(feed_day, t)} フィード（写真{len(jpgs)}枚）"]
+        made += [p.name for p in jpgs] + [reel.name]
+    for n, x in enumerate(vids, 1):
+        v = out / f"動画{n}_9x16.mp4"
+        K.video_9x16(x["path"], v, CONF.get("動画の肌補正の強さ", 0.55))
+        vcap = K.caption(who, False, "")
+        queue_post(day, t, who, "reel", [v], vcap)
+        posts.append(f"{label(day, t)} リール（動画 {x['f']['name']}）")
+        made.append(v.name)
+        (out / f"キャプション_動画{n}.txt").write_text(vcap, encoding="utf-8")
+    if ok:
+        (out / "キャプション.txt").write_text(cap, encoding="utf-8")
+
+    # ドライブへ：できあがり／済み
+    if made:
+        oname = name if not dr.find(name, ids["できあがり"], True) else f"{name}_{random.randint(10, 99)}"
+        od = dr.folder(oname, ids["できあがり"])
+        for p in sorted(out.iterdir()):
+            if p.suffix.lower() in {".jpg", ".mp4", ".txt"} and not p.stem.endswith("_tmp"):
+                mime = {".jpg": "image/jpeg", ".mp4": "video/mp4", ".txt": "text/plain"}[p.suffix.lower()]
+                dr.upload(p, od, p.name, mime)
+        dd = dr.folder(oname, ids["済み"])
+        for x in local:
+            if x["video"] or any(x is o[0] for o in ok):
+                dr.move(x["f"]["id"], dd, ids[w])
+    return {"hold": False, "wd": w, "who": who, "posts": posts, "ng": ng, "caption": cap if ok else (vcap if vids else "")}
+
+
+# =====================================================================
+# お知らせ（GitHub の Issue → 登録アドレスにメール）と記録
+# =====================================================================
+def notify(title, body, close=True):
+    repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
+    if not repo or not tok:
+        print("（お知らせは GitHub 上でしか送れません）\n" + title + "\n" + body)
+        return
+    def gh(method, path, payload):
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}{path}", data=json.dumps(payload).encode(),
+                                     method=method, headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json",
+                                                             "User-Agent": "mia-drive-kit"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    try:
+        iss = gh("POST", "/issues", {"title": title, "body": (f"@{owner}\n\n" if owner else "") + body})
+        if close:
+            gh("PATCH", f"/issues/{iss['number']}", {"state": "closed"})
+    except Exception as e:
+        print(f"お知らせを送れませんでした：{e}")
+
+
+def git_push(msg):
+    run = lambda *a, check=True: subprocess.run(list(a), check=check)
+    run("git", "config", "user.name", "drive-kit")
+    run("git", "config", "user.email", "drive-kit@users.noreply.github.com")
+    run("git", "add", "-A")
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        return
+    run("git", "commit", "-m", msg)
+    for i in range(5):
+        subprocess.run(["git", "pull", "--rebase"], check=False)
+        if subprocess.run(["git", "push"]).returncode == 0:
+            return
+        time.sleep(5 * (i + 1))
+    raise RuntimeError("GitHub に保存できませんでした")
+
+
+# =====================================================================
+def main():
+    auth = json.loads(os.environ.get("GDRIVE_AUTH", "{}") or "{}")
+    if not auth.get("refresh_token"):
+        print("GDRIVE_AUTH が Secrets にないので、何もしません")
+        return
+    dr = Drive(auth)
+    ids = layout(dr)
+    now = datetime.datetime.now(datetime.timezone.utc)
+    jobs = find_jobs(dr, ids, now)
+
+    if "--check" in sys.argv:
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a") as f:
+                f.write(f"work={'1' if jobs else '0'}\n")
+        print("仕事あり" if jobs else "仕事なし")
+        return
+
+    if not jobs:
+        print("仕事なし")
+        return
+    state = load_state()
+    hold = state.setdefault("hold", {})
+    log, done = [], []
+    for job in jobs:
+        w = job["wd"]
+        work = Path(tempfile.mkdtemp(prefix="kit_"))
+        try:
+            res = process(dr, ids, job, work)
+        except Exception as e:
+            hold[w] = job["sig"]
+            notify(f"⚠ {w}曜フォルダの仕上げでエラー", f"エラーの内容：\n```\n{str(e)[:1500]}\n```\n\n"
+                   "画像はフォルダに残しています。入れ直すか、このお知らせを Claude に見せてください。", close=False)
+            log.append(f"■ {w}曜フォルダ：エラー（{str(e)[:200]}）")
+            continue
+        finally:
+            shutil.rmtree(work, ignore_errors=True)
+        if res["hold"]:
+            hold[w] = job["sig"]
+            notify(f"相談：{w}曜フォルダは投稿していません", f"{res['reason']}\n\n" + "\n".join(f"- {n}" for n in res["names"])
+                   + "\n\n1人分だけ残すように並べ直すと、次の見回りで動きます。", close=False)
+            log.append(f"■ {w}曜フォルダ：相談（{res['reason']}）")
+            continue
+        hold.pop(w, None)
+        lines = [f"- {p}" for p in res["posts"]] or ["- （投稿なし）"]
+        if res["ng"]:
+            lines.append("\n露出チェックで外して「要確認」に移した画像：\n" + "\n".join(f"- {n}" for n in res["ng"]))
+        body = f"キャラ：{res['who']}\n\n" + "\n".join(lines) + (f"\n\nキャプション：\n> " + res["caption"].replace("\n", "\n> ") if res["caption"] else "")
+        done.append((f"{w}曜 {res['who']}", body))
+        log.append(f"■ {w}曜フォルダ → {res['who']}\n" + "\n".join(lines))
+    save_state(state)
+    git_push("ドライブから投稿を予約")
+    for title, body in done:
+        notify(f"予約しました：{title}", body)
+    if log:
+        stamp = datetime.datetime.now(JST).strftime("%Y-%m-%d %H:%M")
+        old = dr.get_text("一覧.txt", ids["root"])
+        dr.put_text("一覧.txt", ids["root"], f"===== {stamp} =====\n" + "\n\n".join(log) + "\n\n" + old)
+
+
+if __name__ == "__main__":
+    main()
