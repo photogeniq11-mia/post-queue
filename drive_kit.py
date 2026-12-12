@@ -276,7 +276,7 @@ def process(dr, ids, job, work):
         return {"hold": True, "wd": w, "reason": f"違うキャラが混ざっています（{'・'.join(sorted(known))}）",
                 "names": [f'{x["f"]["name"]}：{x["who"] or "不明"}' for x in local]}
     if not known:
-        return {"hold": True, "wd": w, "reason": "誰の画像かわかりませんでした（TensorArt のダウンロードボタンで保存した PNG か、ファイル名に mia／lei／hina を入れてください）",
+        return {"hold": True, "wd": w, "reason": "誰の画像かわかりませんでした（TensorArt のダウンロードボタンで保存した PNG か、ファイル名に mia／lei／hina／nagi を入れてください）",
                 "names": [x["f"]["name"] for x in local]}
     who = known.pop()
     for x in local:
