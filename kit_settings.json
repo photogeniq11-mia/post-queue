@@ -99,6 +99,8 @@
     "オフィス": "office|meeting room|conference|business district|reception|lobby|coworking|whiteboard",
     "カフェ": "cafe|coffee|espresso|barista|parfait|tea room",
     "夜の街": "neon|night|city lights|bar lounge|cocktail|izakaya|alley",
+    "美容院": "hair salon|beauty salon|salon chair",
+    "壁の前": "gray textured wall|plain gray wall|concrete wall corner",
     "部屋": "bedroom|bed|living room|sofa|kitchen|apartment|room",
     "街": "street|harajuku|shibuya|graffiti|park|crosswalk|shopping",
     "旅": "hotel|resort|temple|shrine|kyoto|onsen|ryokan"
@@ -154,6 +156,16 @@
         "大自然の中にいると、締め切りのこと全部忘れる🌿 次はどこ行こう",
         "電波がぎりぎりのとこまで来ちゃった🏞️ たまにはこういうのもいい",
         "水がつめたすぎて声出た💧 でも最高"
+      ],
+      "美容院": [
+        "美容院いってきた✂️ 鏡の前の自分、ちょっとだけ別人",
+        "前髪、ちょっとだけ切ってもらった。気づいてくれる人いるかな？",
+        "美容院のあとって、なんでこんなに無敵な気分なんだろ✨"
+      ],
+      "壁の前": [
+        "なんでもない壁の前で、なんとなく撮ってみた📸",
+        "今日のコーデ、壁の前で記録しとく👟",
+        "グレーの壁、意外と映える説"
       ]
     },
     "lei": {
@@ -193,6 +205,16 @@
         "ここは、静かでいい。",
         "誰もいない場所が、好き🌿",
         "この景色は、フィルムに残したい。"
+      ],
+      "美容院": [
+        "髪だけは、ちゃんとしておきたい",
+        "鏡の前は、少しだけ苦手",
+        "伸ばしてるの。理由は内緒"
+      ],
+      "壁の前": [
+        "飾らない日も、たまにはいい",
+        "撮られるの、まだ慣れない",
+        "この服、気に入ってる"
       ]
     },
     "hina": {
@@ -220,6 +242,16 @@
         "自然のなか最高やん🌿💕 空気おいしすぎる〜",
         "水つめたっ💦 でも気持ちよかよ✨",
         "こげなきれいな場所あるっちゃね🏞️🍓"
+      ],
+      "美容院": [
+        "美容院いってきたっちゃん✂️ どう？かわいくなった？💕",
+        "ゆるふわ、キープしてもらったよ〜🌷",
+        "鏡の前でにやけとったら、美容師さんに笑われた😂"
+      ],
+      "壁の前": [
+        "今日のコーデ、どげんかな？💕",
+        "壁の前でパシャリ📸 ひなっぽいやろ？",
+        "この服、お店で一目ぼれしたっちゃん✨"
       ]
     }
   },
