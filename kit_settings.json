@@ -99,6 +99,7 @@
     "オフィス": "office|meeting room|conference|business district|reception|lobby|coworking|whiteboard",
     "カフェ": "cafe|coffee|espresso|barista|parfait|tea room",
     "夜の街": "neon|night|city lights|bar lounge|cocktail|izakaya|alley",
+    "こたつ": "kotatsu",
     "美容院": "hair salon|beauty salon|salon chair",
     "壁の前": "gray textured wall|plain gray wall|concrete wall corner",
     "部屋": "bedroom|bed|living room|sofa|kitchen|apartment|room",
@@ -166,6 +167,11 @@
         "なんでもない壁の前で、なんとなく撮ってみた📸",
         "今日のコーデ、壁の前で記録しとく👟",
         "グレーの壁、意外と映える説"
+      ],
+      "こたつ": [
+        "こたつから出られない🍊 寒がりにはここが天国",
+        "みかん3個目。止まらない🍊",
+        "今日はこたつで仕事するって決めた💻 たぶん寝る"
       ]
     },
     "lei": {
@@ -215,6 +221,11 @@
         "飾らない日も、たまにはいい",
         "撮られるの、まだ慣れない",
         "この服、気に入ってる"
+      ],
+      "こたつ": [
+        "こたつは、ずるい",
+        "少しだけ、ここにいたい",
+        "みかん、むいてあげようか"
       ]
     },
     "hina": {
@@ -252,6 +263,11 @@
         "今日のコーデ、どげんかな？💕",
         "壁の前でパシャリ📸 ひなっぽいやろ？",
         "この服、お店で一目ぼれしたっちゃん✨"
+      ],
+      "こたつ": [
+        "こたつ最強っちゃん🍊💕",
+        "みかん食べながらゴロゴロしとる〜",
+        "こたつで寝落ちしそう、、おやすみ🌙"
       ]
     }
   },
