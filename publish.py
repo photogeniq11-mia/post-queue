@@ -79,7 +79,18 @@ def publish(folder, post):
         link = api("GET", mid, {"fields": "permalink"}).get("permalink", "")
     except Exception:
         pass
-    return mid, link
+    # リールと同じ動画をストーリーズにも出す（失敗してもリールはそのまま）
+    story = None
+    if kind == "reel" and post.get("story"):
+        try:
+            sid = api("POST", f"{UID}/media", {"media_type": "STORIES", "video_url": url_of(folder, media[0])})["id"]
+            wait_ready(sid, 600)
+            story = {"ok": True, "media_id": api("POST", f"{UID}/media_publish", {"creation_id": sid}).get("id", "")}
+            print("  ストーリーズにも出しました")
+        except Exception as e:
+            story = {"ok": False, "error": str(e)[:800]}
+            print(f"  ストーリーズは失敗（リールは出ています）：{e}")
+    return mid, link, story
 
 
 def main():
@@ -100,7 +111,9 @@ def main():
         print(f"投稿します：{d.name}")
         rec = {"folder": d.name, "type": post["type"], "when": post["when"], "caption": post.get("caption", "")}
         try:
-            mid, link = publish(d.name, post)
+            mid, link, story = publish(d.name, post)
+            if story is not None:
+                rec["story"] = story
             rec.update(ok=True, media_id=mid, permalink=link,
                        posted_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
             DONE.mkdir(exist_ok=True)
