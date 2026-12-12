@@ -7,7 +7,7 @@ import json, random, re, subprocess
 from pathlib import Path
 
 CONF = {}
-CHARS = ["mia", "lei", "hina"]
+CHARS = ["mia", "lei", "hina", "nagi"]
 IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 VID_EXT = {".mp4", ".mov"}
 
@@ -38,6 +38,8 @@ def who_from(prompt, name):
         return "lei"
     if p.startswith("hinajp") or "hinajp" in p[:40]:
         return "hina"
+    if p.startswith("nagijp") or "nagijp" in p[:40]:
+        return "nagi"
     if re.match(r"\s*mia\b", p):
         return "mia"
     n = name.lower()
