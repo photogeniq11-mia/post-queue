@@ -114,7 +114,48 @@ def smooth_skin(img, strength):
     mask = cv2.GaussianBlur(mask, (0, 0), 6)[:, :, None] * strength
     sm = cv2.bilateralFilter(cv2.bilateralFilter(img, 9, 40, 9), 9, 30, 9)
     out = (img.astype("float32") * (1 - mask) + sm.astype("float32") * mask).clip(0, 255).astype("uint8")
-    return even_tone(out, mask / max(strength, 1e-6), CONF.get("黒ずみ補正の強さ", 0.7))
+    out = even_tone(out, mask / max(strength, 1e-6), CONF.get("黒ずみ補正の強さ", 0.7))
+    return body_smooth(out, CONF.get("体の肌補正の強さ", 1.0))
+
+
+def _faces(img):
+    """顔の枠 (x, y, w, h) のリスト。露出チェックと同じ NudeNet を使う"""
+    global _detector
+    try:
+        if _detector is None:
+            from nudenet import NudeDetector
+            _detector = NudeDetector()
+        res = _detector.detect(img)
+        return [tuple(int(v) for v in r["box"]) for r in res if r["class"].startswith("FACE") and r["score"] >= 0.3]
+    except Exception:
+        return []
+
+
+def body_smooth(img, k):
+    """首から下の肌だけ、細かい凹凸（ぶつぶつ・モザイク状のくずれ）を強めにならす。顔は守る"""
+    import cv2, numpy as np
+    if k <= 0:
+        return img
+    h, w = img.shape[:2]
+    ycc = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
+    m = ((ycc[:, :, 1] > 133) & (ycc[:, :, 1] < 180) & (ycc[:, :, 2] > 77) & (ycc[:, :, 2] < 135)).astype("uint8")
+    m = cv2.erode(m, np.ones((9, 9), np.uint8))          # 輪郭から少し離す
+    m = cv2.GaussianBlur(m.astype("float32"), (0, 0), 8)
+    faces = _faces(img)
+    if faces:
+        guard = np.zeros((h, w), "float32")
+        for (x, y, fw, fh) in faces:                      # 顔と首の上あたりまで守る
+            cv2.ellipse(guard, (int(x + fw / 2), int(y + fh * 0.55)), (int(fw * 0.85), int(fh * 1.05)), 0, 0, 360, 1, -1)
+        guard = cv2.GaussianBlur(guard, (0, 0), max(max(f[2] for f in faces) * 0.15, 4))
+        m = m * (1 - np.clip(guard, 0, 1))
+    else:
+        m[: int(h * 0.35)] *= 0.25                          # 顔が見つからないときは、上のほうを弱める
+    f = img.astype("float32")
+    low = cv2.GaussianBlur(f, (0, 0), max(h, w) / 300.0)
+    keep = 1 - 0.85 * min(k, 1.0)
+    out = low + (f - low) * keep
+    a = m[:, :, None]
+    return (f * (1 - a) + out * a).clip(0, 255).astype("uint8")
 
 
 def even_tone(img, mask, k):
