@@ -247,6 +247,8 @@ def queue_post(day, t, who, kind, files, cap):
         kind = "carousel" if len(media) > 1 else "image"
     post = {"when": f"{day:%Y-%m-%d}T{t}:00+09:00", "type": kind, "media": media,
             "caption": cap, "ai_label": CONF.get("AIラベル", True)}
+    if kind == "reel" and DC.get("リールをストーリーズにも出す", True):
+        post["story"] = True
     (d / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
     return tag
 
