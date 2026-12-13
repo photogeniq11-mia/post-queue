@@ -1,0 +1,25 @@
+name: shift
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 9:00 JST（朝の当番、13:30 まで）
+    - cron: "0 8 * * *"   # 17:00 JST（夕方の当番、21:30 まで）
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: shift
+  cancel-in-progress: false
+jobs:
+  shift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: shift
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python shift.py
