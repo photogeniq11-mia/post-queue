@@ -113,6 +113,7 @@
     ]
   },
   "場所の見分け方": {
+    "宮殿": "palace|ballroom|grand staircase|chandelier|throne|hall of mirrors",
     "大自然": "waterfall|stream|lake|forest|meadow|cove|sandbar|mangrove|rainforest|jungle|cave|hot spring among|clifftop|hill overlooking|volcanic|untouched nature|vast nature",
     "プール": "pool|jacuzzi|hot tub",
     "サーフショップ": "surf shop|surfboard rack|surfboards lined",
@@ -198,6 +199,11 @@
       "サーフショップ": [
         "nagi のお店にきた🏄 ボードがいっぱいで、どれも同じに見える…",
         "サーフショップって、なんでこんなにいい匂いするんだろ🌊"
+      ],
+      "宮殿": [
+        "こんな場所、一生縁がないと思ってた✨",
+        "今日はちょっとだけお姫様気分👑",
+        "ドレスで歩くの、思ってたよりむずかしい"
       ]
     },
     "lei": {
@@ -256,6 +262,11 @@
       "サーフショップ": [
         "サーフボード、思ったより重い。",
         "知り合いの店。静かで、居心地がいい。"
+      ],
+      "宮殿": [
+        "たまには、こういう場所も悪くない",
+        "ドレスは、背筋が伸びる",
+        "今夜だけ、少しだけ特別に"
       ]
     },
     "hina": {
@@ -302,6 +313,11 @@
       "サーフショップ": [
         "nagi ちゃんのお店きたよ🏄💕 ボード、かわいい柄ばっかり！",
         "サーフィン、教えてもらう約束したっちゃん🌊✨"
+      ],
+      "宮殿": [
+        "お姫様みたいやん…！👑",
+        "こんなキラキラしたとこ、初めて来たっちゃん✨",
+        "このドレス、似合っとる？"
       ]
     },
     "nagi": {
@@ -358,6 +374,10 @@
       ],
       "旅": [
         "知らない海、見に来た。"
+      ],
+      "宮殿": [
+        "……落ち着かない",
+        "ここ、海から遠い"
       ]
     }
   },
