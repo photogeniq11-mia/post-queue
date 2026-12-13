@@ -25,7 +25,7 @@ IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 VID_EXT = {".mp4", ".mov"}
 FOLDER = "application/vnd.google-apps.folder"
 STATE = ROOT / "state" / "drive_state.json"
-KIT_VER = "3"  # 直したら上げる。エラーで止めた曜日は、版が変わると自動でやり直す
+KIT_VER = "4"  # 直したら上げる。エラーで止めた曜日は、版が変わると自動でやり直す
 QUEUE = ROOT / "queue"
 
 
@@ -335,7 +335,9 @@ def process(dr, ids, job, work):
             jpgs.append(p)
         frames = [K.smooth_skin(K.crop_to(img, 9 / 16, face), strength) for _, img, face in ok[:int(DC.get("リールに使う枚数", 6))]]
         reel = out / "リール_9x16.mp4"
-        K.make_reel(frames, reel, sec=2.5 if len(frames) > 1 else 5.0)
+        bgm = K.make_reel(frames, reel, sec=2.5 if len(frames) > 1 else 5.0, hook=K.hook_text(cap))
+        if bgm:
+            print(f"BGM：{bgm}")
         queue_post(day, t, who, "reel", [reel], cap)
         queue_post(feed_day, t, who, "feed", jpgs, cap)
         posts += [f"{label(day, t)} リール（写真{len(frames)}枚から）", f"{label(feed_day, t)} フィード（写真{len(jpgs)}枚）"]
