@@ -26,6 +26,9 @@ jobs:
       - name: install
         if: steps.check.outputs.work == '1'
         run: pip install -r requirements-kit.txt
+      - name: fonts
+        if: steps.check.outputs.work == '1'
+        run: sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || true
       - name: make
         if: steps.check.outputs.work == '1'
         env:
