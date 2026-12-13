@@ -24,12 +24,18 @@ def read_prompt(path):
         info = Image.open(path).info
     except Exception:
         return ""
-    if "generation_data" in info:
+    for key in ("generation_data", "prompt"):
+        raw = info.get(key)
+        if not isinstance(raw, str):
+            continue
+        raw = raw.replace("\x00", "").strip()  # 最後に空の文字（NUL）がつくことがある
         try:
-            return json.loads(info["generation_data"]).get("prompt", "")
+            d, _ = json.JSONDecoder().raw_decode(raw)
         except Exception:
-            pass
-    return str(info.get("parameters", ""))
+            continue
+        if isinstance(d, dict) and isinstance(d.get("prompt"), str) and d["prompt"].strip():
+            return d["prompt"]
+    return str(info.get("parameters", "")).replace("\x00", "")
 
 
 def who_from(prompt, name):
@@ -56,7 +62,9 @@ def is_swim(prompt):
 def scene_of(prompt):
     p = (prompt or "").lower() + " "
     for name, pat in CONF.get("場所の見分け方", {}).items():
-        if re.search(pat, p):
+        # 単語として一致したときだけ（skin の中の ski、headroom の中の room などを拾わない）
+        alts = [x.strip() for x in pat.split("|") if x.strip()]
+        if alts and re.search(r"\b(?:" + "|".join(alts) + r")(?:s|es)?\b", p):
             return name
     return None
 
