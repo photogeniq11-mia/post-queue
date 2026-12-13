@@ -25,7 +25,7 @@ IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 VID_EXT = {".mp4", ".mov"}
 FOLDER = "application/vnd.google-apps.folder"
 STATE = ROOT / "state" / "drive_state.json"
-KIT_VER = "2"  # 直したら上げる。エラーで止めた曜日は、版が変わると自動でやり直す
+KIT_VER = "3"  # 直したら上げる。エラーで止めた曜日は、版が変わると自動でやり直す
 QUEUE = ROOT / "queue"
 
 
@@ -253,6 +253,23 @@ def queue_post(day, t, who, kind, files, cap):
     return tag
 
 
+def log_entry(w, res, lines):
+    """一覧.txt に書く1件ぶん。キャプションも全文のせる"""
+    ind = lambda t: "\n".join(" " + l for l in t.strip().split("\n"))
+    head = f"■ {w}曜フォルダ → {res['who']}（{res['kind']}／場所：{res['scene'] or 'ふつう'}）"
+    out = [head, "投稿："] + [" " + l.lstrip() for l in lines if not l.startswith("\n")]
+    if res["used"]:
+        out += ["使った画像（この順番）："] + [f" {n}" for n in res["used"]]
+    out.append("外した画像（露出チェック）：" + ("、".join(res["ng"]) if res["ng"] else "なし"))
+    if res["cap_img"]:
+        out += ["キャプション：", ind(res["cap_img"])]
+    for n, c in res["vcaps"]:
+        out += [f"キャプション（動画 {n}）：", ind(c)]
+    if res["out"]:
+        out.append(f"できあがり：{res['out']}")
+    return "\n".join(out)
+
+
 def label(day, t):
     return f"{day:%m/%d}({WD[day.weekday()]}) {t}"
 
@@ -305,7 +322,7 @@ def process(dr, ids, job, work):
         ok.append((x, img, face))
 
     name = f'{day:%m%d}({WD[day.weekday()]})_{t.replace(":", "")}_{who}'
-    made, posts = [], []
+    made, posts, vcaps, oname = [], [], [], None
     prompt0 = ok[0][0]["prompt"] if ok else ""
     swim = any(K.is_swim(x["prompt"]) for x, _, _ in ok)
     cap = K.caption(who, swim, prompt0)
@@ -327,6 +344,7 @@ def process(dr, ids, job, work):
         v = out / f"動画{n}_9x16.mp4"
         K.video_9x16(x["path"], v, CONF.get("動画の肌補正の強さ", 0.55))
         vcap = K.caption(who, False, "")
+        vcaps.append((x["f"]["name"], vcap))
         queue_post(day, t, who, "reel", [v], vcap)
         posts.append(f"{label(day, t)} リール（動画 {x['f']['name']}）")
         made.append(v.name)
@@ -346,7 +364,9 @@ def process(dr, ids, job, work):
         for x in local:
             if x["video"] or any(x is o[0] for o in ok):
                 dr.move(x["f"]["id"], dd, ids[w])
-    return {"hold": False, "wd": w, "who": who, "posts": posts, "ng": ng, "caption": cap if ok else (vcap if vids else "")}
+    return {"hold": False, "wd": w, "who": who, "posts": posts, "ng": ng, "caption": cap if ok else (vcap if vids else ""),
+            "kind": ("水着" if swim else "服") if ok else "動画", "scene": K.scene_of(prompt0) if ok else None,
+            "used": [x["f"]["name"] for x, _, _ in ok], "cap_img": cap if ok else "", "vcaps": vcaps, "out": oname}
 
 
 # =====================================================================
@@ -441,7 +461,7 @@ def main():
             lines.append("\n露出チェックで外して「要確認」に移した画像：\n" + "\n".join(f"- {n}" for n in res["ng"]))
         body = f"キャラ：{res['who']}\n\n" + "\n".join(lines) + (f"\n\nキャプション：\n> " + res["caption"].replace("\n", "\n> ") if res["caption"] else "")
         done.append((f"{w}曜 {res['who']}", body))
-        log.append(f"■ {w}曜フォルダ → {res['who']}\n" + "\n".join(lines))
+        log.append(log_entry(w, res, lines))
     save_state(state)
     git_push("ドライブから投稿を予約")
     for title, body in done:
