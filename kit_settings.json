@@ -114,10 +114,10 @@
   },
   "場所の見分け方": {
     "宮殿": "palace|ballroom|grand staircase|chandelier|throne|hall of mirrors",
-    "大自然": "waterfall|stream|lake|forest|meadow|cove|sandbar|mangrove|rainforest|jungle|cave|hot spring among|clifftop|hill overlooking|volcanic|untouched nature|vast nature",
-    "プール": "pool|jacuzzi|hot tub",
+    "大自然": "waterfall|stream|lake|lakeside|riverside|river|forest|meadow|cove|sandbar|mangrove|rainforest|jungle|cave|hot spring among|clifftop|hill overlooking|volcanic|untouched nature|vast nature",
+    "プール": "pool|poolside|jacuzzi|hot tub",
     "サーフショップ": "surf shop|surfboard rack|surfboards lined",
-    "海": "beach|ocean|seaside|lagoon|shore|yacht|sea ",
+    "海": "beach|ocean|seaside|seashore|lagoon|shore|yacht|sea|coast|water's edge|waves|surf",
     "雪": "snow|ski|log cabin|igloo|kamakura",
     "オフィス": "office|meeting room|conference|business district|reception|lobby|coworking|whiteboard",
     "カフェ": "cafe|coffee|espresso|barista|parfait|tea room",
