@@ -239,8 +239,76 @@ def video_9x16(src, dst, strength):
         tmp.replace(dst)
 
 
-def make_reel(frames, path, sec=2.5, fade=0.4, fps=30):
-    """写真からリール（1080×1920、ゆっくりズーム、0.4秒のクロスフェード、音なし）"""
+# ---------- リールの最初の一言と BGM ----------
+_FONTS = ["/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc", "/usr/share/fonts/noto-cjk/NotoSansCJK-Bold.ttc",
+          "C:/Windows/Fonts/YuGothB.ttc", "C:/Windows/Fonts/meiryob.ttc"]
+
+
+def hook_text(caption, limit=26):
+    """キャプションの1行目の、最初の絵文字や句点までを短い一言にする（2行まで）"""
+    line = (caption or "").strip().split("\n")[0]
+    first = re.split(r"[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F\u200D。！？!?]", line)[0].strip()
+    line = first or re.sub(r"[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F\u200D]", "", line).strip()
+    if len(line) > limit:
+        line = line[:limit - 1] + "…"
+    if len(line) > 12:
+        n = len(line)
+        cands = [i + 1 for i, ch in enumerate(line) if ch in "、，, " and 4 <= i + 1 <= n - 3]
+        if not cands:
+            cands = [i + 1 for i, ch in enumerate(line) if ch in "のにでをはがともへ" and n * 0.3 <= i + 1 <= n * 0.7]
+        cut = min(cands, key=lambda c: abs(c - n / 2)) if cands else n // 2
+        line = line[:cut].strip() + "\n" + line[cut:].strip()
+    return line
+
+
+def _hook_layer(text, W, H):
+    """文字の板（BGRA）。フォントがなければ None"""
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    import numpy as np, os
+    fp = next((f for f in _FONTS if os.path.exists(f)), None)
+    if not fp or not text:
+        return None
+    size = int(CONF.get("リールの文字の大きさ", 76))
+    font = ImageFont.truetype(fp, size)
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    box = d.multiline_textbbox((0, 0), text, font=font, spacing=18, align="center")
+    tw, th = box[2] - box[0], box[3] - box[1]
+    x, y = (W - tw) // 2, int(H * float(CONF.get("リールの文字の高さ", 0.62)))
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).multiline_text((x, y + 4), text, font=font, fill=(0, 0, 0, 170), spacing=18, align="center")
+    sh = sh.filter(ImageFilter.GaussianBlur(8))
+    img = Image.alpha_composite(sh, img)
+    ImageDraw.Draw(img).multiline_text((x, y), text, font=font, fill=(255, 255, 255, 255), spacing=18, align="center",
+                                       stroke_width=2, stroke_fill=(0, 0, 0, 90))
+    a = np.array(img)
+    return a[:, :, [2, 1, 0, 3]]
+
+
+def add_bgm(path, sec):
+    """bgm フォルダの曲を1つ選んで、動画に音を入れる（曲がなければ何もしない）"""
+    import imageio_ffmpeg, subprocess, os
+    from pathlib import Path as P
+    if not CONF.get("リールのBGM", True):
+        return None
+    d = P(__file__).resolve().parent / "bgm"
+    songs = [f for f in d.glob("*") if f.suffix.lower() in {".mp3", ".m4a", ".wav", ".aac", ".ogg"}] if d.exists() else []
+    if not songs:
+        return None
+    song = random.choice(songs)
+    vol = float(CONF.get("BGMの音量", 0.8))
+    tmp = P(str(path) + ".bgm.mp4")
+    st = max(0.0, sec - 1.2)
+    cmd = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(path), "-stream_loop", "-1", "-i", str(song),
+           "-map", "0:v:0", "-map", "1:a:0", "-t", f"{sec:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+           "-af", f"volume={vol},afade=t=in:d=0.6,afade=t=out:st={st:.2f}:d=1.2", "-movflags", "+faststart", str(tmp)]
+    subprocess.run(cmd, check=True)
+    os.replace(tmp, path)
+    return song.name
+
+
+def make_reel(frames, path, sec=2.5, fade=0.4, fps=30, hook=None):
+    """写真からリール（1080×1920、ゆっくりズーム、0.4秒のクロスフェード）。最初に一言、bgm フォルダの曲を入れる"""
     import cv2, imageio_ffmpeg
     W, H, n, k = 1080, 1920, int(sec * fps), int(fade * fps)
     out = []
@@ -260,12 +328,29 @@ def make_reel(frames, path, sec=2.5, fade=0.4, fps=30):
                 out.append(cv2.addWeighted(tail[i], 1 - a, seq[i], a, 0))
             seq = seq[k:]
         out.extend(seq)
+    if hook and CONF.get("リールの文字", True):
+        lay = _hook_layer(hook, W, H)
+        if lay is not None:
+            import numpy as np
+            rgb, al = lay[:, :, :3].astype(np.float32), lay[:, :, 3:4].astype(np.float32) / 255
+            show, fo = int(2.4 * fps), int(0.5 * fps)
+            for i in range(min(show + fo, len(out))):
+                m = 1.0 if i < show else 1 - (i - show) / fo
+                if i < 6:
+                    m *= (i + 1) / 6
+                a_ = al * m
+                out[i] = (out[i].astype(np.float32) * (1 - a_) + rgb * a_).astype(np.uint8)
     wr = imageio_ffmpeg.write_frames(str(path), (W, H), fps=fps, codec="libx264", pix_fmt_in="rgb24",
                                      pix_fmt_out="yuv420p", macro_block_size=1, output_params=["-crf", "19"])
     wr.send(None)
     for fr in out:
         wr.send(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB).tobytes())
     wr.close()
+    try:
+        return add_bgm(path, len(out) / fps)
+    except Exception as e:
+        print(f"BGM を入れられませんでした（音なしで続けます）：{e}")
+        return None
 
 
 # ---------- キャプション ----------
