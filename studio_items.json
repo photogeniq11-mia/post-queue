@@ -2702,6 +2702,14 @@
    {
     "name": "えんじの水玉の三角ひもビキニ",
     "prompt": "burgundy triangle string bikini with tiny white polka dots and ring details, fully lined"
+   },
+   {
+    "name": "黒×グレーのストライプのフリル袖ブラウス＋ベロアスカート（ラベンダーのパニエ）",
+    "prompt": "black and grey pinstripe high-neck blouse with wide ruffled bell sleeves, black corset belt, black velvet tiered knee-length skirt with a lavender tulle petticoat peeking out at the hem, black lace headband with lavender satin ribbons and tiny black bat-wing accents, opaque fabric"
+   },
+   {
+    "name": "水色のパイル地の三角ビキニ（ビジューのチェーン）",
+    "prompt": "light blue terry cloth triangle halter bikini with a gold chain fringe of small blue and clear crystal drops under the bust and along the side-tie bottoms, fully lined"
    }
   ],
   "light": [
@@ -4030,6 +4038,10 @@
    {
     "name": "畳にあおむけで寝そべる（真上から）",
     "prompt": "lying on her back on tatami seen from directly above, arms relaxed at her sides, hair spread around her head"
+   },
+   {
+    "name": "黒いバラの花束を抱えて、毛先をつまむ",
+    "prompt": "seated on an antique chair, holding a bouquet of black roses against her chest with one hand, twirling a strand of her hair with the other hand, head tilted slightly"
    }
   ],
   "cam": [
@@ -4298,6 +4310,10 @@
    {
     "name": "妖艶なまなざし（扇子越し）",
     "prompt": "bewitching gaze peeking over the edge of an open folding fan, only her eyes and brows visible above the fan, alluring and mysterious, eyes open"
+   },
+   {
+    "name": "人形みたいな無表情（少し首をかしげる）",
+    "prompt": "doll-like calm expressionless face, lips slightly parted, head tilted a little, wide clear eyes looking straight at the viewer"
    }
   ]
  }

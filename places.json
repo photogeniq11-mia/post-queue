@@ -1225,6 +1225,12 @@
    "prompt": "traditional ryokan tatami room at night with shoji screens and glowing paper andon lanterns, a futon on the floor",
    "group": "室内",
    "line": "旅館の夜、行灯の灯りがやさしい"
+  },
+  {
+   "name": "赤いダマスク柄の壁（アンティークの椅子）",
+   "prompt": "in front of a deep red velvet damask wallpaper with gold baroque patterns, an antique black wooden chair",
+   "group": "室内",
+   "line": "赤い壁紙の前で、今日はお人形みたいに"
   }
  ]
 }
