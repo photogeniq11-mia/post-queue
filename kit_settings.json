@@ -133,12 +133,14 @@
   },
   "トークンの期限": "2027-02-12",
   "場所の見分け方": {
-    "夜の桟橋": "wooden boardwalk pier at night",
+    "ヤシの庭のテラス": "tropical garden terrace with tall palm trees",
+    "白い壁ぎわのタイルの小道": "cream stucco wall beside a terracotta tile walkway",
     "日本舞踊": "japanese classical dance|japanese dance|dance rehearsal room",
     "温泉": "hot spring|onsen|bath towel|ryokan|rotenburo",
     "宮殿": "palace|ballroom|grand staircase|chandelier|throne|hall of mirrors",
     "レコードバー": "record bar",
     "レコード店": "record shop|record store|vinyl records|vinyl lp|lp records|turntable",
+    "夜の桟橋": "wooden boardwalk pier at night|string lights",
     "大自然": "waterfall|stream|lake|lakeside|riverside|river|forest|meadow|cove|sandbar|mangrove|rainforest|jungle|cave|hot spring among|clifftop|hill overlooking|volcanic|untouched nature|vast nature",
     "プール": "pool|poolside|jacuzzi|hot tub",
     "サーフショップ": "surf shop|surfboard rack|surfboards lined",
@@ -156,6 +158,16 @@
   },
   "キャプション_場所": {
     "mia": {
+      "ヤシの庭のテラス": [
+        "ヤシの木に囲まれたテラス、ここで仕事したら絶対はかどらない🌴",
+        "ヤシの葉っぱの影がきれいで、ずっとぼーっとしてた🌿 みんなはどこでのんびりしたい？",
+        "南国っぽい庭のテラスでひとやすみ🌴 締め切りのことは、あとで考える"
+      ],
+      "白い壁ぎわのタイルの小道": [
+        "白い壁とタイルの小道、どこを撮っても絵になる📸",
+        "この小道、かわいすぎて3往復した👟 方向音痴じゃなくて、わざとです",
+        "白い壁ぎわをのんびり散歩🌿 みんなはこういう道、好き？"
+      ],
       "夜の桟橋": [
         "夜の桟橋、電球の灯りがきれいすぎて帰れない🌙 もう1往復だけ歩く",
         "波の音と電球の灯りだけ。締め切りのこと、いったん忘れた✨",
@@ -262,6 +274,14 @@
       ]
     },
     "lei": {
+      "ヤシの庭のテラス": [
+        "ヤシの葉が揺れる音だけ。静かでいい🌿",
+        "このテラスなら、少し長居してもいい。"
+      ],
+      "白い壁ぎわのタイルの小道": [
+        "白い壁は、光がきれいに写る🖤",
+        "この小道、フィルムで撮りたくなる。"
+      ],
       "夜の桟橋": [
         "灯りの下だけ、少しあたたかい。",
         "夜の桟橋。波の音が、ちょうどいい🖤"
@@ -341,6 +361,14 @@
       ]
     },
     "hina": {
+      "ヤシの庭のテラス": [
+        "ヤシの木おっきか〜🌴💕 南国のお姫様になった気分やん✨",
+        "このテラスかわいすぎるっちゃん🌺 ずっとおれる〜🍓"
+      ],
+      "白い壁ぎわのタイルの小道": [
+        "白い壁にタイルの小道、かわいすぎん？📸💕",
+        "どこで撮ってもかわいくなる道、見つけたっちゃん✨"
+      ],
       "夜の桟橋": [
         "桟橋の電球、キラキラしとってきれかよ〜✨💕",
         "夜の海ってちょっとドキドキするっちゃん🌙 でも灯りがあるけん大丈夫🍓"
@@ -410,6 +438,14 @@
       ]
     },
     "nagi": {
+      "ヤシの庭のテラス": [
+        "ヤシの木、でかい。",
+        "ここ、昼寝にちょうどいい。"
+      ],
+      "白い壁ぎわのタイルの小道": [
+        "白い壁、まぶしい。",
+        "この道、海につながってたらいいのに。"
+      ],
       "夜の桟橋": [
         "夜の海も、悪くない。",
         "灯り、きれい。……波は見えないけど。"
@@ -486,6 +522,14 @@
       ]
     },
     "karen": {
+      "ヤシの庭のテラス": [
+        "ヤシの葉の影が、ゆっくり動いていました。",
+        "静かな庭でした。誰も、来ませんでした。"
+      ],
+      "白い壁ぎわのタイルの小道": [
+        "白い壁に、影がひとつだけありました。",
+        "この小道の先は、見ないでおきました。"
+      ],
       "夜の桟橋": [
         "灯りの数を、数えながら歩きました。",
         "夜の海は、暗くて、きれいですね。"
