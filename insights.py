@@ -22,6 +22,7 @@ NEED_BASIC = "instagram_business_basic" if IG_LOGIN else "instagram_basic と pa
 NEED_INSIGHTS = "instagram_business_manage_insights" if IG_LOGIN else "instagram_manage_insights"
 ROOT = Path(__file__).resolve().parent
 DONE = ROOT / "done"
+SETTINGS = ROOT / "kit_settings.json"
 OUT = ROOT / "stats" / "insights.json"
 JST = datetime.timezone(datetime.timedelta(hours=9))
 
@@ -29,6 +30,7 @@ FEED = {"views": "views", "reach": "reach", "likes": "likes", "comments": "comme
 REEL = {**FEED, "ig_reels_avg_watch_time": "avg_watch_sec"}  # API はミリ秒で返すので、秒に直して記録する
 SLOTS = {"24h": 24, "7d": 24 * 7}
 LATE_H = 12       # 予定よりこれ以上遅れて取ったら late の印をつける
+WARN_DAYS = 14    # トークンの残りがこの日数を切ったら、いちばん上に注意を出す
 RETRY_H = 48      # 数字の反映は最大48時間遅れるので、欠けた指標はこの間だけ取り直す
 
 
@@ -106,6 +108,67 @@ def media_ids():
             return out
 
 
+class Ids:
+    """投稿の今の id。トークンの種類が変わると id も変わるので、permalink と照らし合わせて見つける（一覧は1回だけ取る）"""
+    def __init__(self):
+        self.table = None
+
+    def find(self, link):
+        if not norm(link):
+            return None
+        if self.table is None:
+            try:
+                self.table = media_ids()
+            except ApiError as e:
+                e.need = NEED_BASIC
+                raise
+        return self.table.get(norm(link))
+
+
+def fetch(known, link, ids, names):
+    """(使えた id, 数字)。記録の id で取れなければ、permalink で今の id を見つけてもう一度取る"""
+    err = None
+    if known:
+        try:
+            return known, insights(known, names)
+        except ApiError as e:
+            if e.stops:
+                raise
+            err = e
+    mid = ids.find(link)
+    if mid and mid != known:
+        return mid, insights(mid, names)
+    raise err or RuntimeError("Instagram の投稿が見つかりませんでした")
+
+
+def token_expiry():
+    """トークンの期限の日付。debug_token で取れなければ kit_settings.json の「トークンの期限」を読む"""
+    if not IG_LOGIN:  # debug_token は Facebook 側にしかない
+        try:
+            at = api("debug_token", {"input_token": TOKEN}).get("data", {}).get("expires_at")
+            if at:
+                return datetime.datetime.fromtimestamp(at, JST).date()
+        except Exception:
+            pass
+    try:
+        return datetime.date.fromisoformat(json.loads(SETTINGS.read_text(encoding="utf-8"))["トークンの期限"])
+    except Exception:
+        return None
+
+
+def expiry_lines(day, today):
+    """(いちばん上に出す注意, 最後に出す行)"""
+    if not day:
+        return "", "トークンの期限：わかりませんでした（kit_settings.json の「トークンの期限」に日付を書いてください）"
+    left = (day - today).days
+    tail = f"トークンの期限：{day}（" + (f"あと{left}日）" if left >= 0 else "期限切れ）")
+    if left >= WARN_DAYS:
+        return "", tail
+    state = f"あと{left}日で切れます" if left >= 0 else "切れています"
+    return (f"# 🚨 トークンの期限が{state}（{day}）\n**切れると、投稿も数字の記録も止まります。**"
+            "トークンを作り直して、Secrets の IG_TOKEN と kit_settings.json の「トークンの期限」を入れかえてください。\n"), tail
+
+
 def insights(mid, names):
     """{記録の名前: 数}。返ってこなかった指標は入れない（0 とは区別する）"""
     got = {}
@@ -146,7 +209,7 @@ def due_slots(rec, age_h, names):
 
 def collect(data, now, say):
     """done の投稿を見て数字を記録する。取れた回数を返す"""
-    posts, n, ids = data["posts"], 0, None
+    posts, n, ids = data["posts"], 0, Ids()
     for p in sorted(DONE.glob("*.json")):
         try:
             d = json.loads(p.read_text(encoding="utf-8"))
@@ -161,24 +224,18 @@ def collect(data, now, say):
         if not slots:
             continue
         try:
-            mid = d.get("media_id") or rec.get("media_id")
-            if not mid:
-                if ids is None:
-                    ids = media_ids()
-                mid = ids.get(norm(d.get("permalink"))) if d.get("permalink") else None
-            if not mid:
-                say(f"- {p.stem}：Instagram の投稿が見つかりませんでした")
-                continue
-            got = insights(mid, names)
+            # 前に見つけた id があれば、そちらを先に使う
+            mid, got = fetch(rec.get("media_id") or d.get("media_id"), d.get("permalink"), ids, names)
         except Exception as e:
             if isinstance(e, ApiError) and e.stops:
                 raise
             say(f"- {p.stem}：取れませんでした（{e}）")
             continue
+        rec["media_id"] = mid  # 見つけた id は、数字がまだなくても残して次から使う
+        posts[p.stem] = rec
         if not got:
             say(f"- {p.stem}：まだ数字がありません（次の回でもう一度）")
             continue
-        rec["media_id"] = mid
         for s in slots:
             if s in rec:  # 欠けていた指標だけ足す
                 rec[s] = {**got, **rec[s]}
@@ -187,7 +244,6 @@ def collect(data, now, say):
                 if age > SLOTS[s] + LATE_H:
                     rec[s]["late"] = True
             n += 1
-        posts[p.stem] = rec
         say(f"- {p.stem}（{'・'.join(slots)}）：" + "、".join(f"{k} {v}" for k, v in got.items()))
     return n
 
@@ -219,6 +275,9 @@ def main():
     now = datetime.datetime.now(datetime.timezone.utc)
     data, bad = load(), False
     today = f"{now.astimezone(JST):%Y-%m-%d}"
+    top, tail = expiry_lines(token_expiry(), now.astimezone(JST).date())
+    if top:
+        say(top)
     say(f"## 投稿の数字（{now.astimezone(JST):%m/%d %H:%M} 時点）\n")
     need = NEED_BASIC
     try:
@@ -238,7 +297,8 @@ def main():
         say(f"- 記録した回数：{collect(data, now, say)}")
     except ApiError as e:
         bad = True
-        say("\n### ❌ 止まりました\n" + explain(e, need))
+        say("\n### ❌ 止まりました\n" + explain(e, getattr(e, "need", need)))
+    say("\n" + tail)
     save(data)  # 止まったときも、それまでに取れた分は残す
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:

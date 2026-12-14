@@ -32,7 +32,8 @@ def api(path, params):
         with urllib.request.urlopen(url, timeout=60) as r:
             return json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"{e.code} {e.read().decode(errors='replace')[:300]}") from None
+        body = e.read().decode(errors="replace").replace(TOKEN, "***")  # 記録は公開されるのでトークンを伏せる
+        raise RuntimeError(f"{e.code} {body[:300]}") from None
 
 
 def value_of(item):
@@ -73,6 +74,19 @@ def jst(ts):
         return t.astimezone(JST)
     except Exception:
         return None
+
+
+def earlier(sid, link):
+    """同じストーリーズの前の記録。トークンの種類が変わると id も変わるので、リンクでも見分ける"""
+    out = []
+    for p in OUT.glob("*.json"):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if d.get("id") == sid or (link and (d.get("permalink") or "").rstrip("/") == link.rstrip("/")):
+            out.append((p, d))
+    return out
 
 
 def write_csv():
@@ -130,6 +144,9 @@ def main():
                "posted_jst": f"{t:%Y-%m-%d %H:%M}" if t else s.get("timestamp"),
                "weekday": "月火水木金土日"[t.weekday()] if t else "",
                "checked_jst": f"{now:%Y-%m-%d %H:%M}", "metrics": got, "errors": errs}
+        for p, old in earlier(s["id"], s.get("permalink")):
+            rec["metrics"] = {**old.get("metrics", {}), **rec["metrics"]}  # 今回取れなかった数字は、前の記録を残す
+            p.unlink()
         name = f"{t:%Y%m%d_%H%M}_{s['id']}.json" if t else f"{s['id']}.json"
         (OUT / name).write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
         line = "、".join(f"{LABEL.get(k, k)} {v}" for k, v in got.items() if k in LABEL)

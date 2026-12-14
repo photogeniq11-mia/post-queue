@@ -31,7 +31,7 @@ def api(method, path, params=None):
             return json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
         body = e.read().decode(errors="replace")
-        raise RuntimeError(f"{e.code} {body}") from None
+        raise RuntimeError(f"{e.code} {body}".replace(TOKEN, "***")) from None  # 記録は公開されるのでトークンを伏せる
 
 
 def wait_ready(cid, limit):
