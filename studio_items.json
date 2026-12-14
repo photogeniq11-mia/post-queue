@@ -2762,6 +2762,10 @@
    {
     "name": "黒レースのキャミ（十字架）＋黒ショーパン＋ファーのレッグウォーマー＋厚底",
     "prompt": "black velvet camisole with lace trim and a small silver cross charm, black shorts, black fluffy fur leg warmers, black chunky platform shoes, purple inner hair color streaks"
+   },
+   {
+    "name": "パステルイエローのワッフル地の三角ビキニ＋水色のシャツ（肩落とし）",
+    "prompt": "pastel yellow waffle-textured halter triangle bikini, fully lined, light blue airy chiffon button-up shirt worn open and slipped down off both shoulders"
    }
   ],
   "light": [
@@ -4126,6 +4130,10 @@
    {
     "name": "しゃがんで両腕をひざにのせる",
     "prompt": "squatting low with both forearms resting on her knees, looking straight at the camera"
+   },
+   {
+    "name": "シャツを肩から落として笑う",
+    "prompt": "standing at the water's edge, open shirt slipped down off both shoulders, one hand loosely in front of her waist, bright smile"
    }
   ],
   "cam": [
