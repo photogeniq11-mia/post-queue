@@ -211,10 +211,22 @@ def days_without_new(new_days, today, ahead=NO_NEW_DAYS):
     return [d for d in days if d not in new_days]
 
 
-def sheet_rows():
-    import csv, io
+# 投稿一覧の右側に足す数字（stats/insights.json の名前, 見出し）。記録するのは insights.py
+NUMS = [("views", "再生"), ("reach", "リーチ"), ("likes", "いいね"), ("saved", "保存"), ("shares", "シェア"), ("avg_watch_sec", "平均視聴秒")]
+SLOTS = [("24h", "24時間後"), ("7d", "7日後")]
+
+
+def load_insights():
+    try:
+        return json.loads((ROOT / "stats" / "insights.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def sheet_rows(ins):
+    """投稿一覧の行（見出しつき）と、まとめ用の投稿済みのリストを返す"""
     root = Path(__file__).resolve().parent
-    rows = []
+    rows, posts = [], []
     new_days = set()  # queue／done に新作（再投稿でないもの）がある日
     def add(state, d, name):
         when = datetime.datetime.fromisoformat(d.get("when", "1970-01-01T00:00:00+09:00")).astimezone(JST)
@@ -226,9 +238,14 @@ def sheet_rows():
         if not repost and not state.startswith("❌"):
             new_days.add(when.date())
         cap = (d.get("caption") or "").split("\n\n#")[0].replace("\n", " ")
+        rec = ins.get("posts", {}).get(name, {}) if state.startswith("✅") else {}
+        if state.startswith("✅"):
+            posts.append({"キャラ": who or "不明", "新作／再投稿": "再投稿" if repost else "新作", "種類": typ,
+                          "時刻": f"{when:%H}時台", "7d": rec.get("7d")})
         rows.append([state, f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", who, typ,
                      "再投稿" if repost else "新作",
-                     len(d.get("media", [])) or "", cap, d.get("permalink", ""), d.get("error", d.get("last_error", ""))[:120], when.isoformat()])
+                     len(d.get("media", [])) or "", cap, d.get("permalink", ""), d.get("error", d.get("last_error", ""))[:120]]
+                    + [rec.get(s, {}).get(k, "") for s, _ in SLOTS for k, _ in NUMS] + [when.isoformat()])
     for sub, state in (("queue", "🟡 予約中"), ("done", "✅ 投稿済み"), ("failed", "❌ 失敗")):
         base = root / sub
         if not base.exists():
@@ -243,47 +260,150 @@ def sheet_rows():
                 print(f"一覧に入れられませんでした：{x.name}（{e}）")
     for day in days_without_new(new_days, datetime.datetime.now(JST).date()):
         when = datetime.datetime.combine(day, datetime.time(20, 0), JST)
-        rows.append(["⬜ 新作なし", f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", "", "", "", "", "", "", "", when.isoformat()])
+        rows.append(["⬜ 新作なし", f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", "", "", "", "", "", "", ""]
+                    + [""] * (len(SLOTS) * len(NUMS)) + [when.isoformat()])
     ahead = ("🟡", "⬜")  # これからの分（予約中と新作なし）は上に、日付と時刻の順で
     up = sorted([r for r in rows if r[0].startswith(ahead)], key=lambda r: r[-1])
     rest = sorted([r for r in rows if not r[0].startswith(ahead)], key=lambda r: r[-1], reverse=True)
-    buf = io.StringIO()
-    w = csv.writer(buf)
-    w.writerow(["状態", "日", "時刻", "キャラ", "種類", "新作／再投稿", "枚数", "キャプション", "リンク", "エラー"])
-    for r in up + rest:
-        w.writerow(r[:-1])
+    head = ["状態", "日", "時刻", "キャラ", "種類", "新作／再投稿", "枚数", "キャプション", "リンク", "エラー"]
+    head += [f"{sn} {kn}" for _, sn in SLOTS for _, kn in NUMS]
+    return [head] + [r[:-1] for r in up + rest], posts
+
+
+def summary_rows(ins, posts):
+    """まとめ：いちばん上に日ごとのフォロワー数（新しい日が左）、その下に7日後の平均"""
+    fol = sorted(ins.get("followers", {}).items())
+    diff = [""] + [b[1] - a[1] for a, b in zip(fol, fol[1:])]
+    days = [(datetime.date.fromisoformat(k), v, df) for (k, v), df in zip(fol, diff)][::-1]
+    rows = [["フォロワー数（日ごと）"],
+            ["日"] + [f"{d:%Y/%m/%d}({WD[d.weekday()]})" for d, _, _ in days],
+            ["フォロワー数"] + [v for _, v, _ in days],
+            ["前の記録との差"] + [df for _, _, df in days]]
+    for key, title in (("キャラ", "キャラ別"), ("新作／再投稿", "新作／再投稿別"), ("種類", "リール／フィード別"), ("時刻", "時刻別")):
+        rows += [[], [f"{title}（7日後の平均）"], [key, "本数"] + [n for _, n in NUMS]]
+        for g in sorted({p[key] for p in posts}):
+            recs = [p["7d"] for p in posts if p[key] == g and p["7d"]]  # 本数は、7日後の数字がある投稿だけ数える
+            row = [g, len(recs)]
+            for k, _ in NUMS:
+                v = [x[k] for x in recs if x.get(k) is not None]
+                row.append(round(sum(v) / len(v), 1) if v else "")
+            rows.append(row)
+    return rows
+
+
+def make_xlsx(sheets):
+    """[(シート名, 行)] を xlsx にする（標準ライブラリだけ）。見た目は Google スプレッドシートの初期状態に合わせる"""
+    import io, zipfile
+    from xml.sax.saxutils import escape, quoteattr
+    X = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+    M = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    P = "http://schemas.openxmlformats.org/package/2006"
+    CT = "application/vnd.openxmlformats-officedocument.spreadsheetml"
+
+    def col(i):
+        s = ""
+        while i >= 0:
+            s, i = chr(65 + i % 26) + s, i // 26 - 1
+        return s
+
+    def sheet(rows):
+        body, links = [], []
+        for y, row in enumerate(rows, 1):
+            cells = []
+            for x, v in enumerate(row):
+                ref = f"{col(x)}{y}"
+                if v is None or v == "":
+                    continue
+                if isinstance(v, (int, float)):
+                    cells.append(f'<c r="{ref}"><v>{v}</v></c>')
+                elif re.fullmatch(r"\d\d:\d\d", v):  # 時刻は、これまでどおり文字ではなく時刻として入れる
+                    cells.append(f'<c r="{ref}" s="1"><v>{(int(v[:2]) * 60 + int(v[3:])) / 1440}</v></c>')
+                else:
+                    link = re.fullmatch(r"https://\S+", v)
+                    if link:
+                        links.append((ref, v))
+                    t = escape(re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]", "", v))
+                    cells.append(f'<c r="{ref}"{" s=" + chr(34) + "2" + chr(34) if link else ""} t="inlineStr">'
+                                 f'<is><t xml:space="preserve">{t}</t></is></c>')
+            body.append(f'<row r="{y}">{"".join(cells)}</row>')
+        hl = "".join(f'<hyperlink ref="{ref}" r:id="rId{i}"/>' for i, (ref, _) in enumerate(links, 1))
+        xml = (f'{X}<worksheet xmlns="{M}" xmlns:r="{R}"><sheetFormatPr customHeight="1" defaultColWidth="12.63" defaultRowHeight="15.75"/>'
+               f'<sheetData>{"".join(body)}</sheetData>{f"<hyperlinks>{hl}</hyperlinks>" if hl else ""}</worksheet>')
+        rel = "".join(f'<Relationship Id="rId{i}" Type="{R}/hyperlink" Target={quoteattr(u)} TargetMode="External"/>'
+                      for i, (_, u) in enumerate(links, 1))
+        return xml, f'{X}<Relationships xmlns="{P}/relationships">{rel}</Relationships>'
+
+    n = range(1, len(sheets) + 1)
+    files = {
+        "[Content_Types].xml": f'{X}<Types xmlns="{P}/content-types">'
+            '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
+            '<Default Extension="xml" ContentType="application/xml"/>'
+            f'<Override PartName="/xl/workbook.xml" ContentType="{CT}.sheet.main+xml"/>'
+            f'<Override PartName="/xl/styles.xml" ContentType="{CT}.styles+xml"/>'
+            + "".join(f'<Override PartName="/xl/worksheets/sheet{i}.xml" ContentType="{CT}.worksheet+xml"/>' for i in n) + "</Types>",
+        "_rels/.rels": f'{X}<Relationships xmlns="{P}/relationships">'
+            f'<Relationship Id="rId1" Type="{R}/officeDocument" Target="xl/workbook.xml"/></Relationships>',
+        "xl/workbook.xml": f'{X}<workbook xmlns="{M}" xmlns:r="{R}"><sheets>'
+            + "".join(f'<sheet name={quoteattr(s[0])} sheetId="{i}" r:id="rId{i}"/>' for i, s in zip(n, sheets)) + "</sheets></workbook>",
+        "xl/_rels/workbook.xml.rels": f'{X}<Relationships xmlns="{P}/relationships">'
+            + "".join(f'<Relationship Id="rId{i}" Type="{R}/worksheet" Target="worksheets/sheet{i}.xml"/>' for i in n)
+            + f'<Relationship Id="rId{len(sheets) + 1}" Type="{R}/styles" Target="styles.xml"/></Relationships>',
+        # 書式は 0：ふつう、1：時刻、2：リンク
+        "xl/styles.xml": f'{X}<styleSheet xmlns="{M}"><numFmts count="1"><numFmt numFmtId="164" formatCode="hh:mm"/></numFmts>'
+            '<fonts count="2"><font><sz val="10"/><color rgb="FF000000"/><name val="Arial"/></font>'
+            '<font><u/><sz val="10"/><color rgb="FF1155CC"/><name val="Arial"/></font></fonts>'
+            '<fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills>'
+            '<borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>'
+            '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3">'
+            '<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>'
+            '<xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/>'
+            '<xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs>'
+            '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>',
+    }
+    for i, (_, rows) in zip(n, sheets):
+        files[f"xl/worksheets/sheet{i}.xml"], files[f"xl/worksheets/_rels/sheet{i}.xml.rels"] = sheet(rows)
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+        for name, text in files.items():
+            z.writestr(name, text)
     return buf.getvalue()
 
 
 def update_sheet(dr, ids):
-    """mia投稿 フォルダに Google スプレッドシート「投稿一覧」を置き、中身が変わったときだけ書きかえる"""
+    """mia投稿 フォルダに Google スプレッドシート「投稿一覧」を置き、中身が変わったときだけ書きかえる（2枚目は「まとめ」）"""
     try:
-        text = sheet_rows()
-        h = hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+        ins = load_insights()
+        rows, posts = sheet_rows(ins)
+        sheets = [(SHEET_NAME, rows), ("まとめ", summary_rows(ins, posts))]
+        h = hashlib.sha1(json.dumps(sheets, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
         parent = ids["root"]
         q = f"name='{SHEET_NAME}' and '{parent}' in parents and trashed=false"
         j = dr.call("GET", f"{dr.API}/files", {"q": q, "fields": "files(id,appProperties)"})
         f = (j.get("files") or [None])[0]
         if f and (f.get("appProperties") or {}).get("h") == h:
             return
-        raw = text.encode("utf-8")
+        raw = make_xlsx(sheets)
+        mime = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        old = None
         if f:
             try:
                 dr.call("PATCH", f"{dr.UP}/files/{f['id']}", {"uploadType": "media"}, body=raw,
-                        headers={"Content-Type": "text/csv; charset=UTF-8"})
+                        headers={"Content-Type": mime})
                 dr.call("PATCH", f"{dr.API}/files/{f['id']}", body={"appProperties": {"h": h}})
             except Exception as e:
                 print(f"投稿一覧の上書きができなかったので作り直します：{e}")
-                dr.call("DELETE", f"{dr.API}/files/{f['id']}", want="raw")
-                f = None
+                old, f = f, None
         if not f:
             bd = "kitsheet" + h
             meta = json.dumps({"name": SHEET_NAME, "parents": [parent], "mimeType": "application/vnd.google-apps.spreadsheet",
                                "appProperties": {"h": h}})
             body = (f"--{bd}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
-                    f"--{bd}\r\nContent-Type: text/csv; charset=UTF-8\r\n\r\n").encode("utf-8") + raw + f"\r\n--{bd}--".encode()
+                    f"--{bd}\r\nContent-Type: {mime}\r\n\r\n").encode("utf-8") + raw + f"\r\n--{bd}--".encode()
             dr.call("POST", f"{dr.UP}/files", {"uploadType": "multipart"}, body=body,
                     headers={"Content-Type": f"multipart/related; boundary={bd}"})
+            if old:  # 新しいほうができてから、古いほうを消す
+                dr.call("DELETE", f"{dr.API}/files/{old['id']}", want="raw")
         print("投稿一覧を書きかえました")
     except Exception as e:
         print(f"投稿一覧は書きかえられませんでした：{e}")
