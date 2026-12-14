@@ -93,12 +93,43 @@ def publish(folder, post):
     return mid, link, story
 
 
+def apply_fixes():
+    """kit_settings.json の「予約の手直し」を queue/ に当てる（日時・キャプションの書きかえ、取り消し）"""
+    try:
+        conf = json.loads((ROOT / "kit_settings.json").read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    changed = False
+    for fx in conf.get("予約の手直し", []):
+        name = fx.get("フォルダ", "")
+        d = QUEUE / name
+        pj = d / "post.json"
+        if not name or "/" in name or not pj.exists():
+            continue
+        if fx.get("取り消し"):
+            shutil.rmtree(d)
+            print(f"取り消しました：{name}")
+            changed = True
+            continue
+        post = json.loads(pj.read_text(encoding="utf-8"))
+        new = dict(post)
+        if fx.get("日時"):
+            new["when"] = fx["日時"]
+        if fx.get("キャプション"):
+            new["caption"] = fx["キャプション"]
+        if new != post:
+            pj.write_text(json.dumps(new, ensure_ascii=False, indent=2), encoding="utf-8")
+            print(f"手直ししました：{name}")
+            changed = True
+    return changed
+
+
 def main():
     if not TOKEN or not UID:
         print("IG_TOKEN / IG_USER_ID が Secrets にありません")
         sys.exit(1)
     now = datetime.datetime.now(datetime.timezone.utc)
-    changed = False
+    changed = apply_fixes()
     for d in sorted(p for p in QUEUE.iterdir() if p.is_dir()) if QUEUE.exists() else []:
         pj = d / "post.json"
         if not pj.exists():
