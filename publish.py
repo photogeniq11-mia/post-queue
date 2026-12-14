@@ -141,6 +141,8 @@ def main():
             continue
         print(f"投稿します：{d.name}")
         rec = {"folder": d.name, "type": post["type"], "when": post["when"], "caption": post.get("caption", "")}
+        if post.get("repost") is True:
+            rec["repost"] = True  # 投稿一覧で新作と区別するため
         try:
             mid, link, story = publish(d.name, post)
             if story is not None:

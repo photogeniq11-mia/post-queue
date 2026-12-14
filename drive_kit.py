@@ -215,17 +215,19 @@ def sheet_rows():
     import csv, io
     root = Path(__file__).resolve().parent
     rows = []
-    new_days = set()  # queue／done に新作（"repost" が true でないもの）がある日
+    new_days = set()  # queue／done に新作（再投稿でないもの）がある日
     def add(state, d, name):
         when = datetime.datetime.fromisoformat(d.get("when", "1970-01-01T00:00:00+09:00")).astimezone(JST)
-        if d.get("repost") is not True and not state.startswith("❌"):
-            new_days.add(when.date())
         m = re.match(r"\d{8}-\d{4}-([a-z]+)-(reel|feed)", name)
         who = m[1] if m else ""
         typ = {"reel": "リール", "carousel": "フィード", "image": "フィード"}.get(d.get("type", ""), d.get("type", ""))
+        # 印がなくても、19:00 のフィードは再投稿とみなす
+        repost = d.get("repost") is True or (typ == "フィード" and f"{when:%H:%M}" == "19:00")
+        if not repost and not state.startswith("❌"):
+            new_days.add(when.date())
         cap = (d.get("caption") or "").split("\n\n#")[0].replace("\n", " ")
         rows.append([state, f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", who, typ,
-                     "再投稿" if (d.get("repost") or (typ == "フィード" and when.hour == 19)) else "新作",
+                     "再投稿" if repost else "新作",
                      len(d.get("media", [])) or "", cap, d.get("permalink", ""), d.get("error", d.get("last_error", ""))[:120], when.isoformat()])
     for sub, state in (("queue", "🟡 予約中"), ("done", "✅ 投稿済み"), ("failed", "❌ 失敗")):
         base = root / sub
