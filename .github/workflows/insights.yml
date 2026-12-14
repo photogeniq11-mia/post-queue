@@ -1,7 +1,8 @@
 name: insights
 on:
-  schedule:
-    - cron: "27 */3 * * *"
+  # 数字を読む許可の件が片づくまで、定期実行は止めています。戻すときは次の2行の # を外す
+  # schedule:
+  #   - cron: "27 */3 * * *"
   workflow_dispatch:
 permissions:
   contents: write

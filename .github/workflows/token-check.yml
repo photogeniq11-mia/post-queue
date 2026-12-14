@@ -1,0 +1,26 @@
+name: token-check
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 8:00 JST
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: token-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: トークンを確かめる
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python token_check.py
