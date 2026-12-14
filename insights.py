@@ -14,7 +14,12 @@ from pathlib import Path
 
 TOKEN = os.environ.get("IG_TOKEN", "").strip()
 UID = os.environ.get("IG_USER_ID", "").strip()
-HOST = "https://graph.instagram.com/v27.0"
+IG_LOGIN = TOKEN.startswith("IG")  # IG… は Instagram ログイン、それ以外（EAA… など）は Facebook ログインのトークン
+HOST = ("https://graph.instagram.com" if IG_LOGIN else "https://graph.facebook.com") + "/v27.0"
+ME = "me" if IG_LOGIN else UID  # Facebook 側の me は Facebook の利用者を指すので、Instagram の ID で聞く
+# 指標の名前と返事の形はどちらも同じ。必要な許可の名前だけが違う
+NEED_BASIC = "instagram_business_basic" if IG_LOGIN else "instagram_basic と pages_read_engagement"
+NEED_INSIGHTS = "instagram_business_manage_insights" if IG_LOGIN else "instagram_manage_insights"
 ROOT = Path(__file__).resolve().parent
 DONE = ROOT / "done"
 OUT = ROOT / "stats" / "insights.json"
@@ -73,7 +78,7 @@ def explain(err, need):
 
 # ---------- 取る ----------
 def followers():
-    d = api("me", {"fields": "followers_count"})
+    d = api(ME, {"fields": "followers_count"})
     if isinstance(d.get("data"), list):  # ドキュメントの例では data の中に入っている
         d = (d["data"] or [{}])[0]
     return d.get("followers_count")
@@ -91,7 +96,7 @@ def media_ids():
         p = {"fields": "id,permalink", "limit": 100}
         if after:
             p["after"] = after
-        j = api("me/media", p)
+        j = api(f"{ME}/media", p)
         for m in j.get("data", []):
             if norm(m.get("permalink")):
                 out[norm(m["permalink"])] = m["id"]
@@ -215,7 +220,7 @@ def main():
     data, bad = load(), False
     today = f"{now.astimezone(JST):%Y-%m-%d}"
     say(f"## 投稿の数字（{now.astimezone(JST):%m/%d %H:%M} 時点）\n")
-    need = "instagram_business_basic"
+    need = NEED_BASIC
     try:
         if today not in data["followers"]:
             try:
@@ -229,7 +234,7 @@ def main():
                 say(f"- フォロワー数は取れませんでした（{e}）")
             except RuntimeError as e:
                 say(f"- フォロワー数は取れませんでした（{e}）")
-        need = "instagram_business_manage_insights"
+        need = NEED_INSIGHTS
         say(f"- 記録した回数：{collect(data, now, say)}")
     except ApiError as e:
         bad = True
