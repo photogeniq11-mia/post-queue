@@ -202,14 +202,24 @@ def save_state(st):
 # 投稿一覧（スプレッドシート）：queue／done／failed から毎回作り直す
 # =====================================================================
 SHEET_NAME = "投稿一覧"
+NO_NEW_DAYS = 14  # 何日先まで「新作なし」を調べるか
+
+
+def days_without_new(new_days, today, ahead=NO_NEW_DAYS):
+    """今日から ahead 日先まで（両端を含む）のうち、新作の投稿がない日を返す"""
+    days = [today + datetime.timedelta(days=i) for i in range(ahead + 1)]
+    return [d for d in days if d not in new_days]
 
 
 def sheet_rows():
     import csv, io
     root = Path(__file__).resolve().parent
     rows = []
+    new_days = set()  # queue／done に新作（"repost" が true でないもの）がある日
     def add(state, d, name):
         when = datetime.datetime.fromisoformat(d.get("when", "1970-01-01T00:00:00+09:00")).astimezone(JST)
+        if d.get("repost") is not True and not state.startswith("❌"):
+            new_days.add(when.date())
         m = re.match(r"\d{8}-\d{4}-([a-z]+)-(reel|feed)", name)
         who = m[1] if m else ""
         typ = {"reel": "リール", "carousel": "フィード", "image": "フィード"}.get(d.get("type", ""), d.get("type", ""))
@@ -229,8 +239,12 @@ def sheet_rows():
                     add(state, json.loads(x.read_text(encoding="utf-8")), x.stem)
             except Exception as e:
                 print(f"一覧に入れられませんでした：{x.name}（{e}）")
-    up = sorted([r for r in rows if r[0].startswith("🟡")], key=lambda r: r[-1])
-    rest = sorted([r for r in rows if not r[0].startswith("🟡")], key=lambda r: r[-1], reverse=True)
+    for day in days_without_new(new_days, datetime.datetime.now(JST).date()):
+        when = datetime.datetime.combine(day, datetime.time(20, 0), JST)
+        rows.append(["⬜ 新作なし", f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", "", "", "", "", "", "", "", when.isoformat()])
+    ahead = ("🟡", "⬜")  # これからの分（予約中と新作なし）は上に、日付と時刻の順で
+    up = sorted([r for r in rows if r[0].startswith(ahead)], key=lambda r: r[-1])
+    rest = sorted([r for r in rows if not r[0].startswith(ahead)], key=lambda r: r[-1], reverse=True)
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["状態", "日", "時刻", "キャラ", "種類", "新作／再投稿", "枚数", "キャプション", "リンク", "エラー"])
