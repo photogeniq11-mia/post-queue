@@ -198,6 +198,22 @@ def save_state(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def redo(dr, ids):
+    """kit_settings.json の「作り直し」：済みフォルダの写真を曜日フォルダに戻して、もう一度仕上げる（済みが空になれば何もしない）"""
+    for r in CONF.get("作り直し", []):
+        name, w = r.get("済みフォルダ", ""), r.get("曜日", "")
+        if not name or w not in ids:
+            continue
+        fid = dr.find(name, ids["済み"], True)
+        if not fid:
+            continue
+        items = media_files(dr.children(fid))
+        for x in items:
+            dr.move(x["id"], ids[w], fid)
+        if items:
+            print(f"作り直し：{name} の {len(items)} 枚を {w} に戻しました")
+
+
 def find_jobs(dr, ids, now):
     """入れてから待ち時間がたった曜日フォルダを返す（相談中で中身が変わっていないものは除く）"""
     S = load_state()
@@ -425,6 +441,7 @@ def main():
         return
     dr = Drive(auth)
     ids = layout(dr)
+    redo(dr, ids)
     now = datetime.datetime.now(datetime.timezone.utc)
     jobs = find_jobs(dr, ids, now)
 
