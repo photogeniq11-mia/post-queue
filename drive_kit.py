@@ -25,7 +25,7 @@ IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 VID_EXT = {".mp4", ".mov"}
 FOLDER = "application/vnd.google-apps.folder"
 STATE = ROOT / "state" / "drive_state.json"
-KIT_VER = "4"  # 直したら上げる。エラーで止めた曜日は、版が変わると自動でやり直す
+KIT_VER = "5"  # 直したら上げる。エラーで止めた曜日は、版が変わると自動でやり直す
 QUEUE = ROOT / "queue"
 
 
@@ -231,7 +231,7 @@ def tag_of(day, t, who, kind):
     return f'{day:%Y%m%d}-{t.replace(":", "")}-{who}-{kind}-{random.randint(1000, 9999)}'
 
 
-def queue_post(day, t, who, kind, files, cap):
+def queue_post(day, t, who, kind, files, cap, repost=False):
     """queue/<tag>/ に素材と post.json を置く（publish.py が投稿する）"""
     tag = tag_of(day, t, who, "reel" if kind == "reel" else "feed")
     d = QUEUE / tag
@@ -249,6 +249,8 @@ def queue_post(day, t, who, kind, files, cap):
             "caption": cap, "ai_label": CONF.get("AIラベル", True)}
     if kind == "reel" and DC.get("リールをストーリーズにも出す", True):
         post["story"] = True
+    if repost:
+        post["repost"] = True
     (d / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
     return tag
 
@@ -341,9 +343,11 @@ def process(dr, ids, job, work):
         bgm = K.make_reel(frames, reel, sec=2.5 if len(frames) > 1 else 5.0, hook=K.hook_text(cap))
         if bgm:
             print(f"BGM：{bgm}")
+        ft = DC.get("フィードの時間", t)
+        fcap = K.caption(who, swim, prompt0, avoid=cap)
         queue_post(day, t, who, "reel", [reel], cap)
-        queue_post(feed_day, t, who, "feed", jpgs, cap)
-        posts += [f"{label(day, t)} リール（写真{len(frames)}枚から）", f"{label(feed_day, t)} フィード（写真{len(jpgs)}枚）"]
+        queue_post(feed_day, ft, who, "feed", jpgs, fcap, repost=True)
+        posts += [f"{label(day, t)} リール（写真{len(frames)}枚から）", f"{label(feed_day, ft)} フィード（写真{len(jpgs)}枚、再投稿）"]
         made += [p.name for p in jpgs] + [reel.name]
     for n, x in enumerate(vids, 1):
         v = out / f"動画{n}_9x16.mp4"
