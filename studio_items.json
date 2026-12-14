@@ -2710,6 +2710,18 @@
    {
     "name": "水色のパイル地の三角ビキニ（ビジューのチェーン）",
     "prompt": "light blue terry cloth triangle halter bikini with a gold chain fringe of small blue and clear crystal drops under the bust and along the side-tie bottoms, fully lined"
+   },
+   {
+    "name": "白×グレーの格子柄のふわふわニットワンピ（萌え袖）",
+    "prompt": "fluffy white mohair knit mini sweater dress with a grey windowpane check pattern, long sleeves covering her fingertips, modest neckline, opaque fabric"
+   },
+   {
+    "name": "ネイビーのギンガムの三角ひもビキニ",
+    "prompt": "navy and white gingham triangle string bikini with thin striped halter ties and side ties, fully lined"
+   },
+   {
+    "name": "ブラウンのリブカーデ（黒レースの縁取り）＋黒キャミ",
+    "prompt": "brown ribbed knit cardigan buttoned up, V neckline trimmed with black lace and black knit edging, black camisole underneath, thin black halter string at the neck, opaque fabric"
    }
   ],
   "light": [
@@ -4042,6 +4054,10 @@
    {
     "name": "黒いバラの花束を抱えて、毛先をつまむ",
     "prompt": "seated on an antique chair, holding a bouquet of black roses against her chest with one hand, twirling a strand of her hair with the other hand, head tilted slightly"
+   },
+   {
+    "name": "低い塀に座って後ろ姿、肩越しに下を見る",
+    "prompt": "sitting on a low stone wall seen from behind, hands resting on the wall beside her, high ponytail, looking down over her shoulder with a soft smile"
    }
   ],
   "cam": [

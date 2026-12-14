@@ -1231,6 +1231,24 @@
    "prompt": "in front of a deep red velvet damask wallpaper with gold baroque patterns, an antique black wooden chair",
    "group": "室内",
    "line": "赤い壁紙の前で、今日はお人形みたいに"
+  },
+  {
+   "name": "白い壁と木のテーブルのカフェ（焼き菓子）",
+   "prompt": "small cozy cafe with a plain white wall, a wooden table and wooden bench seat, a cream puff on a green-rimmed plate and an iced cafe au lait in a tall glass",
+   "group": "室内",
+   "line": "シュークリーム、どこから食べるか迷う"
+  },
+  {
+   "name": "海の見える芝生の庭（パラソル）",
+   "prompt": "green lawn garden with a low stone wall by the sea, white and blue beach parasols, mountains on the horizon, bright summer sun",
+   "group": "海・プール",
+   "line": "芝生の向こうに、夏の海"
+  },
+  {
+   "name": "ぬいぐるみのある部屋（白いカーテン）",
+   "prompt": "cozy bedroom with soft white sheer curtains, fluffy plush toys and a vase of pampas grass, bright soft daylight",
+   "group": "室内",
+   "line": "ぬいぐるみに囲まれて、だらだらの日"
   }
  ]
 }
