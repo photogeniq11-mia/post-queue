@@ -293,9 +293,12 @@ def process(dr, ids, job, work):
         return {"hold": True, "wd": w, "reason": f"違うキャラが混ざっています（{'・'.join(sorted(known))}）",
                 "names": [f'{x["f"]["name"]}：{x["who"] or "不明"}' for x in local]}
     if not known:
-        return {"hold": True, "wd": w, "reason": "誰の画像かわかりませんでした（TensorArt のダウンロードボタンで保存した PNG か、ファイル名に mia／lei／hina／nagi を入れてください）",
+        return {"hold": True, "wd": w, "reason": "誰の画像かわかりませんでした（TensorArt のダウンロードボタンで保存した PNG か、ファイル名に mia／lei／hina／nagi／karen を入れてください）",
                 "names": [x["f"]["name"] for x in local]}
     who = known.pop()
+    if who in K.CONF.get("まだ出さないキャラ", []):
+        return {"hold": True, "wd": w, "reason": f"{who} はまだ登場前なので投稿しません（kit_settings.json の「まだ出さないキャラ」から外すと投稿されます）",
+                "names": [x["f"]["name"] for x in local]}
     for x in local:
         x["who"] = who  # キャラ不明の動画などは、同じフォルダのキャラに合わせる
 
