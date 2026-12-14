@@ -46,6 +46,12 @@
       "#サーフィン女子",
       "#小麦肌",
       "#金髪"
+    ],
+    "karen": [
+      "#karen",
+      "#レトロコーデ",
+      "#黒髪",
+      "#古着"
     ]
   },
   "キャプション": {
@@ -110,9 +116,23 @@
       "nagi、真冬なのに海入ってた🥶 わたしは見てるだけ",
       "nagi が無言でビンのふた開けてくれた。強い。",
       "nagi の『べつに』は、たぶん『いいよ』のこと🌊"
+    ],
+    "karen": [
+      "今日は、雨の匂いがしました。",
+      "古い本を、一冊だけ買いました。",
+      "笑っていれば、だいたい大丈夫です。",
+      "昔のことは、あまり覚えていません。",
+      "また、会えますか。",
+      "おおきに。今日は、ここにいます。"
+    ],
+    "karen_水着": [
+      "海は、冬のほうが好きです。",
+      "波の音だけ、聞いていました。",
+      "水の色が、きれいでした。"
     ]
   },
   "場所の見分け方": {
+    "日本舞踊": "japanese classical dance|japanese dance|dance rehearsal room",
     "温泉": "hot spring|onsen|bath towel|ryokan|rotenburo",
     "宮殿": "palace|ballroom|grand staircase|chandelier|throne|hall of mirrors",
     "レコードバー": "record bar",
@@ -127,7 +147,7 @@
     "夜の街": "neon|night|city lights|bar lounge|cocktail|izakaya|alley",
     "こたつ": "kotatsu",
     "美容院": "hair salon|beauty salon|salon chair",
-    "壁の前": "gray textured wall|plain gray wall|concrete wall corner",
+    "壁の前": "gray textured wall|plain gray wall|concrete wall corner|navy blue seamless backdrop",
     "部屋": "bedroom|bed|living room|sofa|kitchen|apartment|room|engawa|tatami",
     "街": "street|harajuku|shibuya|graffiti|park|crosswalk|shopping",
     "旅": "hotel|resort|temple|shrine|kyoto|onsen|ryokan"
@@ -433,6 +453,40 @@
         "海のあとは、温泉。",
         "湯気、波の音みたい。"
       ]
+    },
+    "karen": {
+      "海": [
+        "海は、冬のほうが好きです。",
+        "波の音だけ、聞いていました。"
+      ],
+      "カフェ": [
+        "古い喫茶店で、ひとりでした。",
+        "コーヒーが冷めるまで、窓の外を見ていました。"
+      ],
+      "夜の街": [
+        "夜の街は、少しだけ正直ですね。"
+      ],
+      "街": [
+        "知らない路地に、入ってみました。",
+        "この街の夕方は、少しさみしいですね。",
+        "ほんまに、きれいな夕暮れやった。"
+      ],
+      "部屋": [
+        "今日は、雨の匂いがしました。"
+      ],
+      "温泉": [
+        "湯気の向こうに、誰かいた気がしました。"
+      ],
+      "日本舞踊": [
+        "稽古場の床は、いつも冷たいです。",
+        "扇子をひらく音が、好きです。",
+        "踊っているときだけ、何も考えずにいられます。",
+        "扇子、うまいことひらけへんかった。"
+      ],
+      "壁の前": [
+        "暗いところのほうが、落ち着きます。",
+        "今日は、少しだけ黒い服で。"
+      ]
     }
   },
   "ハッシュタグの上限": 5,
@@ -450,5 +504,8 @@
     "カルーセルの最大枚数": 10,
     "リールをストーリーズにも出す": true
   },
-  "体の肌補正の強さ": 1.0
+  "体の肌補正の強さ": 1.0,
+  "まだ出さないキャラ": [
+    "karen"
+  ]
 }
