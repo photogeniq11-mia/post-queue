@@ -93,6 +93,43 @@ def place_of(prompt):
     return None
 
 
+ITEMS = Path(__file__).resolve().parent / "studio_items.json"  # Studio の服・ポーズ・光・表情・アングルの一覧（材料の記録用）
+_items = None
+
+
+def studio_items():
+    """studio_items.json の中身（種類ごとに prompt の長い順）。読めないときは空"""
+    global _items
+    if _items is None:
+        try:
+            got = json.loads(ITEMS.read_text(encoding="utf-8-sig"))["items"]
+            _items = {k: sorted([x for x in v if x.get("name") and len(_norm(x.get("prompt"))) >= 8],
+                                key=lambda x: len(_norm(x["prompt"])), reverse=True) for k, v in got.items()}
+        except Exception as e:
+            print(f"studio_items.json を読めないので、材料の記録は場所だけにします：{e}")
+            _items = {}
+    return _items
+
+
+def _find(kind, p):
+    for x in studio_items().get(kind, []):
+        if _norm(x["prompt"]) in p:
+            return x["name"]
+    return ""
+
+
+def tags_of(prompt):
+    """プロンプトから、投稿の材料（場所・服・ポーズ・光・表情・アングル）を読む。わからないものは空"""
+    p = _norm(prompt)
+    if not p:
+        return {}
+    out = {"場所": scene_of(prompt) or "", "服": _find("outfit", p), "ポーズ": _find("pose", p),
+           "光": _find("light", p), "表情": _find("expr", p), "アングル": _find("cam", p)}
+    if not out["服"] and is_swim(prompt):
+        out["服"] = "ビキニ（組み立て）"
+    return out
+
+
 def scene_of(prompt):
     """場所の名前。places.json で見つからないときは、手書きの「場所の見分け方」を使う"""
     x = place_of(prompt)

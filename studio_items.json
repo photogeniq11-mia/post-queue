@@ -1,0 +1,4304 @@
+{
+ "source": "MLHNK Studio",
+ "updated": "2026-12-15",
+ "items": {
+  "outfit": [
+   {
+    "name": "黒ストリング",
+    "prompt": "black string bikini"
+   },
+   {
+    "name": "白ホルター",
+    "prompt": "white halter neck bikini"
+   },
+   {
+    "name": "赤ハイレグ",
+    "prompt": "red high-cut bikini"
+   },
+   {
+    "name": "黒×金リング",
+    "prompt": "black bikini with gold ring details"
+   },
+   {
+    "name": "白レース",
+    "prompt": "white lace bikini with opaque lining, scalloped lace edges"
+   },
+   {
+    "name": "スポーティ黒",
+    "prompt": "minimalist black sporty bralette-style bikini with wide plain elastic waistband, no logo"
+   },
+   {
+    "name": "デニム",
+    "prompt": "light blue denim bikini with frayed edges and silver buttons"
+   },
+   {
+    "name": "ターコイズ花柄",
+    "prompt": "turquoise floral bikini"
+   },
+   {
+    "name": "エメラルドのバンドゥ",
+    "prompt": "emerald green bandeau bikini"
+   },
+   {
+    "name": "シャンパンゴールド",
+    "prompt": "champagne gold metallic halter neck bikini"
+   },
+   {
+    "name": "レオパード",
+    "prompt": "leopard print triangle bikini"
+   },
+   {
+    "name": "ネイビーボーダー",
+    "prompt": "navy and white striped bikini"
+   },
+   {
+    "name": "黒クロスストラップ",
+    "prompt": "black criss-cross strappy bikini"
+   },
+   {
+    "name": "パステルピンクのフリル",
+    "prompt": "pastel pink ruffle bikini"
+   },
+   {
+    "name": "ラベンダー",
+    "prompt": "lavender triangle bikini"
+   },
+   {
+    "name": "イエローのフリル",
+    "prompt": "pastel yellow ruffle bikini"
+   },
+   {
+    "name": "ボルドーのベロア",
+    "prompt": "burgundy velvet bikini"
+   },
+   {
+    "name": "水色ギンガム",
+    "prompt": "baby blue gingham bikini"
+   },
+   {
+    "name": "コーラルのサイドリボン",
+    "prompt": "coral tie-side bikini"
+   },
+   {
+    "name": "オリーブのリブ",
+    "prompt": "olive green ribbed bikini"
+   },
+   {
+    "name": "シルバーメタリック",
+    "prompt": "silver metallic bikini"
+   },
+   {
+    "name": "レトロ水玉ハイウエスト",
+    "prompt": "black and white polka dot retro high-waisted bikini"
+   },
+   {
+    "name": "クリームのかぎ編み",
+    "prompt": "cream crochet knit bikini"
+   },
+   {
+    "name": "赤ビキニ＋パレオ",
+    "prompt": "red bikini with a sheer floral sarong tied at the hip"
+   },
+   {
+    "name": "赤チェック",
+    "prompt": "red and white plaid bikini"
+   },
+   {
+    "name": "白黒チェック",
+    "prompt": "black and white checkered bikini"
+   },
+   {
+    "name": "タータンチェック",
+    "prompt": "green and navy tartan plaid bikini"
+   },
+   {
+    "name": "白黒ストライプ",
+    "prompt": "black and white vertical striped bikini"
+   },
+   {
+    "name": "赤白ストライプのホルター",
+    "prompt": "red and white striped halter neck bikini"
+   },
+   {
+    "name": "レインボーストライプ",
+    "prompt": "multicolor rainbow striped bikini"
+   },
+   {
+    "name": "ベージュのニットビキニ",
+    "prompt": "beige ribbed knit bikini"
+   },
+   {
+    "name": "ピンクのニットビキニ",
+    "prompt": "soft pink knit bikini"
+   },
+   {
+    "name": "白ビキニ＋濡れシャツ",
+    "prompt": "white bikini under an open wet white shirt"
+   },
+   {
+    "name": "黒ビキニ＋パーカー",
+    "prompt": "black bikini under an unzipped oversized gray hoodie"
+   },
+   {
+    "name": "ビキニ＋デニムショーツ",
+    "prompt": "black bikini top with unbuttoned denim shorts"
+   },
+   {
+    "name": "ビキニ＋レースのカーディガン",
+    "prompt": "white bikini under a long sheer lace cardigan"
+   },
+   {
+    "name": "白のハイレグワンピース",
+    "prompt": "white high-cut one-piece swimsuit with a deep open back"
+   },
+   {
+    "name": "黒のカットアウトワンピース",
+    "prompt": "black one-piece swimsuit with side cutouts"
+   },
+   {
+    "name": "赤のワンショルダー",
+    "prompt": "red one-shoulder one-piece swimsuit"
+   },
+   {
+    "name": "黒リブのタートルネックワンピ",
+    "prompt": "fitted black ribbed turtleneck mini dress"
+   },
+   {
+    "name": "彼シャツ",
+    "prompt": "oversized white men's dress shirt, bare legs"
+   },
+   {
+    "name": "キャミ＋デニムショーツ",
+    "prompt": "white cropped camisole and denim hot pants"
+   },
+   {
+    "name": "黒サテンのスリップドレス",
+    "prompt": "black satin slip dress"
+   },
+   {
+    "name": "オフショルのニットワンピ",
+    "prompt": "cream off-shoulder knit sweater dress"
+   },
+   {
+    "name": "白のサンドレス",
+    "prompt": "white cotton sundress with thin straps"
+   },
+   {
+    "name": "スポーツブラ＋ショートパンツ",
+    "prompt": "black sports bra and short gym shorts, bare legs"
+   },
+   {
+    "name": "浴衣",
+    "prompt": "navy blue yukata with white floral pattern, red obi"
+   },
+   {
+    "name": "赤のチャイナドレス",
+    "prompt": "red silk qipao dress with a high side slit"
+   },
+   {
+    "name": "パーカー＋ショートパンツ",
+    "prompt": "oversized gray hoodie and short lounge shorts"
+   },
+   {
+    "name": "ライダース＋クロップトップ",
+    "prompt": "black leather jacket over a black crop top"
+   },
+   {
+    "name": "白ブラウス＋タイトスカート",
+    "prompt": "white silk blouse and black pencil skirt"
+   },
+   {
+    "name": "ピタピタのリブニット＋ミニスカ",
+    "prompt": "tight form-fitting beige ribbed knit top and black mini skirt"
+   },
+   {
+    "name": "白のタートルニット＋デニム",
+    "prompt": "tight form-fitting white turtleneck knit sweater and jeans"
+   },
+   {
+    "name": "ピタピタのニットワンピ",
+    "prompt": "tight gray ribbed knit bodycon mini dress"
+   },
+   {
+    "name": "ノースリーブのピタニット",
+    "prompt": "tight sleeveless ribbed knit top and high-waisted pants"
+   },
+   {
+    "name": "クロップドのニットカーデ",
+    "prompt": "fitted cropped knit cardigan with small buttons, bare midriff"
+   },
+   {
+    "name": "ざっくりニット＋ショーパン",
+    "prompt": "chunky oversized cable knit sweater and short shorts"
+   },
+   {
+    "name": "黒のピタタートル＋グレーミニ",
+    "prompt": "tight black turtleneck knit sweater, form-fitting, and gray mini skirt"
+   },
+   {
+    "name": "ボルドーのリブニットワンピ",
+    "prompt": "tight burgundy ribbed knit bodycon dress"
+   },
+   {
+    "name": "キャメルのVネックニット",
+    "prompt": "fitted camel v-neck knit sweater and white pants"
+   },
+   {
+    "name": "ネイビーのケーブルニット＋チェックミニ",
+    "prompt": "form-fitting navy cable knit sweater and plaid mini skirt"
+   },
+   {
+    "name": "ラベンダーのモヘアニット",
+    "prompt": "fluffy lavender mohair sweater and white shorts"
+   },
+   {
+    "name": "ミントのクロップニット",
+    "prompt": "fitted mint green cropped knit top and high-waisted jeans"
+   },
+   {
+    "name": "赤のオフショルニット",
+    "prompt": "fitted red off-shoulder knit sweater and black mini skirt"
+   },
+   {
+    "name": "グレーのニットセットアップ",
+    "prompt": "light gray ribbed knit top and matching knit mini skirt set"
+   },
+   {
+    "name": "ピンクのふわふわカーデ",
+    "prompt": "soft pink fluffy cardigan buttoned up, fitted"
+   },
+   {
+    "name": "オフホワイトのロングニットワンピ",
+    "prompt": "tight off-white ribbed knit maxi dress"
+   },
+   {
+    "name": "モスグリーンのタートル",
+    "prompt": "fitted moss green turtleneck knit and brown skirt"
+   },
+   {
+    "name": "からし色のニットベスト",
+    "prompt": "mustard yellow knit vest over a white blouse and mini skirt"
+   },
+   {
+    "name": "チョコブラウンのニットワンピ",
+    "prompt": "chocolate brown v-neck knit sweater dress, form-fitting"
+   },
+   {
+    "name": "水色のゆるニット",
+    "prompt": "pale blue oversized knit sweater, bare legs"
+   },
+   {
+    "name": "白T＋ななめがけバッグ",
+    "prompt": "fitted white t-shirt, crossbody bag strap diagonally across her chest between her breasts"
+   },
+   {
+    "name": "ピタニット＋ななめがけバッグ",
+    "prompt": "tight ribbed knit top, crossbody bag strap diagonally across her chest between her breasts"
+   },
+   {
+    "name": "タンクトップ＋ななめがけバッグ",
+    "prompt": "fitted black tank top, crossbody bag strap diagonally across her chest between her breasts"
+   },
+   {
+    "name": "ピンクのフリルブラウス＋ミニスカ",
+    "prompt": "pastel pink frilly blouse and white mini skirt"
+   },
+   {
+    "name": "白のリボンワンピ",
+    "prompt": "white mini dress with puff sleeves and a ribbon bow"
+   },
+   {
+    "name": "いちご柄のキャミワンピ",
+    "prompt": "strawberry print camisole sundress"
+   },
+   {
+    "name": "ピンクのもこもこルームウェア",
+    "prompt": "fluffy pastel pink lounge set, cropped top and short shorts"
+   },
+   {
+    "name": "水色ギンガムのパフ袖ワンピ",
+    "prompt": "light blue gingham dress with puff sleeves"
+   },
+   {
+    "name": "リボン付きピンクビキニ",
+    "prompt": "pastel pink bikini with small ribbon bows"
+   },
+   {
+    "name": "ハート柄ビキニ",
+    "prompt": "white bikini with small red heart print"
+   },
+   {
+    "name": "白ブラウス＋ロングスカート",
+    "prompt": "white collared blouse and long pale blue pleated skirt"
+   },
+   {
+    "name": "白のミディワンピ",
+    "prompt": "simple white midi dress"
+   },
+   {
+    "name": "麦わら帽子＋白ワンピ",
+    "prompt": "white sundress and a straw hat"
+   },
+   {
+    "name": "ネイビーカーデ＋白T",
+    "prompt": "navy cardigan over a white t-shirt and beige skirt"
+   },
+   {
+    "name": "白ニット＋ロングスカート",
+    "prompt": "white knit sweater and long beige skirt"
+   },
+   {
+    "name": "無地の白ビキニ",
+    "prompt": "simple plain white bikini"
+   },
+   {
+    "name": "淡い水色のワンピース水着",
+    "prompt": "simple pale blue one-piece swimsuit"
+   },
+   {
+    "name": "黒のボディコン",
+    "prompt": "black bodycon mini dress"
+   },
+   {
+    "name": "トレンチ＋黒ワンピ",
+    "prompt": "beige trench coat over a fitted black dress"
+   },
+   {
+    "name": "Vネックのサテンブラウス",
+    "prompt": "champagne satin blouse with a deep v-neck and wide-leg trousers"
+   },
+   {
+    "name": "黒のバックレスドレス",
+    "prompt": "black backless evening dress"
+   },
+   {
+    "name": "赤のラップドレス",
+    "prompt": "red wrap dress"
+   },
+   {
+    "name": "白のテーラードジャケットワンピ",
+    "prompt": "white tailored blazer dress, belted waist"
+   },
+   {
+    "name": "黒のモノキニ",
+    "prompt": "black monokini with a plunging neckline"
+   },
+   {
+    "name": "マイクロビキニ",
+    "prompt": "tiny micro bikini, minimal coverage"
+   },
+   {
+    "name": "細ひもストリング",
+    "prompt": "thin string bikini, minimal coverage, side-tie bottom"
+   },
+   {
+    "name": "小さめ三角ビキニ",
+    "prompt": "small triangle bikini top and cheeky bikini bottom"
+   },
+   {
+    "name": "超ハイレグのワンピ水着",
+    "prompt": "extremely high-cut one-piece swimsuit with a deep open back"
+   },
+   {
+    "name": "胸元が深いワンピ水着",
+    "prompt": "one-piece swimsuit with a plunging neckline down to the navel"
+   },
+   {
+    "name": "カットアウトだらけのモノキニ",
+    "prompt": "strappy cut-out monokini"
+   },
+   {
+    "name": "背中あきホルター＋ホットパンツ",
+    "prompt": "backless halter top and tiny hot pants"
+   },
+   {
+    "name": "クロップトップ＋マイクロミニ",
+    "prompt": "tight crop top and micro mini skirt"
+   },
+   {
+    "name": "イモジャージ",
+    "prompt": "dorky navy tracksuit with white side stripes, zipped track jacket stretched tight across her chest, baggy track pants"
+   },
+   {
+    "name": "ジャージ前開け＋ビキニ",
+    "prompt": "dorky navy track jacket unzipped over a bikini top, baggy track pants"
+   },
+   {
+    "name": "ネルシャツ＋メガネ",
+    "prompt": "buttoned-up plaid flannel shirt tight across her chest, thick round glasses, plain jeans"
+   },
+   {
+    "name": "オタクT＋メガネ",
+    "prompt": "oversized nerdy t-shirt with a generic cartoon print, thick round glasses, backpack"
+   },
+   {
+    "name": "地味カーデ＋メガネ",
+    "prompt": "plain gray cardigan buttoned tight across her chest, long plain skirt, thick round glasses"
+   },
+   {
+    "name": "ゲーマーパーカー",
+    "prompt": "oversized hoodie, gaming headset around her neck"
+   },
+   {
+    "name": "はんてん＋パジャマ",
+    "prompt": "traditional padded hanten jacket over pajamas"
+   },
+   {
+    "name": "白衣＋ピタT＋メガネ",
+    "prompt": "lab coat over a tight plain top, thin glasses"
+   },
+   {
+    "name": "作業着を腰まで脱ぐ",
+    "prompt": "work coveralls unzipped and tied at the waist, tight white tank top"
+   },
+   {
+    "name": "メガネ＋地味な紺ビキニ",
+    "prompt": "thick round glasses and a plain navy bikini"
+   },
+   {
+    "name": "ボタンがはじけそうなブラウス",
+    "prompt": "white button-up blouse straining at the buttons across her chest, black pencil skirt"
+   },
+   {
+    "name": "小さめのTシャツ",
+    "prompt": "one size too small white t-shirt stretched tight across her chest, bare midriff, denim shorts"
+   },
+   {
+    "name": "着くずれた浴衣",
+    "prompt": "loosely worn navy yukata slipping off one shoulder, red obi"
+   },
+   {
+    "name": "ゆるめたネクタイ＋シャツ",
+    "prompt": "white shirt with two buttons undone and a loosened necktie, mini skirt"
+   },
+   {
+    "name": "エプロン姿",
+    "prompt": "frilly white apron over a fitted tank top and short shorts"
+   },
+   {
+    "name": "洗車でびしょ濡れ",
+    "prompt": "soaked tight white tank top clinging to her body, opaque fabric, denim shorts"
+   },
+   {
+    "name": "運動のあと",
+    "prompt": "black sports bra and gym shorts, glistening sweaty skin, towel around her neck"
+   },
+   {
+    "name": "寝起きの大きいTシャツ",
+    "prompt": "oversized t-shirt slipping off one shoulder, bare legs"
+   },
+   {
+    "name": "雨に濡れたブラウス",
+    "prompt": "rain-soaked fitted blouse clinging to her body, opaque fabric, short skirt"
+   },
+   {
+    "name": "萌え袖ニット",
+    "prompt": "oversized knit sweater with the sleeves covering her hands, bare legs"
+   },
+   {
+    "name": "オタクT＋ななめがけ＋メガネ",
+    "prompt": "oversized nerdy t-shirt stretched across her chest, crossbody bag strap diagonally between her breasts, thick round glasses"
+   },
+   {
+    "name": "ネルシャツ＋ななめがけ",
+    "prompt": "plaid flannel shirt tight across her chest, crossbody bag strap diagonally between her breasts, thick round glasses"
+   },
+   {
+    "name": "ジャージ＋ななめがけ",
+    "prompt": "dorky navy track jacket zipped up tight, crossbody bag strap diagonally between her breasts"
+   },
+   {
+    "name": "ボーダーT＋ななめがけ",
+    "prompt": "fitted navy striped t-shirt, crossbody bag strap diagonally between her breasts"
+   },
+   {
+    "name": "サマーニット＋ななめがけ",
+    "prompt": "tight short-sleeve summer knit top, crossbody bag strap diagonally between her breasts"
+   },
+   {
+    "name": "カメラのストラップ",
+    "prompt": "fitted white t-shirt, camera strap diagonally across her chest between her breasts"
+   },
+   {
+    "name": "ジャージが肩からずれる",
+    "prompt": "oversized track jacket slipping off one shoulder, bare shoulder"
+   },
+   {
+    "name": "ニットが両肩からずれる",
+    "prompt": "oversized knit sweater slipping off both shoulders, bare shoulders"
+   },
+   {
+    "name": "パーカーが肩からずれる",
+    "prompt": "oversized hoodie slipping off one shoulder, bare shoulder"
+   },
+   {
+    "name": "カーデが肩からずれる",
+    "prompt": "loose cardigan slipping off her shoulders over a camisole"
+   },
+   {
+    "name": "オタクTが肩からずれる",
+    "prompt": "oversized nerdy t-shirt slipping off one shoulder, thick round glasses"
+   },
+   {
+    "name": "キャミの肩ひもが落ちる",
+    "prompt": "camisole with one strap fallen off her shoulder, shorts"
+   },
+   {
+    "name": "黒ビキニ＋ずり落ちデニム",
+    "prompt": "black bikini, unbuttoned denim hot pants slipping down her hips, showing the bikini bottom underneath"
+   },
+   {
+    "name": "白ビキニ＋ずり落ちデニム",
+    "prompt": "white bikini, unbuttoned denim hot pants slipping down her hips, showing the bikini bottom underneath"
+   },
+   {
+    "name": "赤ビキニ＋ずり落ちデニム",
+    "prompt": "red bikini, unbuttoned denim hot pants slipping down her hips, showing the bikini bottom underneath"
+   },
+   {
+    "name": "ひもビキニ＋ずり落ちデニム",
+    "prompt": "string bikini, unbuttoned denim hot pants slipping down her hips, showing the bikini bottom underneath, bikini side ties visible above the waistband"
+   },
+   {
+    "name": "タンク＋ずり落ちデニム＋ビキニ",
+    "prompt": "tight white tank top over a bikini top, unbuttoned denim hot pants slipping down her hips, showing the bikini bottom underneath"
+   },
+   {
+    "name": "レオパードビキニ＋ずり落ちデニム",
+    "prompt": "leopard print bikini, unbuttoned denim hot pants slipping down her hips, showing the bikini bottom underneath"
+   },
+   {
+    "name": "ネオンピンク",
+    "prompt": "neon pink bikini"
+   },
+   {
+    "name": "黒ベロアのホルター",
+    "prompt": "black velvet halter neck bikini"
+   },
+   {
+    "name": "白×金チェーン",
+    "prompt": "white bikini with gold chain details"
+   },
+   {
+    "name": "ミントのリブ",
+    "prompt": "mint green ribbed bikini"
+   },
+   {
+    "name": "さくらんぼ柄",
+    "prompt": "cherry print bikini"
+   },
+   {
+    "name": "タイダイ",
+    "prompt": "pastel tie-dye bikini"
+   },
+   {
+    "name": "オレンジのバンドゥ",
+    "prompt": "orange bandeau bikini"
+   },
+   {
+    "name": "マリン",
+    "prompt": "navy and white nautical bikini with rope details"
+   },
+   {
+    "name": "黒の編み上げワンピ水着",
+    "prompt": "black lace-up front one-piece swimsuit"
+   },
+   {
+    "name": "レオパードのワンピ水着",
+    "prompt": "leopard print one-piece swimsuit"
+   },
+   {
+    "name": "白のジップワンピ水着",
+    "prompt": "white zip-front one-piece swimsuit"
+   },
+   {
+    "name": "サロペット＋チューブトップ",
+    "prompt": "denim overall shorts over a fitted tube top"
+   },
+   {
+    "name": "オフショルブラウス＋デニムスカート",
+    "prompt": "white off-shoulder blouse and denim mini skirt"
+   },
+   {
+    "name": "コルセット＋レザーミニ",
+    "prompt": "black corset top and leather mini skirt"
+   },
+   {
+    "name": "サテンのパジャマ",
+    "prompt": "silky champagne satin pajamas, top unbuttoned at the collar"
+   },
+   {
+    "name": "テニスウェア",
+    "prompt": "white pleated tennis skirt and fitted white polo shirt"
+   },
+   {
+    "name": "サンタ風ミニワンピ",
+    "prompt": "red velvet santa-style mini dress with white fur trim"
+   },
+   {
+    "name": "クリスマスニットワンピ",
+    "prompt": "red christmas pattern knit sweater dress"
+   },
+   {
+    "name": "ノースリーブのタートルニットワンピ",
+    "prompt": "tight sleeveless turtleneck knit dress"
+   },
+   {
+    "name": "赤サテンのスリットドレス",
+    "prompt": "red satin evening gown with a high leg slit"
+   },
+   {
+    "name": "白のリネンセットアップ",
+    "prompt": "white linen blazer and shorts set"
+   },
+   {
+    "name": "ピンクサテンのレーススリップ",
+    "prompt": "pink satin slip dress with lace trim"
+   },
+   {
+    "name": "フリルキャミ＋ピンクショーパン",
+    "prompt": "frilly white camisole and pink shorts"
+   },
+   {
+    "name": "チェーンストラップビキニ",
+    "prompt": "metallic chain-strap bikini, minimal coverage"
+   },
+   {
+    "name": "編み上げサイドのビキニ",
+    "prompt": "bikini with lace-up sides, minimal coverage"
+   },
+   {
+    "name": "スウェット＋ピタタンク＋メガネ",
+    "prompt": "baggy gray sweatpants and a tight white tank top, thick round glasses"
+   },
+   {
+    "name": "チューブトップ＋デニムショーパン",
+    "prompt": "tight white tube top, denim micro shorts, platform sandals, gold accessories"
+   },
+   {
+    "name": "レオパードのクロップ＋黒ミニ",
+    "prompt": "leopard print crop top and black mini skirt, gold accessories"
+   },
+   {
+    "name": "ピンクのベロアセットアップ",
+    "prompt": "pink velour tracksuit with a cropped zip jacket and low-rise pants"
+   },
+   {
+    "name": "スタジャン＋クロップ＋ミニ",
+    "prompt": "oversized varsity jacket over a crop top and mini skirt"
+   },
+   {
+    "name": "オフショルクロップ＋ローライズ",
+    "prompt": "black off-shoulder crop top and low-rise jeans with a belly chain"
+   },
+   {
+    "name": "Y2K蝶々ホルター",
+    "prompt": "butterfly print halter top and low-rise mini skirt, Y2K style"
+   },
+   {
+    "name": "ネオンビキニ＋ボディチェーン",
+    "prompt": "neon green bikini with a gold body chain"
+   },
+   {
+    "name": "黒のパンツスーツ",
+    "prompt": "black tailored pantsuit, fitted blazer over a white blouse"
+   },
+   {
+    "name": "黒のスカートスーツ",
+    "prompt": "black skirt suit, fitted blazer and pencil skirt, white blouse"
+   },
+   {
+    "name": "紺のパンツスーツ",
+    "prompt": "navy tailored pantsuit, fitted blazer over a light blue shirt"
+   },
+   {
+    "name": "紺のスカートスーツ",
+    "prompt": "navy skirt suit, fitted blazer and pencil skirt, white blouse"
+   },
+   {
+    "name": "グレーのパンツスーツ",
+    "prompt": "light gray tailored pantsuit, fitted blazer over a black camisole"
+   },
+   {
+    "name": "グレーのスカートスーツ",
+    "prompt": "charcoal gray skirt suit, fitted blazer and pencil skirt, white blouse"
+   },
+   {
+    "name": "茶のパンツスーツ",
+    "prompt": "brown tailored pantsuit, fitted blazer over a cream knit top"
+   },
+   {
+    "name": "茶のスカートスーツ",
+    "prompt": "chocolate brown skirt suit, fitted blazer and pencil skirt, beige blouse"
+   },
+   {
+    "name": "ベスト＋スラックス",
+    "prompt": "fitted gray suit vest over a white shirt, black slacks"
+   },
+   {
+    "name": "腕まくりのシャツ＋スラックス",
+    "prompt": "white button-up shirt with rolled-up sleeves, black slacks"
+   },
+   {
+    "name": "ニット＋ワイドパンツ",
+    "prompt": "fitted beige knit top and wide-leg trousers, office casual"
+   },
+   {
+    "name": "紺のタイトワンピ",
+    "prompt": "navy fitted sheath dress, office style"
+   },
+   {
+    "name": "ブラウス＋タイトスカート＋社員証",
+    "prompt": "white blouse and black pencil skirt, id badge on a lanyard"
+   },
+   {
+    "name": "バリスタのエプロン（黒）",
+    "prompt": "black barista apron over a white button-up shirt, sleeves rolled up"
+   },
+   {
+    "name": "バリスタのエプロン（ベージュ）",
+    "prompt": "beige canvas barista apron over a black fitted t-shirt"
+   },
+   {
+    "name": "ノートPCを抱えたきれいめ",
+    "prompt": "fitted cream knit top and wide-leg trousers, carrying a laptop"
+   },
+   {
+    "name": "フリーランスのカフェ作業着",
+    "prompt": "oversized gray knit sweater and straight jeans, laptop bag"
+   },
+   {
+    "name": "カメラマン風の黒シャツ",
+    "prompt": "black button-up shirt and black trousers, film camera strap around her neck"
+   },
+   {
+    "name": "打ち合わせのジャケット",
+    "prompt": "beige tailored jacket over a white t-shirt and slacks"
+   },
+   {
+    "name": "白のハイネック",
+    "prompt": "white high-neck bikini top and high-cut bikini bottom"
+   },
+   {
+    "name": "黒のバルコネット",
+    "prompt": "black underwire balconette bikini"
+   },
+   {
+    "name": "テラコッタのワンショルダー",
+    "prompt": "terracotta one-shoulder bikini"
+   },
+   {
+    "name": "ネイビーのクロスホルター",
+    "prompt": "navy criss-cross halter bikini"
+   },
+   {
+    "name": "ミルクティーのツイストバンドゥ",
+    "prompt": "milk-tea beige twisted bandeau bikini"
+   },
+   {
+    "name": "ライムのスポーツビキニ",
+    "prompt": "lime green scoop-neck sporty bikini"
+   },
+   {
+    "name": "チョコブラウンのリング",
+    "prompt": "chocolate brown bandeau bikini with gold ring details"
+   },
+   {
+    "name": "サックスブルーのハイウエスト",
+    "prompt": "pale sky blue crop bikini top and high-waisted bikini bottom"
+   },
+   {
+    "name": "白のフリンジ",
+    "prompt": "white fringe bikini"
+   },
+   {
+    "name": "パール付きアイボリー",
+    "prompt": "ivory bikini decorated with small pearls"
+   },
+   {
+    "name": "スモーキーピンクのサテン",
+    "prompt": "smoky pink satin bikini"
+   },
+   {
+    "name": "ホログラム",
+    "prompt": "iridescent holographic bikini"
+   },
+   {
+    "name": "ヤシの葉柄",
+    "prompt": "tropical palm leaf print bikini"
+   },
+   {
+    "name": "青の小花柄",
+    "prompt": "vintage blue floral print bikini"
+   },
+   {
+    "name": "レモン柄",
+    "prompt": "white bikini with a lemon print"
+   },
+   {
+    "name": "ワインレッドのスクエアネック",
+    "prompt": "wine red square-neck bikini"
+   },
+   {
+    "name": "ネイビー×白パイピング",
+    "prompt": "navy bikini with white piping trim"
+   },
+   {
+    "name": "水色のシャーリング",
+    "prompt": "light blue smocked shirred bikini"
+   },
+   {
+    "name": "ミントのフロントリボン",
+    "prompt": "mint green tie-front bikini"
+   },
+   {
+    "name": "黒のタンキニ",
+    "prompt": "black tankini top and bikini bottom"
+   },
+   {
+    "name": "ビキニ＋白のラッシュガード",
+    "prompt": "bikini under an unzipped white cropped rash guard"
+   },
+   {
+    "name": "ビキニ＋リネンシャツ",
+    "prompt": "bikini under an open oversized white linen shirt"
+   },
+   {
+    "name": "黒ビキニ＋白のサロン",
+    "prompt": "black bikini with a white sarong tied at her hip"
+   },
+   {
+    "name": "ビキニ＋デニムのオーバーオール",
+    "prompt": "bikini top under loose denim overall shorts"
+   },
+   {
+    "name": "白のスクエアネックワンピ",
+    "prompt": "white square-neck one-piece swimsuit"
+   },
+   {
+    "name": "ピンクのオフショルフリル",
+    "prompt": "pink off-shoulder ruffle one-piece swimsuit"
+   },
+   {
+    "name": "レトロストライプのワンピ",
+    "prompt": "retro red and white striped one-piece swimsuit"
+   },
+   {
+    "name": "黒のバックレスワンピ",
+    "prompt": "black one-piece swimsuit with an open back"
+   },
+   {
+    "name": "ゴールドの三角",
+    "prompt": "shiny gold metallic triangle bikini"
+   },
+   {
+    "name": "ローズゴールドのホルター",
+    "prompt": "rose gold metallic halter bikini"
+   },
+   {
+    "name": "ブロンズのバンドゥ",
+    "prompt": "bronze metallic bandeau bikini"
+   },
+   {
+    "name": "コッパーのワンショルダー",
+    "prompt": "copper metallic one-shoulder bikini"
+   },
+   {
+    "name": "ガンメタルのスポーツ",
+    "prompt": "gunmetal gray metallic sporty bikini"
+   },
+   {
+    "name": "クロームブラック",
+    "prompt": "glossy chrome black metallic bikini"
+   },
+   {
+    "name": "メタリックブルーのハイレグ",
+    "prompt": "metallic electric blue high-cut bikini"
+   },
+   {
+    "name": "メタリックパープル",
+    "prompt": "metallic purple bikini"
+   },
+   {
+    "name": "メタリックエメラルド",
+    "prompt": "metallic emerald green bikini"
+   },
+   {
+    "name": "パールホワイトのメタリック",
+    "prompt": "pearl white metallic sheen bikini"
+   },
+   {
+    "name": "ゴールドのカットアウトワンピ",
+    "prompt": "shiny gold metallic one-piece swimsuit with side cutouts"
+   },
+   {
+    "name": "シルバーのハイレグワンピ",
+    "prompt": "silver metallic high-cut one-piece swimsuit"
+   },
+   {
+    "name": "ブラックメタリックのワンピ",
+    "prompt": "black metallic one-piece swimsuit with a deep neckline"
+   },
+   {
+    "name": "ベージュのパンツスーツ",
+    "prompt": "beige tailored pantsuit, fitted blazer over a white silk blouse"
+   },
+   {
+    "name": "白のパンツスーツ",
+    "prompt": "white tailored pantsuit, fitted blazer over a black camisole"
+   },
+   {
+    "name": "ピンストライプのスーツ",
+    "prompt": "navy pinstripe skirt suit, fitted blazer and pencil skirt, white blouse"
+   },
+   {
+    "name": "グレンチェックのスカートスーツ",
+    "prompt": "gray glen check skirt suit, fitted blazer and pencil skirt, black blouse"
+   },
+   {
+    "name": "黒のダブルスーツ",
+    "prompt": "black double-breasted blazer suit with gold buttons and a pencil skirt"
+   },
+   {
+    "name": "ボルドーのスーツ",
+    "prompt": "burgundy tailored skirt suit, fitted blazer over a black blouse"
+   },
+   {
+    "name": "ミントのセットアップ",
+    "prompt": "mint green tailored jacket and matching wide-leg trousers, white top"
+   },
+   {
+    "name": "ピンクベージュのツイード",
+    "prompt": "pink-beige tweed collarless jacket and matching mini skirt"
+   },
+   {
+    "name": "白のノーカラージャケット＋タイト",
+    "prompt": "white collarless jacket and black pencil skirt"
+   },
+   {
+    "name": "ネイビーのジャケット＋ワイドパンツ",
+    "prompt": "navy fitted jacket and cream wide-leg trousers"
+   },
+   {
+    "name": "トレンチ＋紺スーツ",
+    "prompt": "beige trench coat over a navy skirt suit, belt tied"
+   },
+   {
+    "name": "黒のロングコート＋タートル",
+    "prompt": "long black wool coat over a black turtleneck and pencil skirt"
+   },
+   {
+    "name": "キャメルのチェスターコート",
+    "prompt": "camel chesterfield coat over a gray skirt suit"
+   },
+   {
+    "name": "グレーのウールコート",
+    "prompt": "gray wool long coat over a white blouse and black slacks"
+   },
+   {
+    "name": "白のノーカラーコート",
+    "prompt": "white collarless long coat over a beige knit and pencil skirt"
+   },
+   {
+    "name": "ベルト付きラップコート",
+    "prompt": "belted camel wrap coat, cinched waist, over a black dress"
+   },
+   {
+    "name": "ネイビーのステンカラーコート",
+    "prompt": "navy balmacaan coat over a light blue shirt and slacks"
+   },
+   {
+    "name": "黒のシースワンピ",
+    "prompt": "black fitted sheath dress, knee length, office style"
+   },
+   {
+    "name": "グレーのニットワンピ（仕事）",
+    "prompt": "fitted gray knit midi dress, office style, thin belt"
+   },
+   {
+    "name": "ワインレッドのラップワンピ",
+    "prompt": "wine red wrap midi dress, office style"
+   },
+   {
+    "name": "ブルーのシャツワンピ",
+    "prompt": "light blue shirt dress with a belt, office style"
+   },
+   {
+    "name": "ベージュのペプラムワンピ",
+    "prompt": "beige peplum dress, fitted, knee length"
+   },
+   {
+    "name": "ピンクのツイードワンピ",
+    "prompt": "pink tweed fitted dress, knee length"
+   },
+   {
+    "name": "キャメルのベルト付きミディ",
+    "prompt": "camel belted midi dress, office style"
+   },
+   {
+    "name": "白の襟付きワンピ",
+    "prompt": "white collared fitted dress, knee length"
+   },
+   {
+    "name": "ネイビーのフレアワンピ",
+    "prompt": "navy flared midi dress with a thin belt"
+   },
+   {
+    "name": "ボウタイブラウス＋タイトスカート",
+    "prompt": "cream bow-tie blouse and black pencil skirt"
+   },
+   {
+    "name": "オーバーサイズパーカー＋ショーパン",
+    "prompt": "oversized pastel pink hoodie and denim short shorts, chunky sneakers"
+   },
+   {
+    "name": "ビッグTシャツ＋バイカーショーツ",
+    "prompt": "oversized graphic t-shirt, black biker shorts, white sneakers, baseball cap"
+   },
+   {
+    "name": "クロップパーカー＋カーゴ",
+    "prompt": "cropped gray hoodie and baggy khaki cargo pants, chunky sneakers"
+   },
+   {
+    "name": "ナイロンジャケット＋ミニ",
+    "prompt": "colorful nylon windbreaker jacket over a crop top and pleated mini skirt, sneakers"
+   },
+   {
+    "name": "キャップ＋スポーツブラ＋ジョガー",
+    "prompt": "baseball cap, black sports bra top, gray jogger pants, sneakers"
+   },
+   {
+    "name": "オーバーオール＋クロップT",
+    "prompt": "loose denim overalls with one strap down over a white crop t-shirt, sneakers"
+   },
+   {
+    "name": "ダボっとしたデニム＋チューブトップ",
+    "prompt": "white tube top and baggy low-rise jeans, platform sneakers"
+   },
+   {
+    "name": "ゲームシャツ風ジャージ",
+    "prompt": "oversized basketball jersey worn as a dress, knee socks, sneakers"
+   },
+   {
+    "name": "ボンバージャケット＋ミニスカ",
+    "prompt": "oversized black bomber jacket over a crop top and plaid mini skirt, chunky boots"
+   },
+   {
+    "name": "パファージャケット＋レギンス",
+    "prompt": "cropped pink puffer jacket, black leggings, chunky sneakers"
+   },
+   {
+    "name": "トラックジャケット＋ショーパン",
+    "prompt": "retro striped track jacket and denim short shorts, sneakers"
+   },
+   {
+    "name": "ベースボールシャツ＋ミニ",
+    "prompt": "open baseball shirt over a crop top and denim mini skirt, sneakers"
+   },
+   {
+    "name": "ニット帽＋ビッグスウェット",
+    "prompt": "beanie, oversized cream sweatshirt and biker shorts, sneakers"
+   },
+   {
+    "name": "グラフィックT＋プリーツミニ",
+    "prompt": "fitted graphic t-shirt, pleated tennis mini skirt, white sneakers, crossbody bag"
+   },
+   {
+    "name": "縁取り：紺×黄色",
+    "prompt": "navy blue triangle bikini with bright yellow contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：紺×黄色（ホルター）",
+    "prompt": "navy blue halter bikini with bright yellow contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：紺×黄色（スポーティ）",
+    "prompt": "navy blue sporty scoop-neck bikini with bright yellow contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：白×紺",
+    "prompt": "white triangle bikini with navy blue contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：白×紺（ホルター）",
+    "prompt": "white halter bikini with navy blue contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：白×紺（スポーティ）",
+    "prompt": "white sporty scoop-neck bikini with navy blue contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：黄色×紺",
+    "prompt": "bright yellow triangle bikini with navy blue contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：紺×白",
+    "prompt": "navy blue triangle bikini with white contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：黒×白",
+    "prompt": "black triangle bikini with white contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：白×黒",
+    "prompt": "white triangle bikini with black contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：赤×白",
+    "prompt": "red triangle bikini with white contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：水色×白",
+    "prompt": "light blue triangle bikini with white contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：ピンク×白",
+    "prompt": "pink triangle bikini with white contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：紺×赤",
+    "prompt": "navy blue triangle bikini with red contrast trim edging along every edge"
+   },
+   {
+    "name": "縁取り：ミント×白",
+    "prompt": "mint green triangle bikini with white contrast trim edging along every edge"
+   },
+   {
+    "name": "チャコールのベスト付きスーツ",
+    "prompt": "charcoal gray skirt suit with a fitted vest, white blouse"
+   },
+   {
+    "name": "ライトグレーのパンツスーツ",
+    "prompt": "light gray tailored pantsuit, fitted blazer over a white blouse"
+   },
+   {
+    "name": "オフホワイトのスカートスーツ",
+    "prompt": "off-white tailored skirt suit, fitted blazer over a beige silk camisole"
+   },
+   {
+    "name": "キャメルのジャケット＋黒タイト",
+    "prompt": "camel tailored blazer over a black top, black pencil skirt"
+   },
+   {
+    "name": "ラベンダーのセットアップ",
+    "prompt": "lavender tailored jacket and matching pencil skirt, white blouse"
+   },
+   {
+    "name": "スカイブルーのスーツ",
+    "prompt": "sky blue tailored skirt suit, white blouse"
+   },
+   {
+    "name": "オリーブのパンツスーツ",
+    "prompt": "olive green tailored pantsuit, cream top"
+   },
+   {
+    "name": "テラコッタのスーツ",
+    "prompt": "terracotta tailored skirt suit, ivory blouse"
+   },
+   {
+    "name": "黒のタキシードジャケット",
+    "prompt": "black tuxedo-style blazer with satin lapels over a black camisole, black slim trousers"
+   },
+   {
+    "name": "ベルト付きジャケットのスーツ",
+    "prompt": "beige belted tailored jacket cinched at the waist over a white top, matching pencil skirt"
+   },
+   {
+    "name": "ショート丈ジャケット＋ハイウエストスカート",
+    "prompt": "navy cropped tailored jacket over a white blouse, navy high-waisted pencil skirt"
+   },
+   {
+    "name": "白黒ツイード＋黒ミニ",
+    "prompt": "black and white tweed jacket over a black top, black mini skirt"
+   },
+   {
+    "name": "黒のペプラムジャケットスーツ",
+    "prompt": "black peplum tailored jacket over a white blouse, black pencil skirt"
+   },
+   {
+    "name": "グレーのベスト＋スラックス",
+    "prompt": "gray tailored vest over a white blouse, matching gray slim trousers"
+   },
+   {
+    "name": "千鳥格子のスーツ",
+    "prompt": "black and white houndstooth skirt suit, black blouse"
+   },
+   {
+    "name": "ストライプシャツ＋グレースーツ",
+    "prompt": "gray skirt suit over a blue striped shirt"
+   },
+   {
+    "name": "ブラウンのダブルのパンツスーツ",
+    "prompt": "brown double-breasted pantsuit over a cream knit top"
+   },
+   {
+    "name": "ベージュニット＋ワイドパンツ",
+    "prompt": "beige knit sweater and cream wide-leg trousers, office casual style"
+   },
+   {
+    "name": "ブラウス＋プリーツスカート",
+    "prompt": "dusty blue blouse and midi pleated skirt, office casual style"
+   },
+   {
+    "name": "カーディガン＋ブラウス＋スラックス",
+    "prompt": "buttoned gray cardigan over a white blouse, black slim slacks, office casual style"
+   },
+   {
+    "name": "シャツ＋チノパン",
+    "prompt": "crisp white shirt with rolled sleeves, beige chino trousers, office casual style"
+   },
+   {
+    "name": "ニットベスト＋白シャツ",
+    "prompt": "navy knit vest over a white shirt, gray midi skirt, office casual style"
+   },
+   {
+    "name": "タートル＋チェックのワイドパンツ",
+    "prompt": "black turtleneck and brown check wide-leg trousers, office casual style"
+   },
+   {
+    "name": "とろみブラウス＋テーパードパンツ",
+    "prompt": "flowy ivory satin blouse and black tapered trousers, office casual style"
+   },
+   {
+    "name": "リブニット＋マーメイドスカート",
+    "prompt": "fitted ribbed knit top and mermaid midi skirt, office casual style"
+   },
+   {
+    "name": "ロングジレ＋白T＋スラックス",
+    "prompt": "long beige vest over a white t-shirt, black slacks, office casual style"
+   },
+   {
+    "name": "ボウタイブラウス＋ワイドパンツ",
+    "prompt": "pink bow-tie blouse and white wide-leg trousers, office casual style"
+   },
+   {
+    "name": "前ボタンのカーデ＋タイトスカート",
+    "prompt": "fitted v-neck cardigan buttoned up, camel pencil skirt, office casual style"
+   },
+   {
+    "name": "白シャツ＋きれいめデニム",
+    "prompt": "white button-up shirt tucked into neat dark straight jeans, office casual style"
+   },
+   {
+    "name": "ギンガムシャツ＋ベージュスカート",
+    "prompt": "navy gingham shirt and beige midi skirt, office casual style"
+   },
+   {
+    "name": "クリームニット＋スエードスカート",
+    "prompt": "cream knit top and brown suede midi skirt, office casual style"
+   },
+   {
+    "name": "ポロニット＋ストレートパンツ",
+    "prompt": "black knit polo top and gray straight trousers, office casual style"
+   },
+   {
+    "name": "ブラウン系ワントーン",
+    "prompt": "brown knit top, brown wide trousers, tonal outfit, office casual style"
+   },
+   {
+    "name": "赤フリルビキニ＋白パレオ",
+    "prompt": "red ruffled bikini with a white chiffon sarong tied at the hip"
+   },
+   {
+    "name": "赤ギンガムビキニ＋同柄パレオ",
+    "prompt": "red gingham bikini with a matching red gingham sarong tied at the hip"
+   },
+   {
+    "name": "赤ビキニ＋パレオを肩に羽織る",
+    "prompt": "red bikini with a long red floral sarong draped over her shoulders like a shawl"
+   },
+   {
+    "name": "赤ビキニ＋ロングパレオ",
+    "prompt": "red triangle bikini with a long flowing red sarong wrapped at the waist, side slit"
+   },
+   {
+    "name": "青ビキニ＋花柄パレオ",
+    "prompt": "blue bikini with a blue hibiscus print sarong tied at the hip"
+   },
+   {
+    "name": "水色ビキニ＋白パレオ",
+    "prompt": "light blue bikini with a white chiffon sarong tied at the hip"
+   },
+   {
+    "name": "紺ビキニ＋ボーダーパレオ",
+    "prompt": "navy bikini with a navy and white striped sarong tied at the hip"
+   },
+   {
+    "name": "ロイヤルブルーのビキニ＋ロングパレオ",
+    "prompt": "royal blue bikini with a long flowing royal blue sarong wrapped at the waist, side slit"
+   },
+   {
+    "name": "青ビキニ＋パレオを肩に羽織る",
+    "prompt": "blue bikini with a long blue floral sarong draped over her shoulders like a shawl"
+   },
+   {
+    "name": "王道：白の三角",
+    "prompt": "classic plain white triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：黒の三角",
+    "prompt": "classic plain black triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：赤の三角",
+    "prompt": "classic plain red triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：紺の三角",
+    "prompt": "classic plain navy blue triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：ピンクの三角",
+    "prompt": "classic plain baby pink triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：水色の三角",
+    "prompt": "classic plain sky blue triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：黄色の三角",
+    "prompt": "classic plain sunshine yellow triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：ミントの三角",
+    "prompt": "classic plain mint green triangle bikini with thin side-tie strings"
+   },
+   {
+    "name": "王道：白のホルター",
+    "prompt": "classic white halter neck bikini, tied behind the neck"
+   },
+   {
+    "name": "王道：赤のホルター",
+    "prompt": "classic red halter neck bikini, tied behind the neck"
+   },
+   {
+    "name": "王道：白のバンドゥ",
+    "prompt": "classic white strapless bandeau bikini top with matching bottoms"
+   },
+   {
+    "name": "王道：黒のバンドゥ",
+    "prompt": "classic black strapless bandeau bikini top with matching bottoms"
+   },
+   {
+    "name": "王道：白のワイヤー入り",
+    "prompt": "classic white underwire bikini with a structured supportive top"
+   },
+   {
+    "name": "王道：黒のワイヤー入り",
+    "prompt": "classic black underwire bikini with a structured supportive top"
+   },
+   {
+    "name": "王道：白地に紺の水玉",
+    "prompt": "classic white bikini with navy polka dots, triangle top, side-tie bottoms"
+   },
+   {
+    "name": "王道：赤地に白の水玉",
+    "prompt": "classic red bikini with white polka dots, triangle top, side-tie bottoms"
+   },
+   {
+    "name": "王道：紺白ボーダーの三角",
+    "prompt": "classic navy and white horizontal striped triangle bikini"
+   },
+   {
+    "name": "王道：白の花柄",
+    "prompt": "classic white bikini with small colorful floral print, triangle top"
+   },
+   {
+    "name": "ネイビーのスリーピース",
+    "prompt": "navy three-piece skirt suit with matching vest, white blouse"
+   },
+   {
+    "name": "黒のスーツ＋ボウタイ",
+    "prompt": "black skirt suit with a white bow-tie blouse, knee-length pencil skirt"
+   },
+   {
+    "name": "グレーの膝丈スカートスーツ",
+    "prompt": "light gray skirt suit, knee-length pencil skirt, pale blue blouse"
+   },
+   {
+    "name": "白のダブルのスカートスーツ",
+    "prompt": "white double-breasted blazer with matching pencil skirt, black camisole"
+   },
+   {
+    "name": "ベージュのタイトスーツ",
+    "prompt": "beige fitted blazer with matching tight knee-length skirt, ivory blouse"
+   },
+   {
+    "name": "ダークグリーンのスーツ",
+    "prompt": "dark green tailored skirt suit, cream blouse"
+   },
+   {
+    "name": "黒のノーカラースーツ",
+    "prompt": "black collarless jacket with matching pencil skirt, white crew-neck top"
+   },
+   {
+    "name": "紺のペンシルスカート＋白シャツ",
+    "prompt": "crisp white shirt tucked into a navy pencil skirt, thin belt"
+   },
+   {
+    "name": "チャコールのピンストライプ（スカート）",
+    "prompt": "charcoal pinstripe skirt suit, white blouse"
+   },
+   {
+    "name": "ライトブルーのスカートスーツ",
+    "prompt": "light blue skirt suit, white blouse"
+   },
+   {
+    "name": "黒のトレンチ＋スーツ",
+    "prompt": "black belted trench coat over a gray skirt suit"
+   },
+   {
+    "name": "ベージュのロングトレンチ",
+    "prompt": "long beige trench coat with belt tied at the waist over a black skirt suit"
+   },
+   {
+    "name": "ネイビーのチェスターコート",
+    "prompt": "navy chesterfield coat over a navy skirt suit"
+   },
+   {
+    "name": "グレーのダブルコート",
+    "prompt": "gray double-breasted wool coat over a black skirt suit"
+   },
+   {
+    "name": "白のロングコート＋スーツ",
+    "prompt": "long white wool coat over a beige skirt suit"
+   },
+   {
+    "name": "キャメルのラップコート",
+    "prompt": "camel wrap coat with belt over a white blouse and black pencil skirt"
+   },
+   {
+    "name": "ボルドーのロングコート",
+    "prompt": "burgundy long wool coat over a black skirt suit"
+   },
+   {
+    "name": "グレンチェックのコート",
+    "prompt": "glen check wool coat over a black turtleneck and pencil skirt"
+   },
+   {
+    "name": "黒のケープコート",
+    "prompt": "black cape coat over a gray skirt suit"
+   },
+   {
+    "name": "白ビキニ＋白のロングパレオ",
+    "prompt": "white triangle bikini with a long flowing white chiffon sarong wrapped at the waist, side slit"
+   },
+   {
+    "name": "黒ビキニ＋黒のシフォンパレオ",
+    "prompt": "black bikini with a sheer black chiffon sarong tied at the hip"
+   },
+   {
+    "name": "ピンクビキニ＋花柄パレオ",
+    "prompt": "pink bikini with a pink floral print sarong tied at the hip"
+   },
+   {
+    "name": "ゴールドのビキニ＋ゴールドのパレオ",
+    "prompt": "shiny gold metallic bikini with a shimmering gold sarong tied at the hip"
+   },
+   {
+    "name": "シルバーのビキニ＋シアーパレオ",
+    "prompt": "silver metallic bikini with a sheer white sarong tied at the hip"
+   },
+   {
+    "name": "ボタニカル柄ビキニ＋同柄パレオ",
+    "prompt": "tropical botanical leaf print bikini with a matching botanical print sarong"
+   },
+   {
+    "name": "白ビキニ＋エスニック柄パレオ",
+    "prompt": "white bikini with a colorful ethnic pattern sarong tied at the hip"
+   },
+   {
+    "name": "縁取り：紺×黄色＋紺のパレオ",
+    "prompt": "navy blue bikini with bright yellow contrast trim edging, navy sarong tied at the hip"
+   },
+   {
+    "name": "赤ビキニ＋ミニ丈パレオ",
+    "prompt": "red bikini with a short red mini sarong tied at the side"
+   },
+   {
+    "name": "黒ビキニ＋首に巻いたパレオ",
+    "prompt": "black bikini with a long sarong wrapped around her neck like a scarf, flowing down her back"
+   },
+   {
+    "name": "マイクロ：白",
+    "prompt": "tiny white micro bikini, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "マイクロ：黒",
+    "prompt": "tiny black micro bikini, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "マイクロ：赤",
+    "prompt": "tiny red micro bikini, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "マイクロ：ゴールドメタリック",
+    "prompt": "tiny shiny gold metallic micro bikini, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "マイクロ：シルバーメタリック",
+    "prompt": "tiny silver metallic micro bikini, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "マイクロ：紺×黄色の縁取り",
+    "prompt": "tiny navy blue micro bikini with bright yellow contrast trim edging, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "マイクロ：ピンクのホルター",
+    "prompt": "tiny pink halter micro bikini tied behind the neck, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "マイクロ：黒のひも",
+    "prompt": "tiny black string micro bikini with thin side ties, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "ネイビーのスリーピース（パンツ）",
+    "prompt": "navy three-piece pantsuit with a matching vest, white shirt"
+   },
+   {
+    "name": "黒のセットアップ＋白T",
+    "prompt": "black tailored jacket and matching slim trousers, plain white t-shirt"
+   },
+   {
+    "name": "グレーのダブルのパンツスーツ",
+    "prompt": "light gray double-breasted pantsuit, white blouse"
+   },
+   {
+    "name": "ベージュのダブルのスカートスーツ",
+    "prompt": "beige double-breasted blazer and matching pencil skirt, ivory blouse"
+   },
+   {
+    "name": "白のツイードセットアップ",
+    "prompt": "white tweed collarless jacket and matching skirt, black top"
+   },
+   {
+    "name": "サックスブルーのパンツスーツ",
+    "prompt": "pale blue tailored pantsuit, white blouse"
+   },
+   {
+    "name": "ブラウンのチェックスーツ",
+    "prompt": "brown check tailored skirt suit, cream blouse"
+   },
+   {
+    "name": "黒のスーツ＋タートル",
+    "prompt": "black tailored skirt suit over a black turtleneck"
+   },
+   {
+    "name": "紺のスーツ＋ストライプシャツ",
+    "prompt": "navy tailored pantsuit over a blue striped shirt"
+   },
+   {
+    "name": "グレーのスーツ＋ニットベスト",
+    "prompt": "gray tailored jacket over a navy knit vest and white shirt, gray pencil skirt"
+   },
+   {
+    "name": "オーバーサイズジャケット＋ミニ",
+    "prompt": "oversized gray blazer over a white blouse, black mini skirt"
+   },
+   {
+    "name": "テーラードジャケット＋ワイドパンツ",
+    "prompt": "navy tailored jacket over a white blouse, navy wide-leg trousers"
+   },
+   {
+    "name": "スーツワンピ＋短めジャケット",
+    "prompt": "navy sleeveless tailored sheath dress with a matching cropped jacket"
+   },
+   {
+    "name": "ベルト付きジャケット＋スラックス",
+    "prompt": "black belted tailored jacket cinched at the waist, black slim slacks"
+   },
+   {
+    "name": "ライトグレーのベスト＋スラックス",
+    "prompt": "light gray tailored vest over a white shirt, matching slim slacks"
+   },
+   {
+    "name": "キャメルのスーツ＋白T",
+    "prompt": "camel tailored pantsuit over a plain white t-shirt"
+   },
+   {
+    "name": "ジャケット＋デニム",
+    "prompt": "navy tailored jacket over a white t-shirt and straight jeans, laptop bag"
+   },
+   {
+    "name": "シャツワンピ＋カーデ",
+    "prompt": "beige shirt dress with a light cardigan over her shoulders, tote bag"
+   },
+   {
+    "name": "ニットのセットアップ（仕事）",
+    "prompt": "cream knit top and matching knit wide pants"
+   },
+   {
+    "name": "ストライプシャツ＋ワイドパンツ",
+    "prompt": "blue striped shirt tucked into white wide-leg trousers"
+   },
+   {
+    "name": "トレンチ＋白T＋デニム",
+    "prompt": "beige trench coat over a white t-shirt and straight jeans"
+   },
+   {
+    "name": "ノーカラージャケット＋スカート",
+    "prompt": "gray collarless jacket over a white top, black midi skirt"
+   },
+   {
+    "name": "黒タートル＋チノ＋トート",
+    "prompt": "black turtleneck, beige chino trousers, canvas tote bag"
+   },
+   {
+    "name": "リボンブラウス＋フレアミニ",
+    "prompt": "white blouse with a big ribbon bow at the collar and pink flared mini skirt"
+   },
+   {
+    "name": "白レースのワンピ",
+    "prompt": "white lace mini dress with an opaque lining"
+   },
+   {
+    "name": "ハート柄ニット＋ミニ",
+    "prompt": "fluffy pink knit sweater with a small heart pattern and white mini skirt"
+   },
+   {
+    "name": "パステルカーデ＋プリーツ",
+    "prompt": "pastel lavender cardigan buttoned up and white pleated mini skirt"
+   },
+   {
+    "name": "チェックのジャンスカ",
+    "prompt": "pink plaid pinafore dress over a white blouse"
+   },
+   {
+    "name": "花柄のティアードワンピ",
+    "prompt": "pastel floral tiered mini dress"
+   },
+   {
+    "name": "もこもこニット＋ミニ",
+    "prompt": "fluffy white mohair sweater and pink mini skirt"
+   },
+   {
+    "name": "オフショルのフリルブラウス",
+    "prompt": "pink off-shoulder frilly blouse and white shorts"
+   },
+   {
+    "name": "ピンクのフリル水着",
+    "prompt": "pastel pink ruffle bikini with small bows"
+   },
+   {
+    "name": "リボン付きの白ワンピ水着",
+    "prompt": "white one-piece swimsuit with a ribbon at the chest and a small ruffled skirt"
+   },
+   {
+    "name": "ストライプのパフ袖ワンピ",
+    "prompt": "pink and white striped puff sleeve mini dress"
+   },
+   {
+    "name": "ベレー帽＋ニットワンピ",
+    "prompt": "pink beret and cream knit mini dress"
+   },
+   {
+    "name": "オールブラック（レザー×ニット×サテン）",
+    "prompt": "all-black outfit, cropped black leather jacket over a fine black knit top and black satin midi skirt, contrast of textures"
+   },
+   {
+    "name": "ゴシックロマンスの黒レース",
+    "prompt": "black lace long-sleeve midi dress with a high ruffled collar and velvet ribbon details, darkly romantic, opaque lining"
+   },
+   {
+    "name": "ベルベットのスリップ＋ロングコート",
+    "prompt": "deep burgundy velvet slip dress under a long black wool coat"
+   },
+   {
+    "name": "ハイネックコート",
+    "prompt": "charcoal gray high-neck wool coat buttoned up to the chin, slim black trousers"
+   },
+   {
+    "name": "タンクネックの黒ミディドレス",
+    "prompt": "simple sleek black tank-neck midi dress, minimal evening look"
+   },
+   {
+    "name": "テーラードジャケット＋デニム（クラシック）",
+    "prompt": "navy tailored jacket over a white shirt, straight blue jeans, classic elegant style"
+   },
+   {
+    "name": "ナポレオンジャケット",
+    "prompt": "navy double-breasted napoleon jacket with gold buttons over a white top, slim black trousers"
+   },
+   {
+    "name": "ペプラムトップ＋ミディスカート",
+    "prompt": "black fitted peplum top and gray wool midi skirt"
+   },
+   {
+    "name": "ワークジャケット＋ミディスカート",
+    "prompt": "brown cotton work jacket over a cream knit top, long brown midi skirt"
+   },
+   {
+    "name": "ファー襟のスエードジャケット",
+    "prompt": "tan suede jacket with a faux fur collar and cuffs over a knit top, straight jeans"
+   },
+   {
+    "name": "シャツ＋ネクタイのスーツ",
+    "prompt": "women's tailored gray suit with a white shirt and a slim black necktie"
+   },
+   {
+    "name": "ファーのVネックベスト",
+    "prompt": "faux fur v-neck vest over a white blouse, ash gray wide trousers"
+   },
+   {
+    "name": "フェアアイルニット＋チェックスカート",
+    "prompt": "fair isle patterned knit sweater in cream and navy, plaid midi skirt"
+   },
+   {
+    "name": "チェックの重ね着",
+    "prompt": "plaid blazer over a check shirt and tartan mini skirt, layered checks"
+   },
+   {
+    "name": "ボトルグリーンのニットワンピ",
+    "prompt": "bottle green ribbed knit midi dress, slim fit"
+   },
+   {
+    "name": "パープルのカシミヤ＋サテンミディ",
+    "prompt": "purple cashmere sweater and charcoal satin midi skirt"
+   },
+   {
+    "name": "2000年代韓ドラ風",
+    "prompt": "cream cardigan over a white blouse, pleated midi skirt, white socks and mary jane shoes, 2000s k-drama style"
+   },
+   {
+    "name": "ゴープコア（テック×シルク）",
+    "prompt": "outdoor technical shell jacket over a silky slip dress, chunky sneakers"
+   },
+   {
+    "name": "ふわふわショートファーコート",
+    "prompt": "cropped fluffy cream faux fur coat over a pink knit top, denim mini skirt"
+   },
+   {
+    "name": "ギンガムのウールワンピ＋タートル",
+    "prompt": "red gingham wool mini dress over a white turtleneck"
+   },
+   {
+    "name": "かぎ編みビキニ＋ボアコート＋スウェット",
+    "prompt": "brown crochet bikini top under an open fluffy beige teddy coat slipping off her shoulders, cream low-rise drawstring sweatpants, bikini side strings visible above the waistband"
+   },
+   {
+    "name": "黒ビキニ＋ロングダウン＋ジョガー",
+    "prompt": "black bikini top under an open long black puffer coat, black jogger pants"
+   },
+   {
+    "name": "白ビキニ＋ファーコート＋ワイドスウェット",
+    "prompt": "white bikini top under an open white faux fur coat, light gray wide-leg sweatpants"
+   },
+   {
+    "name": "ボルドービキニ＋黒ボア＋スウェット",
+    "prompt": "burgundy bikini top under an open black teddy coat, charcoal sweatpants"
+   },
+   {
+    "name": "ミントビキニ＋ボアパーカー",
+    "prompt": "mint green bikini top under an unzipped cream sherpa hoodie, white sweatpants"
+   },
+   {
+    "name": "ピンクビキニ＋もこもこジャケット",
+    "prompt": "pastel pink bikini top under an open fluffy pink faux fur jacket, cream sweatpants"
+   },
+   {
+    "name": "ボアコートをかき合わせる（隠しがち）",
+    "prompt": "black bikini top under a black teddy coat, holding the coat closed over her chest with one hand, charcoal sweatpants"
+   },
+   {
+    "name": "くすみブルーのリブビキニ",
+    "prompt": "dusty blue ribbed triangle bikini with thin straps"
+   },
+   {
+    "name": "ニットジャケット＋ワイドパンツ",
+    "prompt": "cream structured knit jacket over a fine turtleneck, beige wide-leg trousers, office casual style"
+   },
+   {
+    "name": "ロングジレのセットアップ＋ボウタイ",
+    "prompt": "grayish khaki long wool vest and matching wide-leg trousers over a striped bow-tie blouse"
+   },
+   {
+    "name": "起毛白シャツ＋ブラウンコート",
+    "prompt": "brushed white shirt tucked into charcoal trousers, long brown wool coat"
+   },
+   {
+    "name": "ウエストシェイプのジャケット＋レース",
+    "prompt": "waist-cinched compact black tailored jacket over a lace top, slim black trousers"
+   },
+   {
+    "name": "フリル付きジャケット＋タイトスカート",
+    "prompt": "navy tailored jacket with ruffle trim details, matching pencil skirt, white blouse"
+   },
+   {
+    "name": "ネイビーブラウス＋バミューダ",
+    "prompt": "navy silk blouse tucked into tailored beige bermuda shorts, ballet flats"
+   },
+   {
+    "name": "襟レイヤード（ニット＋シャツ）",
+    "prompt": "crewneck sweater layered over a white collared shirt with the collar out, gray pencil skirt"
+   },
+   {
+    "name": "ベスト＋薄いタートル",
+    "prompt": "tailored charcoal waistcoat over a thin black turtleneck, black wide-leg trousers"
+   },
+   {
+    "name": "キャメルジャケット＋濃いデニム",
+    "prompt": "camel blazer over a white shirt, dark-wash straight-leg jeans, loafers"
+   },
+   {
+    "name": "白ジャケット＋黒トラウザー",
+    "prompt": "white blazer over a black top, black tailored trousers, loafers"
+   },
+   {
+    "name": "くすみブルーのソフトジャケット",
+    "prompt": "soft collarless dusty blue jacket with rounded shoulders, matching trousers, white top"
+   },
+   {
+    "name": "きれいめユーティリティジャケット",
+    "prompt": "polished olive utility jacket with flap pockets over a cream knit top, black slim trousers"
+   },
+   {
+    "name": "ニットワンピ＋ツイードコート",
+    "prompt": "fitted charcoal sweater dress under a structured tweed coat"
+   },
+   {
+    "name": "レオパードのテーラードコート",
+    "prompt": "leopard print tailored coat over a black turtleneck and black trousers"
+   },
+   {
+    "name": "ポプリンシャツ＋クリームパンツ",
+    "prompt": "crisp white poplin shirt, cream wide-leg trousers, neutral flats"
+   },
+   {
+    "name": "テラコッタのジャケット＋グリーンのミディ",
+    "prompt": "terracotta tailored jacket over a cream top, deep green midi skirt"
+   },
+   {
+    "name": "グレーのリブ長袖（片肩見せ）＋デニム",
+    "prompt": "fitted light gray ribbed long-sleeve top with an asymmetric neckline showing one collarbone, light blue straight jeans"
+   },
+   {
+    "name": "グレーのオフショル・カットアウトのニットワンピ",
+    "prompt": "fitted gray off-shoulder long-sleeve knit dress, knee-length hem, with a small horizontal cut-out above the neckline, opaque fabric"
+   },
+   {
+    "name": "レインボーのリブニットビキニ",
+    "prompt": "multicolor rainbow striped ribbed knit triangle bikini with thin gold metallic strings"
+   },
+   {
+    "name": "黒レースのビキニ＋黒シャツを羽織る",
+    "prompt": "black lace bikini with opaque lining under an open oversized black satin shirt"
+   },
+   {
+    "name": "グレーのスポーティなビキニ",
+    "prompt": "heather gray sporty bikini with a plain white elastic band, no logo, opaque fabric"
+   },
+   {
+    "name": "ストライプのサテンシャツ＋ビキニ",
+    "prompt": "oversized lilac striped satin shirt worn open over a coral pink bikini"
+   },
+   {
+    "name": "振袖",
+    "prompt": "elegant red furisode kimono with a white and gold floral pattern, gold obi, hair ornament"
+   },
+   {
+    "name": "白の振袖",
+    "prompt": "elegant white furisode kimono with a soft pink floral pattern, red obi, fluffy white fur stole"
+   },
+   {
+    "name": "カモフラ柄のひもビキニ",
+    "prompt": "olive camouflage print string bikini with side-tie bottoms, thin gold necklace and bracelet"
+   },
+   {
+    "name": "オレンジの三角（黒ひも）",
+    "prompt": "small bright orange triangle bikini with thin black strings, opaque fabric"
+   },
+   {
+    "name": "黒×白ラインのスポーティビキニ",
+    "prompt": "black sporty plunge bikini with white contrast bands along the straps and edges"
+   },
+   {
+    "name": "黄色のレースビキニ",
+    "prompt": "soft yellow lace bikini with opaque lining, delicate lace trim"
+   },
+   {
+    "name": "紫のストラップバックのワンピ水着",
+    "prompt": "plum purple one-piece swimsuit with a criss-cross strappy open back, cream piping and a small bow at the back"
+   },
+   {
+    "name": "サテンのキャミ＋はおったカーデ",
+    "prompt": "champagne satin camisole under a loose cream knit cardigan slipping off one shoulder, high-waisted jeans, opaque fabric"
+   },
+   {
+    "name": "キャミ＋前を開けたロングコート",
+    "prompt": "black silk camisole and black slim trousers under an open long camel wool coat"
+   },
+   {
+    "name": "ノースリーブのリブニット＋ワイドパンツ",
+    "prompt": "fitted sleeveless ivory ribbed knit top and charcoal wide-leg trousers"
+   },
+   {
+    "name": "レースのキャミ＋テーラードジャケット",
+    "prompt": "black lace-trimmed camisole with opaque lining under an open gray tailored blazer, slim black trousers"
+   },
+   {
+    "name": "ノースリーブのタートル＋ロングスカート",
+    "prompt": "fitted sleeveless black turtleneck knit top and long camel pleated skirt"
+   },
+   {
+    "name": "キャミのルームウェア＋もこもこのはおり",
+    "prompt": "soft pink satin camisole and matching long lounge pants under an open fluffy white fleece robe"
+   },
+   {
+    "name": "黒のキャミドレス＋ファーのショール",
+    "prompt": "black satin camisole midi dress with a white faux fur stole over her shoulders"
+   },
+   {
+    "name": "キャミ＋ダウンベスト",
+    "prompt": "white ribbed camisole under an open black puffer vest, straight jeans"
+   },
+   {
+    "name": "ノースリーブのニットワンピ＋トレンチ",
+    "prompt": "fitted sleeveless gray knit midi dress under an open beige trench coat"
+   },
+   {
+    "name": "ベロアのキャミ＋シャーリングのカーデ",
+    "prompt": "deep green velvet camisole under a soft gray cropped cardigan, black midi skirt"
+   },
+   {
+    "name": "白のタンク＋デニムショーツ",
+    "prompt": "plain fitted white tank top and light denim shorts, summer casual"
+   },
+   {
+    "name": "黒のキャミ＋リネンパンツ",
+    "prompt": "simple black camisole and loose white linen pants, summer"
+   },
+   {
+    "name": "サテンのキャミワンピ（ミモレ）",
+    "prompt": "pale mint satin camisole midi dress, summer"
+   },
+   {
+    "name": "リブのタンクトップ＋ロングスカート",
+    "prompt": "fitted beige ribbed tank top and long black slip skirt"
+   },
+   {
+    "name": "ホルターネックのノースリーブ",
+    "prompt": "white halter neck sleeveless knit top and high-waisted wide-leg jeans"
+   },
+   {
+    "name": "ペイズリー柄のひもビキニ",
+    "prompt": "navy and gold paisley print string bikini with side-tie bottoms"
+   },
+   {
+    "name": "黒のノースリーブ深Vトップ＋黒スカート",
+    "prompt": "fitted black sleeveless deep v-neck top and black pencil skirt, opaque fabric"
+   },
+   {
+    "name": "グレーのクロップドパーカー＋白のショートパンツ",
+    "prompt": "cropped gray hoodie and white cotton lounge shorts with a small navy print, roomwear"
+   },
+   {
+    "name": "クリームのクロップT＋コーラルのデニムミニ",
+    "prompt": "fitted cream cropped v-neck t-shirt with no text, coral pink denim mini skirt with a wide belt, small hoop earrings"
+   },
+   {
+    "name": "白のフリルひもビキニ",
+    "prompt": "white halter string bikini with tiny frilled trim and side-tie bottoms, thick fully lined opaque fabric"
+   },
+   {
+    "name": "黒リブ（胸元カットアウト・リボン）＋黒ショーパン",
+    "prompt": "fitted black long-sleeve ribbed knit top with a small keyhole cutout and a tiny black bow at the neckline, black mini shorts with a wide silver studded belt"
+   },
+   {
+    "name": "グレーのシャーリングミニ＋黒のざっくりカーデ",
+    "prompt": "charcoal gray sleeveless high-neck ruched bodycon mini dress with side drawstrings, chunky black cable knit cardigan slipping off her shoulders, black thigh-high boots"
+   },
+   {
+    "name": "ネイビーのホルタートップ＋デニム",
+    "prompt": "navy halter neck sleeveless crop top and high-waisted blue jeans"
+   },
+   {
+    "name": "ゼブラ柄のチューブトップ＋黒ミニ",
+    "prompt": "black and white zebra print fitted tube top, black leather mini skirt, small black shoulder bag"
+   },
+   {
+    "name": "デニムのオーバーオール＋白タンク",
+    "prompt": "loose light-wash denim overalls over a fitted white tank top"
+   },
+   {
+    "name": "ベージュのメロウ裾クロップT＋デニム",
+    "prompt": "fitted beige short-sleeve crop t-shirt with a lettuce-edge hem, high-waisted light blue jeans, layered thin gold necklaces, small hoop earrings"
+   },
+   {
+    "name": "花柄刺しゅうのホルタービキニ（白）",
+    "prompt": "cream floral embroidered balconette bikini top with thin halter straps and side-tie bottoms"
+   },
+   {
+    "name": "シルバーのスパンコールのキャミドレス",
+    "prompt": "shimmering silver sequin camisole midi dress, drop earrings"
+   },
+   {
+    "name": "ネイビー花柄のホルタービキニ",
+    "prompt": "navy floral print halter triangle bikini with pink flowers and a front tie"
+   },
+   {
+    "name": "黒ホルタービキニ（リング）＋白のかぎ編みカーデ",
+    "prompt": "black halter triangle bikini with silver rings and chain straps, white open-knit crochet cardigan"
+   },
+   {
+    "name": "淡いピンクの花柄の漢服風ワンピ",
+    "prompt": "pale pink floral print hanfu-style long dress in layered opaque fabric, crossed collar neatly closed at the chest, wide flowing sleeves, delicate silver hairpin ornament"
+   },
+   {
+    "name": "紺の花柄の着物",
+    "prompt": "elegant navy kimono with a pink and white floral pattern, white collar, red under-collar, navy obi, hair ornament"
+   },
+   {
+    "name": "黒タートル＋黒レザーミニ＋ロングブーツ",
+    "prompt": "fitted black turtleneck knit top, black leather mini skirt, black knee-high leather boots"
+   },
+   {
+    "name": "グレーリブ＋黒プリーツミニ＋ニーハイブーツ",
+    "prompt": "fitted charcoal gray ribbed knit top, black pleated mini skirt, black over-the-knee boots"
+   },
+   {
+    "name": "黒ライダース＋白T＋黒デニムミニ＋ブーツ",
+    "prompt": "black leather biker jacket over a plain white t-shirt with no text, black denim mini skirt, black lace-up combat boots"
+   },
+   {
+    "name": "黒ロングコート＋黒ニットミニワンピ＋ブーツ",
+    "prompt": "long black wool coat over a black long-sleeve knit mini dress, black knee-high boots"
+   },
+   {
+    "name": "ツイードジャケット＋黒ミニ＋ブーツ",
+    "prompt": "cropped black and white tweed jacket over a black fitted top, black mini skirt, black knee-high boots"
+   },
+   {
+    "name": "黒ベスト＋白シャツ＋黒ミニ＋ブーツ",
+    "prompt": "fitted black tailored vest over a white collared shirt, black mini skirt, black knee-high boots"
+   },
+   {
+    "name": "白のオーバーサイズT＋デニムホットパンツ",
+    "prompt": "oversized plain white t-shirt with no text, light denim hot pants"
+   },
+   {
+    "name": "黒アロハ（前開き）＋白タンク＋ホットパンツ",
+    "prompt": "open black hawaiian aloha shirt with a subtle floral print over a fitted white tank top, denim hot pants"
+   },
+   {
+    "name": "くすみグリーンのアロハ＋白ホットパンツ",
+    "prompt": "dusty green hawaiian aloha shirt buttoned up, white cotton hot pants"
+   },
+   {
+    "name": "黒T＋カーキのホットパンツ",
+    "prompt": "plain black t-shirt with no text, khaki cargo hot pants"
+   },
+   {
+    "name": "グレーのパーカー＋デニムホットパンツ",
+    "prompt": "oversized gray hoodie, light denim hot pants"
+   },
+   {
+    "name": "ボアジャケット＋白T＋ホットパンツ",
+    "prompt": "cream fleece boa jacket over a plain white t-shirt, denim hot pants"
+   },
+   {
+    "name": "黒のウェットスーツ",
+    "prompt": "black long-sleeve full surf wetsuit zipped up to the neck"
+   },
+   {
+    "name": "黒ビキニ＋アロハを羽織る",
+    "prompt": "black triangle bikini under an open loose hawaiian aloha shirt"
+   },
+   {
+    "name": "金と黒のアロハ＋黒ホットパンツ",
+    "prompt": "black hawaiian aloha shirt with a gold floral print, black hot pants"
+   },
+   {
+    "name": "黒のMA-1＋白T＋デニムホットパンツ",
+    "prompt": "black nylon bomber jacket over a plain white t-shirt, light denim hot pants"
+   },
+   {
+    "name": "黒のダウンジャケット＋黒T＋カーキのショーパン",
+    "prompt": "short black puffer jacket over a plain black t-shirt, khaki shorts"
+   },
+   {
+    "name": "カーキのウィンドブレーカー＋スウェットパンツ",
+    "prompt": "khaki windbreaker jacket over a white t-shirt, gray sweatpants"
+   },
+   {
+    "name": "黒ビキニトップ＋デニムショーパン",
+    "prompt": "black triangle bikini top with light denim shorts"
+   },
+   {
+    "name": "白ビキニトップ＋カーキのボードショーツ",
+    "prompt": "white triangle bikini top with khaki board shorts"
+   },
+   {
+    "name": "ショーパンからビキニのひもがのぞく",
+    "prompt": "black bikini top, light denim shorts worn over a black bikini bottom, the bikini bottom side strings peeking out above the waistband at her hips"
+   },
+   {
+    "name": "白のタンクトップ＋デニムショーパン",
+    "prompt": "plain fitted white tank top, light denim shorts"
+   },
+   {
+    "name": "黒のキャミソール＋カーキのショーパン",
+    "prompt": "simple black camisole, khaki shorts"
+   },
+   {
+    "name": "黒のベルベットのロングドレス",
+    "prompt": "elegant black velvet long evening gown with long sleeves and a high neckline, fully lined"
+   },
+   {
+    "name": "ボルドーのサテンのマーメイドドレス",
+    "prompt": "deep burgundy satin mermaid long dress, evening gown, fitted bodice fully covering the chest"
+   },
+   {
+    "name": "白のワンショルダーのロングドレス",
+    "prompt": "white one-shoulder silk long evening gown, draped, fully lined"
+   },
+   {
+    "name": "黒のビジューのロングドレス",
+    "prompt": "black bejeweled long evening gown with sparkling crystal details, high neckline, fully lined"
+   },
+   {
+    "name": "白のかぎ編みニット（金ボタンの深いUネック）",
+    "prompt": "fitted white crochet knit long-sleeve top with a deep scoop neckline and gold button chain clasps at the front, fully lined opaque fabric"
+   },
+   {
+    "name": "黒チューブトップ＋白ミニ＋縁なしサングラス",
+    "prompt": "black cropped tube top, white mini skirt with drawstring details, rimless tinted sunglasses worn low on the nose, white quilted shoulder bag"
+   },
+   {
+    "name": "白の長袖クロップT＋ローライズデニム＋シルバーチェーン",
+    "prompt": "fitted white long-sleeve cropped tee in opaque fabric, low-rise baggy dark wash jeans, chunky silver chain necklace, silver ear cuffs and hoop earrings"
+   },
+   {
+    "name": "ストライプのリブチューブトップ＋縁なしメガネ＋クロスのネックレス",
+    "prompt": "black and gray pinstripe rib knit tube top, rimless glasses, sparkling cross pendant necklace, gold bangle bracelet"
+   },
+   {
+    "name": "ボーダーのふわふわニットのセットアップ（ミニ）＋ニーハイブーツ",
+    "prompt": "black, gray and white striped fuzzy knit cropped collared cardigan buttoned up with a matching knit mini skirt, black over-the-knee boots"
+   },
+   {
+    "name": "白の無地T＋デニムホットパンツ",
+    "prompt": "plain white crew-neck t-shirt with no print and no text, regular fit, light denim hot pants"
+   },
+   {
+    "name": "黒の無地T＋デニムホットパンツ",
+    "prompt": "plain black crew-neck t-shirt with no print and no text, regular fit, light denim hot pants"
+   },
+   {
+    "name": "白の無地T＋黒のホットパンツ",
+    "prompt": "plain white crew-neck t-shirt with no print and no text, regular fit, black cotton hot pants"
+   },
+   {
+    "name": "黒の無地T＋カーキのショーパン",
+    "prompt": "plain black crew-neck t-shirt with no print and no text, regular fit, khaki shorts"
+   },
+   {
+    "name": "白の無地T＋ジーンズ",
+    "prompt": "plain white crew-neck t-shirt with no print and no text, regular fit, straight blue jeans"
+   },
+   {
+    "name": "黒の無地T＋ジーンズ",
+    "prompt": "plain black crew-neck t-shirt with no print and no text, regular fit, straight blue jeans"
+   },
+   {
+    "name": "黒のスウェット上下",
+    "prompt": "plain black crew-neck sweatshirt with no print and no text and matching black sweatpants, relaxed loungewear set"
+   },
+   {
+    "name": "グレーのスウェット上下",
+    "prompt": "plain heather gray crew-neck sweatshirt with no print and no text and matching heather gray sweatpants, relaxed loungewear set"
+   },
+   {
+    "name": "黒のパーカー＋スウェットパンツ",
+    "prompt": "plain black pullover hoodie with no print and no text and matching black sweatpants, relaxed loungewear set"
+   },
+   {
+    "name": "グレーのパーカー＋スウェットパンツ",
+    "prompt": "plain heather gray pullover hoodie with no print and no text and matching heather gray sweatpants, relaxed loungewear set"
+   },
+   {
+    "name": "白のリブ三角ビキニ（ホルター）",
+    "prompt": "white ribbed textured triangle halter bikini, thin straps tied behind the neck, opaque fabric"
+   },
+   {
+    "name": "くすみブルーのレースビキニ",
+    "prompt": "dusty blue floral lace triangle bikini with thin halter straps, fully lined opaque fabric"
+   },
+   {
+    "name": "白のひもビキニ＋ダメージデニムのマイクロショーツ",
+    "prompt": "white string triangle bikini top, low-rise frayed light denim micro shorts with lace-up sides, opaque fabric"
+   },
+   {
+    "name": "白ビキニ＋青ストライプのシャツを羽織る",
+    "prompt": "white string triangle bikini under an open loose blue and white striped cotton shirt"
+   },
+   {
+    "name": "白の三角ビキニ＋ピンクのスウェットパンツ",
+    "prompt": "white triangle bikini top, pastel pink drawstring sweatpants worn on her hips, white bikini side ties visible above the waistband"
+   },
+   {
+    "name": "テラコッタの細ひもビキニ",
+    "prompt": "rust brown terracotta bralette bikini with thin spaghetti straps, opaque fabric"
+   },
+   {
+    "name": "ブロンズのラメニット三角ビキニ",
+    "prompt": "bronze metallic knit triangle bikini with thin piping trim, opaque fabric"
+   },
+   {
+    "name": "クリームのケーブルニットのフード付きカーデ＋黒ショーパン",
+    "prompt": "cream chunky cable knit long hooded cardigan buttoned up with wooden buttons, black short shorts"
+   },
+   {
+    "name": "黒地に銀の花柄の着物＋ファーのショール",
+    "prompt": "elegant black kimono with a silver floral pattern, white collar, silver obi with a pearl obi brooch, gray faux fur stole over her shoulders, white flower hair ornament"
+   },
+   {
+    "name": "黒のノースリーブのロングドレス（落ち感）",
+    "prompt": "simple black sleeveless long dress with a soft flowing drape, fully lined"
+   },
+   {
+    "name": "王室：白シフォンのイブニングドレス＋ティアラ",
+    "prompt": "white chiffon floor-length evening gown, sparkling diamond tiara and necklace, royal state banquet elegance, fully lined"
+   },
+   {
+    "name": "王室：真紅のスパンコールのロングドレス",
+    "prompt": "head-to-toe red sequin evening gown with long sleeves, floor-length, fully lined"
+   },
+   {
+    "name": "王室：白サテンのストラップレス・ボールガウンのドレス",
+    "prompt": "strapless white satin ball gown with a full skirt, statement diamond necklace"
+   },
+   {
+    "name": "王室：アイスブルーのケープ付きドレス",
+    "prompt": "ice blue sequined column gown with a flowing chiffon cape from the shoulders, small diamond tiara, fully lined"
+   },
+   {
+    "name": "王室：ブラッシュピンクのレースのドレス",
+    "prompt": "blush pink lace evening gown with long sleeves, floor-length, fully lined opaque"
+   },
+   {
+    "name": "王室：ティール（青緑）のシルクのドレス",
+    "prompt": "teal silk evening gown with an elegant draped bodice, floor-length"
+   },
+   {
+    "name": "王室：金の刺しゅうのチュールのドレス",
+    "prompt": "gold evening gown with golden embroidered flowers on layered tulle, full skirt, fully lined"
+   },
+   {
+    "name": "王室：ロイヤルブルーのサテンのドレス＋サファイア",
+    "prompt": "royal blue satin evening gown, sapphire and diamond necklace and earrings, floor-length"
+   },
+   {
+    "name": "王室：エメラルドのベルベットのドレス＋白ファー",
+    "prompt": "emerald green velvet evening gown with a white faux fur stole, diamond drop earrings"
+   },
+   {
+    "name": "王室：黒のオフショルダー＋大きなリボンのドレス",
+    "prompt": "black off-shoulder evening gown with a large sculptural bow at the shoulder, floor-length"
+   },
+   {
+    "name": "セレブ：シルバーのクリスタルのドレス",
+    "prompt": "silver crystal-embroidered column gown with a high neckline, floor-length, fully lined"
+   },
+   {
+    "name": "セレブ：黒ベルベットの花刺しゅうのドレス",
+    "prompt": "black velvet evening gown with colorful floral embroidery, long sleeves, floor-length"
+   },
+   {
+    "name": "セレブ：黒白バイカラーのボールガウンのドレス",
+    "prompt": "fitted black spaghetti strap bodice with a full white ball gown skirt"
+   },
+   {
+    "name": "セレブ：ギリシャ風ドレープのドレス（アイボリー）",
+    "prompt": "ivory grecian draped one-shoulder chiffon gown with a thin gold belt, fully lined"
+   },
+   {
+    "name": "セレブ：シャンパンのリキッドサテンのドレス",
+    "prompt": "old hollywood champagne liquid satin bias-cut column gown, low back, floor-length"
+   },
+   {
+    "name": "セレブ：コバルトブルーのサテンのドレス",
+    "prompt": "cobalt blue liquid satin column gown, floor-length"
+   },
+   {
+    "name": "セレブ：バターイエローの長いトレーンのドレス",
+    "prompt": "butter yellow satin strapless gown with a long sweeping train"
+   },
+   {
+    "name": "セレブ：羽根の縁取りの黒のドレス",
+    "prompt": "black evening gown with ostrich feather trim at the hem and cuffs, fully lined"
+   },
+   {
+    "name": "セレブ：ドロップウエストのバブルスカートのドレス",
+    "prompt": "ivory satin drop-waist ball gown with a sculptural bubble skirt"
+   },
+   {
+    "name": "セレブ：黒のストラップレス＋オペラグローブのドレス",
+    "prompt": "black strapless column gown with long black satin opera gloves and a long train"
+   },
+   {
+    "name": "セレブ：ボルドーのビーズケープ袖のドレス",
+    "prompt": "burgundy satin column gown with beaded cape sleeves, floor-length"
+   },
+   {
+    "name": "セレブ：白に黒の立体花のドレス",
+    "prompt": "white column gown covered with black three-dimensional appliqué flowers, fully lined"
+   },
+   {
+    "name": "セレブ：黒のハイネックのクリスタルドレス",
+    "prompt": "high-neck long-sleeve black gown covered in crystal beading, floor-length, fully lined"
+   },
+   {
+    "name": "セレブ：赤のシルクのホルターのドレス",
+    "prompt": "red silk halter-neck evening gown with an open back, floor-length"
+   },
+   {
+    "name": "透け：黒のシアーチュールに刺しゅうのドレス",
+    "prompt": "black sheer tulle evening gown with dense floral embroidery placed over the bust and hips, black opaque bodysuit underneath, floor-length"
+   },
+   {
+    "name": "透け：シルバーのクリスタルのシアードレス",
+    "prompt": "silver crystal-beaded sheer mesh gown over an opaque silver bodysuit, long sleeves, floor-length"
+   },
+   {
+    "name": "透け：白のシアーチュールの立体花のドレス",
+    "prompt": "white sheer tulle gown with three-dimensional floral appliqués covering the bust and hips, built-in opaque corset underneath"
+   },
+   {
+    "name": "透け：ボルドーのシアーレースのドレス",
+    "prompt": "burgundy sheer lace long-sleeve gown over an opaque burgundy slip lining, floor-length"
+   },
+   {
+    "name": "透け：黒のシアー×コルセットのドレス",
+    "prompt": "black sheer chiffon gown with a structured opaque corset bodice, sheer flowing skirt over an opaque black short lining"
+   },
+   {
+    "name": "透け：ゴールドのビーズのシアードレス",
+    "prompt": "gold beaded sheer mesh column gown with an opaque gold lining at the bust and hips"
+   },
+   {
+    "name": "透け：ネイビーのシアーケープのドレス",
+    "prompt": "navy opaque column gown with a sheer navy chiffon cape and sheer long sleeves"
+   },
+   {
+    "name": "透け：シャンパンのシアーレイヤーのドレス",
+    "prompt": "champagne layered sheer organza gown over an opaque satin slip"
+   },
+   {
+    "name": "黒ファー襟のカーデ＋黒レザーパンツ",
+    "prompt": "black knit cardigan with fluffy black faux fur trim along the V neckline and cuffs, worn over an opaque black camisole that covers her chest, high-waisted glossy black leather pants"
+   },
+   {
+    "name": "ラベンダーのモヘアカーデ（肩落とし）＋キャミ",
+    "prompt": "fluffy pale lavender mohair cardigan slipping off one shoulder, worn over an opaque pale lavender camisole, delicate silver necklace"
+   },
+   {
+    "name": "レコードバーの和服（藍の小紋）",
+    "prompt": "neat indigo komon kimono with a small white pattern, mustard yellow obi, white collar, sleeves tied back with a red tasuki cord, worn properly and fully closed"
+   },
+   {
+    "name": "レコードバーの和服（えんじの矢絣）",
+    "prompt": "deep crimson yagasuri arrow-pattern kimono, black obi, white collar, sleeves tied back with a cord, worn properly and fully closed"
+   },
+   {
+    "name": "黒のチューブミニワンピ＋MA-1（肩落とし）＋厚底ブーツ",
+    "prompt": "black satin strapless tube mini dress that stays securely in place, oversized black bomber jacket slipping off both shoulders, chunky black platform buckle boots"
+   },
+   {
+    "name": "グレーのカモ柄ジップアップ＋レギンス",
+    "prompt": "fitted gray camo print zip-up long sleeve jacket with a pink logo, zipped up to her chest over a white inner top, matching gray camo leggings"
+   },
+   {
+    "name": "ベージュのハイネック長袖トップス",
+    "prompt": "fitted beige high-neck long sleeve top in opaque fabric, thin gold pendant necklace, dark skirt"
+   },
+   {
+    "name": "温泉のバスタオル",
+    "prompt": "sitting in the hot spring water submerged up to her chest, only her shoulders and upper chest above the water, thick white cotton bath towel wrapped snugly around her body and tucked in securely above her chest, long towel reaching down to her knees, fully opaque, the towel stays firmly in place, lower body hidden under the cloudy milky water and steam, hair pinned up in a loose bun with a few loose strands, small folded towel on her head"
+   },
+   {
+    "name": "グレーのリブのモックネッククロップ＋チェックのミニ",
+    "prompt": "fitted gray ribbed mock-neck long-sleeve cropped knit, dark gray plaid pleated mini skirt, small cream quilted shoulder bag on a thin gold chain worn crossbody"
+   },
+   {
+    "name": "紺のリブニット＋黒レザーミニ＋ニーハイブーツ",
+    "prompt": "fitted royal navy ribbed crew-neck long-sleeve knit, black leather mini skirt, black over-the-knee boots, small black crossbody bag"
+   },
+   {
+    "name": "白Tの下に赤ビキニ＋グレーのスウェット",
+    "prompt": "red triangle bikini top under a loose white t-shirt knotted at the side above the waist, gray sweatpants worn on her hips, red bikini side ties visible above the waistband"
+   },
+   {
+    "name": "ロイヤルブルーの三角ビキニ",
+    "prompt": "royal blue triangle string bikini with full-coverage cups, glossy fabric"
+   },
+   {
+    "name": "紺のリブのチューブトップ＋細い銀のチェーン",
+    "prompt": "fitted navy ribbed strapless tube top that sits securely above the chest, thin silver snake-chain necklace, sleek and minimal"
+   },
+   {
+    "name": "白のワッフル地×青の縁取りビキニ",
+    "prompt": "white waffle-textured triangle bikini with royal blue piping trim and blue side-tie strings"
+   },
+   {
+    "name": "生成りの小花柄ビキニ",
+    "prompt": "cream bikini with a tiny blue and pink wildflower print, thin cream piping, full-coverage cups"
+   },
+   {
+    "name": "チョコブラウンの花柄ジャカード（前結び）",
+    "prompt": "chocolate brown floral jacquard halter bikini with a small bow tie at the center front and side-tie strings, opaque fabric"
+   },
+   {
+    "name": "オレンジのギンガム×赤ひも",
+    "prompt": "orange and white gingham triangle halter bikini with bright red strings and red side ties"
+   },
+   {
+    "name": "赤いニットカーデ＋白ブラウス＋ロングスカート",
+    "prompt": "red knit cardigan over a white blouse with a rounded collar, long pleated brown skirt, vintage style"
+   },
+   {
+    "name": "ベレー帽＋ベージュのトレンチコート",
+    "prompt": "red wool beret, belted beige trench coat, vintage style"
+   },
+   {
+    "name": "襟つき小花柄のミディワンピース",
+    "prompt": "vintage small floral print midi dress with a white rounded collar and covered buttons"
+   },
+   {
+    "name": "リボンブラウス＋ハイウエストのワイドパンツ",
+    "prompt": "cream blouse with a soft neck bow, high-waisted wide-leg brown trousers, vintage style"
+   },
+   {
+    "name": "ケーブルニット＋チェックのロングスカート",
+    "prompt": "oatmeal cable knit sweater, long red tartan check skirt, vintage style"
+   },
+   {
+    "name": "黒のタートルネック＋赤のフレアスカート",
+    "prompt": "fitted black turtleneck, red flared midi skirt, vintage style"
+   },
+   {
+    "name": "ドット柄のパフ袖ワンピース",
+    "prompt": "black polka dot dress with puff sleeves and a fitted waist, knee length, vintage style"
+   },
+   {
+    "name": "ツイードのジャケット＋プリーツスカート",
+    "prompt": "brown tweed jacket, cream knit top, pleated midi skirt, vintage style"
+   },
+   {
+    "name": "スカーフを巻いたレトロワンピース",
+    "prompt": "vintage navy shirt dress with a silk scarf tied at the neck, knee length"
+   },
+   {
+    "name": "レース襟のブラウス＋紺のジャンパースカート",
+    "prompt": "white blouse with a lace collar under a navy pinafore dress, vintage style"
+   },
+   {
+    "name": "キャメルのコート＋赤いマフラー",
+    "prompt": "long camel wool coat, red knit scarf, black turtleneck, vintage style"
+   },
+   {
+    "name": "赤いカーデを肩にかけたサマーワンピース",
+    "prompt": "white cotton summer dress with a red cardigan draped over her shoulders, vintage style"
+   },
+   {
+    "name": "赤のレトロなワンピース水着",
+    "prompt": "red vintage one-piece swimsuit with a sweetheart neckline and wide straps, opaque fabric"
+   },
+   {
+    "name": "黒のレトロなハイウエストビキニ",
+    "prompt": "black vintage high-waisted bikini with a halter top, opaque fabric"
+   },
+   {
+    "name": "赤×白ギンガムのハイウエストビキニ",
+    "prompt": "red and white gingham vintage high-waisted bikini with a bow at the center, opaque fabric"
+   },
+   {
+    "name": "日本舞踊の黒の着物（金の帯）",
+    "prompt": "formal black silk kimono for Japanese classical dance with rich gold embroidery of cranes and pine at the hem and sleeves, gold brocade obi tied neatly, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の藤色の着物",
+    "prompt": "pale wisteria purple silk kimono for Japanese classical dance with delicate gold embroidery of wisteria flowers at the sleeves and hem, deep red obi with gold thread, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "稽古の浴衣",
+    "prompt": "simple navy and white yukata worn for Japanese dance practice, plain obi, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "黒のぴったりした長袖タートルネック",
+    "prompt": "fitted black long-sleeve turtleneck top, black slim trousers"
+   },
+   {
+    "name": "黒の長袖トップス（浅いVネック）",
+    "prompt": "black long-sleeve fitted top with a modest shallow V neckline, black midi skirt"
+   },
+   {
+    "name": "黒のシルクシャツ（ボタンを留める）",
+    "prompt": "black silk shirt buttoned up to the collar, black slim trousers"
+   },
+   {
+    "name": "赤のベルベットのワンピース（レトロ）",
+    "prompt": "deep red velvet long-sleeve midi dress with a rounded collar, vintage style"
+   },
+   {
+    "name": "赤のカーディガン＋黒のロングスカート",
+    "prompt": "bright red fitted knit cardigan buttoned up, long black pleated skirt, vintage style"
+   },
+   {
+    "name": "赤のトレンチコート",
+    "prompt": "classic red belted trench coat over a black turtleneck, black trousers, vintage style"
+   },
+   {
+    "name": "赤のギンガムのブラウス＋デニム",
+    "prompt": "red and white gingham blouse with puff sleeves tucked into high-waisted vintage jeans"
+   },
+   {
+    "name": "日本舞踊の朱赤の着物（金の刺繍）",
+    "prompt": "vermilion red silk kimono for Japanese classical dance with gold embroidery of flowing clouds and plum blossoms, black and gold brocade obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の深紅の着物（金の刺繍）",
+    "prompt": "deep crimson silk kimono for Japanese classical dance with gold embroidered peonies across the sleeves and hem, gold brocade obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の白の着物（金の刺繍）",
+    "prompt": "pure white silk kimono for Japanese classical dance with fine gold embroidery of phoenix feathers at the hem, red and gold obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の桜色の着物（金の刺繍）",
+    "prompt": "soft cherry blossom pink silk kimono for Japanese classical dance with gold embroidered cherry blossoms and ribbons, cream and gold obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の藍の着物（金の刺繍）",
+    "prompt": "deep indigo blue silk kimono for Japanese classical dance with gold embroidered waves and chrysanthemums, silver and gold obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の若草色の着物（金の刺繍）",
+    "prompt": "fresh spring green silk kimono for Japanese classical dance with gold embroidered bamboo leaves, ivory and gold obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の紫紺の着物（金の刺繍）",
+    "prompt": "deep royal purple silk kimono for Japanese classical dance with gold embroidered butterflies and fans, gold brocade obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の浅葱色の着物（金の刺繍）",
+    "prompt": "light teal blue silk kimono for Japanese classical dance with gold embroidered flowing water and irises, white and gold obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の金茶の着物（金の刺繍）",
+    "prompt": "warm golden brown silk kimono for Japanese classical dance with dense gold embroidery of autumn maple leaves, deep red obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "日本舞踊の黒×赤の振袖（金の刺繍）",
+    "prompt": "black silk furisode with long flowing sleeves for Japanese classical dance, red lining, gold embroidered cranes and red peonies, red and gold brocade obi, trailing hikizuri stage kimono with a long padded hem spreading on the floor around her feet, legs fully hidden inside the kimono, front panels fully overlapped and closed, layered red and white under-collars closed high at the neck, chest fully covered, long hanging furisode sleeves, lavish heavy silk brocade with metallic gold thread shimmering in the light, intricate raised gold embroidery, gold leaf and red silk accents, ornate gold brocade obi tied in an elaborate bow at the back, elaborate traditional hairstyle decorated with many gold kanzashi and red silk tsumami flower hairpins with dangling gold tassels, opulent and regal, like a grand stage performance, white tabi socks, worn properly and fully closed"
+   },
+   {
+    "name": "白のギャザーのキャミクロップ＋ギャザーミニ（サイドのひも）",
+    "prompt": "white ruched cami crop top with thin straps and a matching white ruched bodycon mini skirt with drawstring ties at both sides, soft opaque stretch fabric, fully lined"
+   },
+   {
+    "name": "黒の編みひもビキニ（背中で交差）",
+    "prompt": "black macrame halter string bikini top with braided cords criss-crossing over the back, matching black bikini bottoms, fully lined"
+   },
+   {
+    "name": "白×赤×青緑の縁取りのスポーティビキニ",
+    "prompt": "white sporty triangle bikini with contrasting red and teal binding trim and pale lavender straps, white bikini bottoms with a navy waistband trim, fully lined"
+   },
+   {
+    "name": "ピンクのチェックの三角ひもビキニ（赤ひも）",
+    "prompt": "white and pink plaid triangle string bikini with deep red binding and red string side ties, fully lined"
+   },
+   {
+    "name": "赤のメタリックの三角ひもビキニ",
+    "prompt": "glossy red metallic triangle halter bikini with ruffled underbust trim and matching red metallic side-tie bikini bottoms, fully lined"
+   },
+   {
+    "name": "ラベンダーシルバーのメタリック三角ビキニ",
+    "prompt": "lavender-silver metallic halter triangle bikini with thin straps, matching bottoms, fully lined"
+   },
+   {
+    "name": "白のリブキャミ＋デニム",
+    "prompt": "white ribbed knit camisole with a modest scoop neckline, straight-leg blue jeans"
+   },
+   {
+    "name": "ベージュのリブニットのキャミワンピ＋セージの短いカーデ",
+    "prompt": "beige ribbed knit camisole midi dress with a modest neckline, cropped sage green ribbed short-sleeve cardigan worn over it"
+   },
+   {
+    "name": "ロイヤルブルーの長袖クロップ＋ショーパン",
+    "prompt": "royal blue fitted long-sleeve crop top with matching royal blue high-waisted shorts"
+   },
+   {
+    "name": "オレンジ×白ボーダーの三角ビキニ（金の蝶のチャーム）",
+    "prompt": "orange and white striped triangle string bikini with small gold butterfly charms at the straps and hips, fully lined"
+   },
+   {
+    "name": "白×黒のバイカラービキニ（ダブルストラップ）",
+    "prompt": "white triangle bikini top with black underband and black straps, black bikini bottoms with double side straps, fully lined"
+   },
+   {
+    "name": "黒のリブビキニ（金のチェーン）",
+    "prompt": "black textured rib-knit halter bikini with gold chain neck straps and gold chain side straps, ring detail at the center, fully lined"
+   },
+   {
+    "name": "青のギンガムのシアサッカービキニ＋チェックシャツ",
+    "prompt": "blue gingham seersucker triangle bikini with side ties, worn under an open oversized pale blue plaid shirt"
+   },
+   {
+    "name": "ターコイズ×白ボーダーのひもビキニ",
+    "prompt": "turquoise and white striped triangle bikini with braided grey string ties, fully lined"
+   },
+   {
+    "name": "オレンジ×水色パイピングのビキニ＋シアーシャツ",
+    "prompt": "tangerine orange bikini with sky blue piping, worn with an open sheer sky blue long-sleeve shirt"
+   },
+   {
+    "name": "シルバー×ゴールドのチェーンのフリンジトップ",
+    "prompt": "silver and gold metal mesh halter top with long chain fringe, worn over a fully covering matching lining, high-waisted black skirt"
+   },
+   {
+    "name": "ピンクのサテンの三角ビキニ",
+    "prompt": "dusty pink satin triangle bikini with thin straps and matching bottoms, soft sheen, fully lined"
+   },
+   {
+    "name": "ミントのクロップトップ＋デニムジャケット＋デニム",
+    "prompt": "mint green triangle crop top with a wide band, open denim jacket slipping off her shoulders, high-waisted blue jeans fully buttoned"
+   },
+   {
+    "name": "黒のサテンのキャミワンピ（ミニ）",
+    "prompt": "black satin camisole mini dress with thin straps and a modest scoop neckline"
+   },
+   {
+    "name": "水色のリブビキニ（花と蝶のアップリケ）＋もこもこガウン",
+    "prompt": "pale blue ribbed triangle bikini decorated with small 3D fabric flowers and lace butterflies, an open fluffy pale blue fleece robe worn off the shoulders"
+   },
+   {
+    "name": "孔雀の羽柄の三角ビキニ＋ティールのシャギーコート",
+    "prompt": "emerald and blue peacock feather print halter triangle bikini, an open shaggy teal faux-fur coat draped around her arms"
+   },
+   {
+    "name": "白×ピンク縁取りのホルタービキニ",
+    "prompt": "white halter triangle bikini with pink binding trim and small gold rings, white side-tie bottoms with pink trim, fully lined"
+   },
+   {
+    "name": "ティールのメタリックのワンピース水着（背中で交差）",
+    "prompt": "teal metallic one-piece swimsuit with thin straps criss-crossing over an open back and a small floral trim, moderate leg cut, fully lined"
+   },
+   {
+    "name": "くすみピンクのニットのチューブトップ",
+    "prompt": "dusty pink loose-knit strapless tube top with a straight neckline, high-waisted cream trousers"
+   },
+   {
+    "name": "黒のぴったりタートル＋切りっぱなしデニムショーパン",
+    "prompt": "black fitted long-sleeve turtleneck, frayed hem denim shorts, nude strappy heeled sandals"
+   },
+   {
+    "name": "水色のニットキャミ＋グレーのスウェットショーパン",
+    "prompt": "light blue fine-knit camisole with a modest neckline, grey sweat shorts"
+   },
+   {
+    "name": "黒のスポーツトップ＋カモ柄のジャケットとカーゴ",
+    "prompt": "black sports crop top, oversized green camouflage jacket worn open off the shoulders, matching camouflage cargo pants"
+   },
+   {
+    "name": "えんじの水玉の三角ひもビキニ",
+    "prompt": "burgundy triangle string bikini with tiny white polka dots and ring details, fully lined"
+   }
+  ],
+  "light": [
+   {
+    "name": "真昼の日差し",
+    "prompt": "bright midday sun"
+   },
+   {
+    "name": "夕日（ゴールデンアワー）",
+    "prompt": "golden hour, warm sunlight"
+   },
+   {
+    "name": "夕日の逆光",
+    "prompt": "sunset backlight, glowing rim light"
+   },
+   {
+    "name": "夜明け前の青",
+    "prompt": "blue hour, soft dusk light"
+   },
+   {
+    "name": "夜景の光",
+    "prompt": "night, bokeh city lights"
+   },
+   {
+    "name": "曇りのやわらかい光",
+    "prompt": "overcast soft light"
+   },
+   {
+    "name": "朝のやわらかい光",
+    "prompt": "soft morning light"
+   },
+   {
+    "name": "ネオン",
+    "prompt": "neon lights, colorful reflections"
+   },
+   {
+    "name": "木漏れ日",
+    "prompt": "dappled sunlight through leaves"
+   },
+   {
+    "name": "雨上がり",
+    "prompt": "after rain, wet surfaces, soft light"
+   },
+   {
+    "name": "キャンドルの灯り",
+    "prompt": "warm candlelight"
+   },
+   {
+    "name": "ストロボ風",
+    "prompt": "direct flash photography"
+   },
+   {
+    "name": "嵐",
+    "prompt": "stormy weather, strong wind, dark dramatic clouds"
+   },
+   {
+    "name": "大雪",
+    "prompt": "heavy snowfall, snowflakes falling all around"
+   },
+   {
+    "name": "土砂降りの雨",
+    "prompt": "heavy rain, wet hair, raindrops"
+   },
+   {
+    "name": "霧",
+    "prompt": "thick fog, misty dreamy atmosphere"
+   },
+   {
+    "name": "雷",
+    "prompt": "lightning flashing in a dark sky, dramatic lighting"
+   },
+   {
+    "name": "ローキーのスタジオ光",
+    "prompt": "low-key studio lighting, single soft key light, deep black background"
+   },
+   {
+    "name": "ビューティー光",
+    "prompt": "soft beauty lighting, large diffused key light from the front, glowing translucent skin, gentle catchlights in her eyes"
+   },
+   {
+    "name": "ムーディーな逆光",
+    "prompt": "moody cinematic lighting, warm golden rim light on one side of her hair, soft dim key light on her face, deep navy blue shadows, muted cinematic color grading, very detailed individual hair strands, high-end fashion magazine portrait"
+   },
+   {
+    "name": "舞台のスポットライト",
+    "prompt": "warm golden stage spotlight from above, glowing highlights on the gold embroidery, soft dark falloff around her, theatrical and luxurious"
+   },
+   {
+    "name": "電球のストリングライト",
+    "prompt": "warm glow of string lights at night, golden highlights on her skin and hair, soft bokeh of bulbs in the background"
+   },
+   {
+    "name": "白い壁に葉の影（低い日差し）",
+    "prompt": "warm low sunlight casting dappled palm leaf shadows across the wall and her skin"
+   },
+   {
+    "name": "夜のフラッシュ撮影",
+    "prompt": "direct on-camera flash at night, crisp glossy highlights on skin, deep dark background"
+   },
+   {
+    "name": "暗い部屋に差す夕日",
+    "prompt": "dim room with a warm golden sunset glow from the window falling across her face and body, moody shadows"
+   },
+   {
+    "name": "ランプの暖かい灯り（夜の部屋）",
+    "prompt": "warm amber floor lamp glow in a dim room at night, soft golden highlights on her skin"
+   },
+   {
+    "name": "真っ白なハイキー",
+    "prompt": "bright high-key white studio light, soft even glow, clean pale background"
+   },
+   {
+    "name": "行灯の灯り",
+    "prompt": "warm soft glow of paper andon lanterns in a dim tatami room at night"
+   }
+  ],
+  "pose": [
+   {
+    "name": "腰に手",
+    "prompt": "standing, one hand on her hip"
+   },
+   {
+    "name": "髪をかき上げる",
+    "prompt": "standing, running one hand through her hair"
+   },
+   {
+    "name": "髪を結ぶ",
+    "prompt": "standing, tying her hair up with both hands"
+   },
+   {
+    "name": "頭の後ろで手を組む",
+    "prompt": "standing, hands behind her head"
+   },
+   {
+    "name": "伸びをする",
+    "prompt": "stretching her arms above her head"
+   },
+   {
+    "name": "こちらへ歩く",
+    "prompt": "walking toward the camera"
+   },
+   {
+    "name": "歩きながら振り返る",
+    "prompt": "walking away, looking back over her shoulder"
+   },
+   {
+    "name": "手すりにもたれる",
+    "prompt": "leaning on a railing"
+   },
+   {
+    "name": "壁にもたれて腕組み",
+    "prompt": "leaning against a wall with arms crossed"
+   },
+   {
+    "name": "腰まで水につかる",
+    "prompt": "standing waist-deep in the water"
+   },
+   {
+    "name": "前かがみ",
+    "prompt": "leaning forward with hands on her knees"
+   },
+   {
+    "name": "帽子のつばを持つ",
+    "prompt": "holding the brim of a straw hat"
+   },
+   {
+    "name": "サーフボードを抱える",
+    "prompt": "holding a surfboard under her arm"
+   },
+   {
+    "name": "チェアで脚を組む",
+    "prompt": "sitting on a sun lounger with legs crossed"
+   },
+   {
+    "name": "プールの縁で脚を水に",
+    "prompt": "sitting on the pool edge with legs in the water"
+   },
+   {
+    "name": "砂浜で後ろに手をつく",
+    "prompt": "sitting on the sand, leaning back on her hands"
+   },
+   {
+    "name": "片ひざを抱える",
+    "prompt": "sitting, hugging one knee"
+   },
+   {
+    "name": "ベッドの端に座る",
+    "prompt": "sitting on the edge of a bed"
+   },
+   {
+    "name": "しゃがむ",
+    "prompt": "squatting"
+   },
+   {
+    "name": "貝殻を拾う",
+    "prompt": "crouching to pick up a seashell"
+   },
+   {
+    "name": "砂浜にひざ立ち",
+    "prompt": "kneeling on the sand, hands on her thighs"
+   },
+   {
+    "name": "ベッドでひざ立ち",
+    "prompt": "kneeling on the bed"
+   },
+   {
+    "name": "うつぶせで肘をつく",
+    "prompt": "lying on her stomach, propped up on her elbows, legs up"
+   },
+   {
+    "name": "仰向けで腕を上げる",
+    "prompt": "lying on her back on a towel, one arm above her head"
+   },
+   {
+    "name": "横向きで頬杖",
+    "prompt": "lying on her side, head resting on her hand"
+   },
+   {
+    "name": "ハンモックでくつろぐ",
+    "prompt": "relaxing in a hammock"
+   },
+   {
+    "name": "浮き輪に乗る",
+    "prompt": "floating on an inflatable ring"
+   },
+   {
+    "name": "日焼け止めを塗る",
+    "prompt": "applying sunscreen to her shoulder"
+   },
+   {
+    "name": "カクテルを持つ",
+    "prompt": "holding a cocktail glass"
+   },
+   {
+    "name": "水をはねる",
+    "prompt": "splashing water with one hand"
+   },
+   {
+    "name": "タオルで髪をふく",
+    "prompt": "drying her hair with a towel"
+   },
+   {
+    "name": "サングラスを外す",
+    "prompt": "taking off her sunglasses"
+   },
+   {
+    "name": "肩ひもを直す",
+    "prompt": "adjusting her shoulder strap"
+   },
+   {
+    "name": "ピースサイン",
+    "prompt": "peace sign near her face"
+   },
+   {
+    "name": "投げキス",
+    "prompt": "blowing a kiss"
+   },
+   {
+    "name": "片足でバランス",
+    "prompt": "standing on one leg, arms spread out for balance"
+   },
+   {
+    "name": "くるっと回る",
+    "prompt": "twirling around, hair and clothes flaring out"
+   },
+   {
+    "name": "ジャンプ",
+    "prompt": "jumping in the air, mid-jump, both knees bent"
+   },
+   {
+    "name": "ハイキック",
+    "prompt": "high kick, one leg raised high, balanced pose"
+   },
+   {
+    "name": "前屈でつま先にタッチ",
+    "prompt": "bending forward touching her toes, looking up at the camera"
+   },
+   {
+    "name": "背中を反らせて振り向く",
+    "prompt": "from behind, arching her back, looking over her shoulder"
+   },
+   {
+    "name": "四つんばいで近づく",
+    "prompt": "on all fours on the bed, crawling toward the camera"
+   },
+   {
+    "name": "ベッドに倒れ込む",
+    "prompt": "falling backward onto the bed, arms spread wide"
+   },
+   {
+    "name": "逆さまに寝そべる",
+    "prompt": "lying on her back upside down, head toward the camera, looking up at the viewer"
+   },
+   {
+    "name": "壁に脚を上げて寝る",
+    "prompt": "lying on her back with her legs up against the wall"
+   },
+   {
+    "name": "水から顔を出す",
+    "prompt": "emerging from the water, wet hair slicked back, water dripping"
+   },
+   {
+    "name": "窓枠に横すわり",
+    "prompt": "sitting sideways on a wide window sill, knees up"
+   },
+   {
+    "name": "カウンターに腰かける",
+    "prompt": "sitting on a bar counter, legs dangling"
+   },
+   {
+    "name": "あぐら",
+    "prompt": "sitting cross-legged, hands resting on her knees"
+   },
+   {
+    "name": "レンズにぐっと近づく",
+    "prompt": "leaning in very close to the camera, face near the lens"
+   },
+   {
+    "name": "鏡ごしの自撮り",
+    "prompt": "taking a mirror selfie with a plain smartphone, no logo"
+   },
+   {
+    "name": "背中のファスナーを上げる",
+    "prompt": "reaching behind her back to zip up her dress"
+   },
+   {
+    "name": "髪を耳にかける",
+    "prompt": "tucking her hair behind her ear, showing her neck"
+   },
+   {
+    "name": "アイスを食べる",
+    "prompt": "eating a popsicle"
+   },
+   {
+    "name": "料理中にふり向く",
+    "prompt": "cooking at the kitchen counter, turning to look over her shoulder"
+   },
+   {
+    "name": "萌え袖で顔の横",
+    "prompt": "sleeves pulled over her fingertips, hands near her cheeks"
+   },
+   {
+    "name": "水鉄砲で撃たれる",
+    "prompt": "holding a water gun, getting splashed with water"
+   },
+   {
+    "name": "胸の前で腕を寄せる",
+    "prompt": "leaning forward slightly, arms pressed together in front of her chest"
+   },
+   {
+    "name": "女の子座り",
+    "prompt": "sitting with her legs folded out to the sides, hands resting between her knees"
+   },
+   {
+    "name": "胸元でパタパタあおぐ",
+    "prompt": "pulling at the neckline of her top to fan herself, hot day"
+   },
+   {
+    "name": "肩ひもをずらす",
+    "prompt": "slipping one shoulder strap down her arm"
+   },
+   {
+    "name": "指を唇に",
+    "prompt": "fingertip resting on her lower lip"
+   },
+   {
+    "name": "S字に腰をひねる",
+    "prompt": "S-curve pose, hip popped out, one hand on her thigh"
+   },
+   {
+    "name": "うつぶせで振り向く",
+    "prompt": "lying on her stomach, looking back over her shoulder"
+   },
+   {
+    "name": "ひざを立てて寝る",
+    "prompt": "lying on her back with her knees up"
+   },
+   {
+    "name": "寝そべって脚を組む",
+    "prompt": "lying on her side with her legs crossed, hand on her hip"
+   },
+   {
+    "name": "壁に手をついて振り向く",
+    "prompt": "hands against the wall, arching her back, looking back over her shoulder"
+   },
+   {
+    "name": "椅子に逆向きに座る",
+    "prompt": "sitting backwards on a chair, arms folded on the backrest"
+   },
+   {
+    "name": "うたた寝",
+    "prompt": "dozing off, head leaning against the window, eyes closed"
+   },
+   {
+    "name": "腕を胸の下で組む",
+    "prompt": "arms crossed under her chest"
+   },
+   {
+    "name": "テーブルに前のめり",
+    "prompt": "leaning forward on a table, resting on her forearms"
+   },
+   {
+    "name": "枕を抱きしめる",
+    "prompt": "sitting on the bed hugging a pillow to her chest"
+   },
+   {
+    "name": "テーブルに手をついて振り返る",
+    "prompt": "leaning on a table with both hands, hips pushed back, looking back over her shoulder"
+   },
+   {
+    "name": "ベッドで四つんばい（後ろ姿）",
+    "prompt": "on all fours on the bed, seen from behind, looking back over her shoulder"
+   },
+   {
+    "name": "ソファで寝落ち",
+    "prompt": "fast asleep sprawled on the sofa, one arm hanging off the edge"
+   },
+   {
+    "name": "机で寝落ち",
+    "prompt": "asleep at the desk, cheek resting on her folded arms"
+   },
+   {
+    "name": "ゲームに夢中で前のめり",
+    "prompt": "sitting on the floor playing a video game, leaning forward, absorbed, holding a controller"
+   },
+   {
+    "name": "漫画を読みながら寝そべる",
+    "prompt": "lying on her stomach on the bed reading a manga, legs swinging"
+   },
+   {
+    "name": "つま先立ちで棚に手をのばす",
+    "prompt": "standing on tiptoe reaching up to a high shelf"
+   },
+   {
+    "name": "扇風機の前に座る",
+    "prompt": "sitting on the floor in front of an electric fan, eyes closed, enjoying the breeze"
+   },
+   {
+    "name": "かがんで床のものを拾う",
+    "prompt": "bending over to pick something up from the floor"
+   },
+   {
+    "name": "ベッドで靴下をはく",
+    "prompt": "sitting on the bed pulling on a sock"
+   },
+   {
+    "name": "シートベルトをしめる",
+    "prompt": "sitting in the car seat, fastening the seatbelt diagonally across her chest between her breasts"
+   },
+   {
+    "name": "ベッドに寝転ぶ（真上から）",
+    "prompt": "lying on her back on the bed, arms spread out, viewed from directly above"
+   },
+   {
+    "name": "寝転んで手をのばす（真上から）",
+    "prompt": "lying on her back reaching one hand up toward the camera, viewed from directly above"
+   },
+   {
+    "name": "シーツの上で丸まる（真上から）",
+    "prompt": "lying on her side curled up on white sheets, viewed from directly above"
+   },
+   {
+    "name": "床に寝そべって雑誌",
+    "prompt": "lying on the floor on her stomach flipping through a magazine"
+   },
+   {
+    "name": "ソファに沈む",
+    "prompt": "sinking into the sofa, legs draped over the armrest"
+   },
+   {
+    "name": "壁に背中をあずける",
+    "prompt": "leaning her back against the wall, one foot propped on the wall"
+   },
+   {
+    "name": "壁に肩でもたれる",
+    "prompt": "leaning her shoulder against the wall, one hand in her hair"
+   },
+   {
+    "name": "壁にもたれてしゃがむ",
+    "prompt": "squatting with her back against the wall"
+   },
+   {
+    "name": "ドア枠にもたれる",
+    "prompt": "leaning against a door frame, one arm raised on the frame"
+   },
+   {
+    "name": "窓ガラスにもたれる",
+    "prompt": "leaning back against a large window"
+   },
+   {
+    "name": "ヤシの木にもたれる",
+    "prompt": "leaning against a palm tree"
+   },
+   {
+    "name": "車にもたれる",
+    "prompt": "leaning against a car"
+   },
+   {
+    "name": "階段に座る",
+    "prompt": "sitting on outdoor stairs, elbows on her knees"
+   },
+   {
+    "name": "ギャルピース",
+    "prompt": "gyaru peace sign, upside-down peace sign near her face"
+   },
+   {
+    "name": "手をつないで引っぱる",
+    "prompt": "pov, holding the viewer's hand and pulling him forward, looking back with a smile"
+   },
+   {
+    "name": "となりに寝転ぶ",
+    "prompt": "pov, lying next to the viewer in bed, face close, looking at the viewer"
+   },
+   {
+    "name": "向かいの席で頬杖",
+    "prompt": "pov, sitting across the table from the viewer, resting her chin on her hand"
+   },
+   {
+    "name": "あーんしてくれる",
+    "prompt": "pov, offering a bite of food to the viewer with a fork"
+   },
+   {
+    "name": "マフラーをかけてくれる",
+    "prompt": "pov, wrapping a scarf around the viewer's neck, face close"
+   },
+   {
+    "name": "キス待ち",
+    "prompt": "pov, close-up, eyes closed, lips slightly puckered, waiting for a kiss"
+   },
+   {
+    "name": "腕に抱きつく",
+    "prompt": "pov, hugging the viewer's arm, leaning her head on his shoulder"
+   },
+   {
+    "name": "ベッドから見上げる",
+    "prompt": "pov, lying on the bed looking up at the viewer"
+   },
+   {
+    "name": "ドアを開けてお出迎え",
+    "prompt": "pov, opening the front door to greet the viewer"
+   },
+   {
+    "name": "指でおいでおいで",
+    "prompt": "lying on the bed, beckoning the viewer with one finger, sultry gaze"
+   },
+   {
+    "name": "後ろ手で片ひざを立てる",
+    "prompt": "sitting on the bed, leaning back on her hands, one knee raised, teasing smile"
+   },
+   {
+    "name": "ひざ立ちで身を乗り出す",
+    "prompt": "kneeling on the bed, hands on her thighs, leaning toward the viewer"
+   },
+   {
+    "name": "うつぶせで唇をかむ",
+    "prompt": "lying on her stomach on the bed, chin on her hands, lightly biting her lip"
+   },
+   {
+    "name": "横向きで腰をなぞる",
+    "prompt": "lying on her side on the bed, running her hand along her hip"
+   },
+   {
+    "name": "シャツのすそを引っぱる",
+    "prompt": "sitting on the bed tugging down the hem of her oversized shirt, teasing smile"
+   },
+   {
+    "name": "ふとんから顔をのぞかせる",
+    "prompt": "pulling the blanket up to her chin, peeking at the viewer with a teasing smile"
+   },
+   {
+    "name": "仰向けで腕を上げて見つめる",
+    "prompt": "lying on her back on the bed, one arm above her head, half-lidded eyes on the viewer"
+   },
+   {
+    "name": "ベッドのはしで脚を組みかえる",
+    "prompt": "sitting on the edge of the bed, slowly crossing her legs, fingertip on her lips"
+   },
+   {
+    "name": "となりをぽんぽん",
+    "prompt": "pov, lying on the bed patting the empty space beside her, inviting the viewer"
+   },
+   {
+    "name": "ショーパンに親指をかける",
+    "prompt": "thumbs hooked in the waistband of her shorts, tugging them down slightly, teasing smile"
+   },
+   {
+    "name": "ノートPCで作業",
+    "prompt": "working on a laptop at a table, typing"
+   },
+   {
+    "name": "コーヒーを淹れる",
+    "prompt": "making latte art at an espresso machine behind the counter"
+   },
+   {
+    "name": "カップを差し出す",
+    "prompt": "handing a coffee cup across the counter toward the viewer"
+   },
+   {
+    "name": "書類を見る",
+    "prompt": "holding and reading documents"
+   },
+   {
+    "name": "カメラを構える",
+    "prompt": "holding a film camera up to her eye"
+   },
+   {
+    "name": "ホワイトボードで説明",
+    "prompt": "pointing at a whiteboard, explaining"
+   },
+   {
+    "name": "窓際でコーヒー",
+    "prompt": "standing by the window holding a coffee cup"
+   },
+   {
+    "name": "波打ちぎわで振り返る",
+    "prompt": "standing at the water's edge with small waves around her ankles, looking back over her shoulder"
+   },
+   {
+    "name": "海から上がってくる",
+    "prompt": "walking out of the sea toward the camera, wet hair, water dripping from her skin"
+   },
+   {
+    "name": "濡れた髪をしぼる",
+    "prompt": "wringing out her wet long hair with both hands, head tilted to one side"
+   },
+   {
+    "name": "ビキニのひもを結び直す",
+    "prompt": "retying the side string of her bikini bottom at her hip, glancing at the camera"
+   },
+   {
+    "name": "プールの縁に腕をかける",
+    "prompt": "in the pool, resting her folded arms on the pool edge, chin on her arms"
+   },
+   {
+    "name": "水面に浮かぶ",
+    "prompt": "floating on her back on calm clear water, arms spread, long hair fanned out in the water"
+   },
+   {
+    "name": "波しぶきに笑う",
+    "prompt": "laughing as a small wave splashes against her legs"
+   },
+   {
+    "name": "ラウンジャーで横向き",
+    "prompt": "lying on her side on a sun lounger, propped up on one elbow"
+   },
+   {
+    "name": "ビーチボールを掲げる",
+    "prompt": "holding a beach ball up above her head with both hands"
+   },
+   {
+    "name": "砂浜で横座り",
+    "prompt": "sitting sideways on the sand, legs folded to one side, leaning on one hand"
+   },
+   {
+    "name": "日差しを手でさえぎる",
+    "prompt": "shading her eyes from the sun with one hand, looking into the distance"
+   },
+   {
+    "name": "タオルを肩にかけて歩く",
+    "prompt": "walking along the beach with a towel over one shoulder"
+   },
+   {
+    "name": "背中のひもを結ぶ",
+    "prompt": "tying the string of her bikini top behind her back, looking back over her shoulder"
+   },
+   {
+    "name": "浮き輪を腰に歩く",
+    "prompt": "walking through shallow water holding a swim ring at her hip"
+   },
+   {
+    "name": "コートを羽織りながら歩く",
+    "prompt": "walking while putting on her coat, one arm in the sleeve"
+   },
+   {
+    "name": "名刺を差し出す",
+    "prompt": "holding out a business card with both hands toward the viewer, slight bow"
+   },
+   {
+    "name": "ジャケットの襟を直す",
+    "prompt": "adjusting the lapels of her buttoned jacket with both hands, top worn underneath"
+   },
+   {
+    "name": "ジャケットを肩にかける",
+    "prompt": "holding her jacket over one shoulder with one hand"
+   },
+   {
+    "name": "歩きながら時計を見る",
+    "prompt": "walking and glancing at her wristwatch"
+   },
+   {
+    "name": "書類を胸に抱えて歩く",
+    "prompt": "walking while holding a folder against her chest"
+   },
+   {
+    "name": "キャップのつばをさわる",
+    "prompt": "touching the brim of her baseball cap, smiling"
+   },
+   {
+    "name": "ポケットに手を入れて歩く",
+    "prompt": "walking with her hands in her pockets, relaxed"
+   },
+   {
+    "name": "フードをかぶる",
+    "prompt": "pulling the hood of her hoodie over her head with both hands"
+   },
+   {
+    "name": "スケボーを抱える",
+    "prompt": "holding a skateboard under one arm"
+   },
+   {
+    "name": "ガードレールに腰かける",
+    "prompt": "sitting on a metal guardrail, legs crossed at the ankles"
+   },
+   {
+    "name": "しゃがんでピース",
+    "prompt": "crouching down and making a peace sign at the camera"
+   },
+   {
+    "name": "パフェを前にスプーンを持つ",
+    "prompt": "sitting at a table with a big tall parfait in front of her, holding a long spoon"
+   },
+   {
+    "name": "毛布にくるまってホラー映画",
+    "prompt": "wrapped in a blanket on a sofa, clutching a cushion tightly, watching a horror movie"
+   },
+   {
+    "name": "コントローラーを握って悔しがる",
+    "prompt": "holding a game controller with both hands, leaning forward toward a screen"
+   },
+   {
+    "name": "腕で胸元を隠して照れる",
+    "prompt": "crossing her arms over her chest shyly, shoulders slightly raised"
+   },
+   {
+    "name": "大きなぬいぐるみを抱きしめる",
+    "prompt": "hugging a big plush toy tightly with both arms"
+   },
+   {
+    "name": "雪玉を投げようとする",
+    "prompt": "holding a snowball, about to throw it playfully"
+   },
+   {
+    "name": "重心を片足にのせる",
+    "prompt": "standing in a relaxed contrapposto pose, weight shifted onto one leg, hip slightly cocked, one knee bent, full body fashion editorial pose"
+   },
+   {
+    "name": "脚をクロスして立つ",
+    "prompt": "standing with legs crossed at the ankles, long legs elongated, arms relaxed at her sides, fashion magazine cover pose"
+   },
+   {
+    "name": "肩越しに振り返る",
+    "prompt": "standing with her back half turned to the camera, looking back over her shoulder, chin near the shoulder, elegant neckline"
+   },
+   {
+    "name": "片手をポケットに",
+    "prompt": "standing tall with one hand casually in her pocket, other arm relaxed, shoulders back, effortless editorial pose"
+   },
+   {
+    "name": "一歩踏み出して止まる",
+    "prompt": "caught mid-stride, one foot forward, confident runway walk frozen in motion, arms swinging naturally"
+   },
+   {
+    "name": "手を首すじに添える",
+    "prompt": "standing with one hand lightly touching the side of her neck, elbow raised, elongated silhouette, magazine cover pose"
+   },
+   {
+    "name": "両手で襟元をつまむ",
+    "prompt": "standing straight, holding her collar or lapels lightly with both hands, chin slightly down, eyes to camera, magazine cover pose"
+   },
+   {
+    "name": "背伸びして顎を上げる",
+    "prompt": "standing tall with chin raised, elongated neck, shoulders down, statuesque fashion pose, low angle feel"
+   },
+   {
+    "name": "壁際で腕を組み見下ろす",
+    "prompt": "leaning back against a wall with arms crossed, chin raised, looking down at the camera coolly"
+   },
+   {
+    "name": "髪を払って横を向く",
+    "prompt": "sweeping her long hair back over her shoulder with one hand, face turned to the side, aloof expression"
+   },
+   {
+    "name": "椅子に浅く座り脚を組む",
+    "prompt": "sitting at the edge of a chair with long legs crossed, back straight, one arm on the armrest, composed and distant"
+   },
+   {
+    "name": "手袋をはめ直す",
+    "prompt": "pulling on a black leather glove, eyes down at her hand, cool and unhurried"
+   },
+   {
+    "name": "窓の外を見つめる横顔",
+    "prompt": "standing by a window in profile, gazing outside, one hand on the window frame, cold elegant mood"
+   },
+   {
+    "name": "サングラスを少し下げる",
+    "prompt": "lowering her sunglasses slightly with one finger, looking over the top of them at the camera, cool stare"
+   },
+   {
+    "name": "コートの襟を立てて歩く",
+    "prompt": "walking with the collar of her long coat turned up, hands in coat pockets, not looking at the camera"
+   },
+   {
+    "name": "カップを手に視線だけ向ける",
+    "prompt": "holding a cup of coffee near her lips, only her eyes moving toward the camera, expressionless"
+   },
+   {
+    "name": "軒下で雨宿り",
+    "prompt": "standing under a shop awning sheltering from the rain, shaking water off her hands, damp hair"
+   },
+   {
+    "name": "濡れた前髪をかき上げる",
+    "prompt": "pushing back her rain-soaked bangs with one hand, wet hair, water dripping down her face"
+   },
+   {
+    "name": "雨の中で空を見上げる",
+    "prompt": "standing in the rain looking up at the sky, eyes open, raindrops on her face, soaked hair"
+   },
+   {
+    "name": "ずぶ濡れで笑って走る",
+    "prompt": "running through the rain laughing, soaked hair, splashing through puddles"
+   },
+   {
+    "name": "プールの縁に手をかけて上がる",
+    "prompt": "climbing out of the pool with both hands on the edge, water streaming off her, wet hair slicked back"
+   },
+   {
+    "name": "水面から顔だけ出して見上げる",
+    "prompt": "in the water up to her chin, looking up at the camera, wet hair, droplets on her face"
+   },
+   {
+    "name": "頭から水をかぶる",
+    "prompt": "pouring a bucket of water over her head, water splashing everywhere, laughing"
+   },
+   {
+    "name": "タオルで首の汗をふく",
+    "prompt": "wiping sweat from her neck with a small towel, sweaty glowing skin, bangs sticking to her forehead"
+   },
+   {
+    "name": "冷たいペットボトルを首にあてる",
+    "prompt": "pressing a cold water bottle against the side of her neck, eyes open, relieved expression, glistening sweat"
+   },
+   {
+    "name": "運動後にベンチで座り込む",
+    "prompt": "sitting on a bench catching her breath after a workout, sweaty skin, towel around her neck, holding a water bottle"
+   },
+   {
+    "name": "電話しながら歩く",
+    "prompt": "walking while talking on a plain smartphone, no logo"
+   },
+   {
+    "name": "PCの画面を見せる",
+    "prompt": "holding a laptop and turning the screen toward the camera, smiling"
+   },
+   {
+    "name": "オンライン会議で手を振る",
+    "prompt": "sitting at a desk waving at a laptop screen during a video call"
+   },
+   {
+    "name": "メモを取る",
+    "prompt": "writing notes in a small notebook with a pen"
+   },
+   {
+    "name": "資料を机に広げる",
+    "prompt": "spreading documents on a desk, leaning over them"
+   },
+   {
+    "name": "デスクで伸びをする",
+    "prompt": "sitting at a desk stretching her arms above her head"
+   },
+   {
+    "name": "タクシーを止める",
+    "prompt": "raising one hand to hail a taxi on the street"
+   },
+   {
+    "name": "キャリーケースを引く",
+    "prompt": "walking while pulling a carry-on suitcase"
+   },
+   {
+    "name": "コーヒーを片手に歩く",
+    "prompt": "walking with a takeaway coffee cup in one hand"
+   },
+   {
+    "name": "窓の外を見て考える",
+    "prompt": "standing by the window, holding a pen to her chin, thinking"
+   },
+   {
+    "name": "両手でハート",
+    "prompt": "making a heart shape with both hands in front of her chest"
+   },
+   {
+    "name": "スカートのすそをつまむ",
+    "prompt": "holding the hem of her skirt with both hands, slight curtsy"
+   },
+   {
+    "name": "後ろ手で前かがみ",
+    "prompt": "leaning forward with her hands clasped behind her back, looking up at the viewer"
+   },
+   {
+    "name": "ぴょんと跳ねる",
+    "prompt": "hopping on one foot, playful, skirt fluttering"
+   },
+   {
+    "name": "壁からのぞく",
+    "prompt": "peeking out from behind a wall, only half her body visible"
+   },
+   {
+    "name": "両手を振る",
+    "prompt": "waving both hands at the viewer happily"
+   },
+   {
+    "name": "ほっぺをつつく",
+    "prompt": "poking her own cheek with one finger, head tilted"
+   },
+   {
+    "name": "クレープを食べる",
+    "prompt": "holding a crepe and taking a bite"
+   },
+   {
+    "name": "傘を傾けて振り向く",
+    "prompt": "holding a clear umbrella tilted over her shoulder, looking back"
+   },
+   {
+    "name": "ブランコに座る",
+    "prompt": "sitting on a swing, holding the chains"
+   },
+   {
+    "name": "ベンチで膝を抱える",
+    "prompt": "sitting on a bench hugging her knees, chin on her knees"
+   },
+   {
+    "name": "味見する",
+    "prompt": "tasting soup from a small ladle at the stove"
+   },
+   {
+    "name": "エプロンのひもを結ぶ",
+    "prompt": "tying her apron strings behind her back, looking over her shoulder"
+   },
+   {
+    "name": "ラケットを肩にかける",
+    "prompt": "holding a tennis racket over her shoulder, smiling"
+   },
+   {
+    "name": "両手で頰杖",
+    "prompt": "resting her chin on both hands at a cafe table"
+   },
+   {
+    "name": "うつぶせで足をぱたぱた",
+    "prompt": "lying on her stomach on the bed kicking her feet, chin on her hands"
+   },
+   {
+    "name": "くるっと振り向く",
+    "prompt": "turning around quickly, hair swinging, looking back at the viewer"
+   },
+   {
+    "name": "帽子を両手で押さえる",
+    "prompt": "holding her hat down with both hands in the wind"
+   },
+   {
+    "name": "花束の香りをかぐ",
+    "prompt": "smelling a small bouquet of flowers"
+   },
+   {
+    "name": "ビーチで椅子に逆向きに座る",
+    "prompt": "sitting backwards on a white wooden chair on the beach, hands resting on the backrest, leaning slightly forward"
+   },
+   {
+    "name": "壁の角で人さし指を立てる",
+    "prompt": "leaning her back against a wall corner, one arm raised with her index finger pointing up, playful pose"
+   },
+   {
+    "name": "正座で振り返る（片手を頭に）",
+    "prompt": "kneeling and sitting on her heels on the floor, back to the camera, looking back over her shoulder, one hand resting on the back of her head"
+   },
+   {
+    "name": "シャツのボタンを留める",
+    "prompt": "standing, looking down while buttoning her loose open shirt with both hands"
+   },
+   {
+    "name": "おなかに両手を当てる",
+    "prompt": "standing, both hands resting on her stomach, body turned slightly, glancing to the side with a shy smile"
+   },
+   {
+    "name": "サーフボードを小脇に抱えて歩く",
+    "prompt": "walking along the shore carrying a surfboard under one arm, looking ahead with a blank expression"
+   },
+   {
+    "name": "ボードを片手で立てて持つ",
+    "prompt": "standing with one hand holding a tall surfboard upright beside her, relaxed stance, looking at the camera"
+   },
+   {
+    "name": "しゃがんで海を見る",
+    "prompt": "crouching on the sand with her forearms resting on her knees, gazing absently at the sea"
+   },
+   {
+    "name": "あくびをかみころす",
+    "prompt": "stifling a yawn with the back of her hand, sleepy eyes"
+   },
+   {
+    "name": "海に釣り糸を垂らす",
+    "prompt": "sitting on a rock by the sea holding a fishing rod, line cast into the water, calm absent-minded gaze"
+   },
+   {
+    "name": "魚をさばく",
+    "prompt": "standing at a kitchen counter filleting a fresh fish with a kitchen knife on a wooden cutting board, focused calm face"
+   },
+   {
+    "name": "壁にもたれて無関心",
+    "prompt": "leaning against a wall with her arms loosely crossed, looking away with a bored indifferent expression"
+   },
+   {
+    "name": "ベッドで仰向け、黒髪を広げる",
+    "prompt": "lying on her back on the bed, her long black hair spread across the white sheets, one hand resting near her face, calm cool gaze at the camera"
+   },
+   {
+    "name": "うつぶせで頬杖、冷たい目線",
+    "prompt": "lying on her stomach on the bed, propped on her elbows with her chin resting on one hand, cool distant gaze at the camera"
+   },
+   {
+    "name": "横向きで寝そべり、髪を耳にかける",
+    "prompt": "lying on her side on the bed, tucking her long black hair behind her ear, quiet aloof look at the camera"
+   },
+   {
+    "name": "ソファにだらっともたれる",
+    "prompt": "lounging lazily across a sofa, head resting on the armrest, one arm draped over the backrest, half-bored cool expression"
+   },
+   {
+    "name": "波に乗る",
+    "prompt": "surfing, riding a wave on a surfboard, knees bent, arms out for balance, dynamic action shot"
+   },
+   {
+    "name": "ボードでパドリング",
+    "prompt": "lying on her stomach on a surfboard in the sea, paddling with both arms, looking ahead"
+   },
+   {
+    "name": "ボードにまたがって波待ち",
+    "prompt": "sitting astride a surfboard floating on calm sea, hands resting on the board, looking out at the horizon"
+   },
+   {
+    "name": "海へ走りこむ",
+    "prompt": "running into the sea carrying a surfboard under one arm, splashing through shallow water, dynamic motion"
+   },
+   {
+    "name": "砂浜で高くジャンプ",
+    "prompt": "jumping high in the air on the sand, knees tucked, arms up, full of energy, dynamic action shot"
+   },
+   {
+    "name": "砂浜で逆立ち",
+    "prompt": "doing a steady handstand on the sand, legs straight up together, toned body, athletic"
+   },
+   {
+    "name": "大きな岩をよじ登る",
+    "prompt": "climbing a large rock by the sea, one hand reaching up, one foot braced, athletic"
+   },
+   {
+    "name": "木の枝で懸垂",
+    "prompt": "doing a pull-up on a thick tree branch, arms strong, body straight, focused expression"
+   },
+   {
+    "name": "深いランジでストレッチ",
+    "prompt": "deep lunge stretch, one knee forward, hands on her front thigh, back straight"
+   },
+   {
+    "name": "ボードにワックスを塗る",
+    "prompt": "crouching beside a surfboard on the sand, rubbing wax on the deck in circles"
+   },
+   {
+    "name": "片手で側転",
+    "prompt": "doing a one-handed cartwheel on the sand, body extended in mid-air, athletic"
+   },
+   {
+    "name": "クラウチングスタートの構え",
+    "prompt": "in a crouching sprint start position on the sand, fingertips on the ground, eyes looking ahead, focused"
+   },
+   {
+    "name": "砂浜を全力で走る",
+    "prompt": "sprinting along the beach at full speed, strong arm swing, athletic running form, dynamic action shot"
+   },
+   {
+    "name": "脚を伸ばしてストレッチ",
+    "prompt": "sitting on the sand stretching, one leg extended, reaching toward her toes, flexible and calm"
+   },
+   {
+    "name": "シャツを脱ぎかけて片腕を上げる",
+    "prompt": "standing, one arm raised over her head, slipping an open striped shirt off her shoulders with the other hand, looking at the camera"
+   },
+   {
+    "name": "腕をのばして自撮り",
+    "prompt": "taking a selfie with one arm stretched out toward the camera, phone out of frame, looking straight into the lens, slightly from above, close distance"
+   },
+   {
+    "name": "壁にもたれて片手を頭に",
+    "prompt": "leaning her back against a plain wall, one arm raised with her hand resting on top of her head, body slightly turned, calm gaze at the camera"
+   },
+   {
+    "name": "ベッドに横座りで髪をかき上げる",
+    "prompt": "sitting sideways on the bed with her legs folded to one side, one hand running through her hair, looking at the camera"
+   },
+   {
+    "name": "髪を指でつまんで片手を後ろに",
+    "prompt": "standing, holding a strand of her long hair between her fingers near her shoulder, other hand behind her back, playful relaxed stance"
+   },
+   {
+    "name": "和傘をさす",
+    "prompt": "standing calmly holding a traditional japanese paper umbrella over her shoulder"
+   },
+   {
+    "name": "お嬢様：スカートをつまんでお辞儀",
+    "prompt": "lifting the sides of her long skirt slightly with both hands, graceful curtsy, back straight, chin slightly lowered, eyes on the camera"
+   },
+   {
+    "name": "お嬢様：扇子を口元に",
+    "prompt": "holding an elegant folding fan near her lips, eyes looking at the camera over the fan, poised posture"
+   },
+   {
+    "name": "お嬢様：手をそっと鎖骨に",
+    "prompt": "standing gracefully, one hand resting lightly on her collarbone, the other arm relaxed at her side, shoulders back, refined posture"
+   },
+   {
+    "name": "お嬢様：アンティークの椅子に浅く座る",
+    "prompt": "sitting upright on the edge of an antique armchair, ankles crossed, hands folded neatly on her lap, elegant posture"
+   },
+   {
+    "name": "お嬢様：ティーカップを持つ",
+    "prompt": "holding a porcelain teacup and saucer elegantly in front of her chest, little finger relaxed, calm gaze at the camera"
+   },
+   {
+    "name": "お嬢様：階段をゆっくり降りる",
+    "prompt": "slowly walking down a grand staircase, one hand lightly on the banister, holding her long skirt with the other hand"
+   },
+   {
+    "name": "女王様：玉座で脚を組む",
+    "prompt": "sitting on a grand red velvet throne-like armchair with legs crossed, one arm on the armrest, chin raised, looking down at the camera"
+   },
+   {
+    "name": "女王様：肩越しに見下ろす",
+    "prompt": "looking back over her shoulder, chin raised, looking down at the camera with cool commanding eyes"
+   },
+   {
+    "name": "女王様：腰に手であごを上げる",
+    "prompt": "standing tall with one hand on her hip, chin raised, shoulders back, commanding regal presence"
+   },
+   {
+    "name": "女王様：手の甲を差し出す",
+    "prompt": "extending one hand toward the camera, palm down, as if offering the back of her hand to be kissed, regal composed expression"
+   },
+   {
+    "name": "女王様：ドレスの裾を広げて立つ",
+    "prompt": "standing in the center with her long gown skirt spread wide around her on the floor, arms slightly away from her body, regal pose"
+   },
+   {
+    "name": "女王様：シャンパングラスを掲げる",
+    "prompt": "raising a champagne glass slightly, chin raised, cool faint smile, poised elegant posture"
+   },
+   {
+    "name": "片手を顔の横に上げてポーズ",
+    "prompt": "standing, one hand raised beside her face with relaxed fingers, other arm held out to the side, playful model pose, body slightly turned"
+   },
+   {
+    "name": "両手を前で重ねて少し前かがみ",
+    "prompt": "standing with both hands clasped low in front of her, leaning forward slightly, shoulders relaxed, soft gaze at the camera"
+   },
+   {
+    "name": "毛先をつまんで振り向く",
+    "prompt": "body turned away, looking back over her shoulder at the camera, fingertips lightly holding a strand of her hair near her cheek"
+   },
+   {
+    "name": "プールサイドではにかむ",
+    "prompt": "standing at the poolside, shoulders slightly raised, arms relaxed behind her back, shy glance to the side"
+   },
+   {
+    "name": "頭の上で腕で輪をつくる",
+    "prompt": "standing, both arms raised above her head forming a soft circle, body slightly turned, relaxed and graceful"
+   },
+   {
+    "name": "車のシートにもたれて自撮り",
+    "prompt": "leaning back in a car seat taking a selfie, one arm raised resting on top of her head, looking into the camera"
+   },
+   {
+    "name": "ゲームのシートで髪にふれる",
+    "prompt": "sitting in a red arcade racing game seat, one hand lightly touching her hair beside her face, head tilted, looking at the camera"
+   },
+   {
+    "name": "岩に座って横を向く",
+    "prompt": "sitting on a sunlit rock by the water with knees bent, torso turned, looking away to the side over her shoulder"
+   },
+   {
+    "name": "ソファに膝立ちで腕を上げる",
+    "prompt": "kneeling upright on a sofa, both arms raised and bent with hands resting on top of her head, body slightly turned, looking off to the side"
+   },
+   {
+    "name": "ベッドの端に座って毛先をくるくる",
+    "prompt": "sitting on the edge of a bed, one hand twirling a loose strand of hair by her face, other hand resting on the bed, smiling"
+   },
+   {
+    "name": "ベンチに横たわって片腕を頭の上に",
+    "prompt": "lying on her side along a wooden bench, propped on one elbow, other arm resting on top of her head, legs together with knees slightly bent"
+   },
+   {
+    "name": "前のめりで両手を広げて笑う",
+    "prompt": "leaning forward toward the camera, both arms open wide at her sides, big bright smile"
+   },
+   {
+    "name": "日本舞踊：扇子をかざして舞う",
+    "prompt": "performing Japanese classical dance, one arm raised holding an open folding fan above her head, graceful posture, knees slightly bent"
+   },
+   {
+    "name": "日本舞踊：袖をとって見返る",
+    "prompt": "Japanese classical dance pose, holding the long sleeve of her kimono with one hand, looking back over her shoulder with a calm gaze"
+   },
+   {
+    "name": "日本舞踊：正座で扇子を前に置いて礼",
+    "prompt": "kneeling in seiza on the wooden floor, a closed folding fan placed in front of her knees, bowing politely"
+   },
+   {
+    "name": "ムーディー：座って髪を前に流す",
+    "prompt": "sitting on a low stool, long hair falling straight forward over her shoulders, one arm resting on her knee, body angled, looking down at the camera"
+   },
+   {
+    "name": "ムーディー：肩を前に出して見下ろす",
+    "prompt": "body turned slightly, one shoulder toward the camera, chin slightly lowered, looking down into the lens with a calm intense gaze"
+   },
+   {
+    "name": "ムーディー：斜めの横顔",
+    "prompt": "three-quarter profile, hair falling straight past her face, eyes glancing toward the camera"
+   },
+   {
+    "name": "腰を少しひねって立ち、あごを引いて見つめる",
+    "prompt": "standing with her hips slightly turned, arms relaxed at her sides, chin lowered, gazing straight into the lens"
+   },
+   {
+    "name": "寄りで肘をついて、くしゃっと笑う",
+    "prompt": "lying on her stomach propped on her elbows, leaning close to the camera, big bright open smile"
+   },
+   {
+    "name": "床に座って肩越しに振り返る",
+    "prompt": "sitting on the ground with her weight on one hip and both hands planted behind her, looking back over her shoulder at the camera"
+   },
+   {
+    "name": "壁ぎわに座って両手を後ろに",
+    "prompt": "sitting on a low step against a wall, both hands tucked behind her back, looking up into the camera"
+   },
+   {
+    "name": "ソファに横向きにもたれて大笑い",
+    "prompt": "reclining sideways on a sofa propped on one arm, laughing openly with her head tilted"
+   },
+   {
+    "name": "階段に座って、カメラを見下ろす",
+    "prompt": "sitting on white stairs leaning back slightly, chin lifted, looking down into the camera"
+   },
+   {
+    "name": "ツインテールの毛先を両手でつまむ",
+    "prompt": "holding the ends of her low twin tails with both hands at shoulder height, looking straight at the camera"
+   },
+   {
+    "name": "膝を立てて座り、髪に手をそえる",
+    "prompt": "sitting on a wooden floor with one knee raised, resting her arm on the knee and her hand in her hair, head tilted"
+   },
+   {
+    "name": "畳に横座りで片手をひざに",
+    "prompt": "sitting sideways on tatami with her legs folded to one side, one hand resting on her knee and the other on the floor"
+   },
+   {
+    "name": "両手を後ろで組み、脚を交差して立つ",
+    "prompt": "standing with her hands clasped behind her back and her legs crossed at the ankles, head slightly tilted"
+   },
+   {
+    "name": "腕で体を抱いて、少し前かがみ",
+    "prompt": "hugging her own waist with both arms crossed, leaning slightly forward toward the camera, chin tucked"
+   },
+   {
+    "name": "横顔で遠くを見る（手は後ろ）",
+    "prompt": "standing in profile looking into the distance with a soft smile, hands resting behind her back"
+   },
+   {
+    "name": "横になって帽子のつばに手",
+    "prompt": "lying on her side on a wooden deck, propped on one elbow, other hand touching the brim of her cap, smiling at the camera"
+   },
+   {
+    "name": "あごの下で両こぶしを合わせる",
+    "prompt": "standing with both fists together under her chin, head slightly tilted, looking straight at the camera"
+   },
+   {
+    "name": "片腕を上げて目を閉じる",
+    "prompt": "one arm raised above her head against the drapes, eyes closed, face turned slightly down, calm and serene"
+   },
+   {
+    "name": "ボートの縁にもたれて日なたぼっこ",
+    "prompt": "leaning back against the padded edge of a boat, one arm resting over her forehead, soaking up the sun, shirt fluttering"
+   },
+   {
+    "name": "うつむいてビキニの中央を直す",
+    "prompt": "looking down with eyes lowered, both hands adjusting the center of her bikini top, soft and shy"
+   },
+   {
+    "name": "天井のひもを片手でつかむ",
+    "prompt": "standing with one hand holding a rope hanging from the ceiling, jacket slipping off one shoulder, intense gaze"
+   },
+   {
+    "name": "赤ワインのグラスを持って笑う",
+    "prompt": "sitting on a sofa holding a glass of red wine, turning to the side with a bright smile"
+   },
+   {
+    "name": "メガネのふちを持って笑う",
+    "prompt": "holding the rim of her round glasses with one hand, big friendly smile, slight lean toward the camera"
+   },
+   {
+    "name": "膝を寄せて座り、上目でじっと見る",
+    "prompt": "sitting with her knees together and hugged close, looking up at the camera with a calm steady gaze, coat slipping off her arms"
+   },
+   {
+    "name": "ドア枠に片手をそえて立つ",
+    "prompt": "standing in a doorway with one hand resting on the door frame, head slightly tilted, soft gaze"
+   },
+   {
+    "name": "指を唇にそえる",
+    "prompt": "one fingertip resting on her lower lip, head slightly lowered, looking up into the camera"
+   },
+   {
+    "name": "椅子に浅く座り、脚をまっすぐのばす",
+    "prompt": "sitting on the edge of a chair with both hands on the seat, legs extended straight and together in front of her, looking at the camera"
+   },
+   {
+    "name": "ドラム缶にもたれて寝そべる",
+    "prompt": "reclining back against a large oil drum with both arms raised behind her head, looking up at the camera"
+   },
+   {
+    "name": "畳にあおむけで寝そべる（真上から）",
+    "prompt": "lying on her back on tatami seen from directly above, arms relaxed at her sides, hair spread around her head"
+   }
+  ],
+  "cam": [
+   {
+    "name": "正面・太ももから上",
+    "prompt": "front view, cowboy shot"
+   },
+   {
+    "name": "斜め45度",
+    "prompt": "three-quarter view, cowboy shot"
+   },
+   {
+    "name": "横から・上半身",
+    "prompt": "from side, upper body, framed from the chest up"
+   },
+   {
+    "name": "振り返り",
+    "prompt": "from behind, looking back over her shoulder, cowboy shot"
+   },
+   {
+    "name": "上から見下ろす",
+    "prompt": "from above, upper body"
+   },
+   {
+    "name": "下から見上げる",
+    "prompt": "from below, low angle, cowboy shot"
+   },
+   {
+    "name": "寄り・上半身",
+    "prompt": "close-up, upper body, head and shoulders, framed from the chest up"
+   },
+   {
+    "name": "自然なスナップ",
+    "prompt": "candid shot, cowboy shot"
+   },
+   {
+    "name": "斜めに傾けた構図",
+    "prompt": "dutch angle, cowboy shot"
+   },
+   {
+    "name": "顔のアップ",
+    "prompt": "face close-up, portrait, head and shoulders, face fills the frame"
+   },
+   {
+    "name": "胸を強調",
+    "prompt": "slightly from above, upper body, bust focus"
+   },
+   {
+    "name": "真上から",
+    "prompt": "directly above, overhead shot, bird's-eye view"
+   },
+   {
+    "name": "恋人目線（POV）",
+    "prompt": "pov, from the viewer's point of view, close distance, eye level"
+   },
+   {
+    "name": "お尻を強調",
+    "prompt": "from behind, cowboy shot, hips and butt focus, looking back at viewer"
+   },
+   {
+    "name": "全身（顔がぶれやすい）",
+    "prompt": "full body"
+   },
+   {
+    "name": "景色ごと引き（顔がぶれやすい）",
+    "prompt": "wide shot with scenery"
+   }
+  ],
+  "expr": [
+   {
+    "name": "やわらかい笑顔",
+    "prompt": "gentle smile, looking at viewer"
+   },
+   {
+    "name": "声を出して笑う",
+    "prompt": "laughing with her eyes closed"
+   },
+   {
+    "name": "歯を見せて笑う",
+    "prompt": "big bright grin"
+   },
+   {
+    "name": "ウインク",
+    "prompt": "playful wink"
+   },
+   {
+    "name": "照れて目をそらす",
+    "prompt": "shy smile, looking away"
+   },
+   {
+    "name": "頬を赤らめる",
+    "prompt": "flushed cheeks, bashful smile"
+   },
+   {
+    "name": "ちょっと拗ねる",
+    "prompt": "soft pout"
+   },
+   {
+    "name": "遠くを見る",
+    "prompt": "dreamy gaze into the distance"
+   },
+   {
+    "name": "自信ありげ",
+    "prompt": "confident smirk, looking at viewer"
+   },
+   {
+    "name": "色っぽい目線",
+    "prompt": "sultry half-lidded gaze, looking at viewer"
+   },
+   {
+    "name": "唇を軽くかむ",
+    "prompt": "lightly biting her lower lip"
+   },
+   {
+    "name": "目を閉じて風を感じる",
+    "prompt": "eyes closed, feeling the breeze"
+   },
+   {
+    "name": "驚いた顔",
+    "prompt": "surprised expression"
+   },
+   {
+    "name": "クールな真顔",
+    "prompt": "cool serious expression"
+   },
+   {
+    "name": "険しい表情",
+    "prompt": "stern expression, furrowed brows, tense jaw"
+   },
+   {
+    "name": "睨む",
+    "prompt": "glaring at viewer, sharp narrowed eyes, intense stare"
+   },
+   {
+    "name": "大笑い",
+    "prompt": "laughing out loud, mouth wide open, head tilted back, eyes squeezed shut"
+   },
+   {
+    "name": "上目づかい",
+    "prompt": "looking up at viewer with big eyes, sweet smile"
+   },
+   {
+    "name": "甘えた笑顔",
+    "prompt": "sweet smile, head tilted to one side"
+   },
+   {
+    "name": "清楚な微笑み",
+    "prompt": "gentle innocent smile, calm eyes"
+   },
+   {
+    "name": "大人っぽい微笑み",
+    "prompt": "elegant composed smile, confident eyes"
+   },
+   {
+    "name": "オタクっぽく照れる",
+    "prompt": "awkward nerdy smile, pushing up her glasses"
+   },
+   {
+    "name": "ギャルっぽい余裕の笑み",
+    "prompt": "playful cocky grin, tongue slightly out"
+   },
+   {
+    "name": "恋人を見る目",
+    "prompt": "loving gaze, soft smile, looking into the viewer's eyes"
+   },
+   {
+    "name": "とろんとした目",
+    "prompt": "dreamy half-closed eyes, gentle smile"
+   },
+   {
+    "name": "照れながら見つめる",
+    "prompt": "blushing, looking straight into the viewer's eyes"
+   },
+   {
+    "name": "挑発的な笑み",
+    "prompt": "teasing smirk, half-lidded eyes, looking at viewer"
+   },
+   {
+    "name": "誘う目",
+    "prompt": "seductive inviting gaze, slightly parted lips"
+   },
+   {
+    "name": "見下ろす冷たい目線",
+    "prompt": "looking down at the viewer with cold eyes, chin slightly raised, expressionless face"
+   },
+   {
+    "name": "見下して微笑む",
+    "prompt": "looking down at the viewer, faint condescending smirk, chin raised, cool eyes"
+   },
+   {
+    "name": "無表情でじっと見る",
+    "prompt": "expressionless face, staring straight at the viewer, intense gaze, eyes open"
+   },
+   {
+    "name": "冷たい横目",
+    "prompt": "cold sideways glance at the viewer, expressionless face"
+   },
+   {
+    "name": "氷の微笑",
+    "prompt": "icy faint smile, cool aloof expression, eyes open"
+   },
+   {
+    "name": "品定めする目",
+    "prompt": "appraising gaze, one eyebrow slightly raised, cool expression"
+   },
+   {
+    "name": "挑むような真顔",
+    "prompt": "defiant serious expression, direct stare at the viewer"
+   },
+   {
+    "name": "モデルの真顔",
+    "prompt": "high-fashion model expression, neutral serious face, piercing gaze"
+   },
+   {
+    "name": "アンニュイな真顔",
+    "prompt": "languid serious expression, slightly parted gaze into the distance, eyes open"
+   },
+   {
+    "name": "興味なさげな真顔",
+    "prompt": "indifferent expressionless face, aloof gaze, eyes open"
+   },
+   {
+    "name": "真っ赤になって照れる",
+    "prompt": "blushing deeply, flustered embarrassed expression, looking away shyly, eyes open"
+   },
+   {
+    "name": "甘いものに目を輝かせる",
+    "prompt": "eyes sparkling with delight, happy excited smile, eyes open"
+   },
+   {
+    "name": "怖がって涙目",
+    "prompt": "scared expression, teary eyes, trembling lips, eyes open"
+   },
+   {
+    "name": "悔しがってむくれる",
+    "prompt": "frustrated pouting face, puffed cheeks, eyes open"
+   },
+   {
+    "name": "あわてて目を丸くする",
+    "prompt": "flustered panicked expression, wide round eyes, mouth slightly open"
+   },
+   {
+    "name": "不意打ちの笑顔",
+    "prompt": "big unguarded genuine smile, eyes open, unexpectedly cute"
+   },
+   {
+    "name": "口をとがらせたキス顔",
+    "prompt": "playful pouting lips like a kiss, eyes open"
+   },
+   {
+    "name": "うれしくてにやける",
+    "prompt": "trying to hide a happy grin, cheeks slightly pink, eyes open"
+   },
+   {
+    "name": "ムーディーな真顔",
+    "prompt": "serious expressionless face, no smile, relaxed lips, calm intense gaze into the lens, eyes open"
+   },
+   {
+    "name": "妖艶な微笑み",
+    "prompt": "bewitching alluring expression, faint knowing smile with closed lips, slightly half-lidded eyes, captivating gaze into the lens, eyes open"
+   },
+   {
+    "name": "妖艶な流し目",
+    "prompt": "bewitching sidelong glance over her shoulder, eyes looking back at the viewer from the corners, faint mysterious smile, eyes open"
+   },
+   {
+    "name": "妖艶なまなざし（扇子越し）",
+    "prompt": "bewitching gaze peeking over the edge of an open folding fan, only her eyes and brows visible above the fan, alluring and mysterious, eyes open"
+   }
+  ]
+ }
+}

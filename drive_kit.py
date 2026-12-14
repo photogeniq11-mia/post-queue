@@ -228,6 +228,9 @@ def load_insights():
         return {}
 
 
+TAG_COLS = ("場所", "服", "ポーズ", "光", "表情", "アングル", "テロップ")  # 投稿の材料（あとで数字と結びつける）
+
+
 def sheet_rows(ins):
     """投稿一覧の行（見出しつき）と、まとめ用の投稿済みのリストを返す"""
     root = Path(__file__).resolve().parent
@@ -246,10 +249,12 @@ def sheet_rows(ins):
         rec = ins.get("posts", {}).get(name, {}) if state.startswith("✅") else {}
         if state.startswith("✅"):
             posts.append({"キャラ": who or "不明", "新作／再投稿": "再投稿" if repost else "新作", "種類": typ,
-                          "時刻": f"{when:%H}時台", "7d": rec.get("7d")})
+                          "時刻": f"{when:%H}時台", "場所": (d.get("tags") or {}).get("場所") or "不明",
+                          "服": (d.get("tags") or {}).get("服") or "不明", "7d": rec.get("7d")})
         rows.append([state, f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", who, typ,
                      "再投稿" if repost else "新作",
                      len(d.get("media", [])) or "", cap, d.get("permalink", ""), d.get("error", d.get("last_error", ""))[:120]]
+                    + [(d.get("tags") or {}).get(k, "") for k in TAG_COLS]
                     + [rec.get(s, {}).get(k, "") for s, _ in SLOTS for k, _ in NUMS] + [when.isoformat()])
     for sub, state in (("queue", "🟡 予約中"), ("done", "✅ 投稿済み"), ("failed", "❌ 失敗")):
         base = root / sub
@@ -266,11 +271,11 @@ def sheet_rows(ins):
     for day in days_without_new(new_days, datetime.datetime.now(JST).date()):
         when = datetime.datetime.combine(day, datetime.time(20, 0), JST)
         rows.append(["⬜ 新作なし", f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", "", "", "", "", "", "", ""]
-                    + [""] * (len(SLOTS) * len(NUMS)) + [when.isoformat()])
+                    + [""] * len(TAG_COLS) + [""] * (len(SLOTS) * len(NUMS)) + [when.isoformat()])
     ahead = ("🟡", "⬜")  # これからの分（予約中と新作なし）は上に、日付と時刻の順で
     up = sorted([r for r in rows if r[0].startswith(ahead)], key=lambda r: r[-1])
     rest = sorted([r for r in rows if not r[0].startswith(ahead)], key=lambda r: r[-1], reverse=True)
-    head = ["状態", "日", "時刻", "キャラ", "種類", "新作／再投稿", "枚数", "キャプション", "リンク", "エラー"]
+    head = ["状態", "日", "時刻", "キャラ", "種類", "新作／再投稿", "枚数", "キャプション", "リンク", "エラー"] + list(TAG_COLS)
     head += [f"{sn} {kn}" for _, sn in SLOTS for _, kn in NUMS]
     return [head] + [r[:-1] for r in up + rest], posts
 
@@ -284,7 +289,7 @@ def summary_rows(ins, posts):
             ["日"] + [f"{d:%Y/%m/%d}({WD[d.weekday()]})" for d, _, _ in days],
             ["フォロワー数"] + [v for _, v, _ in days],
             ["前の記録との差"] + [df for _, _, df in days]]
-    for key, title in (("キャラ", "キャラ別"), ("新作／再投稿", "新作／再投稿別"), ("種類", "リール／フィード別"), ("時刻", "時刻別")):
+    for key, title in (("キャラ", "キャラ別"), ("新作／再投稿", "新作／再投稿別"), ("種類", "リール／フィード別"), ("時刻", "時刻別"), ("場所", "場所別"), ("服", "服別")):
         rows += [[], [f"{title}（7日後の平均）"], [key, "本数"] + [n for _, n in NUMS]]
         for g in sorted({p[key] for p in posts}):
             recs = [p["7d"] for p in posts if p[key] == g and p["7d"]]  # 本数は、7日後の数字がある投稿だけ数える
@@ -466,7 +471,7 @@ def tag_of(day, t, who, kind):
     return f'{day:%Y%m%d}-{t.replace(":", "")}-{who}-{kind}-{random.randint(1000, 9999)}'
 
 
-def queue_post(day, t, who, kind, files, cap, repost=False):
+def queue_post(day, t, who, kind, files, cap, repost=False, tags=None):
     """queue/<tag>/ に素材と post.json を置く（publish.py が投稿する）"""
     tag = tag_of(day, t, who, "reel" if kind == "reel" else "feed")
     d = QUEUE / tag
@@ -486,6 +491,8 @@ def queue_post(day, t, who, kind, files, cap, repost=False):
         post["story"] = True
     if repost:
         post["repost"] = True
+    if tags:
+        post["tags"] = tags
     (d / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
     return tag
 
@@ -580,8 +587,9 @@ def process(dr, ids, job, work):
             print(f"BGM：{bgm}")
         ft = DC.get("フィードの時間", t)
         fcap = K.caption(who, swim, prompt0, avoid=cap)
-        queue_post(day, t, who, "reel", [reel], cap)
-        queue_post(feed_day, ft, who, "feed", jpgs, fcap, repost=True)
+        tags = K.tags_of(prompt0)
+        queue_post(day, t, who, "reel", [reel], cap, tags=dict(tags, テロップ=K.hook_text(cap)) if tags else None)
+        queue_post(feed_day, ft, who, "feed", jpgs, fcap, repost=True, tags=tags or None)
         posts += [f"{label(day, t)} リール（写真{len(frames)}枚から）", f"{label(feed_day, ft)} フィード（写真{len(jpgs)}枚、再投稿）"]
         made += [p.name for p in jpgs] + [reel.name]
     for n, x in enumerate(vids, 1):

@@ -143,6 +143,8 @@ def main():
         rec = {"folder": d.name, "type": post["type"], "when": post["when"], "caption": post.get("caption", "")}
         if post.get("repost") is True:
             rec["repost"] = True  # 投稿一覧で新作と区別するため
+        if post.get("tags"):
+            rec["tags"] = post["tags"]  # 投稿の材料（数字と結びつけるため）
         try:
             mid, link, story = publish(d.name, post)
             if story is not None:
