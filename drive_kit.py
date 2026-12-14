@@ -198,6 +198,81 @@ def save_state(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+# =====================================================================
+# 投稿一覧（スプレッドシート）：queue／done／failed から毎回作り直す
+# =====================================================================
+SHEET_NAME = "投稿一覧"
+
+
+def sheet_rows():
+    import csv, io
+    root = Path(__file__).resolve().parent
+    rows = []
+    def add(state, d, name):
+        when = datetime.datetime.fromisoformat(d.get("when", "1970-01-01T00:00:00+09:00")).astimezone(JST)
+        m = re.match(r"\d{8}-\d{4}-([a-z]+)-(reel|feed)", name)
+        who = m[1] if m else ""
+        typ = {"reel": "リール", "carousel": "フィード", "image": "フィード"}.get(d.get("type", ""), d.get("type", ""))
+        cap = (d.get("caption") or "").split("\n\n#")[0].replace("\n", " ")
+        rows.append([state, f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", who, typ,
+                     "再投稿" if (d.get("repost") or (typ == "フィード" and when.hour == 19)) else "新作",
+                     len(d.get("media", [])) or "", cap, d.get("permalink", ""), d.get("error", d.get("last_error", ""))[:120], when.isoformat()])
+    for sub, state in (("queue", "🟡 予約中"), ("done", "✅ 投稿済み"), ("failed", "❌ 失敗")):
+        base = root / sub
+        if not base.exists():
+            continue
+        for x in base.iterdir():
+            try:
+                if x.is_dir() and (x / "post.json").exists():
+                    add(state, json.loads((x / "post.json").read_text(encoding="utf-8")), x.name)
+                elif x.suffix == ".json":
+                    add(state, json.loads(x.read_text(encoding="utf-8")), x.stem)
+            except Exception as e:
+                print(f"一覧に入れられませんでした：{x.name}（{e}）")
+    up = sorted([r for r in rows if r[0].startswith("🟡")], key=lambda r: r[-1])
+    rest = sorted([r for r in rows if not r[0].startswith("🟡")], key=lambda r: r[-1], reverse=True)
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["状態", "日", "時刻", "キャラ", "種類", "新作／再投稿", "枚数", "キャプション", "リンク", "エラー"])
+    for r in up + rest:
+        w.writerow(r[:-1])
+    return buf.getvalue()
+
+
+def update_sheet(dr, ids):
+    """mia投稿 フォルダに Google スプレッドシート「投稿一覧」を置き、中身が変わったときだけ書きかえる"""
+    try:
+        text = sheet_rows()
+        h = hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+        parent = ids["root"]
+        q = f"name='{SHEET_NAME}' and '{parent}' in parents and trashed=false"
+        j = dr.call("GET", f"{dr.API}/files", {"q": q, "fields": "files(id,appProperties)"})
+        f = (j.get("files") or [None])[0]
+        if f and (f.get("appProperties") or {}).get("h") == h:
+            return
+        raw = text.encode("utf-8")
+        if f:
+            try:
+                dr.call("PATCH", f"{dr.UP}/files/{f['id']}", {"uploadType": "media"}, body=raw,
+                        headers={"Content-Type": "text/csv; charset=UTF-8"})
+                dr.call("PATCH", f"{dr.API}/files/{f['id']}", body={"appProperties": {"h": h}})
+            except Exception as e:
+                print(f"投稿一覧の上書きができなかったので作り直します：{e}")
+                dr.call("DELETE", f"{dr.API}/files/{f['id']}", want="raw")
+                f = None
+        if not f:
+            bd = "kitsheet" + h
+            meta = json.dumps({"name": SHEET_NAME, "parents": [parent], "mimeType": "application/vnd.google-apps.spreadsheet",
+                               "appProperties": {"h": h}})
+            body = (f"--{bd}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
+                    f"--{bd}\r\nContent-Type: text/csv; charset=UTF-8\r\n\r\n").encode("utf-8") + raw + f"\r\n--{bd}--".encode()
+            dr.call("POST", f"{dr.UP}/files", {"uploadType": "multipart"}, body=body,
+                    headers={"Content-Type": f"multipart/related; boundary={bd}"})
+        print("投稿一覧を書きかえました")
+    except Exception as e:
+        print(f"投稿一覧は書きかえられませんでした：{e}")
+
+
 def redo(dr, ids):
     """kit_settings.json の「作り直し」：済みフォルダの写真を曜日フォルダに戻して、もう一度仕上げる（済みが空になれば何もしない）"""
     for r in CONF.get("作り直し", []):
@@ -442,6 +517,7 @@ def main():
     dr = Drive(auth)
     ids = layout(dr)
     redo(dr, ids)
+    update_sheet(dr, ids)
     now = datetime.datetime.now(datetime.timezone.utc)
     jobs = find_jobs(dr, ids, now)
 
