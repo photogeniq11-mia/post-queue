@@ -1291,6 +1291,12 @@
    "prompt": "narrow Tokyo side street, a red vending machine covered in stickers, dark tiled wall beside it, daytime",
    "group": "街",
    "line": "ステッカーだらけの自販機、好きなやつ"
+  },
+  {
+   "name": "白い道場（明るい窓）",
+   "prompt": "bright minimalist white martial arts dojo with tall windows, soft daylight streaming in, pale wooden floor",
+   "group": "室内",
+   "line": "道場の朝、空気がしゃきっとする"
   }
  ]
 }

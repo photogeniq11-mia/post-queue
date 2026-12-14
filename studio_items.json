@@ -2766,6 +2766,14 @@
    {
     "name": "パステルイエローのワッフル地の三角ビキニ＋水色のシャツ（肩落とし）",
     "prompt": "pastel yellow waffle-textured halter triangle bikini, fully lined, light blue airy chiffon button-up shirt worn open and slipped down off both shoulders"
+   },
+   {
+    "name": "セレブ：紺のチュールのビーズレースドレス（スリット）",
+    "prompt": "navy blue tulle ball gown with a sparkling beaded lace bodice on an opaque navy lining, modest V neckline, fitted waist, high side slit, voluminous flowing floor-length skirt and long sweeping train, navy glitter heels, fully lined"
+   },
+   {
+    "name": "白の道着＋黒帯",
+    "prompt": "white martial arts gi jacket wrapped closed and neatly overlapped up to the collarbone, plain white t-shirt underneath, black belt tied at the waist, white gi pants, opaque fabric"
    }
   ],
   "light": [
@@ -4134,6 +4142,10 @@
    {
     "name": "シャツを肩から落として笑う",
     "prompt": "standing at the water's edge, open shirt slipped down off both shoulders, one hand loosely in front of her waist, bright smile"
+   },
+   {
+    "name": "女王様：大理石の柱にもたれて、スリットから片脚を出す",
+    "prompt": "leaning back against a marble pillar, one hand on her hip, the other resting on her thigh, one leg stepping forward through the gown's slit, chin slightly raised"
    }
   ],
   "cam": [
