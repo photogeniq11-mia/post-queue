@@ -2722,6 +2722,30 @@
    {
     "name": "ブラウンのリブカーデ（黒レースの縁取り）＋黒キャミ",
     "prompt": "brown ribbed knit cardigan buttoned up, V neckline trimmed with black lace and black knit edging, black camisole underneath, thin black halter string at the neck, opaque fabric"
+   },
+   {
+    "name": "ベージュ×ブラウンのボーダーのリブニットミニワンピ（オフショル）",
+    "prompt": "beige and dark brown striped ribbed knit off-shoulder mini dress with long sleeves, fitted, opaque fabric, small pendant necklace, brown leather shoulder bag"
+   },
+   {
+    "name": "ボルドーのホルターのラップワンピ（金のリングベルト）",
+    "prompt": "burgundy jersey halter wrap midi dress with a modest crossover neckline, ruched waist with a small gold ring belt, side slit, opaque fabric, gold hoop earrings"
+   },
+   {
+    "name": "白のノースリーブのリブモックネック（クロップ）＋グレーのジャケット（肩落とし）",
+    "prompt": "white sleeveless ribbed mock-neck crop top, light grey zip-up nylon jacket slipped off the shoulders, white high-waisted pants, opaque fabric"
+   },
+   {
+    "name": "黒のリブのジップトップ＋デニムショーパン＋ロングブーツ",
+    "prompt": "black ribbed long-sleeve zip-up top zipped up to the collarbone, denim mini shorts, black knee-high buckle boots, black quilted chain shoulder bag, small diamond pendant necklace"
+   },
+   {
+    "name": "白のストラップ付き長袖クロップ＋白のショーパン（セットアップ）",
+    "prompt": "white fitted long-sleeve crop top with a strappy square neckline, matching white high-waisted shorts, opaque fabric"
+   },
+   {
+    "name": "オリーブの三角ひもビキニ",
+    "prompt": "olive green triangle string bikini with halter ties and side ties, fully lined"
    }
   ],
   "light": [
@@ -4058,6 +4082,18 @@
    {
     "name": "低い塀に座って後ろ姿、肩越しに下を見る",
     "prompt": "sitting on a low stone wall seen from behind, hands resting on the wall beside her, high ponytail, looking down over her shoulder with a soft smile"
+   },
+   {
+    "name": "ガードレールに両腕をかけてもたれる",
+    "prompt": "leaning back against a metal railing with both arms resting on it, relaxed shoulders, soft smile at the camera"
+   },
+   {
+    "name": "車のシートにもたれて指を唇に",
+    "prompt": "reclining sideways on a car back seat, fingertips lightly touching her lips, eyes looking down and away"
+   },
+   {
+    "name": "日焼け止めを手のひらで広げる",
+    "prompt": "standing on the beach rubbing sunscreen between her palms, looking off to the side"
    }
   ],
   "cam": [

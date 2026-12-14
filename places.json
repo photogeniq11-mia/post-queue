@@ -1249,6 +1249,30 @@
    "prompt": "cozy bedroom with soft white sheer curtains, fluffy plush toys and a vase of pampas grass, bright soft daylight",
    "group": "室内",
    "line": "ぬいぐるみに囲まれて、だらだらの日"
+  },
+  {
+   "name": "プリの写真だらけの壁（鏡の前）",
+   "prompt": "small room with a wall covered in photo booth sticker photos and polaroids, a full-length mirror, a purple curtain",
+   "group": "室内",
+   "line": "プリの壁、思い出だらけ"
+  },
+  {
+   "name": "夜のブランド街の交差点",
+   "prompt": "busy city crosswalk at night in front of glowing luxury storefronts, yellow road markings, a red pole and a metal railing, crowds in the background",
+   "group": "街",
+   "line": "夜の街、ちょっとだけ背のびして"
+  },
+  {
+   "name": "黒い木の壁の前",
+   "prompt": "in front of a dark black wooden panel wall, dim moody light",
+   "group": "室内",
+   "line": "暗い壁の前で、ひと呼吸"
+  },
+  {
+   "name": "夜の車の後部座席（アンビエントライト）",
+   "prompt": "back seat of a luxury car at night, cream leather seats, a purple ambient light strip on the door, city lights outside the window",
+   "group": "室内",
+   "line": "帰りの車、ちょっとだけ眠い"
   }
  ]
 }
