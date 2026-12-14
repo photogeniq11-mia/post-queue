@@ -356,17 +356,22 @@ def make_reel(frames, path, sec=2.5, fade=0.4, fps=30, hook=None):
 
 
 # ---------- キャプション ----------
-def caption(who, swim, prompt=""):
+def caption(who, swim, prompt="", avoid=""):
     caps, tags = CONF["キャプション"], CONF["ハッシュタグ"]
     scene = scene_of(prompt)
     if who != "mia" and CONF.get("lei_hina_はmiaの口調", False):
         pool = caps.get("mia_から_" + who, [])
         tg = tags["mia"][:1] + tags.get(who, [])[:1] + tags["mia"][1:]
     else:
-        pool = CONF.get("キャプション_場所", {}).get(who, {}).get(scene, []) if scene else []
+        place = CONF.get("キャプション_場所", {}).get(who, {})
+        # 水着のときは「場所_水着」→「場所」の順。場所のキャプションが服の話なら、水着の一般のキャプションを先に
+        pool = (place.get(scene + "_水着", []) if (scene and swim) else [])
+        if not pool and scene and not (swim and scene in CONF.get("水着に合わない場所のキャプション", [])):
+            pool = place.get(scene, [])
         pool = pool or (caps.get(who + "_水着", []) if swim else []) or caps.get(who, [])
         tg = tags.get(who, [])
-    line = random.choice(pool) if pool else ""
+    cand = [x for x in pool if x.split("\n")[0] != (avoid or "").split("\n")[0]] or pool
+    line = random.choice(cand) if cand else ""
     limit = int(CONF.get("ハッシュタグの上限", 5))
     own = list(dict.fromkeys(tg))
     common = [t for t in tags["共通"] if t not in own]
