@@ -11,6 +11,7 @@
 
   python drive_kit.py --check   … 仕事があるかだけ調べる（ライブラリ不要）
   python drive_kit.py           … 仕上げて予約する
+  python drive_kit.py --sheet   … 投稿一覧だけを最新の queue／done に合わせる（workflow の最後に毎回動かす）
 """
 import os, sys, json, time, random, re, hashlib, shutil, tempfile, datetime, subprocess
 import urllib.request, urllib.parse, urllib.error
@@ -142,9 +143,13 @@ class Drive:
         return self.call("GET", f"{self.API}/files/{fid}", {"alt": "media"}, want="bytes").decode("utf-8", "replace")
 
 
+def root_id(dr):
+    return os.environ.get("GDRIVE_ROOT_ID") or dr.folder(DC.get("親フォルダ名", "mia投稿"), "root")
+
+
 def layout(dr):
     """mia投稿／月〜日・できあがり・済み・要確認 をそろえて、その ID を返す"""
-    root = os.environ.get("GDRIVE_ROOT_ID") or dr.folder(DC.get("親フォルダ名", "mia投稿"), "root")
+    root = root_id(dr)
     ids = {"root": root}
     for n in list(WD) + ["できあがり", "済み", "要確認"]:
         ids[n] = dr.folder(n, root)
@@ -371,7 +376,7 @@ def make_xlsx(sheets):
 
 
 def update_sheet(dr, ids):
-    """mia投稿 フォルダに Google スプレッドシート「投稿一覧」を置き、中身が変わったときだけ書きかえる（2枚目は「まとめ」）"""
+    """mia投稿 フォルダに Google スプレッドシート「投稿一覧」を置き、中身が変わったときだけ書きかえる（2枚目は「まとめ」）。できたら True"""
     try:
         ins = load_insights()
         rows, posts = sheet_rows(ins)
@@ -382,7 +387,8 @@ def update_sheet(dr, ids):
         j = dr.call("GET", f"{dr.API}/files", {"q": q, "fields": "files(id,appProperties)"})
         f = (j.get("files") or [None])[0]
         if f and (f.get("appProperties") or {}).get("h") == h:
-            return
+            print("投稿一覧は最新です")
+            return True
         raw = make_xlsx(sheets)
         mime = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
         old = None
@@ -405,8 +411,10 @@ def update_sheet(dr, ids):
             if old:  # 新しいほうができてから、古いほうを消す
                 dr.call("DELETE", f"{dr.API}/files/{old['id']}", want="raw")
         print("投稿一覧を書きかえました")
+        return True
     except Exception as e:
         print(f"投稿一覧は書きかえられませんでした：{e}")
+        return False
 
 
 def redo(dr, ids):
@@ -651,9 +659,14 @@ def main():
         print("GDRIVE_AUTH が Secrets にないので、何もしません")
         return
     dr = Drive(auth)
+    if "--sheet" in sys.argv:
+        # 予約や投稿の記録が終わったあとの中身で書く（途中でほかの workflow が push した分も取りこむ）
+        subprocess.run(["git", "pull", "--rebase", "--autostash"], check=False)
+        if not update_sheet(dr, {"root": root_id(dr)}):
+            sys.exit(1)
+        return
     ids = layout(dr)
     redo(dr, ids)
-    update_sheet(dr, ids)
     now = datetime.datetime.now(datetime.timezone.utc)
     jobs = find_jobs(dr, ids, now)
 

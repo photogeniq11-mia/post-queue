@@ -61,14 +61,53 @@ def is_swim(prompt):
     return bool(re.search(r"bikini|swimsuit|tankini", (prompt or "").lower()))
 
 
+# ---------- 場所 ----------
+PLACES = Path(__file__).resolve().parent / "places.json"  # Studio の場所の一覧。差しかえるだけで場所が増える
+_places = None
+
+
+def _norm(s):
+    return re.sub(r"\s*,\s*", ", ", re.sub(r"\s+", " ", (s or "").lower())).strip(" ,.")
+
+
+def places():
+    """places.json の場所（prompt の長い順）。読めないときは空にして、手書きの判定だけで動く"""
+    global _places
+    if _places is None:
+        try:
+            got = json.loads(PLACES.read_text(encoding="utf-8-sig"))["places"]
+            _places = sorted([x for x in got if x.get("name") and _norm(x.get("prompt"))],
+                             key=lambda x: len(_norm(x["prompt"])), reverse=True)
+        except Exception as e:
+            print(f"places.json を読めないので、手書きの判定を使います：{e}")
+            _places = []
+    return _places
+
+
+def place_of(prompt):
+    """プロンプトに prompt の文がそのまま入っている場所（いくつもあれば、いちばん長いもの）"""
+    p = _norm(prompt)
+    for x in places():
+        if re.search(r"(?<!\w)" + re.escape(_norm(x["prompt"])) + r"(?!\w)", p):
+            return x
+    return None
+
+
 def scene_of(prompt):
-    p = (prompt or "").lower() + " "
+    """場所の名前。places.json で見つからないときは、手書きの「場所の見分け方」を使う"""
+    x = place_of(prompt)
+    return x["name"] if x else next(iter(old_scenes(prompt)), None)
+
+
+def old_scenes(prompt):
+    """手書きの「場所の見分け方」に当てはまるもの（書いてある順）"""
+    p, out = (prompt or "").lower() + " ", []
     for name, pat in CONF.get("場所の見分け方", {}).items():
         # 単語として一致したときだけ（skin の中の ski、headroom の中の room などを拾わない）
         alts = [x.strip() for x in pat.split("|") if x.strip()]
         if alts and re.search(r"\b(?:" + "|".join(alts) + r")(?:s|es)?\b", p):
-            return name
-    return None
+            out.append(name)
+    return out
 
 
 # ---------- 露出チェック ----------
@@ -356,18 +395,55 @@ def make_reel(frames, path, sec=2.5, fade=0.4, fps=30, hook=None):
 
 
 # ---------- キャプション ----------
+def scene_keys(x):
+    """places.json の場所 x に使うキットの場所の名前を、(その場所そのもの, group に合うもの) で返す"""
+    old = old_scenes(x["prompt"])
+    own = [x["name"], re.sub(r"（.*?）", "", x["name"]).strip()]
+    own += [k for k in old if k in CONF.get("その場所だけのキャプション", [])]
+    group = CONF.get("グループのキャプション", {}).get(x.get("group"))
+    if not group:  # 知らない group のときは、手書きの判定にまかせる
+        return own, old[:1]
+    return own, [k for k in group if k in old][:1] or group[-1:]
+
+
+def from_line(line, again):
+    """Studio の一言から、mia の口調の短いキャプションをいくつか作る（again は同じ写真の再投稿）"""
+    line, out = line.strip(), []
+    for f in CONF.get("一言の形", {}).get("再投稿" if again else "はじめて", []) or ["{一言}"]:
+        if not re.search(r"[\w）」]$", line):  # 一言が絵文字や句点で終わるときは、絵文字を重ねない
+            f = re.sub(r"(?<=\{一言\})[^\w\s]+", "", f)
+        out.append(f.replace("{一言}", line))
+    return out
+
+
+def scene_pool(who, swim, keys):
+    """keys の順に探して、最初に見つかった場所のキャプション。水着のときは「場所_水着」→「場所」の順"""
+    place = CONF.get("キャプション_場所", {}).get(who, {})
+    for k in keys:
+        pool = place.get(k + "_水着", []) if swim else []
+        # 場所のキャプションが服の話なら、水着のときは使わない
+        if not pool and not (swim and k in CONF.get("水着に合わない場所のキャプション", [])):
+            pool = place.get(k, [])
+        if pool:
+            return pool
+    return []
+
+
 def caption(who, swim, prompt="", avoid=""):
     caps, tags = CONF["キャプション"], CONF["ハッシュタグ"]
-    scene = scene_of(prompt)
     if who != "mia" and CONF.get("lei_hina_はmiaの口調", False):
         pool = caps.get("mia_から_" + who, [])
         tg = tags["mia"][:1] + tags.get(who, [])[:1] + tags["mia"][1:]
     else:
-        place = CONF.get("キャプション_場所", {}).get(who, {})
-        # 水着のときは「場所_水着」→「場所」の順。場所のキャプションが服の話なら、水着の一般のキャプションを先に
-        pool = (place.get(scene + "_水着", []) if (scene and swim) else [])
-        if not pool and scene and not (swim and scene in CONF.get("水着に合わない場所のキャプション", [])):
-            pool = place.get(scene, [])
+        x = place_of(prompt)
+        if x:
+            own, group = scene_keys(x)
+            pool = scene_pool(who, swim, own)
+            if not pool and who == "mia" and (x.get("line") or "").strip():  # 一言は mia の口調なので、ほかのキャラには使わない
+                pool = from_line(x["line"], again=bool(avoid))
+            pool = pool or scene_pool(who, swim, group)
+        else:
+            pool = scene_pool(who, swim, old_scenes(prompt)[:1])
         pool = pool or (caps.get(who + "_水着", []) if swim else []) or caps.get(who, [])
         tg = tags.get(who, [])
     cand = [x for x in pool if x.split("\n")[0] != (avoid or "").split("\n")[0]] or pool

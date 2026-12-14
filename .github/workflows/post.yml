@@ -14,11 +14,20 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 順番待ちのあいだに変わった分も入れる（古い queue のまま二重に投稿しないように）
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: publish
+        id: publish
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python publish.py
+      - name: sheet
+        if: always() && steps.publish.outputs.changed == '1'
+        continue-on-error: true   # 一覧が書けなくても、投稿は成功のままにする
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python drive_kit.py --sheet

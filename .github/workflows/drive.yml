@@ -2,6 +2,9 @@ name: drive-kit
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
+  push:   # 手で直したときも、投稿一覧をすぐ合わせる
+    branches: [main]
+    paths: ["queue/**", "done/**", "failed/**", "drive_kit.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +18,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 順番待ちのあいだに変わった分も入れる（指定しないと、呼ばれた時点の古い中身になる）
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -35,3 +40,8 @@ jobs:
           GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python drive_kit.py
+      - name: sheet
+        if: always()
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python drive_kit.py --sheet

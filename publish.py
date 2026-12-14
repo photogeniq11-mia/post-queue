@@ -166,6 +166,9 @@ def main():
                 pj.write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
         changed = True
     if changed:
+        if os.environ.get("GITHUB_OUTPUT"):  # 変わったときだけ、workflow の最後で投稿一覧を書きかえる
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write("changed=1\n")
         subprocess.run(["git", "config", "user.name", "post-bot"], check=True)
         subprocess.run(["git", "config", "user.email", "post-bot@users.noreply.github.com"], check=True)
         subprocess.run(["git", "add", "-A"], check=True)
