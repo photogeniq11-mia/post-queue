@@ -1273,6 +1273,24 @@
    "prompt": "back seat of a luxury car at night, cream leather seats, a purple ambient light strip on the door, city lights outside the window",
    "group": "室内",
    "line": "帰りの車、ちょっとだけ眠い"
+  },
+  {
+   "name": "板張りの壁と革のソファ",
+   "prompt": "small room with a weathered wooden plank wall and a worn brown leather sofa, soft dim light",
+   "group": "室内",
+   "line": "板張りの部屋、なんか落ち着く"
+  },
+  {
+   "name": "夜のレンガの壁ぞいの歩道",
+   "prompt": "sidewalk along a brick wall at night, city street lights and buildings in the background",
+   "group": "街",
+   "line": "夜の歩道、レンガの壁がいい感じ"
+  },
+  {
+   "name": "ステッカーだらけの赤い自販機の前（路地）",
+   "prompt": "narrow Tokyo side street, a red vending machine covered in stickers, dark tiled wall beside it, daytime",
+   "group": "街",
+   "line": "ステッカーだらけの自販機、好きなやつ"
   }
  ]
 }

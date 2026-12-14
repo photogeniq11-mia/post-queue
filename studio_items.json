@@ -2746,6 +2746,22 @@
    {
     "name": "オリーブの三角ひもビキニ",
     "prompt": "olive green triangle string bikini with halter ties and side ties, fully lined"
+   },
+   {
+    "name": "黒のフリルのワンピース水着（サイドカットアウト）",
+    "prompt": "black one-piece swimsuit with sheer ruffle straps and a ruffled sweetheart neckline, small side cutouts at the waist, fully lined, white flower hair clip"
+   },
+   {
+    "name": "白のクロップ丈の長袖ブラウス＋白のフリルのショーパン",
+    "prompt": "white cropped long-sleeve blouse buttoned up to the chest, white ruffle-hem shorts, silver beaded bracelet, opaque fabric"
+   },
+   {
+    "name": "クリーム×黒ラインのビスチェ＋黒のフリルミニ＋レザージャケット",
+    "prompt": "cream bustier top with black piping and boning, fully covering the chest, black ruffled mini skirt, black leather jacket carried in one hand, opaque fabric"
+   },
+   {
+    "name": "黒レースのキャミ（十字架）＋黒ショーパン＋ファーのレッグウォーマー＋厚底",
+    "prompt": "black velvet camisole with lace trim and a small silver cross charm, black shorts, black fluffy fur leg warmers, black chunky platform shoes, purple inner hair color streaks"
    }
   ],
   "light": [
@@ -4094,6 +4110,22 @@
    {
     "name": "日焼け止めを手のひらで広げる",
     "prompt": "standing on the beach rubbing sunscreen between her palms, looking off to the side"
+   },
+   {
+    "name": "上から自撮り（ソファにもたれて）",
+    "prompt": "taking a selfie from slightly above with an outstretched arm, leaning back on a sofa, looking up into the camera"
+   },
+   {
+    "name": "両手を顔の横で広げて笑う",
+    "prompt": "both open hands raised beside her face, bright smile at the camera"
+   },
+   {
+    "name": "腰に手を当てて、ジャケットを片手に下げる",
+    "prompt": "standing sideways, one hand on her hip, a jacket hanging from the other hand, looking at the camera"
+   },
+   {
+    "name": "しゃがんで両腕をひざにのせる",
+    "prompt": "squatting low with both forearms resting on her knees, looking straight at the camera"
    }
   ],
   "cam": [
