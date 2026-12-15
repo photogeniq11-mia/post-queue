@@ -2966,6 +2966,30 @@
    {
     "name": "カクテル：エメラルドの羽根すそのドレス",
     "prompt": "emerald green crepe midi cocktail dress with a feather-trimmed hem, high neckline, long sleeves, gold heels"
+   },
+   {
+    "name": "グレーのリブ三角ビキニ＋グレーのニットベスト（前を開く）",
+    "prompt": "grey ribbed triangle bikini, fully lined, under a grey sleeveless knit vest worn open with the buttons undone, black bikini bottom"
+   },
+   {
+    "name": "白のギャザーのホルター三角ビキニ",
+    "prompt": "white ruched halter triangle bikini with thin ties, high-cut bottom, fully lined, drop earrings"
+   },
+   {
+    "name": "黒地に桜柄の三角ひもビキニ",
+    "prompt": "black triangle string bikini with a pale pink cherry blossom print, side-tie bottom, fully lined"
+   },
+   {
+    "name": "白地に花と鳥柄のシャツ＋白タンク＋デニム",
+    "prompt": "white long-sleeve shirt with a colorful flower and bird print worn open over a fitted white tank top, low-rise light blue jeans, opaque fabric"
+   },
+   {
+    "name": "セージグリーンの三角ビキニ",
+    "prompt": "sage green triangle bikini, fully lined, simple and soft"
+   },
+   {
+    "name": "青×オレンジの柄の三角ビキニ（クロスのひも）＋黄色のかぎ編み",
+    "prompt": "blue white and orange abstract print triangle bikini with straps crossing around the waist, fully lined, a loose yellow chunky crochet knit cover-up draped over the shoulders"
    }
   ],
   "light": [
@@ -4522,6 +4546,22 @@
    {
     "name": "ドレス：裾を大きくひるがえす",
     "prompt": "sweeping her long skirt to one side with one arm, fabric frozen flowing in the air, body leaning slightly back"
+   },
+   {
+    "name": "羽織りの前を両手で広げて笑う",
+    "prompt": "standing, holding both edges of her open top with her hands, bright cheerful smile at the camera"
+   },
+   {
+    "name": "ホルターのひもを指でつまむ",
+    "prompt": "standing in a slight contrapposto pose, fingers lightly holding the halter strap at the center of her chest, chin lowered, confident gaze"
+   },
+   {
+    "name": "木の柱にもたれて見つめる",
+    "prompt": "leaning her shoulder against a wooden pillar, head tilted against it, calm direct gaze into the lens"
+   },
+   {
+    "name": "羽織りを頬までたぐり寄せて笑う",
+    "prompt": "pulling the edge of a loose knit cover-up up to her cheek with one hand, head tilted, big bright smile"
    }
   ],
   "cam": [

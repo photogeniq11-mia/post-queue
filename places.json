@@ -1387,6 +1387,48 @@
    "prompt": "inside a car parked by the beach at night, black leather seat, dark sea with white waves and distant harbor lights seen through the side window",
    "group": "室内",
    "line": "夜の海、車の中から聞いてる"
+  },
+  {
+   "name": "窓辺のレースカーテン（朝の部屋）",
+   "prompt": "bright room by a large window with sheer white lace curtains, soft morning daylight",
+   "group": "室内",
+   "line": "朝の窓辺、カーテン越しの光"
+  },
+  {
+   "name": "赤い窓枠のビーチハウスのテラス",
+   "prompt": "terrace of a beach house with red window frames, tiled floor, bright sunny day",
+   "group": "海・プール",
+   "line": "ビーチハウスのテラス、日差しが強い"
+  },
+  {
+   "name": "夕方の庭（ゴールデンアワー）",
+   "prompt": "garden at golden hour, warm low sunlight through trees, blurred greenery and a wrought iron chair",
+   "group": "街",
+   "line": "夕方の庭、光が全部オレンジ"
+  },
+  {
+   "name": "和室の茶卓（行灯と桜の枝）",
+   "prompt": "traditional japanese room at night with a low dark wooden tea table, a black iron teapot, a paper lantern and white cherry blossom branches",
+   "group": "室内",
+   "line": "行灯と桜、静かな夜"
+  },
+  {
+   "name": "緑の木陰の柱のそば",
+   "prompt": "shaded veranda beside a dark wooden pillar, lush green trees behind, dappled summer light",
+   "group": "街",
+   "line": "木陰、風が気持ちいい"
+  },
+  {
+   "name": "天蓋付きベッドの部屋（白い蚊帳）",
+   "prompt": "bright bedroom with a canopy bed draped in sheer white netting, a woven pendant lamp, soft daylight",
+   "group": "室内",
+   "line": "天蓋のベッド、ちょっとお姫様"
+  },
+  {
+   "name": "グレーの壁と二つの窓の寝室",
+   "prompt": "quiet bedroom with blue-grey walls, two tall white-framed frosted windows, white waffle bedspread, soft diffused daylight",
+   "group": "室内",
+   "line": "グレーの部屋、静かな午後"
   }
  ]
 }
