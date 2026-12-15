@@ -4450,6 +4450,78 @@
    {
     "name": "ムーディー（アップ）：目を伏せて息をつく",
     "prompt": "extreme close-up portrait, eyes cast down, long lashes visible, lips slightly parted as if breathing out"
+   },
+   {
+    "name": "ドレス：背中を見せて横顔",
+    "prompt": "standing with her back to the camera, face turned in profile over her shoulder, long skirt trailing behind her"
+   },
+   {
+    "name": "ドレス：くるりと回る",
+    "prompt": "spinning in place, skirt swirling wide around her in motion, body caught mid-turn"
+   },
+   {
+    "name": "ドレス：裾をつかんで去りぎわに振り向く",
+    "prompt": "hurrying away with her back to the camera, holding up her long skirt with one hand, glancing back over her shoulder"
+   },
+   {
+    "name": "ドレス：大階段に腰かける",
+    "prompt": "sitting sideways on the steps of the grand staircase, skirt spilling down the stairs, one elbow on her knee, chin resting on her hand"
+   },
+   {
+    "name": "ドレス：手すりにもたれて見下ろす",
+    "prompt": "leaning both forearms on the staircase balustrade, looking down at the hall below"
+   },
+   {
+    "name": "ドレス：長椅子にもたれて横たわる",
+    "prompt": "reclining on a velvet chaise longue, one arm draped over the backrest, skirt flowing down to the floor"
+   },
+   {
+    "name": "ドレス：床に座って裾を広げる",
+    "prompt": "sitting on the floor with her skirt spread in a wide circle around her, hands resting lightly in the fabric"
+   },
+   {
+    "name": "ドレス：鏡の前でイヤリングをつける",
+    "prompt": "putting on an earring in front of an ornate gold mirror, head tilted to one side, her reflection visible"
+   },
+   {
+    "name": "ドレス：長い手袋を直す",
+    "prompt": "wearing long satin opera gloves, pulling one glove up to her elbow, looking down at her hand"
+   },
+   {
+    "name": "ドレス：ネックレスを留める",
+    "prompt": "fastening a necklace behind her neck with both hands, head slightly bowed, face in profile"
+   },
+   {
+    "name": "ドレス：カーテンを開けて外を見る",
+    "prompt": "standing beside a tall window, drawing a heavy curtain aside with one hand, looking out, soft light on her profile"
+   },
+   {
+    "name": "ドレス：ピアノに寄りかかる",
+    "prompt": "leaning back against a black grand piano, both hands resting on its edge, ankles crossed"
+   },
+   {
+    "name": "ドレス：裾を引いて横切る",
+    "prompt": "walking past the camera in full profile, long skirt trailing behind her on the floor, arms relaxed"
+   },
+   {
+    "name": "ドレス：椅子でヒールを脱ぐ",
+    "prompt": "sitting on a velvet armchair, leaning down to slip off one high heel, skirt gathered in her other hand"
+   },
+   {
+    "name": "ドレス：ワルツの手を差しのべる",
+    "prompt": "one hand held out to the side as if beginning a waltz, the other hand lifting her skirt, body turning gracefully"
+   },
+   {
+    "name": "ドレス：仮面を顔の横に",
+    "prompt": "holding a black lace masquerade mask beside her cheek, cool gaze at the camera"
+   },
+   {
+    "name": "ドレス：一輪の薔薇に顔を寄せる",
+    "prompt": "holding a single dark red rose close to her face, eyes cast down"
+   },
+   {
+    "name": "ドレス：裾を大きくひるがえす",
+    "prompt": "sweeping her long skirt to one side with one arm, fabric frozen flowing in the air, body leaning slightly back"
    }
   ],
   "cam": [
