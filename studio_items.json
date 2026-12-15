@@ -2834,6 +2834,18 @@
    {
     "name": "黒のロングコート＋赤のニット",
     "prompt": "long black wool coat over a deep red fine knit sweater, black trousers"
+   },
+   {
+    "name": "レモンイエローのかぎ編みニット＋白キャミ＋デニム",
+    "prompt": "lemon yellow open-knit crochet sweater layered over an opaque white camisole, straight-leg blue jeans"
+   },
+   {
+    "name": "白の花と鳥柄のシャツ（ボタンを留める）＋デニム",
+    "prompt": "white long-sleeve shirt with a colorful botanical flower and bird print, buttoned up, opaque fabric, straight-leg blue jeans"
+   },
+   {
+    "name": "ライトグレーのヘンリーネックT＋黒ワイドパンツ",
+    "prompt": "light gray ribbed henley t-shirt, buttoned up, black wide-leg trousers"
    }
   ],
   "light": [
@@ -2996,6 +3008,14 @@
    {
     "name": "深紅の光ひとつ（漆黒）",
     "prompt": "a single deep red light from one side painting her face and hair in crimson, the other side falling into black, pitch black background, crushed rich velvety blacks, low-key photography, cinematic"
+   },
+   {
+    "name": "くすみブルーのやわらかい横光",
+    "prompt": "soft diffused light from one side, muted blue-gray tones, gentle shadow falloff, quiet calm mood"
+   },
+   {
+    "name": "蜂蜜色の低い逆光",
+    "prompt": "low warm honey-gold backlight, amber tones, glowing edge light on her hair, creamy background bokeh"
    }
   ],
   "pose": [

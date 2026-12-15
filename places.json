@@ -1351,6 +1351,36 @@
    "prompt": "in front of heavy black velvet curtains that disappear into darkness",
    "group": "室内",
    "line": "黒い幕の前で、静かに"
+  },
+  {
+   "name": "青灰色の壁と白い窓の部屋",
+   "prompt": "quiet room with muted blue-gray walls and white-framed frosted glass windows, white crown molding",
+   "group": "室内",
+   "line": "静かな色の部屋。窓の光だけで足りる"
+  },
+  {
+   "name": "籐のランプと白い布のリゾート部屋",
+   "prompt": "airy resort room with pale yellow-green walls, a dark woven rattan pendant lamp and draped white gauze curtains",
+   "group": "室内",
+   "line": "白い布がゆれる部屋で、のんびり"
+  },
+  {
+   "name": "黒い柱と緑の庭の軒先",
+   "prompt": "under the eaves of an old house beside a dark wooden pillar, lush green garden in the background",
+   "group": "街",
+   "line": "柱にもたれて、庭の緑をながめる"
+  },
+  {
+   "name": "行灯と茶器のある和の部屋",
+   "prompt": "dim Japanese-style room with a glowing paper lantern, a black teapot on a low dark wooden table, white blossom branches in a vase",
+   "group": "室内",
+   "line": "お茶を一杯。灯りがやわらかい"
+  },
+  {
+   "name": "赤い窓枠のテラス",
+   "prompt": "sunny paved terrace in front of a building with large red-framed glass windows",
+   "group": "街",
+   "line": "赤い窓枠がかわいくて、ここで立ち止まった"
   }
  ]
 }
