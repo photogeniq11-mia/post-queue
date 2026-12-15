@@ -4594,6 +4594,18 @@
    {
     "name": "プールの縁に腰かけて、片手をつく",
     "prompt": "sitting on the edge of the pool, body turned slightly, thighs together in the foreground, one hand planted beside her hip"
+   },
+   {
+    "name": "くびれを見せて立つ",
+    "prompt": "standing with her weight on one leg, hips tilted to one side, one hand on her narrow waist, upper body leaning slightly the other way, strong S-curve silhouette"
+   },
+   {
+    "name": "腰をひねって振り向く",
+    "prompt": "standing turned three-quarters away, waist twisted back toward the camera, face and chest turned to the viewer, S-curve silhouette, one hand on her hip"
+   },
+   {
+    "name": "片ひざをソファにのせる",
+    "prompt": "one knee resting on a low sofa, hips tilted, one hand on the sofa back, torso turned toward the camera, arched posture"
    }
   ],
   "cam": [
