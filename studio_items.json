@@ -2894,6 +2894,78 @@
    {
     "name": "夜会：薄紫のシフォンのドレス",
     "prompt": "pale lavender-gray chiffon evening gown with delicate crystal straps, softly pleated bodice, flowing floor-length skirt, fully lined"
+   },
+   {
+    "name": "年代：1920年代のフラッパードレス",
+    "prompt": "1920s art deco flapper evening gown, black and gold beaded geometric pattern, swaying fringe hem, dropped waist, opaque lining"
+   },
+   {
+    "name": "年代：1950年代のニュールックのドレス",
+    "prompt": "1950s new look midi cocktail dress, black satin, nipped waist, wide circle skirt, square neckline"
+   },
+   {
+    "name": "年代：1970年代のプリーツのドレス",
+    "prompt": "1970s gold lame pleated evening gown, high halter neckline, long flowing pleats, fully lined"
+   },
+   {
+    "name": "年代：リージェンシー風エンパイアのドレス",
+    "prompt": "regency empire-waist gown, pale blue silk with silver embroidery, short puff sleeves, long straight skirt, fully lined"
+   },
+   {
+    "name": "年代：ヴィクトリアンゴシックのドレス",
+    "prompt": "victorian gothic gown, black velvet and lace, high lace collar, puffed shoulders, bustled long skirt, fully lined"
+   },
+   {
+    "name": "年代：ロココ風のドレス",
+    "prompt": "rococo court gown, dusty rose and cream brocade, ribbon-trimmed bodice, wide panniered skirt, elbow ruffles"
+   },
+   {
+    "name": "異国：黒×金龍のロングチャイナドレス",
+    "prompt": "black silk floor-length qipao gown with gold dragon embroidery, mandarin collar, cap sleeves"
+   },
+   {
+    "name": "異国：着物地の和モダンドレス",
+    "prompt": "modern evening gown made of black japanese kimono silk with gold and crimson crane pattern, wide obi-style sash, long skirt"
+   },
+   {
+    "name": "異国：アラビアンナイト風のドレス",
+    "prompt": "deep teal silk kaftan-style gown with gold embroidered trim, wide flowing sleeves, jeweled belt, floor-length"
+   },
+   {
+    "name": "素材：黒レザーのビスチェとサテンのドレス",
+    "prompt": "evening gown with a structured black leather bustier bodice and a long black satin skirt, fully lined"
+   },
+   {
+    "name": "素材：虹色オーロラのオーガンザのドレス",
+    "prompt": "iridescent pearl organza gown shimmering in blue and violet, opaque lining, sculptural ruffled skirt"
+   },
+   {
+    "name": "素材：液体メタルのシルバードレス",
+    "prompt": "liquid silver metallic column gown, cowl neckline, long sleeves, molten chrome-like drape, floor-length"
+   },
+   {
+    "name": "素材：花びらを重ねたドレス",
+    "prompt": "gown built from hundreds of layered dark red silk rose petals, fitted bodice, full floor-length skirt"
+   },
+   {
+    "name": "素材：ミカドシルクの彫刻的なドレス",
+    "prompt": "architectural black and white mikado silk gown, sharp sculptural folds, asymmetric neckline, floor-length"
+   },
+   {
+    "name": "カクテル：深紅のベルベットのひざ丈ドレス",
+    "prompt": "crimson velvet knee-length cocktail dress, long sleeves, boat neckline, black satin heels"
+   },
+   {
+    "name": "カクテル：黒のタキシードドレス",
+    "prompt": "black tuxedo blazer dress, satin lapels, knee-length, white silk camisole underneath, black heels"
+   },
+   {
+    "name": "カクテル：ネイビーのサテンのアシンメトリードレス",
+    "prompt": "navy satin asymmetric midi cocktail dress, one long sleeve, draped waist, silver heels"
+   },
+   {
+    "name": "カクテル：エメラルドの羽根すそのドレス",
+    "prompt": "emerald green crepe midi cocktail dress with a feather-trimmed hem, high neckline, long sleeves, gold heels"
    }
   ],
   "light": [
