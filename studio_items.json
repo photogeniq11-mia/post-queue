@@ -2806,6 +2806,34 @@
    {
     "name": "黒のモヘアのニット",
     "prompt": "fuzzy black mohair knit sweater, black slim trousers"
+   },
+   {
+    "name": "深紅のベルベットのハイネック長袖トップ",
+    "prompt": "deep crimson red velvet long-sleeve high-neck fitted top, black slim trousers, soft velvet sheen"
+   },
+   {
+    "name": "深紅のベルベットのオフショルトップ",
+    "prompt": "deep crimson red velvet long-sleeve off-the-shoulder fitted top with a straight neckline across the upper chest, black slim trousers"
+   },
+   {
+    "name": "ワインレッドのベルベットのジャケット＋黒のタートル",
+    "prompt": "wine red velvet tailored jacket over a fitted black turtleneck, black trousers"
+   },
+   {
+    "name": "赤のサテンのボウタイブラウス",
+    "prompt": "deep red satin blouse with a soft bow at the neck, buttoned up, long sleeves, black trousers"
+   },
+   {
+    "name": "深紅のシルクシャツ（ボタンを留める）",
+    "prompt": "deep crimson silk shirt buttoned up to the collar, black slim trousers"
+   },
+   {
+    "name": "赤のリブニット（タートル）",
+    "prompt": "fitted deep red ribbed knit turtleneck sweater, black slim trousers"
+   },
+   {
+    "name": "黒のロングコート＋赤のニット",
+    "prompt": "long black wool coat over a deep red fine knit sweater, black trousers"
    }
   ],
   "light": [
@@ -2964,6 +2992,10 @@
    {
     "name": "弱いキーライトひとつ（漆黒）",
     "prompt": "one soft dim key light from the side at a low angle, gentle falloff from her face into black, pitch black background, crushed rich velvety blacks, low-key photography, deep shadows swallowing the edges of the frame, cinematic"
+   },
+   {
+    "name": "深紅の光ひとつ（漆黒）",
+    "prompt": "a single deep red light from one side painting her face and hair in crimson, the other side falling into black, pitch black background, crushed rich velvety blacks, low-key photography, cinematic"
    }
   ],
   "pose": [
