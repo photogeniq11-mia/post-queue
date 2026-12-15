@@ -5,6 +5,7 @@ queue/<フォルダ>/post.json を読み、予定時刻を過ぎたものを Ins
 """
 import os, sys, json, time, shutil, datetime, subprocess, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
+import threads_post
 
 TOKEN = os.environ.get("IG_TOKEN", "").strip()
 UID = os.environ.get("IG_USER_ID", "").strip()
@@ -14,6 +15,7 @@ ROOT = Path(__file__).resolve().parent
 QUEUE, DONE, FAILED = ROOT / "queue", ROOT / "done", ROOT / "failed"
 HOST = "https://graph.instagram.com" if TOKEN.startswith("IG") else "https://graph.facebook.com"
 MAX_TRY = 3
+START = time.time()
 
 
 def api(method, path, params=None):
@@ -149,6 +151,10 @@ def main():
             mid, link, story = publish(d.name, post)
             if story is not None:
                 rec["story"] = story
+            if time.time() - START < 15 * 60:  # 時間切れで記録を残せず二重投稿になるのを防ぐ
+                th = threads_post.send(post, [url_of(d.name, m) for m in post["media"]])
+                if th is not None:
+                    rec["threads"] = th
             rec.update(ok=True, media_id=mid, permalink=link,
                        posted_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
             DONE.mkdir(exist_ok=True)

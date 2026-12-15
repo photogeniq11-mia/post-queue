@@ -24,6 +24,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}   # 空なら Threads には出さない
         run: python publish.py
       - name: sheet
         if: always() && steps.publish.outputs.changed == '1'
