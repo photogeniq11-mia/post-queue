@@ -532,6 +532,14 @@ def process(dr, ids, job, work):
         pr = "" if is_vid else K.read_prompt(p)
         local.append({"f": f, "path": p, "video": is_vid, "prompt": pr, "who": K.who_from(pr, f["name"])})
 
+    # 投稿しない印（自分用に作った画像）：1枚でも入っていたら、そのフォルダは投稿せずに知らせる
+    marks = [m.lower() for m in K.CONF.get("投稿しない印", [])]
+    private = [x["f"]["name"] for x in local
+               if any(m in " ".join(((x["prompt"] or "") + " " + x["f"]["name"]).lower().split()) for m in marks)]
+    if private:
+        return {"hold": True, "wd": w, "reason": "投稿しない印のある画像が入っているので、投稿を止めました（この画像をフォルダから外すと、残りが投稿されます）",
+                "names": private}
+
     known = {x["who"] for x in local if x["who"]}
     if len(known) > 1:
         return {"hold": True, "wd": w, "reason": f"違うキャラが混ざっています（{'・'.join(sorted(known))}）",
