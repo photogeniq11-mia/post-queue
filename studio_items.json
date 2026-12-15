@@ -3016,6 +3016,10 @@
    {
     "name": "蜂蜜色の低い逆光",
     "prompt": "low warm honey-gold backlight, amber tones, glowing edge light on her hair, creamy background bokeh"
+   },
+   {
+    "name": "車内の暖色の灯り",
+    "prompt": "warm amber interior car light at night, soft golden highlights on her skin, deep dark shadows outside the window"
    }
   ],
   "pose": [

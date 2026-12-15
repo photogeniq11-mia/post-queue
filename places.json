@@ -1381,6 +1381,12 @@
    "prompt": "sunny paved terrace in front of a building with large red-framed glass windows",
    "group": "街",
    "line": "赤い窓枠がかわいくて、ここで立ち止まった"
+  },
+  {
+   "name": "夜の海辺の車の中",
+   "prompt": "inside a car parked by the beach at night, black leather seat, dark sea with white waves and distant harbor lights seen through the side window",
+   "group": "室内",
+   "line": "夜の海、車の中から聞いてる"
   }
  ]
 }
