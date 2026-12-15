@@ -2994,6 +2994,18 @@
    {
     "name": "夜会：黒のドレープとファーのドレス（アンティークゴールド）",
     "prompt": "black draped silk jersey evening gown with a wrapped V neckline, black faux fur stole over one shoulder, ornate antique gold pendant necklace, long antique gold openwork earrings, floor-length, fully lined"
+   },
+   {
+    "name": "シンプルな白T＋うすいブルーのスキニーデニム",
+    "prompt": "plain white crew-neck t-shirt with no print and no text, opaque cotton, regular fit, very pale light blue skinny jeans, slim fit to the ankles, white sneakers"
+   },
+   {
+    "name": "白T（前だけイン）＋うすいブルーのスキニー＋細ベルト",
+    "prompt": "plain white t-shirt with no print and no text, opaque cotton, front tucked in, very pale light blue skinny jeans, slim fit to the ankles, thin brown leather belt, bare ankles, beige flat shoes"
+   },
+   {
+    "name": "ゆるめの白T＋うすいブルーのスキニー＋黒パンプス",
+    "prompt": "slightly oversized plain white t-shirt with no print and no text, opaque thick cotton, sleeves rolled once, very pale light blue skinny jeans, slim fit to the ankles, black pointed-toe pumps"
    }
   ],
   "light": [
