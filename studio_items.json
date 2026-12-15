@@ -4582,6 +4582,18 @@
    {
     "name": "羽織りを頬までたぐり寄せて笑う",
     "prompt": "pulling the edge of a loose knit cover-up up to her cheek with one hand, head tilted, big bright smile"
+   },
+   {
+    "name": "浅い水に座って、太ももをそろえる",
+    "prompt": "sitting in shallow water facing the camera, thighs pressed together in the foreground, leaning back slightly on one hand, the other hand raised near her chin"
+   },
+   {
+    "name": "椅子に座って、太ももをそろえる",
+    "prompt": "sitting on a low chair facing the camera, thighs together in the foreground, one hand resting on her thigh, the other near her chin"
+   },
+   {
+    "name": "プールの縁に腰かけて、片手をつく",
+    "prompt": "sitting on the edge of the pool, body turned slightly, thighs together in the foreground, one hand planted beside her hip"
    }
   ],
   "cam": [
