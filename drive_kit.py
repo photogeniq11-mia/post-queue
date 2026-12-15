@@ -534,8 +534,15 @@ def process(dr, ids, job, work):
 
     # 投稿しない印（自分用に作った画像）：1枚でも入っていたら、そのフォルダは投稿せずに知らせる
     marks = [m.lower() for m in K.CONF.get("投稿しない印", [])]
-    private = [x["f"]["name"] for x in local
-               if any(m in " ".join(((x["prompt"] or "") + " " + x["f"]["name"]).lower().split()) for m in marks)]
+    def is_private(x):
+        name = x["f"]["name"].lower()
+        if any(m in name for m in marks):
+            return True
+        if re.search(r"_ok(?![a-z0-9])", name):  # TensorArt で「⬇」を選んで保存したもの（投稿に使ってよい）
+            return False
+        return any(m in " ".join((x["prompt"] or "").lower().split()) for m in marks)
+
+    private = [x["f"]["name"] for x in local if is_private(x)]
     if private:
         return {"hold": True, "wd": w, "reason": "投稿しない印のある画像が入っているので、投稿を止めました（この画像をフォルダから外すと、残りが投稿されます）",
                 "names": private}
