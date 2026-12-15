@@ -2948,6 +2948,22 @@
    {
     "name": "モノクロ調の窓明かり",
     "prompt": "soft single window light, desaturated nearly monochrome color grading, gentle film grain look, quiet melancholic mood"
+   },
+   {
+    "name": "顔だけの細いスポット（漆黒）",
+    "prompt": "a single narrow spotlight falling only on her face, everything else sinking into darkness, pitch black background, crushed rich velvety blacks, low-key photography, deep shadows swallowing the edges of the frame, cinematic"
+   },
+   {
+    "name": "一筋のスリット光（漆黒）",
+    "prompt": "a thin horizontal slit of light crossing her eyes, the rest of her face in deep shadow, pitch black background, crushed rich velvety blacks, low-key photography, deep shadows swallowing the edges of the frame, cinematic"
+   },
+   {
+    "name": "輪郭だけのリムライト（漆黒）",
+    "prompt": "only a thin edge of rim light outlining her hair, shoulder and jawline from behind, face softly lit by a very faint fill, pitch black background, crushed rich velvety blacks, low-key photography, deep shadows swallowing the edges of the frame, cinematic"
+   },
+   {
+    "name": "弱いキーライトひとつ（漆黒）",
+    "prompt": "one soft dim key light from the side at a low angle, gentle falloff from her face into black, pitch black background, crushed rich velvety blacks, low-key photography, deep shadows swallowing the edges of the frame, cinematic"
    }
   ],
   "pose": [

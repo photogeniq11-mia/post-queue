@@ -1339,6 +1339,18 @@
    "prompt": "bare room with a single window, plain wall, quiet minimal space",
    "group": "室内",
    "line": "窓ひとつ、それで十分"
+  },
+  {
+   "name": "漆黒の背景（光のない闇）",
+   "prompt": "pitch black void background, no visible walls or floor, total darkness around her",
+   "group": "室内",
+   "line": "闇の中で"
+  },
+  {
+   "name": "黒いベルベットの幕の前",
+   "prompt": "in front of heavy black velvet curtains that disappear into darkness",
+   "group": "室内",
+   "line": "黒い幕の前で、静かに"
   }
  ]
 }
