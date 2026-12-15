@@ -2774,6 +2774,38 @@
    {
     "name": "白の道着＋黒帯",
     "prompt": "white martial arts gi jacket wrapped closed and neatly overlapped up to the collarbone, plain white t-shirt underneath, black belt tied at the waist, white gi pants, opaque fabric"
+   },
+   {
+    "name": "黒のベルベットのハイネック長袖トップ",
+    "prompt": "black velvet long-sleeve high-neck fitted top, black slim trousers, soft velvet sheen"
+   },
+   {
+    "name": "黒のベルベットのオフショルトップ",
+    "prompt": "black velvet long-sleeve off-the-shoulder fitted top with a straight neckline across the upper chest, black slim trousers"
+   },
+   {
+    "name": "黒のベルベットのジャケット＋黒のタートル",
+    "prompt": "black velvet tailored jacket over a fitted black turtleneck, black trousers"
+   },
+   {
+    "name": "黒のレザージャケット＋黒のタートル",
+    "prompt": "black leather jacket over a fitted black turtleneck, black slim trousers"
+   },
+   {
+    "name": "黒のロングコート＋黒のニット",
+    "prompt": "long black wool coat over a black fine knit sweater, black trousers"
+   },
+   {
+    "name": "黒のリブニット（クルーネック）",
+    "prompt": "fitted black ribbed knit crew-neck sweater, black slim trousers"
+   },
+   {
+    "name": "黒のサテンのボウタイブラウス",
+    "prompt": "black satin blouse with a soft bow at the neck, buttoned up, long sleeves, black trousers"
+   },
+   {
+    "name": "黒のモヘアのニット",
+    "prompt": "fuzzy black mohair knit sweater, black slim trousers"
    }
   ],
   "light": [
@@ -2888,6 +2920,34 @@
    {
     "name": "行灯の灯り",
     "prompt": "warm soft glow of paper andon lanterns in a dim tatami room at night"
+   },
+   {
+    "name": "ブラインドの縞の光",
+    "prompt": "low warm dusk sunlight through window blinds casting striped shadows across her face and body, dim surroundings, cinematic muted colors"
+   },
+   {
+    "name": "窓の外の街の光（夜）",
+    "prompt": "dim interior at night, soft cool city glow from the window on one side of her face, bokeh of city lights, deep shadows, cinematic color grading"
+   },
+   {
+    "name": "キャンドルの灯りだけ",
+    "prompt": "warm flickering candlelight from below and the side, soft orange glow on her skin, deep dark shadows, intimate low-key mood"
+   },
+   {
+    "name": "スモーク越しのスポットライト",
+    "prompt": "single hard spotlight from above cutting through haze, visible light beam, face half in shadow, pitch black surroundings, high contrast"
+   },
+   {
+    "name": "雨の窓越しの光",
+    "prompt": "cool blue night light filtered through a rain-covered window, droplet shadows on her skin, soft blurred neon reflections, melancholic mood"
+   },
+   {
+    "name": "ランプひとつ（ドレッサー）",
+    "prompt": "single small warm lamp beside her, soft glow on one side of her face, the rest falling into darkness, reflection in the mirror"
+   },
+   {
+    "name": "モノクロ調の窓明かり",
+    "prompt": "soft single window light, desaturated nearly monochrome color grading, gentle film grain look, quiet melancholic mood"
    }
   ],
   "pose": [
@@ -4146,6 +4206,58 @@
    {
     "name": "女王様：大理石の柱にもたれて、スリットから片脚を出す",
     "prompt": "leaning back against a marble pillar, one hand on her hip, the other resting on her thigh, one leg stepping forward through the gown's slit, chin slightly raised"
+   },
+   {
+    "name": "ムーディー：窓辺にもたれる",
+    "prompt": "leaning her shoulder against the window frame, body turned toward the window, face turned back toward the camera with a still gaze"
+   },
+   {
+    "name": "ムーディー：壁に背をつけて顔だけこちら",
+    "prompt": "standing with her back against the wall, head turned toward the camera, chin slightly lowered"
+   },
+   {
+    "name": "ムーディー：髪をかき上げた手が顔にかかる",
+    "prompt": "one hand pushing her hair back from her forehead, fingers and wrist partly covering one side of her face, eyes looking into the lens"
+   },
+   {
+    "name": "ムーディー：頬杖",
+    "prompt": "sitting at a table, chin resting on one hand, head tilted slightly, quiet gaze into the lens"
+   },
+   {
+    "name": "ムーディー：椅子に浅く座って前かがみ",
+    "prompt": "sitting on the edge of a chair leaning forward, forearms resting on her knees, hands loosely clasped, looking up at the camera"
+   },
+   {
+    "name": "ムーディー：鏡越しにこちらを見る",
+    "prompt": "seen in a mirror reflection, her eyes meeting the camera through the mirror, shoulder toward the lens"
+   },
+   {
+    "name": "ムーディー：床に座って膝を抱える",
+    "prompt": "sitting on the floor hugging her knees, head resting sideways on her knees, gazing at the camera"
+   },
+   {
+    "name": "ムーディー（アップ）：指先で唇にふれる",
+    "prompt": "extreme close-up portrait, fingertips lightly touching her lower lip, eyes looking straight into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：髪越しにこちらを見る",
+    "prompt": "extreme close-up portrait, strands of hair falling across her face, one eye visible through the hair, gazing into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：あごに手をそえる",
+    "prompt": "close-up portrait, the back of her hand resting under her chin, head slightly tilted, calm intense gaze"
+   },
+   {
+    "name": "ムーディー（アップ）：顔は横、目だけこちら",
+    "prompt": "close-up portrait, face in profile, only her eyes turned toward the camera"
+   },
+   {
+    "name": "ムーディー（アップ）：肩越しの横顔",
+    "prompt": "close-up portrait from behind her shoulder, profile with her bare shoulder line in soft focus in the foreground"
+   },
+   {
+    "name": "ムーディー（アップ）：目を伏せて息をつく",
+    "prompt": "extreme close-up portrait, eyes cast down, long lashes visible, lips slightly parted as if breathing out"
    }
   ],
   "cam": [
@@ -4212,6 +4324,14 @@
    {
     "name": "景色ごと引き（顔がぶれやすい）",
     "prompt": "wide shot with scenery"
+   },
+   {
+    "name": "手前のボケ越し",
+    "prompt": "shot through a blurred dark foreground element, shallow depth of field, close framing"
+   },
+   {
+    "name": "半分影の寄り",
+    "prompt": "close-up portrait framing, half of her face in shadow, chiaroscuro"
    }
   ],
   "expr": [
@@ -4418,6 +4538,18 @@
    {
     "name": "人形みたいな無表情（少し首をかしげる）",
     "prompt": "doll-like calm expressionless face, lips slightly parted, head tilted a little, wide clear eyes looking straight at the viewer"
+   },
+   {
+    "name": "ムーディー：目を伏せる",
+    "prompt": "eyes cast downward, long lashes visible, no smile, quiet melancholic expression"
+   },
+   {
+    "name": "ムーディー：横目",
+    "prompt": "sidelong glance into the lens from the corners of her eyes, no smile, cool distant expression, eyes open"
+   },
+   {
+    "name": "ムーディー：唇を少し開いて遠くを見る",
+    "prompt": "lips slightly parted, gazing into the distance past the camera, no smile, wistful expression, eyes open"
    }
   ]
  }

@@ -1297,6 +1297,48 @@
    "prompt": "bright minimalist white martial arts dojo with tall windows, soft daylight streaming in, pale wooden floor",
    "group": "室内",
    "line": "道場の朝、空気がしゃきっとする"
+  },
+  {
+   "name": "夕方の暗い部屋（ブラインド）",
+   "prompt": "dim room at dusk with half-closed window blinds, bare wall, minimal furniture",
+   "group": "室内",
+   "line": "ブラインドの隙間から、夕方"
+  },
+  {
+   "name": "夜のホテルの高層階の窓辺",
+   "prompt": "high-floor hotel room at night by a floor-to-ceiling window, blurred city lights far below",
+   "group": "室内",
+   "line": "高いところの夜は、静か"
+  },
+  {
+   "name": "キャンドルの灯りの部屋",
+   "prompt": "dark room lit only by a cluster of candles on a low table, deep shadows",
+   "group": "室内",
+   "line": "灯りは、ろうそくだけ"
+  },
+  {
+   "name": "黒い背景のスタジオ（スモーク）",
+   "prompt": "pitch black studio background with thin drifting haze",
+   "group": "室内",
+   "line": "黒の中に、ひとり"
+  },
+  {
+   "name": "雨の夜の窓辺",
+   "prompt": "by a rain-streaked window at night, water droplets on the glass, blurred street lights outside",
+   "group": "室内",
+   "line": "雨の夜は、窓のそばで"
+  },
+  {
+   "name": "暗いドレッサーの前（鏡）",
+   "prompt": "dark room in front of a vintage dressing table mirror with a single small lamp",
+   "group": "室内",
+   "line": "鏡の中の自分と、目が合う"
+  },
+  {
+   "name": "窓ひとつの部屋（モノクロ）",
+   "prompt": "bare room with a single window, plain wall, quiet minimal space",
+   "group": "室内",
+   "line": "窓ひとつ、それで十分"
   }
  ]
 }
