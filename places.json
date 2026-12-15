@@ -1429,6 +1429,12 @@
    "prompt": "quiet bedroom with blue-grey walls, two tall white-framed frosted windows, white waffle bedspread, soft diffused daylight",
    "group": "室内",
    "line": "グレーの部屋、静かな午後"
+  },
+  {
+   "name": "曇り空のインフィニティプール",
+   "prompt": "infinity pool edge overlooking a pale calm sea, layered soft gray clouds, dark green tropical trees at the side",
+   "group": "海・プール",
+   "line": "曇りの海も、静かでいい"
   }
  ]
 }

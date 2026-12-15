@@ -2990,6 +2990,10 @@
    {
     "name": "青×オレンジの柄の三角ビキニ（クロスのひも）＋黄色のかぎ編み",
     "prompt": "blue white and orange abstract print triangle bikini with straps crossing around the waist, fully lined, a loose yellow chunky crochet knit cover-up draped over the shoulders"
+   },
+   {
+    "name": "夜会：黒のドレープとファーのドレス（アンティークゴールド）",
+    "prompt": "black draped silk jersey evening gown with a wrapped V neckline, black faux fur stole over one shoulder, ornate antique gold pendant necklace, long antique gold openwork earrings, floor-length, fully lined"
    }
   ],
   "light": [
@@ -3164,6 +3168,10 @@
    {
     "name": "車内の暖色の灯り",
     "prompt": "warm amber interior car light at night, soft golden highlights on her skin, deep dark shadows outside the window"
+   },
+   {
+    "name": "窓からの斜めの日差し（顔に影）",
+    "prompt": "hard slanted sunlight from a tall window, sharp shadows falling across her face and shoulder, deep rich shadows, muted warm tones, cinematic contrast"
    }
   ],
   "pose": [
