@@ -3510,6 +3510,26 @@
    {
     "name": "黒のかぎ編みニット（黒いインナーつき）＋ハートのチョーカー",
     "prompt": "black open-knit crochet sweater layered over an opaque black tank top, black shorts, thin black cord choker with a small red heart pendant"
+   },
+   {
+    "name": "ベージュのノースリーブのリブタートル＋濃いデニム（十字の首飾り）",
+    "prompt": "fitted beige sleeveless ribbed turtleneck knit top tucked into dark indigo high-waisted jeans, thin gold cross necklace"
+   },
+   {
+    "name": "黒のスパンコールの背中あきロングワンピ",
+    "prompt": "black sequin fitted maxi dress with thin straps and an open back down to the waist, front fully covered and lined, small silver hoop earrings"
+   },
+   {
+    "name": "白のリブの三角ビキニ（波形の縁どり）",
+    "prompt": "white ribbed halter triangle bikini with delicate scalloped edges, fully lined opaque fabric"
+   },
+   {
+    "name": "黒のオフショルニットのセットアップ＋厚底ロングブーツ",
+    "prompt": "black cable knit off-the-shoulder sweater and matching black knit mini skirt, black platform knee-high boots"
+   },
+   {
+    "name": "赤のクロップドパーカー＋黒のショートパンツ（白い縁）",
+    "prompt": "red cropped hoodie with drawstrings, bare midriff, black track shorts with white piping, silver ear cuffs"
    }
   ],
   "light": [
@@ -3756,6 +3776,14 @@
    {
     "name": "鏡に反射するフラッシュ",
     "prompt": "phone flash reflected in the mirror as a small white glare, crisp direct light on her, dim surroundings, casual snapshot look"
+   },
+   {
+    "name": "ほぼ闇の夜（顔だけほのかに）",
+    "prompt": "very dim low-key night light, faint soft light on her face and shoulders, background almost black, tiny distant bokeh"
+   },
+   {
+    "name": "波の青い光と月明かり",
+    "prompt": "cool blue glow from the luminous waves lighting her from below, moonlight rim light on her hair and shoulders, deep blue night"
    }
   ],
   "pose": [
@@ -5630,6 +5658,30 @@
    {
     "name": "両手で髪をかき上げて正面を見る",
     "prompt": "sitting, both hands lifting her hair at the sides of her head, elbows out, looking straight into the lens"
+   },
+   {
+    "name": "首をかしげて、横へ視線を流す（手は後ろ）",
+    "prompt": "standing with her body leaning slightly to one side, both arms relaxed behind her, head tilted, eyes glancing away to the side"
+   },
+   {
+    "name": "バーのカウンターに肘、後ろ姿で横顔",
+    "prompt": "seen from behind, leaning on the bar counter with both elbows, face in clean profile, one hand at her chin, a cocktail glass beside her"
+   },
+   {
+    "name": "浮き輪で流されながら、手をのばして大笑い",
+    "prompt": "reclining in a black inner tube on flowing water, one arm extended toward the camera like a selfie, laughing, wet hair"
+   },
+   {
+    "name": "低いバーに腰かけ、片ひざに手をのせて振り向く",
+    "prompt": "sitting sideways on a low metal rail, one knee raised with her hand resting on it, upper body turned, looking over her shoulder"
+   },
+   {
+    "name": "片手を頭の後ろに、腰を横へ流して髪をなびかせる",
+    "prompt": "standing with one hand behind her head, hips shifted to one side, the other arm extended low, long hair flowing in the air, eyes looking to the side"
+   },
+   {
+    "name": "光る波打ちぎわを歩いて振り返る",
+    "prompt": "walking barefoot along the glowing blue waterline, looking back over her shoulder, hair moving in the night breeze"
    }
   ],
   "cam": [

@@ -1615,6 +1615,42 @@
    "prompt": "city street corner in the daytime with white paper festival lanterns hanging above a wooden fence, low buildings behind",
    "group": "街",
    "line": "街に提灯がさがってた、お祭りの前の日"
+  },
+  {
+   "name": "夜の暗いテラス（遠くに小さな灯り）",
+   "prompt": "dark outdoor terrace at night, almost black background with a few tiny distant bokeh lights",
+   "group": "街",
+   "line": "夜のテラス、遠くの灯りだけ"
+  },
+  {
+   "name": "ホテルのバー（曲がった石のカウンター）",
+   "prompt": "elegant hotel bar with a curved polished stone counter, backlit shelves of bottles, warm wall lamps, blurred guests in the background",
+   "group": "室内",
+   "line": "大人のバーに、ちょっとだけ背伸び"
+  },
+  {
+   "name": "日なたのウォータースライダー",
+   "prompt": "sunny outdoor water slide channel with smooth concrete walls and shallow rushing water",
+   "group": "海・プール",
+   "line": "ウォータースライダー、思ったより速かった！"
+  },
+  {
+   "name": "白いスタジオ（金属のバーと暖かい灯り）",
+   "prompt": "spacious cream-white dance studio with a low metal ballet barre and warm round lamps at the side",
+   "group": "室内",
+   "line": "白いスタジオで、ちょっと休憩"
+  },
+  {
+   "name": "真っ白な部屋（白い柱）",
+   "prompt": "pure white minimalist room with tall white columns and soft daylight shadows",
+   "group": "室内",
+   "line": "まっしろな部屋、音までやわらかい"
+  },
+  {
+   "name": "青く光る夜の海（満月と星空）",
+   "prompt": "tropical beach at night with glowing blue bioluminescent waves along the shore, palm tree silhouettes, full moon and starry sky, tiny warm torches far away",
+   "group": "海・プール",
+   "line": "波が青く光ってた。夢みたいな夜"
   }
  ]
 }
