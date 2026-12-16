@@ -1519,6 +1519,78 @@
    "prompt": "cozy room at night with long beige curtains, taupe fabric sofa and cream cushions, a little green plant at the edge",
    "group": "室内",
    "line": "夜のソファ、ここが定位置"
+  },
+  {
+   "name": "閉店後のブティックの試着室（大きな鏡）",
+   "prompt": "private boutique fitting room with a tall mirror, heavy charcoal curtain and warm side lights",
+   "group": "室内",
+   "line": "試着室の鏡は、嘘をつかない"
+  },
+  {
+   "name": "黒い革のソファのラウンジ（夜）",
+   "prompt": "dark private lounge with a long black leather sofa, smoked glass table and low amber lamps",
+   "group": "室内",
+   "line": "革のソファは、冷たいくらいがいい"
+  },
+  {
+   "name": "コンクリートの部屋とモノトーンのベッド",
+   "prompt": "minimal concrete bedroom with charcoal bed linen, one floor lamp and a large window",
+   "group": "室内",
+   "line": "余計なものを置かない部屋"
+  },
+  {
+   "name": "夜景の見えるバスルームの前の洗面台",
+   "prompt": "dark marble bathroom vanity with a wide backlit mirror and city lights in the window",
+   "group": "室内",
+   "line": "洗面台の鏡に、夜景が映る"
+  },
+  {
+   "name": "古い本棚と革の椅子の書斎",
+   "prompt": "old study with floor-to-ceiling dark wooden bookshelves, a worn leather armchair and a brass desk lamp",
+   "group": "室内",
+   "line": "読みかけの本が、三冊"
+  },
+  {
+   "name": "開店前のコーヒースタンド（朝の青い光）",
+   "prompt": "small espresso bar before opening, steel espresso machine, stools up on the counter, blue early morning light",
+   "group": "室内",
+   "line": "開店前の、誰もいない時間"
+  },
+  {
+   "name": "ホテルの長い廊下（じゅうたん）",
+   "prompt": "long quiet hotel corridor with patterned carpet, dark wood doors and wall sconces",
+   "group": "室内",
+   "line": "長い廊下。足音は、しない"
+  },
+  {
+   "name": "夜のエレベーターの中（鏡の壁）",
+   "prompt": "inside an elevator with bronze mirrored walls and a soft ceiling light at night",
+   "group": "室内",
+   "line": "一階まで、あと少し"
+  },
+  {
+   "name": "コンクリートの非常階段（夕方）",
+   "prompt": "exterior concrete emergency staircase with a steel handrail, evening city behind",
+   "group": "街",
+   "line": "非常階段の風が好き"
+  },
+  {
+   "name": "夜の高架下（オレンジの灯り）",
+   "prompt": "under an elevated railway at night, concrete pillars, orange sodium lights and wet asphalt",
+   "group": "街",
+   "line": "高架下。電車の音だけ"
+  },
+  {
+   "name": "古いアパートの屋上（給水塔）",
+   "prompt": "old apartment rooftop with a water tower, low wall and hazy dusk skyline",
+   "group": "街",
+   "line": "屋上で一枚だけ撮った"
+  },
+  {
+   "name": "冬の海沿いの防波堤（曇り）",
+   "prompt": "long concrete breakwater beside a gray winter sea under an overcast sky",
+   "group": "街",
+   "line": "冬の海は、黙ってくれる"
   }
  ]
 }

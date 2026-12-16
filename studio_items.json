@@ -3082,6 +3082,410 @@
    {
     "name": "白のリネンシャツ（前を開く）＋グレーのタンク＋淡いデニム",
     "prompt": "white linen shirt worn open over a gray ribbed tank top tucked in, light blue straight jeans buttoned at the waist"
+   },
+   {
+    "name": "黒のハイネックのぴったりミニワンピ",
+    "prompt": "black high-neck long-sleeve bodycon mini dress, smooth thick jersey hugging her curves"
+   },
+   {
+    "name": "チャコールのリブのロングワンピ（深めの横スリット）",
+    "prompt": "charcoal ribbed knit bodycon maxi dress with a thigh-high side slit"
+   },
+   {
+    "name": "ココアのリブの前ボタンワンピ",
+    "prompt": "cocoa brown ribbed knit bodycon midi dress with a row of small buttons down the front, buttoned"
+   },
+   {
+    "name": "アイボリーのニットのオフショルミニワンピ",
+    "prompt": "ivory off-the-shoulder ribbed knit mini dress, long sleeves, hugging her figure"
+   },
+   {
+    "name": "ワインのベロアのぴったりワンピ",
+    "prompt": "wine red stretch velvet bodycon mini dress, long sleeves, square neckline"
+   },
+   {
+    "name": "黒のワンショルダーのぴったりミディワンピ",
+    "prompt": "black one-shoulder bodycon midi dress, fully lined opaque fabric"
+   },
+   {
+    "name": "カーキのギャザーのぴったりワンピ",
+    "prompt": "khaki ruched bodycon midi dress, gathered fabric draping across her waist and hips"
+   },
+   {
+    "name": "グレーのスウェット地のぴったりロングワンピ",
+    "prompt": "heather gray sweatshirt-fabric bodycon maxi dress, crew neck, casual and clinging"
+   },
+   {
+    "name": "黒のハイネック（背中が大きくあく）のワンピ",
+    "prompt": "black long-sleeve high-neck midi dress with a wide open back down to the waist"
+   },
+   {
+    "name": "モカの背中あきニット＋黒タイト",
+    "prompt": "mocha brown knit top with a deep open back, black high-waisted pencil skirt"
+   },
+   {
+    "name": "黒の背中リボン結びのトップ＋デニム",
+    "prompt": "black long-sleeve top with an open back tied with a single ribbon, fitted dark jeans"
+   },
+   {
+    "name": "白シャツを前後ろに着る（背中が見える）",
+    "prompt": "crisp white shirt worn backwards with the open collar baring her upper back, black slim trousers"
+   },
+   {
+    "name": "ネイビーのサテンのカウルバックトップ",
+    "prompt": "navy satin top with a draped cowl back, fully lined, ivory wide trousers"
+   },
+   {
+    "name": "白シャツを片方の肩だけ落とす＋黒キャミ",
+    "prompt": "oversized white shirt slipping off one shoulder over a fitted black camisole, black slim trousers"
+   },
+   {
+    "name": "大きい黒シャツを肩落ち＋デニムショートパンツ",
+    "prompt": "oversized black shirt slipping off one shoulder over a black tank top, denim shorts"
+   },
+   {
+    "name": "グレーのざっくりニットを片方の肩だけ落とす",
+    "prompt": "chunky gray knit sweater falling off one shoulder, black camisole strap showing, black shorts"
+   },
+   {
+    "name": "黒のロングカーデを両肩落とす＋リブワンピ",
+    "prompt": "long black cardigan slipped down to her elbows over a fitted ribbed black midi dress"
+   },
+   {
+    "name": "キャメルのコートを肩から落とす＋黒ボディスーツ",
+    "prompt": "camel wool coat slipping off both shoulders over a black turtleneck bodysuit and black slim trousers"
+   },
+   {
+    "name": "レザージャケットを肘まで落とす＋白タンク",
+    "prompt": "black leather jacket slid down to her elbows over a fitted white ribbed tank top, black jeans"
+   },
+   {
+    "name": "シャンパンのサテンシャツ＋黒タイト",
+    "prompt": "champagne satin shirt with the collar open at the throat, tucked into a black high-waisted pencil skirt"
+   },
+   {
+    "name": "黒のサテンシャツの裾を結ぶ＋ハイウエスト",
+    "prompt": "black satin shirt buttoned and knotted at the waist, high-waisted black trousers, a sliver of midriff"
+   },
+   {
+    "name": "ボルドーのサテンシャツワンピ（太ベルト）",
+    "prompt": "burgundy satin shirt dress buttoned to the chest, wide belt cinching her waist"
+   },
+   {
+    "name": "深緑のサテンのラップトップ＋黒パンツ",
+    "prompt": "deep green satin wrap top tied tightly at the waist, black slim trousers"
+   },
+   {
+    "name": "エスプレッソのサテンのロングスカート＋ぴったりタートル",
+    "prompt": "espresso brown satin bias-cut long skirt clinging to her hips, fitted black turtleneck"
+   },
+   {
+    "name": "シルバーグレーのサテンのキャミワンピ＋ニット羽織り",
+    "prompt": "silver gray satin slip dress, fully lined opaque fabric, a soft knit cardigan falling off her shoulders"
+   },
+   {
+    "name": "濃紺のサテンのパジャマ（長袖・長ズボン）",
+    "prompt": "navy satin pajama set with white piping, long sleeves and long pants, collar slightly open"
+   },
+   {
+    "name": "黒のサテンのロングガウン（きちんと前を結ぶ）",
+    "prompt": "long black satin robe wrapped closed and tied at the waist, opaque fabric, bare collarbones"
+   },
+   {
+    "name": "白のタオル地のバスローブ（前を結ぶ）",
+    "prompt": "thick white terry bathrobe wrapped closed and tied at the waist, damp hair"
+   },
+   {
+    "name": "大きい白シャツ＋黒のショートパンツ（部屋着）",
+    "prompt": "oversized white cotton shirt buttoned up, black lounge shorts just visible beneath the hem, bare legs"
+   },
+   {
+    "name": "グレーの大きいスウェット＋素足",
+    "prompt": "oversized gray sweatshirt reaching her thighs, matching shorts, bare legs"
+   },
+   {
+    "name": "黒のリブのタンク＋黒のレギンス",
+    "prompt": "fitted black ribbed tank top and black high-waisted leggings"
+   },
+   {
+    "name": "黒のキャミ＋グレーのスウェットパンツ",
+    "prompt": "fitted black camisole and low-slung gray sweatpants, a strip of flat midriff"
+   },
+   {
+    "name": "白のリブのタンク＋黒のタイトスカート",
+    "prompt": "fitted white ribbed tank top, opaque, black midi pencil skirt with a side slit"
+   },
+   {
+    "name": "ピタピタの白のタートル＋ベージュのタイト",
+    "prompt": "tight white ribbed turtleneck sweater, beige high-waisted pencil skirt"
+   },
+   {
+    "name": "黒のピタニット（胸元キーホール）＋白パンツ",
+    "prompt": "fitted black knit top with a small keyhole opening at the collarbone, white high-waisted trousers"
+   },
+   {
+    "name": "ココアの半そでピタニット＋デニム",
+    "prompt": "fitted cocoa brown short-sleeve knit polo, snug high-waisted blue jeans"
+   },
+   {
+    "name": "モスグリーンのハーフジップ（少し下げる）＋黒レギンス",
+    "prompt": "snug moss green half-zip knit top with the zipper lowered to her collarbones, black leggings"
+   },
+   {
+    "name": "ネイビーのVネックニット＋グレーのタイト",
+    "prompt": "fitted navy V-neck knit sweater, gray wool pencil skirt, opaque black tights"
+   },
+   {
+    "name": "黒のコルセットベルト＋白シャツ＋タイト",
+    "prompt": "white shirt cinched by a wide black leather corset belt, black pencil skirt with a back slit"
+   },
+   {
+    "name": "黒のビスチェトップ＋黒のワイドパンツ",
+    "prompt": "structured black satin bustier top with wide straps, fully lined, high-waisted black wide trousers"
+   },
+   {
+    "name": "白シャツの上に黒のビスチェ＋デニム",
+    "prompt": "black structured bustier layered over a crisp white shirt, dark slim jeans"
+   },
+   {
+    "name": "チャコールのジャケットのミニワンピ",
+    "prompt": "charcoal double-breasted blazer dress buttoned at the waist, mini length, black heels"
+   },
+   {
+    "name": "黒のジャケット（ボタンを留める）＋黒タイト",
+    "prompt": "black tailored blazer buttoned with a deep V lapel over a black satin top, black pencil skirt"
+   },
+   {
+    "name": "ピンストライプのベスト＋ワイドパンツ",
+    "prompt": "charcoal pinstripe tailored vest buttoned up as a top, bare arms, matching wide trousers"
+   },
+   {
+    "name": "グレーのベスト＋タイトスカート",
+    "prompt": "gray tailored vest buttoned up as a top, bare shoulders, matching pencil skirt with a side slit"
+   },
+   {
+    "name": "黒のレザーのタイトスカート＋ピタタートル",
+    "prompt": "black leather pencil skirt hugging her hips, fitted charcoal turtleneck"
+   },
+   {
+    "name": "ワインのレザーのタイト＋黒のサテンシャツ",
+    "prompt": "burgundy leather pencil skirt, black satin shirt tucked in"
+   },
+   {
+    "name": "黒のレザーパンツ＋黒のホルターニット",
+    "prompt": "glossy black leather trousers, fitted black halter-neck knit top"
+   },
+   {
+    "name": "茶のレザーのショートパンツ＋黒ニット",
+    "prompt": "brown leather high-waisted shorts, fitted black knit sweater, black knee-high boots"
+   },
+   {
+    "name": "黒のライダーススーツ（首もとだけ開ける）",
+    "prompt": "sleek black leather motorcycle suit zipped up to her collarbones, fitted to her figure"
+   },
+   {
+    "name": "黒のキャットスーツ（長袖・ハイネック）",
+    "prompt": "matte black long-sleeve high-neck catsuit, smooth opaque stretch fabric, thin belt"
+   },
+   {
+    "name": "黒のチャイナ風ロングワンピ（横スリット）",
+    "prompt": "black satin cheongsam-style long dress with a mandarin collar and a high side slit, fully lined"
+   },
+   {
+    "name": "翡翠色のチャイナ風ミディワンピ",
+    "prompt": "jade green cheongsam-style midi dress with a mandarin collar, fitted waist, side slit"
+   },
+   {
+    "name": "藤色のアオザイ風（白のパンツ）",
+    "prompt": "pale lavender ao dai-style long fitted tunic with a high collar, over loose white trousers, opaque fabric"
+   },
+   {
+    "name": "墨色の浴衣（襟もとを少しゆるめる）",
+    "prompt": "charcoal black yukata with a subtle white pattern, collar slightly loosened at the nape, dark red obi"
+   },
+   {
+    "name": "濃紺の旅館の浴衣＋羽織が肩から落ちる",
+    "prompt": "navy ryokan yukata neatly tied, a brown haori jacket slipping off one shoulder"
+   },
+   {
+    "name": "黒のダンス用レオタード＋巻きスカート",
+    "prompt": "black long-sleeve dance leotard with a scoop back, short black wrap skirt, opaque tights"
+   },
+   {
+    "name": "グレーのヨガトップ＋黒のフレアレギンス",
+    "prompt": "gray long-line yoga top, black high-waisted flared leggings"
+   },
+   {
+    "name": "白のテニスワンピ",
+    "prompt": "white fitted tennis dress with a pleated skirt and built-in shorts"
+   },
+   {
+    "name": "黒のサウナ帰りTシャツ＋ショートパンツ",
+    "prompt": "fitted black t-shirt lightly damp at the collar, opaque, black track shorts, towel around her neck"
+   },
+   {
+    "name": "雨で濡れたトレンチ＋黒のワンピ",
+    "prompt": "rain-dampened beige trench coat falling open over a fitted black midi dress"
+   },
+   {
+    "name": "ベージュのトレンチ（ベルトをきつく）＋黒タイツ",
+    "prompt": "beige trench coat worn closed as a dress, belt pulled tight at the waist, opaque black tights and heels"
+   },
+   {
+    "name": "黒のファーの襟コートを肩がけ＋ぴったりワンピ",
+    "prompt": "black coat with a faux fur collar draped over her shoulders, fitted dark gray midi dress"
+   },
+   {
+    "name": "黒のストッキング風タイツ＋白ニットのワンピ",
+    "prompt": "white ribbed knit mini dress, opaque black tights, ankle boots"
+   },
+   {
+    "name": "黒のレースの長袖トップ（裏地つき）＋レザータイト",
+    "prompt": "black lace long-sleeve top, fully lined and opaque, black leather pencil skirt"
+   },
+   {
+    "name": "ワインのレースのタイトワンピ（裏地つき）",
+    "prompt": "wine red lace bodycon midi dress, fully lined and opaque"
+   },
+   {
+    "name": "黒のカシュクールワンピ",
+    "prompt": "black cache-coeur wrap midi dress tied at the side of her waist, long sleeves"
+   },
+   {
+    "name": "テラコッタのラップワンピ（スリット）",
+    "prompt": "terracotta jersey wrap dress with a front slit, tied at the waist"
+   },
+   {
+    "name": "黒のカマーバンド＋白シャツ（バーテンダー）",
+    "prompt": "white dress shirt with rolled sleeves, black fitted waistcoat and black apron tied tightly at the waist, slim black trousers"
+   },
+   {
+    "name": "黒シャツ＋ソムリエエプロン（早番のバリスタ）",
+    "prompt": "fitted black shirt with rolled sleeves, long dark brown waist apron tied tightly, slim black trousers"
+   },
+   {
+    "name": "デニムのつなぎを腰で結ぶ＋黒タンク",
+    "prompt": "navy work coveralls with the sleeves tied around her waist, fitted black tank top"
+   },
+   {
+    "name": "黒のロングコート＋グレーのハイネック",
+    "prompt": "long black maxi coat, fitted gray high-neck knit, black slim trousers"
+   },
+   {
+    "name": "グレーのロングコート＋白シャツ＋黒ネクタイ",
+    "prompt": "long gray wool coat over a white shirt and slim black tie, black trousers"
+   },
+   {
+    "name": "アイスブルーのシャツ＋白のワイドパンツ",
+    "prompt": "ice blue crisp shirt tucked into white wide trousers, thin silver necklace"
+   },
+   {
+    "name": "黒のノースリーブタートル＋グレーのワイドパンツ",
+    "prompt": "black sleeveless turtleneck knit, gray wide-leg pleated trousers"
+   },
+   {
+    "name": "黒のシャツ＋黒のネクタイ＋細身パンツ",
+    "prompt": "black shirt with a slim black tie, slim black trousers"
+   },
+   {
+    "name": "濃いグレーのスリーピース",
+    "prompt": "dark gray three-piece pantsuit, fitted vest, white shirt"
+   },
+   {
+    "name": "白のパンツスーツ＋黒のインナー",
+    "prompt": "clean white tailored pantsuit over an opaque black top"
+   },
+   {
+    "name": "ネイビーのピーコート＋黒タートル",
+    "prompt": "navy pea coat, black turtleneck, black slim jeans"
+   },
+   {
+    "name": "黒のケープコート＋ロングブーツ",
+    "prompt": "short black cape coat, black turtleneck, black slim trousers, knee-high boots"
+   },
+   {
+    "name": "キャメルのタートル＋チョコのレザーパンツ",
+    "prompt": "camel turtleneck sweater, dark chocolate leather trousers"
+   },
+   {
+    "name": "グレーのニットポロ＋黒のロングスカート",
+    "prompt": "fine gray knit polo, long black column skirt"
+   },
+   {
+    "name": "黒のモックネックT＋濃いデニム",
+    "prompt": "fitted black mock-neck t-shirt, dark straight jeans, silver chain belt"
+   },
+   {
+    "name": "白のバンドカラーシャツ＋黒のワイド",
+    "prompt": "white band-collar shirt, black wide-leg trousers"
+   },
+   {
+    "name": "オリーブのミリタリーシャツ＋黒デニム",
+    "prompt": "olive military shirt with rolled sleeves, black slim jeans, film camera strap over one shoulder"
+   },
+   {
+    "name": "フィルムカメラ＋黒のレザーブルゾン",
+    "prompt": "black leather blouson over a white t-shirt, dark jeans, vintage film camera hanging at her side"
+   },
+   {
+    "name": "ストライプのシャツ＋細い黒のタイ＋グレーのパンツ",
+    "prompt": "blue pinstripe shirt with a thin black tie, gray slim trousers"
+   },
+   {
+    "name": "墨色のカシミヤのアンサンブル",
+    "prompt": "charcoal cashmere knit top with a matching cardigan over her shoulders, black trousers"
+   },
+   {
+    "name": "黒のロングベスト＋白のタートル",
+    "prompt": "long black sleeveless vest coat over a white turtleneck, black slim trousers"
+   },
+   {
+    "name": "グレーのツイードジャケット＋黒タイト",
+    "prompt": "gray tweed short jacket over a black knit top, black midi pencil skirt"
+   },
+   {
+    "name": "深緑のコーデュロイシャツ＋白T＋黒パンツ",
+    "prompt": "dark green corduroy shirt open over a white t-shirt, black trousers"
+   },
+   {
+    "name": "黒のフーデッドロングコート（雨の日）",
+    "prompt": "long black hooded raincoat, black turtleneck, black ankle boots"
+   },
+   {
+    "name": "濃紺のニットワンピ＋ロングブーツ",
+    "prompt": "navy turtleneck knit midi dress, black knee-high leather boots"
+   },
+   {
+    "name": "黒のサロペットパンツ＋グレーの長袖",
+    "prompt": "black tailored jumpsuit with wide straps over a fitted gray long-sleeve top"
+   },
+   {
+    "name": "黒のジャンプスーツ（腰ベルト）",
+    "prompt": "black long-sleeve tailored jumpsuit with a slim belt, wide legs"
+   },
+   {
+    "name": "白のアランニット＋黒のレザースカート",
+    "prompt": "off-white aran cable knit sweater, black leather midi skirt"
+   },
+   {
+    "name": "シルバーのダウン＋オールブラック",
+    "prompt": "short metallic silver puffer jacket over an all-black turtleneck and slim trousers"
+   },
+   {
+    "name": "黒のボンバージャケット＋白タートル＋黒スカート",
+    "prompt": "black bomber jacket, white turtleneck, black midi skirt"
+   },
+   {
+    "name": "モノトーンのチェックのロングコート",
+    "prompt": "black and gray checked long coat, black turtleneck, black trousers"
+   },
+   {
+    "name": "ベージュのシャツワンピ＋ロングブーツ",
+    "prompt": "beige shirt dress belted at the waist, dark brown knee-high boots"
+   },
+   {
+    "name": "赤のマフラー＋黒のロングコート",
+    "prompt": "long black coat with a deep red wool scarf, black tights and boots"
    }
   ],
   "light": [
@@ -3304,6 +3708,22 @@
    {
     "name": "緑ごしのやわらかい日陰の光",
     "prompt": "soft daylight filtered through green leaves, dark out-of-focus foreground at the edges, gentle shade and contrast on her skin"
+   },
+   {
+    "name": "lei：横からの一灯（影を長く）",
+    "prompt": "single soft key light from one side sculpting her silhouette, long gentle shadow, smooth luminous skin"
+   },
+   {
+    "name": "lei：琥珀色の間接照明",
+    "prompt": "low amber indirect lighting, warm highlights on skin and fabric, dark calm background"
+   },
+   {
+    "name": "lei：冷たい朝の青い光",
+    "prompt": "cool blue early morning light, soft contrast, quiet clear skin tones"
+   },
+   {
+    "name": "lei：輪郭をなぞる後ろの光",
+    "prompt": "soft rim light tracing the outline of her hair, shoulders and waist, gentle fill light on her face"
    }
   ],
   "pose": [
@@ -4822,6 +5242,150 @@
    {
     "name": "戸棚にもたれて腰に手、首をかしげる",
     "prompt": "leaning against a cupboard, one hand on her waist, the other hand relaxed at her side, head tilted, gentle gaze"
+   },
+   {
+    "name": "壁に背をあずけ、あごを上げて見下ろす（片ひざを曲げる）",
+    "prompt": "leaning back against a wall, one knee bent with her foot on the wall, chin raised, looking down into the lens"
+   },
+   {
+    "name": "肩を落として振り返る（髪を片側に寄せる）",
+    "prompt": "standing with her back partly turned, long hair swept over one shoulder, looking back over the bare shoulder"
+   },
+   {
+    "name": "背中を見せて、髪を両手で持ち上げる",
+    "prompt": "standing with her back to the camera, lifting her long hair with both hands to show the nape of her neck, face turned in profile"
+   },
+   {
+    "name": "ソファに深く座り、脚を組んで腕を背もたれに",
+    "prompt": "sitting deep in a sofa with her long legs crossed, both arms spread along the backrest, calm commanding gaze"
+   },
+   {
+    "name": "ソファに横座り、肘をついてこめかみに指",
+    "prompt": "sitting sideways on a sofa with her legs tucked up beside her, elbow on the backrest, fingertips at her temple"
+   },
+   {
+    "name": "椅子に横向きに座り、背もたれに片腕",
+    "prompt": "sitting sideways on a chair, one arm hanging over the backrest, legs crossed, face toward the camera"
+   },
+   {
+    "name": "椅子の前に片ひざを立てて床に座る",
+    "prompt": "sitting on the floor leaning back against a chair, one knee raised, one arm resting on it, long legs"
+   },
+   {
+    "name": "机のふちに浅く腰かける",
+    "prompt": "sitting lightly on the edge of a desk, both hands on the edge behind her, ankles crossed, back straight"
+   },
+   {
+    "name": "壁に肩と頭をあずけて、ものうげに見る",
+    "prompt": "shoulder and head resting against the wall, arms loosely folded at her waist, languid steady gaze"
+   },
+   {
+    "name": "片手を壁について、ぐっと近い",
+    "prompt": "one hand on the wall beside the camera, leaning in close, looking down into the lens"
+   },
+   {
+    "name": "袖口のボタンを留める",
+    "prompt": "fastening the cuff of one sleeve, eyes lifting from her wrist to the camera"
+   },
+   {
+    "name": "イヤリングを外しながら見る",
+    "prompt": "removing one earring with both hands, head tilted, eyes on the camera"
+   },
+   {
+    "name": "ネックレスの留め金を首のうしろで留める",
+    "prompt": "fastening a thin necklace behind her neck with both hands, elbows raised, chin down, eyes up"
+   },
+   {
+    "name": "ヒールのストラップを留める",
+    "prompt": "sitting, bending forward to fasten the ankle strap of her high heel, long leg extended, glancing up"
+   },
+   {
+    "name": "ヒールを片手にぶらさげて立つ",
+    "prompt": "standing barefoot, holding a pair of high heels by the straps in one hand, the other hand on the wall, tired elegant mood"
+   },
+   {
+    "name": "片方の肩を少し上げて、頬を寄せる",
+    "prompt": "one shoulder raised slightly, cheek resting near it, eyes looking into the lens"
+   },
+   {
+    "name": "両腕を頭の上で組んで壁にもたれる",
+    "prompt": "leaning against a wall with both arms folded loosely above her head, body in a long graceful line"
+   },
+   {
+    "name": "くびれに両手、まっすぐ正面",
+    "prompt": "standing straight with both hands on her narrow waist, shoulders back, level gaze"
+   },
+   {
+    "name": "腰をつき出してドア枠にもたれる",
+    "prompt": "leaning one hip against a door frame, opposite hand resting high on the frame, S-curve silhouette"
+   },
+   {
+    "name": "ベッドの端に座り、後ろに両手をつく",
+    "prompt": "sitting on the edge of the bed leaning back on both hands, legs crossed, chin slightly lowered"
+   },
+   {
+    "name": "ベッドで片肘をつき、脚をのばして横になる",
+    "prompt": "lying on her side on the bed propped on one elbow, long legs extended, the other hand resting on her waist"
+   },
+   {
+    "name": "枕に頬をうずめて、こちらを見る",
+    "prompt": "lying on her stomach on the bed, cheek resting on a pillow, arms under it, quiet sleepy gaze with eyes open"
+   },
+   {
+    "name": "ベッドの足もとの床に座り、もたれる",
+    "prompt": "sitting on the floor leaning back against the foot of the bed, knees to one side, one arm on the mattress"
+   },
+   {
+    "name": "窓ガラスに背中をつけて立つ",
+    "prompt": "standing with her back against the window glass, hands flat on the glass behind her, city or garden behind"
+   },
+   {
+    "name": "カーテンを片手で引いて、すき間から見る",
+    "prompt": "holding a curtain aside with one hand, half of her body behind the fabric, cool gaze at the camera"
+   },
+   {
+    "name": "階段の途中で手すりにもたれ、見下ろす",
+    "prompt": "standing halfway on a staircase leaning on the handrail, one foot a step higher, looking down at the camera"
+   },
+   {
+    "name": "カウンターに片肘、もう片手は腰",
+    "prompt": "leaning one elbow on the counter, other hand on her hip, hips shifted to one side, cool sidelong look"
+   },
+   {
+    "name": "テーブルに両肘、組んだ手にあご",
+    "prompt": "elbows on the table, chin resting on her interlaced fingers, leaning slightly forward, direct gaze"
+   },
+   {
+    "name": "グラスを唇の近くで止める",
+    "prompt": "holding a water glass near her lips, looking over the rim at the camera"
+   },
+   {
+    "name": "しゃがんで片ひざに肘、下から見上げる",
+    "prompt": "crouching gracefully with one elbow on her knee, fingers near her chin, looking up into the lens"
+   },
+   {
+    "name": "歩みを止めて、髪が顔にかかる",
+    "prompt": "stopping mid-step, hair blown across one cheek, body turned slightly, eyes on the camera"
+   },
+   {
+    "name": "両手をポケットに入れて、腰を片側へ",
+    "prompt": "both hands in her trouser pockets, weight on one hip, shoulders relaxed, cool gaze"
+   },
+   {
+    "name": "ベルトを締める",
+    "prompt": "pulling the belt of her coat tight at the waist with both hands, eyes on the camera"
+   },
+   {
+    "name": "フィルムカメラを下ろして、直接見る",
+    "prompt": "lowering a vintage film camera from her face to her chest, looking directly at the viewer"
+   },
+   {
+    "name": "髪をひとつにまとめ、毛先を肩の前へ",
+    "prompt": "gathering her long hair to one side with both hands, neck and one collarbone visible, calm gaze"
+   },
+   {
+    "name": "腕を組んで、指で肩をなぞる",
+    "prompt": "arms crossed loosely, fingertips resting on her own opposite shoulder, head tilted, steady gaze"
    }
   ],
   "cam": [
@@ -5126,6 +5690,38 @@
    {
     "name": "ムーディー：見下ろす視線",
     "prompt": "chin slightly raised, cool gaze looking down into the lens, no smile, eyes open"
+   },
+   {
+    "name": "lei：静かに見つめ返す",
+    "prompt": "steady unblinking gaze into the lens, relaxed closed lips, quiet confidence, eyes open"
+   },
+   {
+    "name": "lei：片方の眉だけ上げる",
+    "prompt": "one eyebrow slightly raised, cool skeptical look into the lens, closed lips, eyes open"
+   },
+   {
+    "name": "lei：ものうげに目を流す",
+    "prompt": "languid sidelong look drifting to the camera, relaxed lips, unhurried expression, eyes open"
+   },
+   {
+    "name": "lei：笑う寸前で止める",
+    "prompt": "the very beginning of a smile held back at the corner of closed lips, knowing eyes on the camera, eyes open"
+   },
+   {
+    "name": "lei：伏せた目をゆっくり上げる",
+    "prompt": "chin lowered, eyes just lifted to the lens through long lashes, no smile, eyes open"
+   },
+   {
+    "name": "lei：少しだけ寂しそう",
+    "prompt": "cool beautiful face with a trace of loneliness in her clear eyes, closed lips, eyes open"
+   },
+   {
+    "name": "lei：気を許した目",
+    "prompt": "softened gaze, guard lowered, faint warmth in her eyes, closed relaxed lips, eyes open"
+   },
+   {
+    "name": "lei：余裕の視線",
+    "prompt": "composed confident gaze, chin slightly raised, subtle closed-lip smirk, eyes open"
    }
   ]
  }
