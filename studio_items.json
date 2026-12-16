@@ -5386,6 +5386,194 @@
    {
     "name": "腕を組んで、指で肩をなぞる",
     "prompt": "arms crossed loosely, fingertips resting on her own opposite shoulder, head tilted, steady gaze"
+   },
+   {
+    "name": "寝：あおむけで片腕を頭の上、顔だけこちら",
+    "prompt": "lying on her back on the bed, one arm resting above her head, face turned to the camera, long black hair spread on the sheets"
+   },
+   {
+    "name": "寝：あおむけで片ひざを立て、手はおなか",
+    "prompt": "lying on her back on the bed, one knee raised, one hand resting on her stomach, calm gaze to the side"
+   },
+   {
+    "name": "寝：横向きで両手を頬の下に",
+    "prompt": "lying on her side on the bed facing the camera, both hands tucked under her cheek, knees softly bent"
+   },
+   {
+    "name": "寝：横向きで腕をまっすぐのばし、頭をのせる",
+    "prompt": "lying on her side on the bed, head resting on her outstretched arm, body in one long graceful line"
+   },
+   {
+    "name": "寝：うつぶせで上体を起こし、髪を片側に",
+    "prompt": "lying on her stomach on the bed, upper body raised on her forearms, long hair falling to one side, ankles crossed behind her"
+   },
+   {
+    "name": "寝：ベッドのはしから頭を少し落とす",
+    "prompt": "lying on her back across the bed, head near the edge, long black hair hanging down over the side, eyes on the camera"
+   },
+   {
+    "name": "寝：ベッドに斜めに横たわる（真上から）",
+    "prompt": "seen from directly above, lying diagonally across the bed on her back, one arm out to the side, legs together"
+   },
+   {
+    "name": "寝：シーツを胸元まで引き上げて横になる",
+    "prompt": "lying on her side on the bed, white sheet pulled up over her clothes to her collarbones, quiet gaze"
+   },
+   {
+    "name": "寝：ソファであおむけ、脚をひじかけに",
+    "prompt": "lying on her back on a sofa, legs crossed over the armrest, one arm hanging toward the floor, face toward the camera"
+   },
+   {
+    "name": "寝：ソファで横向き、クッションを抱える",
+    "prompt": "lying on her side on a sofa, hugging a cushion, long legs softly bent, half-bored gaze"
+   },
+   {
+    "name": "寝：床にあおむけ、脚を壁にそろえて上げる",
+    "prompt": "lying on her back on the floor, legs together resting straight up against the wall, head toward the camera, hair fanned out"
+   },
+   {
+    "name": "寝：床にうつぶせ、片頬を腕にのせる",
+    "prompt": "lying on her stomach on a soft rug, cheek resting on her folded arms, eyes on the camera"
+   },
+   {
+    "name": "座：床に横座り、片手を後ろにつく",
+    "prompt": "sitting sideways on the floor, legs folded to one side, leaning back on one hand, the other hand on her knee"
+   },
+   {
+    "name": "座：床で片脚をのばし、片ひざを抱える",
+    "prompt": "sitting on the floor, one long leg extended, hugging the other knee, chin resting on it"
+   },
+   {
+    "name": "座：両ひざをそろえて抱え、横を向く",
+    "prompt": "sitting with both knees drawn up together, arms around her shins, face turned in profile"
+   },
+   {
+    "name": "座：椅子の背を前にして、横座りで腕をのせる",
+    "prompt": "sitting sideways on a wooden chair, legs together to one side, both arms folded on top of the backrest, chin on her arms"
+   },
+   {
+    "name": "座：ひじかけに腰かけて、脚を斜めにそろえる",
+    "prompt": "perched on the armrest of a leather chair, long legs slanted together to one side, one hand on the backrest"
+   },
+   {
+    "name": "座：ひじかけ椅子に横向きに沈み、脚をかける",
+    "prompt": "lounging sideways in an armchair, both legs draped together over one armrest, head resting on the other side"
+   },
+   {
+    "name": "座：椅子で前かがみ、ひざに両肘",
+    "prompt": "sitting on a chair leaning forward, both elbows on her knees, hands loosely clasped, looking up into the lens"
+   },
+   {
+    "name": "座：椅子に浅く座り、頭を後ろにあずける",
+    "prompt": "sitting low in an armchair, head tipped back on the cushion, eyes lowered toward the camera, hands on the armrests"
+   },
+   {
+    "name": "座：高いスツールに片足をかける",
+    "prompt": "sitting on a tall bar stool, one heel hooked on the footrest, the other leg extended to the floor, back straight"
+   },
+   {
+    "name": "座：窓辺に座り、ひざを立てて外を見る",
+    "prompt": "sitting on a wide windowsill, one knee raised, shoulder against the frame, looking outside then to the camera"
+   },
+   {
+    "name": "座：階段で脚を片側に流す",
+    "prompt": "sitting on the stairs, long legs swept together to one side, one elbow on the step behind her"
+   },
+   {
+    "name": "座：ベッドの上で横座り、髪をまとめる",
+    "prompt": "sitting on the bed with her legs folded to one side, gathering her hair at the nape with both hands"
+   },
+   {
+    "name": "座：ベッドの頭側にもたれ、脚をのばす",
+    "prompt": "sitting up against the headboard, long legs stretched out and crossed at the ankles, arms relaxed at her sides"
+   },
+   {
+    "name": "膝：ベッドでひざ立ち、腰に片手",
+    "prompt": "kneeling upright on the bed, knees together, one hand on her waist, the other lifting her hair"
+   },
+   {
+    "name": "膝：正座をくずして、両手を前につく",
+    "prompt": "sitting back on her heels, both hands resting on the floor just in front of her knees, back straight, looking into the lens"
+   },
+   {
+    "name": "膝：片ひざを床につき、もう片ひざに腕",
+    "prompt": "kneeling on one knee, forearm resting on the raised knee, upright back, steady gaze"
+   },
+   {
+    "name": "膝：ソファの背に両腕をのせ、振り返る",
+    "prompt": "kneeling on a sofa facing its backrest, both arms resting on top of it, looking back over her shoulder"
+   },
+   {
+    "name": "膝：ひざ立ちで上体をひねる",
+    "prompt": "kneeling upright, torso twisted gracefully toward the camera, one hand at her hip, the other in her hair"
+   },
+   {
+    "name": "低：壁に背をつけて、すべり落ちる途中",
+    "prompt": "back sliding down along the wall, knees bent together, one hand on the wall, eyes on the camera"
+   },
+   {
+    "name": "低：つま先立ちでしゃがみ、指先を床に",
+    "prompt": "crouching on the balls of her feet, knees together to one side, fingertips touching the floor for balance, gaze straight ahead"
+   },
+   {
+    "name": "低：しゃがんで横顔、髪が床に近づく",
+    "prompt": "crouching in profile, arms around her knees, long hair falling forward, eyes turned to the camera"
+   },
+   {
+    "name": "ひねり：背中を向けて、腰から上だけ振り返る",
+    "prompt": "standing with her hips turned away, upper body twisted back toward the camera, one hand on her waist, long S-line"
+   },
+   {
+    "name": "ひねり：壁に片腕をのばし、体を横に流す",
+    "prompt": "one arm stretched along the wall above her head, body leaning in a long diagonal line, hip to one side"
+   },
+   {
+    "name": "ひねり：脚を交差して、腰をゆっくりひねる",
+    "prompt": "standing with legs crossed, waist twisted softly, one arm across her waist, chin over her shoulder"
+   },
+   {
+    "name": "反り：両手を腰の後ろに当て、胸を開く",
+    "prompt": "standing with both hands at the small of her back, back gently arched, shoulders open, chin lifted"
+   },
+   {
+    "name": "反り：窓枠を両手でつかみ、軽く背をのばす",
+    "prompt": "facing the window, both hands on the frame, back softly stretched, looking back over one shoulder"
+   },
+   {
+    "name": "反り：椅子に座って後ろに大きくのびる",
+    "prompt": "sitting on a chair, both arms stretched overhead, back arched over the backrest, long line from hands to toes"
+   },
+   {
+    "name": "前：低いテーブルに両手、ゆっくり身を乗り出す",
+    "prompt": "leaning forward with both hands on a low table, shoulders squared, hair falling to one side, level gaze into the lens"
+   },
+   {
+    "name": "前：ひざに両手をつき、のぞきこむ",
+    "prompt": "bending slightly forward with both hands on her knees, head tilted, looking closely into the lens"
+   },
+   {
+    "name": "前：車のドアに両腕をのせて、のぞきこむ",
+    "prompt": "standing by a car, both forearms resting on the open window frame, leaning in, cool gaze"
+   },
+   {
+    "name": "水：プールの縁にうつぶせ、腕にあご",
+    "prompt": "in the pool, chin resting on her folded arms on the edge, body floating behind her, wet hair slicked back"
+   },
+   {
+    "name": "水：浅い水に横たわり、片肘をつく",
+    "prompt": "lying on her side in shallow water, propped on one elbow, legs together, water lapping around her"
+   },
+   {
+    "name": "水：水の中で腰をひねって振り返る",
+    "prompt": "standing waist-deep in water, torso twisted back toward the camera, one hand skimming the surface"
+   },
+   {
+    "name": "砂：砂浜に横向きで寝て、頭を手で支える",
+    "prompt": "lying on her side on the sand, head propped on one hand, long legs stretched out together"
+   },
+   {
+    "name": "砂：砂浜にひざ立ち、髪を両手で上げる",
+    "prompt": "kneeling upright on the sand, knees together, lifting her hair with both hands, gaze at the camera"
    }
   ],
   "cam": [
