@@ -3486,6 +3486,30 @@
    {
     "name": "赤のマフラー＋黒のロングコート",
     "prompt": "long black coat with a deep red wool scarf, black tights and boots"
+   },
+   {
+    "name": "黒のVネックのロングワンピ＋黒ハット＋ターコイズの首飾り",
+    "prompt": "black sleeveless fitted maxi dress with wide straps and a V neckline, wide waistband, black felt fedora hat, long turquoise stone drop necklace, wide gold cuff on one upper arm, fully lined opaque fabric"
+   },
+   {
+    "name": "白のリブのカシュクール長袖（短め丈）＋デニム",
+    "prompt": "white ribbed long-sleeve cropped wrap top over an opaque white camisole, light blue jeans buttoned at the waist, thin silver pendant necklace"
+   },
+   {
+    "name": "黒レザーのクロップドトップ（リングのストラップ・羽の刺繍）",
+    "prompt": "black faux leather cropped bustier tank top with wide straps and silver rings, dark wing embroidery, fully lined, black trousers, black leather choker, small silver cross necklace"
+   },
+   {
+    "name": "白のキャミ＋肩から落ちるベージュのカーデ",
+    "prompt": "fitted white ribbed camisole, loose beige knit cardigan slipping off both shoulders, long ribbed cuffs over her hands, small green pendant necklace, beige trousers"
+   },
+   {
+    "name": "黒のギャザーのミニワンピ（レースの縁・蝶のチャーム）",
+    "prompt": "black ruched bodycon mini dress with scalloped lace trim along the neckline and a small silver butterfly charm, silver butterfly necklace, fully lined opaque fabric"
+   },
+   {
+    "name": "黒のかぎ編みニット（黒いインナーつき）＋ハートのチョーカー",
+    "prompt": "black open-knit crochet sweater layered over an opaque black tank top, black shorts, thin black cord choker with a small red heart pendant"
    }
   ],
   "light": [
@@ -3724,6 +3748,14 @@
    {
     "name": "lei：輪郭をなぞる後ろの光",
     "prompt": "soft rim light tracing the outline of her hair, shoulders and waist, gentle fill light on her face"
+   },
+   {
+    "name": "真鍮の壁灯の暖かい灯り（廊下）",
+    "prompt": "warm glow from brass wall sconces along the corridor, soft amber highlights on her skin, deep brown shadows behind"
+   },
+   {
+    "name": "鏡に反射するフラッシュ",
+    "prompt": "phone flash reflected in the mirror as a small white glare, crisp direct light on her, dim surroundings, casual snapshot look"
    }
   ],
   "pose": [
@@ -5574,6 +5606,30 @@
    {
     "name": "砂：砂浜にひざ立ち、髪を両手で上げる",
     "prompt": "kneeling upright on the sand, knees together, lifting her hair with both hands, gaze at the camera"
+   },
+   {
+    "name": "両腕を上げて頭の後ろで組み、まっすぐ見る",
+    "prompt": "standing, facing the camera, both arms raised with hands resting behind her head, elbows out, level calm gaze"
+   },
+   {
+    "name": "鏡の自撮り：横顔で髪にふれる",
+    "prompt": "mirror selfie, holding a plain smartphone in one hand, face turned in profile toward the phone screen, other hand tucking her hair behind her ear, upper body leaning slightly"
+   },
+   {
+    "name": "鏡の自撮り：洗面台に片手、首をかしげる",
+    "prompt": "mirror selfie, holding a plain smartphone beside her face, other hand resting on the basin, head tilted, quiet gaze into the mirror"
+   },
+   {
+    "name": "体は斜め、顔は横顔で遠くを見る",
+    "prompt": "upper body angled to the side, face in clean profile looking into the distance, shoulders relaxed, arms at her sides"
+   },
+   {
+    "name": "胸の前で手のひらを重ねて見せる",
+    "prompt": "both hands raised in front of her, one palm open and the other hand stacked lightly above it, sleeves covering half of her hands, playful gesture"
+   },
+   {
+    "name": "両手で髪をかき上げて正面を見る",
+    "prompt": "sitting, both hands lifting her hair at the sides of her head, elbows out, looking straight into the lens"
    }
   ],
   "cam": [

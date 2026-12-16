@@ -1591,6 +1591,30 @@
    "prompt": "long concrete breakwater beside a gray winter sea under an overcast sky",
    "group": "街",
    "line": "冬の海は、黙ってくれる"
+  },
+  {
+   "name": "木の腰壁とアーチの古いホテルの廊下（真鍮の壁灯）",
+   "prompt": "old grand hotel corridor with dark mahogany wainscoting, arched cream ceiling and glowing brass wall sconces",
+   "group": "室内",
+   "line": "古いホテルの廊下、映画みたいだった"
+  },
+  {
+   "name": "グレーのタイルの洗面所（大きな鏡）",
+   "prompt": "modern washroom with large gray tiles, a wide mirror and a white basin, dark doorway behind",
+   "group": "室内",
+   "line": "洗面所の鏡で、今日の一枚"
+  },
+  {
+   "name": "黄土色の塗り壁の古い酒場",
+   "prompt": "old tavern corner with rough ochre plaster wall, dark wood wainscoting and one warm lamp",
+   "group": "室内",
+   "line": "古い酒場の壁、いい色してる"
+  },
+  {
+   "name": "祭りの提灯がさがる街角（昼）",
+   "prompt": "city street corner in the daytime with white paper festival lanterns hanging above a wooden fence, low buildings behind",
+   "group": "街",
+   "line": "街に提灯がさがってた、お祭りの前の日"
   }
  ]
 }
