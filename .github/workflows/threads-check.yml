@@ -1,0 +1,39 @@
+name: threads-check
+on:
+  schedule:
+    - cron: "10 23 * * *"   # 8:10 JST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["threads_check.py", ".github/workflows/threads-check.yml"]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: threads-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Threads の鍵を確かめる（投稿はしない）
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python threads_check.py
+      - name: 結果を残す
+        run: |
+          git config user.name "post-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/threads.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Threads の鍵を確かめた"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
