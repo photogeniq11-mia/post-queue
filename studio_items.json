@@ -3066,6 +3066,22 @@
    {
     "name": "ボルドーのレースのハイネック長袖（裏地つき）",
     "prompt": "burgundy lace long-sleeve high-neck fitted top, fully lined and opaque, black slim trousers"
+   },
+   {
+    "name": "ターコイズ×白の幾何柄の三角ビキニ（長いサイドひも）",
+    "prompt": "turquoise halter triangle bikini with a white band of circle-patterned geometric print, long side-tie strings hanging at her hips, fully lined"
+   },
+   {
+    "name": "白の三角ひもビキニ＋床まである白いガウン（前を開く）",
+    "prompt": "white triangle string bikini, fully lined opaque fabric, under a long floor-length white robe worn open and flowing"
+   },
+   {
+    "name": "エメラルドのベルベットの三角ビキニ＋ビジューの飾り",
+    "prompt": "emerald green velvet halter triangle bikini with a thin underbust strap and a jeweled emerald pendant at the center, side-tie bottom, fully lined"
+   },
+   {
+    "name": "白のリネンシャツ（前を開く）＋グレーのタンク＋淡いデニム",
+    "prompt": "white linen shirt worn open over a gray ribbed tank top tucked in, light blue straight jeans buttoned at the waist"
    }
   ],
   "light": [
@@ -3284,6 +3300,10 @@
    {
     "name": "水槽の青いゆらぎ",
     "prompt": "rippling deep blue light from the aquarium moving across her face, dark silhouette edges, quiet underwater glow"
+   },
+   {
+    "name": "緑ごしのやわらかい日陰の光",
+    "prompt": "soft daylight filtered through green leaves, dark out-of-focus foreground at the edges, gentle shade and contrast on her skin"
    }
   ],
   "pose": [
@@ -4786,6 +4806,22 @@
    {
     "name": "ムーディー（アップ）：まっすぐ正面",
     "prompt": "extreme close-up portrait, face straight to the camera, perfectly still, intense gaze into the lens"
+   },
+   {
+    "name": "ガウンをなびかせてまっすぐ歩く",
+    "prompt": "walking straight toward the camera with slow confident steps, robe or hem flowing behind her, arms relaxed, calm gaze"
+   },
+   {
+    "name": "手すりに片手をのせて横を向く",
+    "prompt": "standing with one hand resting on the railing behind her, one knee softly bent, face turned to the side in profile"
+   },
+   {
+    "name": "ソファで脚を組み、片手を後ろにつく",
+    "prompt": "sitting on a sofa with legs crossed, leaning back on one hand, the other arm resting across her waist, head slightly tilted"
+   },
+   {
+    "name": "戸棚にもたれて腰に手、首をかしげる",
+    "prompt": "leaning against a cupboard, one hand on her waist, the other hand relaxed at her side, head tilted, gentle gaze"
    }
   ],
   "cam": [

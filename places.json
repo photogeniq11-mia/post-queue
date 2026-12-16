@@ -1495,6 +1495,30 @@
    "prompt": "in front of a huge dark aquarium tank at night, silhouettes of fish drifting behind the glass",
    "group": "室内",
    "line": "閉館前の水族館、青い時間"
+  },
+  {
+   "name": "白いアーチの石造りのスパ（屋内プール）",
+   "prompt": "minimal limestone spa corridor with a tall arched niche, wooden slat screen, calm indoor pool glowing beside the walkway",
+   "group": "室内",
+   "line": "スパの廊下、足音まで静か"
+  },
+  {
+   "name": "緑の鎧戸のバルコニー（オリーブの木）",
+   "prompt": "narrow balcony with weathered green wooden shutters open on both sides, wrought iron railing, olive trees and greenery right outside",
+   "group": "屋外",
+   "line": "鎧戸を開けたら、一面のみどり"
+  },
+  {
+   "name": "古い食器棚のある台所（赤いしましまのマグ）",
+   "prompt": "vintage wooden dish cupboard with stacked white plates, glasses and red striped mugs, cream wall, quiet morning kitchen",
+   "group": "室内",
+   "line": "この食器棚、ずっと見ていられる"
+  },
+  {
+   "name": "ベージュのカーテンとソファの夜の部屋",
+   "prompt": "cozy room at night with long beige curtains, taupe fabric sofa and cream cushions, a little green plant at the edge",
+   "group": "室内",
+   "line": "夜のソファ、ここが定位置"
   }
  ]
 }
