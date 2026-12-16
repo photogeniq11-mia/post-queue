@@ -4754,6 +4754,38 @@
    {
     "name": "ムーディー（アップ）：首に手をそえて横目",
     "prompt": "close-up portrait, one hand resting on the side of her neck, sidelong glance into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：あごを上げて見下ろす",
+    "prompt": "extreme close-up portrait, chin raised, looking down into the lens through long lashes, eyes open"
+   },
+   {
+    "name": "ムーディー（アップ）：頬に手の甲をあてる",
+    "prompt": "close-up portrait, the back of her fingers resting against her cheek, head slightly tilted, steady gaze into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：斜め下を見る（まつ毛）",
+    "prompt": "extreme close-up portrait, three-quarter view of her face, eyes looking down to the side, long lashes and eyeliner clearly visible"
+   },
+   {
+    "name": "ムーディー（アップ）：顔の半分が闇に沈む",
+    "prompt": "extreme close-up portrait, one half of her face completely lost in black shadow, the lit eye looking straight into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：こめかみに指をそえる",
+    "prompt": "close-up portrait, fingertips resting at her temple, elbow out of frame, cool gaze into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：襟元に手をそえる",
+    "prompt": "close-up portrait, one hand resting on the collar of her top, chin slightly lowered, eyes raised to the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：腕に頬をのせる",
+    "prompt": "close-up portrait, cheek resting on her folded arm, face tilted sideways, eyes looking into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：まっすぐ正面",
+    "prompt": "extreme close-up portrait, face straight to the camera, perfectly still, intense gaze into the lens"
    }
   ],
   "cam": [
