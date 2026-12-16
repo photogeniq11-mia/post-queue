@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "places": [
   {
    "name": "南国のビーチ",
@@ -1435,6 +1435,66 @@
    "prompt": "infinity pool edge overlooking a pale calm sea, layered soft gray clouds, dark green tropical trees at the side",
    "group": "海・プール",
    "line": "曇りの海も、静かでいい"
+  },
+  {
+   "name": "深夜のバーのカウンター（ボトルの棚）",
+   "prompt": "dark late-night bar counter with rows of unlabeled glass bottles glowing on the back shelves",
+   "group": "室内",
+   "line": "深夜のバー、氷の音だけ"
+  },
+  {
+   "name": "閉店後のカフェのカウンター",
+   "prompt": "closed coffee shop at night, dark wooden counter, chairs stacked in the shadows",
+   "group": "室内",
+   "line": "閉店後のカフェは、別の場所みたい"
+  },
+  {
+   "name": "写真の暗室",
+   "prompt": "photographic darkroom with prints hanging on a line and developing trays, dark walls",
+   "group": "室内",
+   "line": "暗室で、写真が浮かび上がるのを待つ"
+  },
+  {
+   "name": "夜のタクシーの後部座席",
+   "prompt": "back seat of a taxi at night, window beside her with blurred city lights outside",
+   "group": "室内",
+   "line": "夜のタクシー、街が流れていく"
+  },
+  {
+   "name": "夜の地下駐車場（コンクリートの柱）",
+   "prompt": "empty underground parking garage, bare concrete pillars disappearing into darkness",
+   "group": "室内",
+   "line": "地下は、足音がよく響く"
+  },
+  {
+   "name": "誰もいない小さな劇場の客席",
+   "prompt": "empty small theater with rows of dark red velvet seats, dark auditorium",
+   "group": "室内",
+   "line": "誰もいない客席、いちばんいい席"
+  },
+  {
+   "name": "古い洋館の階段（夜）",
+   "prompt": "dark wooden staircase in an old western-style mansion at night, carved banister, tall window",
+   "group": "室内",
+   "line": "古い洋館の階段、きしむ音まで好き"
+  },
+  {
+   "name": "霧の夜の石橋",
+   "prompt": "old stone bridge at night in thick fog, railing fading into the mist",
+   "group": "街",
+   "line": "霧の夜、向こう側が見えない"
+  },
+  {
+   "name": "雨に濡れた夜の裏通り",
+   "prompt": "wet narrow back street at night, puddles reflecting colored light, blurred background",
+   "group": "街",
+   "line": "雨上がりの裏通り、光がにじむ"
+  },
+  {
+   "name": "夜の水族館の大水槽の前",
+   "prompt": "in front of a huge dark aquarium tank at night, silhouettes of fish drifting behind the glass",
+   "group": "室内",
+   "line": "閉館前の水族館、青い時間"
   }
  ]
 }

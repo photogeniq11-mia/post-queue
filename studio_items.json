@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": {
   "outfit": [
    {
@@ -2689,7 +2689,7 @@
    },
    {
     "name": "黒のぴったりタートル＋切りっぱなしデニムショーパン",
-    "prompt": "black fitted long-sleeve turtleneck, frayed hem denim shorts, nude strappy heeled sandals"
+    "prompt": "black fitted long-sleeve turtleneck, frayed hem denim shorts, beige strappy heeled sandals"
    },
    {
     "name": "水色のニットキャミ＋グレーのスウェットショーパン",
@@ -3006,6 +3006,66 @@
    {
     "name": "ゆるめの白T＋うすいブルーのスキニー＋黒パンプス",
     "prompt": "slightly oversized plain white t-shirt with no print and no text, opaque thick cotton, sleeves rolled once, very pale light blue skinny jeans, slim fit to the ankles, black pointed-toe pumps"
+   },
+   {
+    "name": "チャコールのカシミヤのタートル",
+    "prompt": "fitted charcoal gray cashmere turtleneck sweater, black slim trousers"
+   },
+   {
+    "name": "ミッドナイトネイビーのベルベットのハイネック",
+    "prompt": "midnight navy velvet long-sleeve high-neck fitted top, black slim trousers, soft velvet sheen"
+   },
+   {
+    "name": "深緑のベルベットのオフショルトップ",
+    "prompt": "deep forest green velvet long-sleeve off-the-shoulder fitted top with a straight neckline across the upper chest, black slim trousers"
+   },
+   {
+    "name": "黒のワンショルダーのトップ",
+    "prompt": "black one-shoulder long-sleeve fitted top, fully lined opaque fabric, black slim trousers"
+   },
+   {
+    "name": "黒のサテンのキャミドレス（裏地つき）",
+    "prompt": "black satin slip dress with thin straps, midi length, fully lined opaque fabric"
+   },
+   {
+    "name": "黒のホルターのミディドレス",
+    "prompt": "black halter-neck midi dress, fitted waist, fully lined opaque fabric"
+   },
+   {
+    "name": "黒のレースのハイネック長袖（裏地つき）",
+    "prompt": "black lace long-sleeve high-neck fitted top, fully lined and opaque, black slim trousers"
+   },
+   {
+    "name": "黒のトレンチコート＋黒のタートル",
+    "prompt": "black belted trench coat over a fitted black turtleneck, black slim trousers"
+   },
+   {
+    "name": "黒のタートル＋太い革のコルセットベルト",
+    "prompt": "fitted black turtleneck with a wide black leather corset belt cinching her waist, black midi skirt"
+   },
+   {
+    "name": "白のシルクシャツ（黒い背景に映える）",
+    "prompt": "crisp white silk shirt buttoned up to the collar, black slim trousers"
+   },
+   {
+    "name": "シルバーグレーのサテンのブラウス",
+    "prompt": "silver gray satin blouse buttoned up, long sleeves, black slim trousers"
+   },
+   {
+    "name": "黒のパンツスーツ＋黒のサテンのインナー",
+    "prompt": "black tailored pantsuit, blazer buttoned over an opaque black satin top"
+   },
+   {
+    "name": "ワインレッドのサテンのキャミドレス（裏地つき）",
+    "prompt": "wine red satin slip dress with thin straps, midi length, fully lined opaque fabric"
+   },
+   {
+    "name": "深紅のワンショルダーのトップ",
+    "prompt": "deep crimson red one-shoulder long-sleeve fitted top, fully lined opaque fabric, black slim trousers"
+   },
+   {
+    "name": "ボルドーのレースのハイネック長袖（裏地つき）",
+    "prompt": "burgundy lace long-sleeve high-neck fitted top, fully lined and opaque, black slim trousers"
    }
   ],
   "light": [
@@ -3184,6 +3244,46 @@
    {
     "name": "窓からの斜めの日差し（顔に影）",
     "prompt": "hard slanted sunlight from a tall window, sharp shadows falling across her face and shoulder, deep rich shadows, muted warm tones, cinematic contrast"
+   },
+   {
+    "name": "琥珀色のバーの逆光",
+    "prompt": "warm amber backlight from the shelves behind her, glowing edges on her hair, face softly lit, deep brown shadows"
+   },
+   {
+    "name": "カウンターのペンダントライトひとつ",
+    "prompt": "single low pendant light above the counter, warm pool of light on her face and hands, everything else falling into shadow"
+   },
+   {
+    "name": "暗室の赤い灯り",
+    "prompt": "dim deep red safelight glow across her face and hair, black shadows, quiet cinematic mood"
+   },
+   {
+    "name": "車窓を流れる街の光",
+    "prompt": "passing street lights sweeping softly across her face through the car window, cool and warm bokeh, deep shadows"
+   },
+   {
+    "name": "蛍光灯ひとつ（地下）",
+    "prompt": "single cold greenish fluorescent light overhead, pale highlights on her cheekbones, deep dark surroundings, cinematic"
+   },
+   {
+    "name": "舞台から届くかすかな光",
+    "prompt": "faint warm light reaching her from the distant stage, soft side light on her face, dark auditorium behind her"
+   },
+   {
+    "name": "青白い月明かりの窓",
+    "prompt": "pale blue moonlight falling through a tall window onto one side of her face, deep navy shadows"
+   },
+   {
+    "name": "霧ににじむ街灯",
+    "prompt": "hazy street lamp glow diffused by fog behind her, soft halo around her hair, muted blue-gray tones"
+   },
+   {
+    "name": "青と赤のにじむ光（雨の夜）",
+    "prompt": "soft blue light on one side of her face and dim red light on the other, reflections on wet ground, dark cinematic night"
+   },
+   {
+    "name": "水槽の青いゆらぎ",
+    "prompt": "rippling deep blue light from the aquarium moving across her face, dark silhouette edges, quiet underwater glow"
    }
   ],
   "pose": [
@@ -4606,6 +4706,54 @@
    {
     "name": "片ひざをソファにのせる",
     "prompt": "one knee resting on a low sofa, hips tilted, one hand on the sofa back, torso turned toward the camera, arched posture"
+   },
+   {
+    "name": "ムーディー：カウンターに腕を重ねてあごをのせる",
+    "prompt": "leaning forward at a counter, arms folded on the counter, chin resting on her arms, looking into the lens"
+   },
+   {
+    "name": "ムーディー：グラスのふちを指でなぞる",
+    "prompt": "sitting at a counter, one fingertip tracing the rim of a glass, head slightly lowered, eyes raised to the camera"
+   },
+   {
+    "name": "ムーディー：窓に頭をあずける",
+    "prompt": "seated, head resting against the window glass, face turned slightly toward the camera, quiet tired gaze"
+   },
+   {
+    "name": "ムーディー：座席に深く座って見上げる",
+    "prompt": "sitting deep in a seat, head leaning back against the seat, chin raised, looking at the camera through half-lowered lashes, eyes open"
+   },
+   {
+    "name": "ムーディー：柱にもたれて腕を組む",
+    "prompt": "leaning her back against a pillar, arms loosely crossed at her waist, chin slightly lowered, steady gaze"
+   },
+   {
+    "name": "ムーディー：手すりに手を置いて振り返る",
+    "prompt": "one hand resting on a railing, body turned away, looking back over her shoulder at the camera"
+   },
+   {
+    "name": "ムーディー：階段に座って見下ろす",
+    "prompt": "sitting on a staircase seen from a few steps below, elbows resting on her knees, looking down at the camera"
+   },
+   {
+    "name": "ムーディー：写真を光にかざす",
+    "prompt": "holding up a small blank photo print with both hands near her face, eyes moving from the print to the camera"
+   },
+   {
+    "name": "ムーディー：ガラスに指先をふれる",
+    "prompt": "standing close to a large glass, fingertips touching the glass, face in three-quarter profile, eyes toward the camera"
+   },
+   {
+    "name": "ムーディー：こちらへ歩いてくる途中で止まる",
+    "prompt": "caught mid-step walking toward the camera, hair moving slightly, direct calm gaze"
+   },
+   {
+    "name": "ムーディー（アップ）：手のひらで片目を隠す",
+    "prompt": "close-up portrait, one palm covering one eye, the other eye looking straight into the lens"
+   },
+   {
+    "name": "ムーディー（アップ）：首に手をそえて横目",
+    "prompt": "close-up portrait, one hand resting on the side of her neck, sidelong glance into the lens"
    }
   ],
   "cam": [
@@ -4898,6 +5046,18 @@
    {
     "name": "ムーディー：唇を少し開いて遠くを見る",
     "prompt": "lips slightly parted, gazing into the distance past the camera, no smile, wistful expression, eyes open"
+   },
+   {
+    "name": "ムーディー：口もとだけ、かすかに笑う",
+    "prompt": "calm eyes looking into the lens, the faintest closed-mouth smile at one corner of her lips, mysterious expression, eyes open"
+   },
+   {
+    "name": "ムーディー：うるんだ目",
+    "prompt": "glossy moist eyes looking into the lens, no smile, quiet emotional expression, eyes open"
+   },
+   {
+    "name": "ムーディー：見下ろす視線",
+    "prompt": "chin slightly raised, cool gaze looking down into the lens, no smile, eyes open"
    }
   ]
  }
