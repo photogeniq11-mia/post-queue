@@ -518,6 +518,12 @@ def label(day, t):
     return f"{day:%m/%d}({WD[day.weekday()]}) {t}"
 
 
+def planned(day, who):
+    """kit_settings.json の「日ごとの投稿文」（例 "2026-12-20 mia"）。なければ空"""
+    x = (CONF.get("日ごとの投稿文") or {}).get(f"{day:%Y-%m-%d} {who}")
+    return x if isinstance(x, dict) else {}
+
+
 def process(dr, ids, job, work):
     """1つの曜日フォルダを仕上げる。結果のお知らせ用の dict を返す"""
     import kit_core as K
@@ -587,7 +593,8 @@ def process(dr, ids, job, work):
     made, posts, vcaps, oname = [], [], [], None
     prompt0 = ok[0][0]["prompt"] if ok else ""
     swim = any(K.is_swim(x["prompt"]) for x, _, _ in ok)
-    cap = K.caption(who, swim, prompt0)
+    plan = planned(day, who)  # 先に決めてある投稿文（リールの文字にも使う）
+    cap = plan.get("新作") or K.caption(who, swim, prompt0)
     if ok:
         jpgs = []
         for i, (x, img, face) in enumerate(ok[:int(DC.get("カルーセルの最大枚数", 10))], 1):
@@ -601,7 +608,7 @@ def process(dr, ids, job, work):
         if bgm:
             print(f"BGM：{bgm}")
         ft = DC.get("フィードの時間", t)
-        fcap = K.caption(who, swim, prompt0, avoid=cap)
+        fcap = plan.get("再投稿") or K.caption(who, swim, prompt0, avoid=cap)
         tags = K.tags_of(prompt0)
         queue_post(day, t, who, "reel", [reel], cap, tags=dict(tags, テロップ=K.hook_text(cap)) if tags else None)
         queue_post(feed_day, ft, who, "feed", jpgs, fcap, repost=True, tags=tags or None)
@@ -610,7 +617,7 @@ def process(dr, ids, job, work):
     for n, x in enumerate(vids, 1):
         v = out / f"動画{n}_9x16.mp4"
         K.video_9x16(x["path"], v, CONF.get("動画の肌補正の強さ", 0.55))
-        vcap = K.caption(who, False, "")
+        vcap = plan.get("新作") or K.caption(who, False, "")
         vcaps.append((x["f"]["name"], vcap))
         queue_post(day, t, who, "reel", [v], vcap)
         posts.append(f"{label(day, t)} リール（動画 {x['f']['name']}）")
