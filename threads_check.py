@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Threads の鍵の見張り役（threads-check で毎朝動く。投稿はしない）
-- アカウントに届くか、投稿の許可があるかを確かめ、期限を延ばす
+- アカウントに届くか、投稿の許可があるか、期限まで何日あるかを確かめる
 - 結果は state/threads.json に書く。公開なので、鍵も返事の文章も書かない
 - 困ったときだけ Issue（しくみは token_check.py と同じ）
 """
@@ -46,12 +46,7 @@ def main():
     lim, e2 = get("v1.0/me/threads_publishing_limit", fields="quota_usage,config")
     st["アカウント"] = (me or {}).get("username") or f"届かない（{e1}）"
     st["投稿の許可"] = "ある" if lim is not None else f"確かめられない（{e2}）"
-    new, e3 = get("refresh_access_token", grant_type="th_refresh_token")
-    if new and new.get("access_token") == TOKEN:
-        st["期限"] = str(today + datetime.timedelta(seconds=int(new.get("expires_in", 0))))
-        st["延長"] = "できた"
-    else:  # 別の鍵が返ったときは Secrets を書きかえられないので、今の期限のまま数える
-        st["延長"] = "別の鍵が返る（自動では延ばせない）" if new else f"まだ（{e3}）"
+    # 延長はしない：延長すると別の鍵が返り、Secrets を書きかえられないため（12/16 に確認）。期限の14日前に Issue で知らせる
     left = (datetime.date.fromisoformat(st["期限"]) - today).days
     print(json.dumps(st, ensure_ascii=False))
     OUT.parent.mkdir(exist_ok=True)
