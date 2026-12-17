@@ -3530,6 +3530,174 @@
    {
     "name": "赤のクロップドパーカー＋黒のショートパンツ（白い縁）",
     "prompt": "red cropped hoodie with drawstrings, bare midriff, black track shorts with white piping, silver ear cuffs"
+   },
+   {
+    "name": "きちんと：黒のリクルート風パンツスーツ",
+    "prompt": "classic black two-button pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, black pumps"
+   },
+   {
+    "name": "きちんと：黒の膝丈スカートスーツ",
+    "prompt": "classic black skirt suit, blazer buttoned, knee-length skirt, crisp white shirt buttoned to the collar, sheer beige stockings, black pumps"
+   },
+   {
+    "name": "きちんと：濃紺の三つボタンのパンツスーツ",
+    "prompt": "dark navy three-button pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, black leather belt"
+   },
+   {
+    "name": "きちんと：濃紺の膝丈スカート＋水色シャツ",
+    "prompt": "dark navy skirt suit, blazer buttoned, knee-length skirt, pale blue shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：チャコールのフランネル＋白シャツ",
+    "prompt": "charcoal flannel pantsuit, blazer buttoned, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：ミディアムグレーの細身パンツ＋紺タイ",
+    "prompt": "medium gray slim pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, slim navy necktie"
+   },
+   {
+    "name": "きちんと：黒のスーツ＋白シャツ＋黒の細タイ",
+    "prompt": "sharp black pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, slim black necktie"
+   },
+   {
+    "name": "きちんと：濃紺＋ボルドーの細タイ",
+    "prompt": "dark navy pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, burgundy silk necktie"
+   },
+   {
+    "name": "きちんと：チャコール＋シルバーグレーのタイ",
+    "prompt": "charcoal gray pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, silver gray necktie"
+   },
+   {
+    "name": "きちんと：ネイビーのピンストライプ（パンツ・タイ）",
+    "prompt": "navy chalk-stripe pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, dark navy necktie"
+   },
+   {
+    "name": "きちんと：グレンチェックのスリーピース（パンツ）",
+    "prompt": "gray glen check three-piece pantsuit, vest and blazer buttoned, crisp white shirt buttoned to the collar, black knit tie"
+   },
+   {
+    "name": "きちんと：黒のスリーピース（パンツ）",
+    "prompt": "black three-piece pantsuit, vest and blazer buttoned, crisp white shirt buttoned to the collar, black silk necktie"
+   },
+   {
+    "name": "きちんと：チャコールのスリーピース（膝丈スカート）",
+    "prompt": "charcoal three-piece skirt suit, vest and blazer buttoned, knee-length skirt, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：濃い茶のスリーピース",
+    "prompt": "dark brown wool three-piece pantsuit, vest and blazer buttoned, ivory shirt buttoned to the collar, brown necktie"
+   },
+   {
+    "name": "きちんと：黒のダブル（六つボタン・パンツ）",
+    "prompt": "black double-breasted six-button pantsuit, blazer fully buttoned, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：濃紺のダブル（金ボタン・パンツ）",
+    "prompt": "navy double-breasted pantsuit with gold buttons, blazer fully buttoned, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：グレーのダブル（膝丈スカート）",
+    "prompt": "gray double-breasted skirt suit, blazer fully buttoned, knee-length skirt, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：アイボリーのダブル（パンツ）",
+    "prompt": "ivory double-breasted pantsuit, blazer fully buttoned, opaque ivory crew-neck silk top"
+   },
+   {
+    "name": "きちんと：白のパンツスーツ＋白シャツ",
+    "prompt": "clean white pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, tonal white look"
+   },
+   {
+    "name": "きちんと：ベージュの細身パンツ＋白シャツ",
+    "prompt": "sand beige slim pantsuit, blazer buttoned, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：グレージュの膝丈スカートスーツ",
+    "prompt": "greige skirt suit, blazer buttoned, knee-length skirt, ivory blouse buttoned to the collar"
+   },
+   {
+    "name": "きちんと：オフホワイトのノーカラー＋膝丈",
+    "prompt": "off-white collarless jacket buttoned to the neck, matching knee-length skirt, small pearl earrings"
+   },
+   {
+    "name": "きちんと：黒のノーカラー＋膝丈＋パール",
+    "prompt": "black collarless jacket buttoned to the neck, matching knee-length skirt, single strand pearl necklace"
+   },
+   {
+    "name": "きちんと：紺のノーカラー＋クルーネック",
+    "prompt": "navy collarless suit jacket buttoned, matching slim trousers, white crew-neck silk top"
+   },
+   {
+    "name": "きちんと：黒のスタンドカラーのスーツ",
+    "prompt": "black stand-collar suit jacket buttoned up to the neck, matching straight trousers"
+   },
+   {
+    "name": "きちんと：墨色のスタンドカラー＋膝丈",
+    "prompt": "charcoal stand-collar suit jacket buttoned up to the neck, matching knee-length skirt"
+   },
+   {
+    "name": "きちんと：濃い緑のパンツスーツ＋黒シャツ",
+    "prompt": "deep forest green pantsuit, blazer buttoned, black shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：ボルドーのパンツスーツ＋白シャツ",
+    "prompt": "burgundy pantsuit, blazer buttoned, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：ボルドーの膝丈＋黒シャツ",
+    "prompt": "dark burgundy skirt suit, blazer buttoned, knee-length skirt, black shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：スモーキーブルーのパンツスーツ",
+    "prompt": "smoky blue pantsuit, blazer buttoned, crisp white shirt buttoned to the collar"
+   },
+   {
+    "name": "きちんと：くすみピンクの膝丈スカートスーツ",
+    "prompt": "dusty rose skirt suit, blazer buttoned, knee-length skirt, ivory blouse buttoned to the collar"
+   },
+   {
+    "name": "きちんと：オールブラックのスーツ（黒シャツ・黒タイ）",
+    "prompt": "all-black pantsuit, blazer buttoned, black shirt buttoned to the collar, slim black necktie"
+   },
+   {
+    "name": "きちんと：黒のスーツ＋白のボウタイ",
+    "prompt": "black pantsuit, blazer buttoned, white bow-tie blouse with a high closed neckline"
+   },
+   {
+    "name": "きちんと：紺のスーツ＋水玉のボウタイ",
+    "prompt": "navy skirt suit, blazer buttoned, knee-length skirt, polka dot bow-tie blouse with a high closed neckline"
+   },
+   {
+    "name": "きちんと：グレーのスーツ＋黒のタートル",
+    "prompt": "light gray pantsuit, blazer buttoned, thin black turtleneck"
+   },
+   {
+    "name": "きちんと：濃紺のスーツ＋白のタートル",
+    "prompt": "dark navy pantsuit, blazer buttoned, thin white turtleneck"
+   },
+   {
+    "name": "きちんと：黒のタキシード（白シャツ・蝶ネクタイ）",
+    "prompt": "women's black tuxedo suit with satin lapels, jacket buttoned, white pleated dress shirt buttoned to the collar, black bow tie"
+   },
+   {
+    "name": "きちんと：黒のスーツ＋スカーフ（受付風）",
+    "prompt": "black skirt suit, blazer buttoned, knee-length skirt, crisp white shirt buttoned to the collar, neatly tied silk neck scarf"
+   },
+   {
+    "name": "きちんと：紺のスーツ＋スカーフ（客室乗務員風）",
+    "prompt": "navy skirt suit with a neat belted jacket buttoned up, knee-length skirt, crisp white shirt buttoned to the collar, small patterned neck scarf, plain without logos"
+   },
+   {
+    "name": "きちんと：チャコールのスーツ＋黒のロングコート",
+    "prompt": "charcoal pantsuit, blazer buttoned, crisp white shirt buttoned to the collar, black necktie, long black wool coat open over the suit"
+   },
+   {
+    "name": "きちんと：紺のスーツ＋キャメルのコート",
+    "prompt": "dark navy skirt suit, blazer buttoned, knee-length skirt, crisp white shirt buttoned to the collar, long camel coat open over the suit"
+   },
+   {
+    "name": "きちんと：ジャケットを腕にかけたベスト姿",
+    "prompt": "gray tailored vest buttoned over a crisp white shirt buttoned to the collar, dark necktie, matching slim trousers, suit jacket folded over one arm"
    }
   ],
   "light": [
