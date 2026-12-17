@@ -1651,6 +1651,42 @@
    "prompt": "tropical beach at night with glowing blue bioluminescent waves along the shore, palm tree silhouettes, full moon and starry sky, tiny warm torches far away",
    "group": "海・プール",
    "line": "波が青く光ってた。夢みたいな夜"
+  },
+  {
+   "name": "石積みの塀とみかんの木の道",
+   "prompt": "quiet residential street with a gray block wall, black iron fence and dark green orange trees with a few oranges",
+   "group": "街",
+   "line": "塀の向こう、みかんがなってた"
+  },
+  {
+   "name": "ビーチの緑の小屋（やしの木）",
+   "prompt": "tropical beach hut bar with green painted wooden posts, a canvas roof, dark wooden railing and palm trees behind",
+   "group": "海・プール",
+   "line": "ビーチの小屋で、音楽だけ聴いてた"
+  },
+  {
+   "name": "淡いブルーグレーの無地の壁（証明写真風）",
+   "prompt": "plain pale blue-gray seamless studio backdrop, clean and minimal",
+   "group": "室内",
+   "line": "証明写真みたいに、ちゃんと座ってみた"
+  },
+  {
+   "name": "古い木のテーブルの喫茶店（緑のソファ）",
+   "prompt": "old dim coffee shop with a worn dark wooden table, olive green booth seat, vintage speakers and framed picture on the wall",
+   "group": "室内",
+   "line": "古い喫茶店、時間がゆっくり"
+  },
+  {
+   "name": "金の屏風の和室（松の絵）",
+   "prompt": "traditional tatami room with a large antique gold folding screen painted with pine trees",
+   "group": "室内",
+   "line": "金の屏風の前、背すじがのびる"
+  },
+  {
+   "name": "銀色のカーテンと青いじゅうたんの部屋",
+   "prompt": "room with shimmering silver-white curtains covering the wall and a deep blue carpet on the floor",
+   "group": "室内",
+   "line": "銀のカーテンに、青いじゅうたん"
   }
  ]
 }

@@ -3698,6 +3698,30 @@
    {
     "name": "きちんと：ジャケットを腕にかけたベスト姿",
     "prompt": "gray tailored vest buttoned over a crisp white shirt buttoned to the collar, dark necktie, matching slim trousers, suit jacket folded over one arm"
+   },
+   {
+    "name": "白のレースのキャミ（短め丈）＋肩から落ちるモヘアのカーデ",
+    "prompt": "white lace-trimmed cropped camisole with scalloped edges, fully lined opaque fabric, fluffy ivory mohair cardigan slipping off both shoulders, charcoal trousers, tiny gold cross necklace"
+   },
+   {
+    "name": "黒の三角ビキニ（シンプル・サイドひも）",
+    "prompt": "simple matte black triangle bikini with halter neck and side-tie bottoms, fully lined opaque fabric"
+   },
+   {
+    "name": "ミントのサテンシャツ＋白スカーフ＋アイボリーのタイト",
+    "prompt": "mint green satin short-sleeve shirt with pearl buttons and chest pockets buttoned to the collar, white chiffon neck scarf tied in a knot, ivory high-waisted pencil skirt, thin gold bracelet"
+   },
+   {
+    "name": "グレー×紺のラグラン長袖",
+    "prompt": "fitted heather gray raglan long-sleeve t-shirt with navy sleeves and navy crew neckline, dark jeans"
+   },
+   {
+    "name": "黒のホルターのチャイナ風ドレス（金銀の扇の刺繍）",
+    "prompt": "black velvet halter-neck cheongsam-style long dress with gold and silver sequin embroidery of folding fans and blossoms, side slit, fully lined, black flower hair ornament"
+   },
+   {
+    "name": "黒ベロアのミニワンピ（フェザーの襟・レースの袖）",
+    "prompt": "black velvet off-the-shoulder mini dress with fluffy black feather trim and lined lace long sleeves, flared skirt, black velvet choker, opaque black tights, black patent heels"
    }
   ],
   "light": [
@@ -3952,6 +3976,18 @@
    {
     "name": "波の青い光と月明かり",
     "prompt": "cool blue glow from the luminous waves lighting her from below, moonlight rim light on her hair and shoulders, deep blue night"
+   },
+   {
+    "name": "木もれ日が半分だけ当たる、落ち着いた昼",
+    "prompt": "muted daytime light with soft dappled sunlight falling across one side of her body, dark green background, low saturation film tones"
+   },
+   {
+    "name": "薄暗い部屋のスポット（顔に横から）",
+    "prompt": "dim room with a single warm light from the side on her face, dark surroundings, quiet film-like tones"
+   },
+   {
+    "name": "強いフラッシュのスナップ（暗い部屋）",
+    "prompt": "direct on-camera flash in a dim room, crisp bright skin, soft vignette, nostalgic compact camera snapshot look"
    }
   ],
   "pose": [
@@ -5850,6 +5886,30 @@
    {
     "name": "光る波打ちぎわを歩いて振り返る",
     "prompt": "walking barefoot along the glowing blue waterline, looking back over her shoulder, hair moving in the night breeze"
+   },
+   {
+    "name": "両手を腰に添え、顔は真横を向く",
+    "prompt": "standing with both hands resting at her hips, body facing the camera, face turned in clean profile to the side, loose strands of hair around her face"
+   },
+   {
+    "name": "イヤホンで音楽を聴きながら、こちらを見る",
+    "prompt": "standing relaxed against a railing, white wired earphones in her ears, holding a plain smartphone at waist height, calm direct gaze"
+   },
+   {
+    "name": "椅子に浅く座り、両手をひざの上で重ねる",
+    "prompt": "sitting upright facing the camera, knees together, both hands stacked neatly on her lap, shoulders relaxed, soft composed gaze"
+   },
+   {
+    "name": "テーブルに肘、こめかみに手（カップが手前）",
+    "prompt": "sitting in a booth, one elbow on the table, hand at her temple, the other arm resting on the table, a floral coffee cup in the foreground, slightly bored gaze"
+   },
+   {
+    "name": "閉じた扇を腰に当てて、強い目で見る",
+    "prompt": "standing tall, one hand holding a closed folding fan at her hip, the other hand behind her back, chin lowered, strong gaze into the lens"
+   },
+   {
+    "name": "床に横座り、片手を床に、片手を肩へ",
+    "prompt": "sitting on the floor with her legs folded to one side, one hand on the floor beside her, the other hand resting near her opposite shoulder, looking up at the camera"
    }
   ],
   "cam": [
