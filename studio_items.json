@@ -3722,6 +3722,18 @@
    {
     "name": "黒ベロアのミニワンピ（フェザーの襟・レースの袖）",
     "prompt": "black velvet off-the-shoulder mini dress with fluffy black feather trim and lined lace long sleeves, flared skirt, black velvet choker, opaque black tights, black patent heels"
+   },
+   {
+    "name": "花魁風の打掛（赤×黒・鶴と桜）",
+    "prompt": "luxurious oiran-style uchikake kimono in red and black with embroidered white cranes, cherry blossoms and gold thread, long trailing hem spread on the ground, collar resting at the edge of her shoulders, layered and securely tied black and gold obi in front, ornate red and gold hair ornaments with hanging tassels"
+   },
+   {
+    "name": "紺のサテンのキャミワンピ（レースの縁）",
+    "prompt": "deep navy satin slip dress with navy scalloped lace trim along the neckline, thin straps, fully lined opaque fabric"
+   },
+   {
+    "name": "白のざっくりニット（片方の肩を出す・赤い刺繍）",
+    "prompt": "chunky white cable-knit sweater slipping off one shoulder with small red embroidery along the neckline, dark trousers"
    }
   ],
   "light": [
@@ -3988,6 +4000,22 @@
    {
     "name": "強いフラッシュのスナップ（暗い部屋）",
     "prompt": "direct on-camera flash in a dim room, crisp bright skin, soft vignette, nostalgic compact camera snapshot look"
+   },
+   {
+    "name": "神社の夜、横からの暖かいスポット",
+    "prompt": "warm golden spotlight from one side at night, deep shadows behind, rich reds and golds, crisp fabric detail"
+   },
+   {
+    "name": "白くけむる冷たい光（前ボケ）",
+    "prompt": "cool pale diffused light with milky white haze at the edges, very shallow depth of field, muted gray-white tones with red accents"
+   },
+   {
+    "name": "くもり空の自然光（スマホ写真風）",
+    "prompt": "soft overcast daylight, natural true-to-life colors, candid smartphone photo look"
+   },
+   {
+    "name": "カーテンごしの自然光（細かい粒子の写真風）",
+    "prompt": "soft window light from one side, gentle shadows on her skin, muted warm neutral tones, fine film grain, candid realistic photo look"
    }
   ],
   "pose": [
@@ -5910,6 +5938,22 @@
    {
     "name": "床に横座り、片手を床に、片手を肩へ",
     "prompt": "sitting on the floor with her legs folded to one side, one hand on the floor beside her, the other hand resting near her opposite shoulder, looking up at the camera"
+   },
+   {
+    "name": "狐のお面をひざの上で持ち、まっすぐ見る",
+    "prompt": "sitting upright on stone steps facing the camera, both hands holding a white fox mask with red and gold lines on her lap, still composed gaze"
+   },
+   {
+    "name": "脱いだ白Tシャツを頭のうしろで持つ（ドア越し）",
+    "prompt": "standing in the sun, both arms raised, holding a plain white t-shirt behind her head, face clearly visible, outfit neatly in place, relaxed waist curve, calm gaze"
+   },
+   {
+    "name": "人さし指を唇に、肩ごしに見る（しーっ）",
+    "prompt": "close portrait, body turned away, looking back over her shoulder, one index finger held upright against her lips, long hair falling over her shoulder, cool quiet gaze"
+   },
+   {
+    "name": "シーツの上で、片腕をのばして自撮り（真上から）",
+    "prompt": "lying on her back on white sheets, one arm reaching toward the camera for a selfie, viewed from directly above, hair spread softly, lips slightly parted, warm gaze"
    }
   ],
   "cam": [

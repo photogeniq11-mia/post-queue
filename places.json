@@ -1687,6 +1687,30 @@
    "prompt": "room with shimmering silver-white curtains covering the wall and a deep blue carpet on the floor",
    "group": "室内",
    "line": "銀のカーテンに、青いじゅうたん"
+  },
+  {
+   "name": "夜の神社の大きな賽銭箱の前（朱塗りの扉）",
+   "prompt": "stone steps in front of a large old bronze shrine offertory box at night, vermilion wooden doors with gold fittings behind, an open red paper umbrella on the ground",
+   "group": "街",
+   "line": "夜の神社、しんとしてた"
+  },
+  {
+   "name": "南国の道ばた、開いた車のドア越し",
+   "prompt": "tropical roadside seen past an open car door, green mountains, palm trees and an empty road behind, light cloudy daytime",
+   "group": "街",
+   "line": "車を止めて、ちょっと休憩"
+  },
+  {
+   "name": "白い枝と赤い実の茂み（前ボケ）",
+   "prompt": "among pale frosted white branches with small red berries, strongly blurred white foliage in the foreground framing her face",
+   "group": "街",
+   "line": "白い枝の向こうに、赤い実"
+  },
+  {
+   "name": "白いシーツの上（真上から）",
+   "prompt": "lying area of rumpled white cotton sheets and pillows filling the background",
+   "group": "室内",
+   "line": "今日はもう、起きない日"
   }
  ]
 }
