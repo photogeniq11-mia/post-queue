@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "places": [
   {
    "name": "南国のビーチ",
@@ -1711,6 +1711,30 @@
    "prompt": "lying area of rumpled white cotton sheets and pillows filling the background",
    "group": "室内",
    "line": "今日はもう、起きない日"
+  },
+  {
+   "name": "ガラス張りのカフェの前（街角）",
+   "prompt": "sidewalk in front of a glass-fronted cafe with large white lettering on the window, overcast city daytime",
+   "group": "街",
+   "line": "いつものカフェの前で"
+  },
+  {
+   "name": "水上ヴィラの見える透明な浅瀬",
+   "prompt": "crystal clear turquoise shallow water over white sand, overwater villas and palm trees in the distance",
+   "group": "街",
+   "line": "水が透明すぎて、足元まで見える"
+  },
+  {
+   "name": "ベージュの壁とモールディングの部屋",
+   "prompt": "plain beige wall with classic white wall molding panels, soft indoor light",
+   "group": "室内",
+   "line": "なにもない壁が、いちばん落ち着く"
+  },
+  {
+   "name": "ライン照明の黒いラウンジ（夜）",
+   "prompt": "dark black lounge interior at night with rows of linear white LED lights on the ceiling, blurred people in the background",
+   "group": "室内",
+   "line": "今夜は少しだけ、遅くまで"
   }
  ]
 }

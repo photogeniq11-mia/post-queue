@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "items": {
   "outfit": [
    {
@@ -3734,6 +3734,46 @@
    {
     "name": "白のざっくりニット（片方の肩を出す・赤い刺繍）",
     "prompt": "chunky white cable-knit sweater slipping off one shoulder with small red embroidery along the neckline, dark trousers"
+   },
+   {
+    "name": "チャコールのシャーリングタンク＋グレーのスウェット",
+    "prompt": "charcoal gray fitted ribbed tank top with ruched sides, thick opaque fabric, light gray drawstring sweatpants"
+   },
+   {
+    "name": "黒キャップ＋黒のジップパーカー（短め）＋黒ワイドスウェット",
+    "prompt": "black baseball cap, black cropped zip-up hoodie zipped up over a fitted black tank top, black wide-leg sweatpants, silver chain necklace"
+   },
+   {
+    "name": "紺×赤ラインの競泳水着",
+    "prompt": "navy blue competitive one-piece swimsuit with red and gray side panels, racerback straps, opaque fabric"
+   },
+   {
+    "name": "オレンジのプリーツ三角ビキニ",
+    "prompt": "bright orange triangle bikini with fine pleated texture, thin halter ties, opaque fabric"
+   },
+   {
+    "name": "赤ひも×パステルのパッチワーク柄ビキニ",
+    "prompt": "triangle bikini with thin red ties and red trim, pastel patchwork floral print, opaque fabric"
+   },
+   {
+    "name": "ラベンダーのホルタービキニ＋白のもこもこガウン",
+    "prompt": "lavender halter bikini with small ruffle bows, a white fluffy fleece robe draped open over her shoulders, light gray lounge shorts"
+   },
+   {
+    "name": "ダメージデニムの三角ビキニ",
+    "prompt": "faded distressed denim triangle bikini with side ties, opaque fabric"
+   },
+   {
+    "name": "クリームのピンタックのパフ袖ブラウス",
+    "prompt": "cream pintucked blouse with short puff sleeves, buttoned up to the collar, opaque fabric, high-waisted beige skirt"
+   },
+   {
+    "name": "白のツイストのキャミワンピ（光沢・タイト）",
+    "prompt": "white glossy bodycon midi slip dress with a twisted knot at the bust and a small keyhole cutout at the waist, fully lined opaque fabric"
+   },
+   {
+    "name": "赤白青ストライプの三角ビキニ（前結び）",
+    "prompt": "red, white and blue striped triangle bikini with a front tie, opaque fabric"
    }
   ],
   "light": [
@@ -4016,6 +4056,14 @@
    {
     "name": "カーテンごしの自然光（細かい粒子の写真風）",
     "prompt": "soft window light from one side, gentle shadows on her skin, muted warm neutral tones, fine film grain, candid realistic photo look"
+   },
+   {
+    "name": "真っ青な空を背景に（下から）",
+    "prompt": "clear cloudless deep blue sky as the backdrop, bright crisp sunlight, clean saturated blue"
+   },
+   {
+    "name": "天井のライン照明（暗いラウンジ）",
+    "prompt": "cool white linear ceiling lights in a dim room, glossy highlights on her skin, dark surroundings"
    }
   ],
   "pose": [
@@ -5954,6 +6002,38 @@
    {
     "name": "シーツの上で、片腕をのばして自撮り（真上から）",
     "prompt": "lying on her back on white sheets, one arm reaching toward the camera for a selfie, viewed from directly above, hair spread softly, lips slightly parted, warm gaze"
+   },
+   {
+    "name": "両腕を上げて頭の上で手首を組む",
+    "prompt": "standing with both arms raised overhead, wrists crossed above her head, looking straight at the camera, calm expression"
+   },
+   {
+    "name": "腕を組んで目を閉じて微笑む",
+    "prompt": "standing with arms crossed, eyes closed, a small content smile, head tilted slightly down"
+   },
+   {
+    "name": "タオルを持って肩越しに振り返る",
+    "prompt": "standing with her back half turned, holding a white towel at her side, looking back over her shoulder at the camera"
+   },
+   {
+    "name": "振り返って腰の後ろに手を添える",
+    "prompt": "looking back over her shoulder, one hand resting at the small of her back, chin slightly down"
+   },
+   {
+    "name": "片手を腰に、少し前かがみで見る",
+    "prompt": "one hand on her hip, leaning slightly forward from the waist, looking at the camera"
+   },
+   {
+    "name": "グラスを片手にカメラへ掲げて微笑む",
+    "prompt": "holding a glass toward the camera with one hand, soft smile, leaning slightly closer"
+   },
+   {
+    "name": "浅瀬にしゃがんで、足元を見て微笑む",
+    "prompt": "crouching in ankle-deep clear water, looking down at her feet with a soft smile, hair in a loose braid"
+   },
+   {
+    "name": "両手を腰に当てて小首をかしげる",
+    "prompt": "both hands on her hips, head tilted slightly, warm smile at the camera"
    }
   ],
   "cam": [
