@@ -28,13 +28,16 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 # ============================== 設定 ==============================
 HERE = Path(__file__).resolve().parent
+REPO = HERE.parent.parent
 PICTURES = Path(os.path.expandvars(r"%USERPROFILE%\Pictures"))
 
 SRC_DIR = PICTURES / "Studio" / "lei"              # 材料の写真
 ORDER_CSV = HERE / "lei1_80枚の順番.csv"            # 順番（順番,章,ファイル名,ドライブのid）
 OUT_DIR = PICTURES / "Studio" / "写真集_lei1"       # 出力先
 BOOK_NAME = "lei1"                                  # PDF のファイル名の頭
-COVER_TEXT = "lei"                                  # 表紙の文字
+COVER_TEXT = "lei"                                  # 表紙の文字（COVER_IMAGE がないときだけ使う）
+COVER_IMAGE = "tools/photobook/cover_lei1.jpg"      # できあがった表紙の画像（post-queue からの相対パス）。
+                                                    # 指定すればそのまま1ページ目にして文字は入れない。None なら1番の写真＋文字
 
 # 判型：6×9インチ（152×229mm、2:3）、全面・余白なし
 PAGE_INCH = (6, 9)
@@ -254,7 +257,15 @@ def main():
         return
 
     log = upscale_all(order)
-    pages = [(upscaled_path(*order[0][::2]), True)] + [(upscaled_path(no, name), False) for no, _, name in order]
+    if COVER_IMAGE:
+        cover = REPO / COVER_IMAGE
+        if not cover.exists():
+            print("表紙の画像が見つかりません:", cover)
+            sys.exit(1)
+        cover_page = (cover, False)
+    else:
+        cover_page = (upscaled_path(*order[0][::2]), True)
+    pages = [cover_page] + [(upscaled_path(no, name), False) for no, _, name in order]
     print("\nPDF を作っています…")
     results = []
     for kind, size, q in [("print", PRINT_PX, PRINT_QUALITY), ("view", VIEW_PX, VIEW_QUALITY)]:
