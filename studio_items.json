@@ -3806,6 +3806,18 @@
    {
     "name": "白のタンクトップ（深い脇あき）",
     "prompt": "fitted white tank top with deep armholes, thick opaque cotton, a colorful printed scarf tied around the waist"
+   },
+   {
+    "name": "茶色の三角ビキニ（白いかがり縫い）",
+    "prompt": "brown triangle bikini with white whipstitch trim along the edges, thin straps, opaque fabric"
+   },
+   {
+    "name": "白ビキニに紺のクロシェレース",
+    "prompt": "white bikini with navy crochet lace panels on the cups, opaque lined fabric"
+   },
+   {
+    "name": "チャコールのチャイナ風ロングドレス（金の花刺繍）",
+    "prompt": "long charcoal gray satin mandarin-collar gown with gold floral embroidery, cold-shoulder cutouts, wide opaque satin sleeves, side slit, sweeping train, silver glitter heels"
    }
   ],
   "light": [
@@ -6094,6 +6106,14 @@
    {
     "name": "浜辺に座って自撮り（大胆）",
     "prompt": "sitting on the sand at the beach taking a selfie with one arm extended, leaning back slightly, soft smile"
+   },
+   {
+    "name": "プールの縁に腕をかけて横を見る",
+    "prompt": "standing chest-deep in the pool, arms resting back on the pool edge, wet hair, looking off to the side"
+   },
+   {
+    "name": "横向きに立ち、手を前で重ねて振り向く",
+    "prompt": "standing sideways with hands lightly clasped in front, looking back at the camera with a gentle smile"
    }
   ],
   "cam": [

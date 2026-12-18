@@ -1771,6 +1771,18 @@
    "prompt": "bright white photo studio with a fluffy white shag rug on the floor, a light stand in the corner",
    "group": "室内",
    "line": "白い部屋で、のんびり撮影"
+  },
+  {
+   "name": "ガラス張りのプール（白い玉砂利）",
+   "prompt": "sunny outdoor pool with a glass wall behind, light stone tile edge and white pebbles, clear water",
+   "group": "街",
+   "line": "水の中がいちばん涼しい"
+  },
+  {
+   "name": "柳と石の太鼓橋の庭園（あずまや）",
+   "prompt": "classical Chinese garden seen from a wooden pavilion with red lacquered posts, stone arch bridge over a pond, weeping willows, white blossoms",
+   "group": "街",
+   "line": "柳がゆれる、しずかな庭"
   }
  ]
 }
