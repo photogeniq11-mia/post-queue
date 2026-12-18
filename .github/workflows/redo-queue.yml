@@ -1,0 +1,36 @@
+name: redo-queue
+# 予約ずみの写真・リールを今の肌補正で作り直す（手で動かす）。結果は tools/skin_check/redo/ に置くだけで、queue は変えない
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: "queue のフォルダ名（空白区切り、空ならまだ投稿していない全部）"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: redo-queue
+jobs:
+  redo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-kit.txt
+      - run: sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || true
+      - name: make
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python tools/skin_check/redo_queue.py ${{ inputs.items }}
+      - name: push
+        run: |
+          git config user.name "redo-queue"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A tools/skin_check/redo
+          git commit -m "予約の作り直し（確認用）" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
