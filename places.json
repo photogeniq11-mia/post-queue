@@ -1759,6 +1759,18 @@
    "prompt": "autumn park with a low red brick planter edge to sit on, green lawn with fallen yellow leaves, trimmed shrubs, a glass building in the background",
    "group": "街",
    "line": "落ち葉の上で、ひと休み"
+  },
+  {
+   "name": "人工芝のグラウンド（曇り）",
+   "prompt": "athletic field with green artificial turf and white lines, trees and low buildings in the distance, soft overcast sky",
+   "group": "街",
+   "line": "グラウンドの風が気持ちいい"
+  },
+  {
+   "name": "白いシャギーラグの撮影スタジオ",
+   "prompt": "bright white photo studio with a fluffy white shag rug on the floor, a light stand in the corner",
+   "group": "室内",
+   "line": "白い部屋で、のんびり撮影"
   }
  ]
 }

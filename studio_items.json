@@ -3778,6 +3778,14 @@
    {
     "name": "茶色のスタンドカラーのウールコート（ベルト）＋チェックのミニスカート",
     "prompt": "dark brown wool coat with a high stand collar buttoned up to the neck and a wide belt at the waist, brown plaid pleated mini skirt, brown knee-high boots"
+   },
+   {
+    "name": "白のクルーネックTシャツ＋腰に巻いた柄スカーフ",
+    "prompt": "fitted white crew-neck T-shirt, a colorful printed silk scarf tied around the waist, light denim shorts, opaque fabric"
+   },
+   {
+    "name": "白地に青い花柄のワンピース",
+    "prompt": "white sundress with a blue floral print, modest neckline, knee length, fully lined opaque fabric"
    }
   ],
   "light": [
@@ -6050,6 +6058,18 @@
    {
     "name": "人差し指を唇に当てて片目を閉じる",
     "prompt": "index finger pressed to her lips in a shush gesture, one eye closed, looking at the camera"
+   },
+   {
+    "name": "頬にピースを添えて自撮り",
+    "prompt": "taking a selfie with one arm extended, peace sign held next to her cheek, soft smile"
+   },
+   {
+    "name": "少し前かがみで小首をかしげて笑う",
+    "prompt": "leaning slightly toward the camera with her head tilted, hands behind her back, shy smile"
+   },
+   {
+    "name": "床に座って後ろに手をつく",
+    "prompt": "sitting on the floor leaning back on both hands, knees bent together to one side, relaxed smile"
    }
   ],
   "cam": [
