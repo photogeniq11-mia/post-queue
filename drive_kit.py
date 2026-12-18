@@ -598,11 +598,11 @@ def process(dr, ids, job, work):
     if ok:
         jpgs = []
         for i, (x, img, face) in enumerate(ok[:int(DC.get("カルーセルの最大枚数", 10))], 1):
-            post = K.smooth_skin(K.crop_to(img, 4 / 5, face), strength)
+            post = K.finish(K.smooth_skin(K.crop_to(img, 4 / 5, face), strength), (1080, 1350))
             p = out / f"{i:02d}_4x5.jpg"
-            K.save_jpg(cv2.resize(post, (1080, 1350), interpolation=cv2.INTER_LANCZOS4), p)
+            K.save_jpg(post, p)
             jpgs.append(p)
-        frames = [K.smooth_skin(K.crop_to(img, 9 / 16, face), strength) for _, img, face in ok[:int(DC.get("リールに使う枚数", 6))]]
+        frames = [K.finish(K.smooth_skin(K.crop_to(img, 9 / 16, face), strength), (1080, 1920)) for _, img, face in ok[:int(DC.get("リールに使う枚数", 6))]]
         reel = out / "リール_9x16.mp4"
         bgm = K.make_reel(frames, reel, sec=2.5 if len(frames) > 1 else 5.0, hook=K.hook_text(cap))
         if bgm:
