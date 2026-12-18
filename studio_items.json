@@ -3838,6 +3838,14 @@
    {
     "name": "キャメルのウールジャケット＋チェックのマフラー＋ロングブーツ",
     "prompt": "oversized camel wool single-breasted jacket over a white knit, navy and brown plaid scarf, short dark skirt, brown suede knee-high boots"
+   },
+   {
+    "name": "レコードバーの和服（桜色の小紋）",
+    "prompt": "soft sakura pink komon kimono with a small white flower pattern, cream obi with a thin gold cord, white collar, sleeves tied back with a pale pink tasuki cord, worn properly and fully closed"
+   },
+   {
+    "name": "レコードバーの和服（クリームの縞）",
+    "prompt": "cream kimono with thin pale pink and beige vertical stripes, deep navy obi, white collar, sleeves tied back with a cord, worn properly and fully closed"
    }
   ],
   "light": [
