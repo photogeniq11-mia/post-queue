@@ -3786,6 +3786,26 @@
    {
     "name": "白地に青い花柄のワンピース",
     "prompt": "white sundress with a blue floral print, modest neckline, knee length, fully lined opaque fabric"
+   },
+   {
+    "name": "黒の小さめ三角ビキニ（細ひも）",
+    "prompt": "black tiny triangle string bikini with thin straps, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "白地に青い花柄の小さめビキニ",
+    "prompt": "white tiny string bikini with a blue floral print, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "茶色のホルタービキニ（細ひも）",
+    "prompt": "brown halter string bikini with thin white straps and small cups, opaque fabric"
+   },
+   {
+    "name": "白いレースのブラ風トップ",
+    "prompt": "white lace bralette top with scalloped edges and a small satin ribbon at the center, opaque lined cups, white high-waist shorts"
+   },
+   {
+    "name": "白のタンクトップ（深い脇あき）",
+    "prompt": "fitted white tank top with deep armholes, thick opaque cotton, a colorful printed scarf tied around the waist"
    }
   ],
   "light": [
@@ -6070,6 +6090,10 @@
    {
     "name": "床に座って後ろに手をつく",
     "prompt": "sitting on the floor leaning back on both hands, knees bent together to one side, relaxed smile"
+   },
+   {
+    "name": "浜辺に座って自撮り（大胆）",
+    "prompt": "sitting on the sand at the beach taking a selfie with one arm extended, leaning back slightly, soft smile"
    }
   ],
   "cam": [
@@ -6144,6 +6168,10 @@
    {
     "name": "半分影の寄り",
     "prompt": "close-up portrait framing, half of her face in shadow, chiaroscuro"
+   },
+   {
+    "name": "ローアングル（下から見上げる・大胆）",
+    "prompt": "low angle shot from below, looking up at her, bright white background"
    }
   ],
   "expr": [
