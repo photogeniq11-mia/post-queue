@@ -192,18 +192,69 @@ def crop_to(img, ratio, face):
 
 
 # ---------- 肌補正 ----------
+def _skin_mask(img, faces=None):
+    """なめらかにしてよい肌の重み (0〜1)。肌色でも、暗い髪・輪郭・目・まつげ・唇の線・服のしわなど
+    「線」があるところは外す。顔の中は弱めにする（顔の立体感と目元のくっきりさを残す）"""
+    import cv2, numpy as np
+    h, w = img.shape[:2]
+    ycc = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
+    y, cr, cb = ycc[:, :, 0].astype("float32"), ycc[:, :, 1], ycc[:, :, 2]
+    m = ((cr > 135) & (cr < 180) & (cb > 80) & (cb < 135)).astype("float32")
+    m *= np.clip((y - 55) / 30.0, 0, 1)                    # 暗いところ（髪・影の奥）は肌とみなさない
+    m = cv2.GaussianBlur(m, (0, 0), 3)
+    m *= 1 - _edges(img)                                    # 線のあるところは触らない
+    if faces is None:
+        faces = _faces(img)
+    if faces:
+        fg = np.zeros((h, w), "float32")
+        for (x, yy, fw, fh) in faces:
+            cv2.ellipse(fg, (int(x + fw / 2), int(yy + fh / 2)), (int(fw * 0.55), int(fh * 0.6)), 0, 0, 360, 1, -1)
+        fg = cv2.GaussianBlur(fg, (0, 0), max(max(f[2] for f in faces) * 0.08, 3))
+        m *= 1 - CONF.get("顔をまもる強さ", 0.5) * np.clip(fg, 0, 1)
+    return np.clip(m, 0, 1)
+
+
+def _edges(img):
+    """輪郭・髪の毛・目・服のしわなど、くっきり残したい線の重み (0〜1)"""
+    import cv2, numpy as np
+    s = max(img.shape[:2]) / 1152.0
+    g = cv2.GaussianBlur(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype("float32"), (0, 0), 1.0 * s)
+    mag = cv2.magnitude(cv2.Sobel(g, cv2.CV_32F, 1, 0), cv2.Sobel(g, cv2.CV_32F, 0, 1))
+    lo, hi = CONF.get("線とみなす強さ", [14, 40])
+    e = np.clip((mag - lo) / float(hi - lo), 0, 1)
+    e = cv2.dilate(e, np.ones((3, 3), np.uint8))
+    return np.clip(cv2.GaussianBlur(e, (0, 0), 1.5 * s) * 1.6, 0, 1)
+
+
 def smooth_skin(img, strength):
     import cv2
     if strength <= 0:
         return img
-    ycc = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
-    cr, cb = ycc[:, :, 1], ycc[:, :, 2]
-    mask = ((cr > 135) & (cr < 180) & (cb > 80) & (cb < 135)).astype("float32")
-    mask = cv2.GaussianBlur(mask, (0, 0), 6)[:, :, None] * strength
+    faces = _faces(img)
+    base = _skin_mask(img, faces)
+    mask = base[:, :, None] * strength
     sm = cv2.bilateralFilter(cv2.bilateralFilter(img, 9, 40, 9), 9, 30, 9)
     out = (img.astype("float32") * (1 - mask) + sm.astype("float32") * mask).clip(0, 255).astype("uint8")
-    out = even_tone(out, mask / max(strength, 1e-6), CONF.get("黒ずみ補正の強さ", 0.7))
-    return body_smooth(out, CONF.get("体の肌補正の強さ", 1.0))
+    out = even_tone(out, base, CONF.get("黒ずみ補正の強さ", 0.7))
+    return body_smooth(out, CONF.get("体の肌補正の強さ", 1.0), base, faces)
+
+
+def finish(img, size):
+    """大きさをそろえてから、肌以外（顔の目鼻立ち・髪・服・背景）をくっきりさせる。
+    なめらかにした肌は、ぶつぶつが戻らないようにほとんど触らない"""
+    import cv2, numpy as np
+    if (img.shape[1], img.shape[0]) != tuple(size):
+        img = cv2.resize(img, tuple(size), interpolation=cv2.INTER_LANCZOS4)
+    k = CONF.get("シャープの強さ", 0.8)
+    if k <= 0:
+        return img
+    f = img.astype("float32")
+    s = max(img.shape[:2]) / 1350.0
+    fine = f - cv2.GaussianBlur(f, (0, 0), 0.9 * s)        # 細かい線（まつげ・髪の毛）
+    mid = f - cv2.GaussianBlur(f, (0, 0), 2.5 * s)         # 少し太い線（目の輪郭・服のしわ）
+    w = 1 - 0.85 * _skin_mask(img)                          # 肌はほとんどシャープにしない
+    out = f + (fine * 0.9 * k + mid * 0.35 * k) * w[:, :, None]
+    return out.clip(0, 255).astype("uint8")
 
 
 def _faces(img):
@@ -219,17 +270,17 @@ def _faces(img):
         return []
 
 
-def body_smooth(img, k):
-    """首から下の肌だけ、細かい凹凸（ぶつぶつ・モザイク状のくずれ）を強めにならす。顔は守る"""
+def body_smooth(img, k, skin=None, faces=None):
+    """首から下の肌だけ、細かい凹凸（ぶつぶつ・モザイク状のくずれ）を強めにならす。顔と線（服のしわ・輪郭）は守る"""
     import cv2, numpy as np
     if k <= 0:
         return img
     h, w = img.shape[:2]
-    ycc = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
-    m = ((ycc[:, :, 1] > 133) & (ycc[:, :, 1] < 180) & (ycc[:, :, 2] > 77) & (ycc[:, :, 2] < 135)).astype("uint8")
-    m = cv2.erode(m, np.ones((9, 9), np.uint8))          # 輪郭から少し離す
-    m = cv2.GaussianBlur(m.astype("float32"), (0, 0), 8)
-    faces = _faces(img)
+    if skin is None:
+        skin = _skin_mask(img, faces)
+    m = cv2.erode(skin, np.ones((9, 9), np.uint8))       # 輪郭から少し離す
+    if faces is None:
+        faces = _faces(img)
     if faces:
         guard = np.zeros((h, w), "float32")
         for (x, y, fw, fh) in faces:                      # 顔と首の上あたりまで守る
@@ -296,7 +347,7 @@ def video_9x16(src, dst, strength):
             h, w = bgr.shape[:2]
         if w % 2 or h % 2:
             bgr = bgr[:h - h % 2, :w - w % 2]
-        return smooth_skin(bgr, strength)
+        return finish(smooth_skin(bgr, strength), (bgr.shape[1], bgr.shape[0]))
     out0 = fix(first)
     oh, ow = out0.shape[:2]
     tmp = Path(dst).with_name(Path(dst).stem + "_tmp.mp4")
@@ -397,7 +448,7 @@ def make_reel(frames, path, sec=2.5, fade=0.4, fps=30, hook=None):
             z = 1 + 0.06 * i / n
             cw, ch = int(W / z), int(H / z)
             x, y = (W - cw) // 2, (H - ch) // 2
-            seq.append(cv2.resize(big[y:y + ch, x:x + cw], (W, H)))
+            seq.append(cv2.resize(big[y:y + ch, x:x + cw], (W, H), interpolation=cv2.INTER_CUBIC))
         if ci:
             tail = out[-k:]
             del out[-k:]
