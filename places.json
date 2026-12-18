@@ -1783,6 +1783,36 @@
    "prompt": "classical Chinese garden seen from a wooden pavilion with red lacquered posts, stone arch bridge over a pond, weeping willows, white blossoms",
    "group": "街",
    "line": "柳がゆれる、しずかな庭"
+  },
+  {
+   "name": "秋の並木道の歩道（石造りの街）",
+   "prompt": "sunny autumn sidewalk lined with tall plane trees, old stone apartment buildings, parked cars, soft backlight through the leaves",
+   "group": "街",
+   "line": "落ち葉の音を聞きながら歩く"
+  },
+  {
+   "name": "格子窓の古い木造の家（縁側）",
+   "prompt": "old wooden Japanese house with dark lattice windows and a narrow wooden ledge, traditional town in soft sunlight",
+   "group": "街",
+   "line": "古い木の家は、あたたかい"
+  },
+  {
+   "name": "白いバロック調レリーフの壁",
+   "prompt": "elegant room with a cream wall decorated with ornate white baroque plaster reliefs, soft indoor light",
+   "group": "室内",
+   "line": "ちょっとだけ、おすまし"
+  },
+  {
+   "name": "グレーのコンクリート壁（路地）",
+   "prompt": "weathered gray concrete wall in a quiet back alley, dark window frame, hard afternoon shadows",
+   "group": "街",
+   "line": "路地裏で、ひと休み"
+  },
+  {
+   "name": "銀杏並木と石垣の道（秋）",
+   "prompt": "street lined with golden ginkgo trees, old stone wall along the road, brick sidewalk with fallen yellow leaves, clear sky",
+   "group": "街",
+   "line": "黄色い道を、もう少しだけ"
   }
  ]
 }

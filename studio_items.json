@@ -3818,6 +3818,26 @@
    {
     "name": "チャコールのチャイナ風ロングドレス（金の花刺繍）",
     "prompt": "long charcoal gray satin mandarin-collar gown with gold floral embroidery, cold-shoulder cutouts, wide opaque satin sleeves, side slit, sweeping train, silver glitter heels"
+   },
+   {
+    "name": "黒のバックレスミニワンピ（白レース縁取り）",
+    "prompt": "black long-sleeve fitted mini dress with an open back framed by white floral lace trim, opaque fabric, black tights, oversized black leather shoulder bag with no logo"
+   },
+   {
+    "name": "水色の着物＋金の丸帯",
+    "prompt": "pale sky-blue kimono with soft floral patterns on the long sleeves, gold and black brocade obi, neatly closed collar"
+   },
+   {
+    "name": "黒レースの長袖トップ（裏地つき）＋つば広帽",
+    "prompt": "black floral lace long-sleeve fitted top with a full opaque black lining, modest V neckline, black wide-brim hat, long double strand pearl necklace"
+   },
+   {
+    "name": "ピンクのオフショル短丈ニット＋黒デニムのカーゴミニ",
+    "prompt": "dusty pink cropped off-shoulder knit sweater with a plain distressed cross print, faded black denim cargo mini skirt with a studded belt and silver chains, black choker, thin cross necklace, pink knit over-the-knee socks"
+   },
+   {
+    "name": "キャメルのウールジャケット＋チェックのマフラー＋ロングブーツ",
+    "prompt": "oversized camel wool single-breasted jacket over a white knit, navy and brown plaid scarf, short dark skirt, brown suede knee-high boots"
    }
   ],
   "light": [
@@ -6114,6 +6134,26 @@
    {
     "name": "横向きに立ち、手を前で重ねて振り向く",
     "prompt": "standing sideways with hands lightly clasped in front, looking back at the camera with a gentle smile"
+   },
+   {
+    "name": "歩きながら肩越しに振り返る（後ろ姿）",
+    "prompt": "walking away from the camera, glancing back over her shoulder with a cool expression, bag on her shoulder"
+   },
+   {
+    "name": "窓の縁に腰かけて窓枠に手をかける",
+    "prompt": "sitting sideways on a low window ledge, one hand resting on the wooden window frame, smiling at the camera"
+   },
+   {
+    "name": "帽子のつばに手を添えて微笑む",
+    "prompt": "one hand lightly holding the brim of her hat, other hand at her collarbone, smiling at the camera"
+   },
+   {
+    "name": "壁にもたれて片手を後ろに、首をかしげる",
+    "prompt": "leaning back against a wall, one hand tucked behind her, head tilted, cool doll-like gaze"
+   },
+   {
+    "name": "歩道のふちに座って落ち葉で口元を隠す",
+    "prompt": "sitting on the edge of the sidewalk curb, legs stretched out together, holding a yellow leaf over her mouth, smiling eyes"
    }
   ],
   "cam": [
