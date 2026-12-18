@@ -1,1740 +1,1764 @@
 {
- "source": "MLHNK Studio",
- "updated": "2026-12-18",
- "places": [
-  {
-   "name": "南国のビーチ",
-   "prompt": "tropical beach with turquoise sea",
-   "group": "海・プール",
-   "line": "青い海、白い砂。ここで一日ぼーっとしたい"
-  },
-  {
-   "name": "砂浜",
-   "prompt": "sandy beach",
-   "group": "海・プール",
-   "line": "裸足で砂の上を歩くの、気持ちいい"
-  },
-  {
-   "name": "インフィニティプール",
-   "prompt": "infinity pool overlooking the ocean",
-   "group": "海・プール",
-   "line": "空と海の境目が、どこかわからなくなる"
-  },
-  {
-   "name": "ホテルのプールサイド",
-   "prompt": "luxury hotel poolside with palm trees",
-   "group": "海・プール",
-   "line": "プールサイドで、のんびり読書タイム"
-  },
-  {
-   "name": "ヨットのデッキ",
-   "prompt": "yacht deck with ocean horizon",
-   "group": "海・プール",
-   "line": "風が気持ちいい。ちょっとだけ船の上"
-  },
-  {
-   "name": "岩場の海辺",
-   "prompt": "rocky seaside",
-   "group": "海・プール",
-   "line": "岩の上で、波の音だけ聞いてた"
-  },
-  {
-   "name": "木の桟橋",
-   "prompt": "wooden pier by the sea",
-   "group": "海・プール",
-   "line": "桟橋の先っぽまで、歩いてみた"
-  },
-  {
-   "name": "浅いラグーン",
-   "prompt": "shallow clear lagoon, ankle-deep water",
-   "group": "海・プール",
-   "line": "足首まで透きとおる水、ずっとここにいたい"
-  },
-  {
-   "name": "滝つぼ",
-   "prompt": "tropical waterfall pool in a lush jungle",
-   "group": "海・プール",
-   "line": "滝の音で、頭のなかがからっぽになった"
-  },
-  {
-   "name": "ビーチバー",
-   "prompt": "beach bar with string lights",
-   "group": "海・プール",
-   "line": "夕方のビーチバーで、ひと休み"
-  },
-  {
-   "name": "屋上プール",
-   "prompt": "rooftop pool with city skyline",
-   "group": "海・プール",
-   "line": "空にいちばん近いプール、見つけた"
-  },
-  {
-   "name": "ビーチのハンモック",
-   "prompt": "hammock between palm trees on the beach",
-   "group": "海・プール",
-   "line": "ハンモックでゆらゆら、もう動けない"
-  },
-  {
-   "name": "海辺のシャワー",
-   "prompt": "outdoor shower by the beach",
-   "group": "海・プール",
-   "line": "海のあとのシャワー、さっぱり"
-  },
-  {
-   "name": "砂丘",
-   "prompt": "sand dunes by the sea",
-   "group": "海・プール",
-   "line": "砂丘の上、風の音しか聞こえない"
-  },
-  {
-   "name": "ヴィラのテラス",
-   "prompt": "private villa terrace with a plunge pool",
-   "group": "海・プール",
-   "line": "テラスで朝ごはん、こういう日がいい"
-  },
-  {
-   "name": "露天のジャグジー",
-   "prompt": "private outdoor jacuzzi",
-   "group": "海・プール",
-   "line": "夜のジャグジー、あったかくて出られない"
-  },
-  {
-   "name": "ライフガードタワー",
-   "prompt": "wooden lifeguard tower on the beach",
-   "group": "海・プール",
-   "line": "見張り台にのぼってみた。景色が最高"
-  },
-  {
-   "name": "リゾートの部屋",
-   "prompt": "bright resort room with sheer curtains and an ocean view",
-   "group": "室内",
-   "line": "リゾートの部屋で、ちょっとだけごろごろ"
-  },
-  {
-   "name": "ホテルの窓辺",
-   "prompt": "hotel room by a large window with a city view",
-   "group": "室内",
-   "line": "窓辺で、朝の光を浴びてる"
-  },
-  {
-   "name": "白いベッドルーム",
-   "prompt": "bedroom with white sheets",
-   "group": "室内",
-   "line": "白いシーツの上で、ゆっくり起きる朝"
-  },
-  {
-   "name": "夜のカフェ",
-   "prompt": "cozy cafe with warm lighting",
-   "group": "室内",
-   "line": "夜のカフェで、もうひと仕事"
-  },
-  {
-   "name": "ジム",
-   "prompt": "modern gym with mirrors",
-   "group": "室内",
-   "line": "今日はちゃんと体を動かした"
-  },
-  {
-   "name": "夜の東京の路地",
-   "prompt": "Tokyo back street at night",
-   "group": "街",
-   "line": "夜の路地、ちょっと寄り道"
-  },
-  {
-   "name": "夏祭り",
-   "prompt": "summer festival with paper lanterns",
-   "group": "街",
-   "line": "夏祭りの音がすると、そわそわする"
-  },
-  {
-   "name": "キャンピングカーの中",
-   "prompt": "inside a cozy camper van, wooden interior, small windows, fairy lights",
-   "group": "変わった場所",
-   "line": "車の中が、今日の仕事場"
-  },
-  {
-   "name": "嵐の海辺",
-   "prompt": "stormy beach, dark clouds, huge crashing waves",
-   "group": "変わった場所",
-   "line": "嵐の海、ちょっとこわいけど目がはなせない"
-  },
-  {
-   "name": "雪原",
-   "prompt": "snowy field, everything covered in white snow",
-   "group": "変わった場所",
-   "line": "一面の雪、音がぜんぶ吸いこまれる"
-  },
-  {
-   "name": "雪山のログハウス",
-   "prompt": "log cabin interior with a fireplace, snow outside the window",
-   "group": "変わった場所",
-   "line": "ログハウスで、暖炉の前から動けない"
-  },
-  {
-   "name": "ログハウスのウッドデッキ（雪）",
-   "prompt": "snow-covered wooden deck of a mountain cabin",
-   "group": "変わった場所",
-   "line": "雪のデッキで、白い息"
-  },
-  {
-   "name": "雨のバス停",
-   "prompt": "bus stop in the rain at night",
-   "group": "変わった場所",
-   "line": "雨宿りのバス停、ちょっと好きな時間"
-  },
-  {
-   "name": "誰もいない電車",
-   "prompt": "empty train carriage, seats and hanging straps",
-   "group": "変わった場所",
-   "line": "誰もいない電車、ひとりじめ"
-  },
-  {
-   "name": "夜のコインランドリー",
-   "prompt": "laundromat at night, rows of washing machines",
-   "group": "変わった場所",
-   "line": "洗濯が終わるまで、ぼーっとしてた"
-  },
-  {
-   "name": "夜のガソリンスタンド",
-   "prompt": "retro gas station at night, neon signs",
-   "group": "変わった場所",
-   "line": "深夜のガソリンスタンド、なんだか映画みたい"
-  },
-  {
-   "name": "温室",
-   "prompt": "glass greenhouse full of tropical plants",
-   "group": "変わった場所",
-   "line": "温室の中だけ、もう春"
-  },
-  {
-   "name": "誰もいない映画館",
-   "prompt": "empty movie theater with red velvet seats",
-   "group": "変わった場所",
-   "line": "誰もいない映画館で、ひとり上映会"
-  },
-  {
-   "name": "砂漠",
-   "prompt": "desert with rolling sand dunes, vast sky",
-   "group": "変わった場所",
-   "line": "どこまでも続く砂の丘"
-  },
-  {
-   "name": "オタク部屋",
-   "prompt": "cozy messy otaku room with figure shelves and a gaming PC",
-   "group": "変わった場所",
-   "line": "好きなものに囲まれた、わたしの部屋"
-  },
-  {
-   "name": "深夜のコンビニ",
-   "prompt": "convenience store at night, bright fluorescent lights, snack shelves",
-   "group": "変わった場所",
-   "line": "深夜のコンビニ、つい寄っちゃう"
-  },
-  {
-   "name": "キッチン",
-   "prompt": "bright home kitchen with a counter",
-   "group": "室内",
-   "line": "今日はちょっとだけ料理した"
-  },
-  {
-   "name": "夜のオフィス",
-   "prompt": "empty office at night, desk and a large window with city lights",
-   "group": "室内",
-   "line": "夜のオフィス、あと少しだけがんばる"
-  },
-  {
-   "name": "リビング",
-   "prompt": "cozy living room with a soft sofa and a low table",
-   "group": "室内",
-   "line": "リビングで、のんびりおうち時間"
-  },
-  {
-   "name": "車の助手席",
-   "prompt": "passenger seat of a car, daytime",
-   "group": "変わった場所",
-   "line": "助手席から見る景色が好き"
-  },
-  {
-   "name": "電気街",
-   "prompt": "busy electronics district street with colorful signs, daytime",
-   "group": "街",
-   "line": "電気街、歩いてるだけで楽しい"
-  },
-  {
-   "name": "夕暮れのヤシ並木のビーチ",
-   "prompt": "beach at sunset with palm tree silhouettes",
-   "group": "海・プール",
-   "line": "夕暮れのヤシ並木、きれいすぎる"
-  },
-  {
-   "name": "パラソルのあるビーチ",
-   "prompt": "beach with a big striped parasol and beach chairs",
-   "group": "海・プール",
-   "line": "パラソルの下で、日焼け止め塗りなおし"
-  },
-  {
-   "name": "花が浮かぶプール",
-   "prompt": "pool with floating flowers, tropical resort",
-   "group": "海・プール",
-   "line": "花が浮かぶプール、夢みたい"
-  },
-  {
-   "name": "サンゴ礁の浅瀬",
-   "prompt": "clear shallow water over a coral reef",
-   "group": "海・プール",
-   "line": "サンゴが見える浅瀬、透明すぎる"
-  },
-  {
-   "name": "ロフトの部屋",
-   "prompt": "loft apartment with big windows and a bed",
-   "group": "室内",
-   "line": "ロフトで、こっそり作業"
-  },
-  {
-   "name": "ウォークインクローゼット",
-   "prompt": "walk-in closet with a full-length mirror and clothes racks",
-   "group": "室内",
-   "line": "クローゼットの前で、今日の服に迷う"
-  },
-  {
-   "name": "和室",
-   "prompt": "traditional japanese tatami room with a futon and sliding paper doors",
-   "group": "室内",
-   "line": "和室で、正座してお茶を一杯"
-  },
-  {
-   "name": "カラオケルーム",
-   "prompt": "karaoke room with neon lights and a microphone",
-   "group": "室内",
-   "line": "カラオケで、ひとりで歌いまくり"
-  },
-  {
-   "name": "ホテルのバーラウンジ",
-   "prompt": "hotel bar lounge with dim lights and a city view",
-   "group": "室内",
-   "line": "ホテルのバーで、ちょっと背伸び"
-  },
-  {
-   "name": "本屋カフェ",
-   "prompt": "bookstore cafe with wooden shelves",
-   "group": "室内",
-   "line": "本屋カフェで、一冊だけのつもりが"
-  },
-  {
-   "name": "水族館のトンネル",
-   "prompt": "aquarium tunnel with blue light and fish swimming overhead",
-   "group": "室内",
-   "line": "水族館のトンネル、海の中を歩いてるみたい"
-  },
-  {
-   "name": "展望台",
-   "prompt": "observation deck with a panoramic city view through glass",
-   "group": "室内",
-   "line": "展望台から、街がぜんぶ見える"
-  },
-  {
-   "name": "ゲームセンター",
-   "prompt": "arcade game center with neon lights and claw machines",
-   "group": "変わった場所",
-   "line": "ゲームセンター、ついつい長居"
-  },
-  {
-   "name": "夜のスクランブル交差点",
-   "prompt": "busy scramble crossing at night, city lights",
-   "group": "街",
-   "line": "夜の交差点、人の波にまぎれて"
-  },
-  {
-   "name": "イルミネーションの並木道",
-   "prompt": "street with christmas illumination at night",
-   "group": "街",
-   "line": "イルミネーションの道、ゆっくり歩く"
-  },
-  {
-   "name": "桜並木",
-   "prompt": "cherry blossom lined street, petals falling",
-   "group": "街",
-   "line": "桜のトンネル、毎年楽しみにしてる"
-  },
-  {
-   "name": "紅葉の公園",
-   "prompt": "park with autumn leaves and a wooden bench",
-   "group": "街",
-   "line": "紅葉の公園、足もとまで赤い"
-  },
-  {
-   "name": "観覧車の前",
-   "prompt": "amusement park with a big ferris wheel",
-   "group": "街",
-   "line": "観覧車の前で、ちょっと迷う"
-  },
-  {
-   "name": "駅のホーム",
-   "prompt": "train station platform, daytime",
-   "group": "変わった場所",
-   "line": "駅のホームで、電車を待つ時間"
-  },
-  {
-   "name": "夜の立体駐車場",
-   "prompt": "empty parking garage at night with fluorescent lights",
-   "group": "変わった場所",
-   "line": "夜の駐車場、しずかで好き"
-  },
-  {
-   "name": "夕焼けのビル屋上",
-   "prompt": "rooftop of a building at sunset, city skyline",
-   "group": "変わった場所",
-   "line": "夕焼けの屋上、今日もおつかれさま"
-  },
-  {
-   "name": "洗車場",
-   "prompt": "driveway car wash with a hose and soap suds, sunny day",
-   "group": "変わった場所",
-   "line": "洗車場って、なんだかわくわくする"
-  },
-  {
-   "name": "プライベートビーチ",
-   "prompt": "secluded private beach with white sand and clear water",
-   "group": "海・プール",
-   "line": "誰もいないビーチ、ひとりじめ"
-  },
-  {
-   "name": "夜のプール",
-   "prompt": "pool at night with glowing underwater lights",
-   "group": "海・プール",
-   "line": "夜のプール、水がきらきらしてる"
-  },
-  {
-   "name": "波打ちぎわ",
-   "prompt": "water's edge with gentle waves",
-   "group": "海・プール",
-   "line": "波打ちぎわで、足だけ海に"
-  },
-  {
-   "name": "海の家",
-   "prompt": "japanese beach hut with tatami seating and shaved ice",
-   "group": "海・プール",
-   "line": "海の家で、かき氷タイム"
-  },
-  {
-   "name": "小さなボートの上",
-   "prompt": "small wooden boat on calm turquoise water",
-   "group": "海・プール",
-   "line": "小さなボートで、海の上にぷかぷか"
-  },
-  {
-   "name": "岩の天然プール",
-   "prompt": "natural rock pool by the sea",
-   "group": "海・プール",
-   "line": "岩に囲まれた天然のプール、見つけた"
-  },
-  {
-   "name": "海を見下ろす崖",
-   "prompt": "seaside cliff overlooking the ocean",
-   "group": "海・プール",
-   "line": "崖の上から見る海、色がちがう"
-  },
-  {
-   "name": "屋内プール",
-   "prompt": "indoor pool with a glass ceiling",
-   "group": "海・プール",
-   "line": "屋内プールで、ひと泳ぎ"
-  },
-  {
-   "name": "白いバスルーム",
-   "prompt": "bright bathroom with a large mirror and white tiles",
-   "group": "室内",
-   "line": "白いバスルームで、ゆっくり身支度"
-  },
-  {
-   "name": "ベランダ",
-   "prompt": "small apartment balcony with potted plants",
-   "group": "室内",
-   "line": "ベランダで、夜風にあたる"
-  },
-  {
-   "name": "ヨガスタジオ",
-   "prompt": "yoga studio with a wooden floor and big windows",
-   "group": "室内",
-   "line": "ヨガで、体をのばす時間"
-  },
-  {
-   "name": "ダンススタジオ",
-   "prompt": "dance studio with wall mirrors",
-   "group": "室内",
-   "line": "鏡の前で、ちょっとだけ踊ってみた"
-  },
-  {
-   "name": "図書館",
-   "prompt": "quiet library with tall bookshelves",
-   "group": "室内",
-   "line": "図書館の静けさ、集中できる"
-  },
-  {
-   "name": "美術館",
-   "prompt": "white minimalist art gallery",
-   "group": "室内",
-   "line": "美術館で、ゆっくり一周"
-  },
-  {
-   "name": "撮影スタジオ",
-   "prompt": "photo studio with a white backdrop and softbox lights",
-   "group": "室内",
-   "line": "撮影スタジオ、ちょっと緊張する"
-  },
-  {
-   "name": "ホテルのスイート",
-   "prompt": "luxury hotel suite with a king-size bed and city view",
-   "group": "室内",
-   "line": "スイートの窓から、夜景がきれい"
-  },
-  {
-   "name": "古民家カフェ",
-   "prompt": "old japanese house cafe with wooden beams",
-   "group": "室内",
-   "line": "古民家カフェで、ほっとひと息"
-  },
-  {
-   "name": "レトロ喫茶店",
-   "prompt": "retro coffee shop with red velvet seats",
-   "group": "室内",
-   "line": "レトロな喫茶店で、クリームソーダ"
-  },
-  {
-   "name": "カクテルバー",
-   "prompt": "dim cocktail bar with a wooden counter",
-   "group": "室内",
-   "line": "カクテルバーで、ちょっとだけ大人の夜"
-  },
-  {
-   "name": "夜のネオン街",
-   "prompt": "neon-lit alley with glowing signs at night",
-   "group": "街",
-   "line": "ネオンの街、夜はこれから"
-  },
-  {
-   "name": "昔ながらの商店街",
-   "prompt": "old shopping arcade street",
-   "group": "街",
-   "line": "昔ながらの商店街、歩くと落ちつく"
-  },
-  {
-   "name": "神社の参道",
-   "prompt": "shrine approach lined with red torii gates",
-   "group": "街",
-   "line": "参道をゆっくり歩く朝"
-  },
-  {
-   "name": "石畳の古い町並み",
-   "prompt": "stone-paved old town street with wooden houses",
-   "group": "街",
-   "line": "石畳の町並み、どこを切りとっても絵になる"
-  },
-  {
-   "name": "川沿いの遊歩道",
-   "prompt": "riverside promenade with trees",
-   "group": "街",
-   "line": "川沿いを、のんびりおさんぽ"
-  },
-  {
-   "name": "公園のベンチ",
-   "prompt": "park bench under green trees",
-   "group": "街",
-   "line": "公園のベンチで、ひと休み"
-  },
-  {
-   "name": "歩道橋",
-   "prompt": "pedestrian bridge over a busy road",
-   "group": "街",
-   "line": "歩道橋の上から、車の流れを見てた"
-  },
-  {
-   "name": "夜の港",
-   "prompt": "harbor at night with city lights reflecting on the water",
-   "group": "街",
-   "line": "夜の港、灯りが水にゆれてる"
-  },
-  {
-   "name": "ひまわり畑",
-   "prompt": "sunflower field under a blue sky",
-   "group": "変わった場所",
-   "line": "ひまわり畑、背の高さにびっくり"
-  },
-  {
-   "name": "ラベンダー畑",
-   "prompt": "lavender field in bloom",
-   "group": "変わった場所",
-   "line": "ラベンダーの香りに包まれてる"
-  },
-  {
-   "name": "夕暮れの踏切",
-   "prompt": "railroad crossing at sunset",
-   "group": "変わった場所",
-   "line": "夕暮れの踏切、なんだか切ない"
-  },
-  {
-   "name": "コンクリートの倉庫",
-   "prompt": "industrial warehouse with concrete walls",
-   "group": "変わった場所",
-   "line": "倉庫のコンクリート、ちょっとかっこいい"
-  },
-  {
-   "name": "夜の遊園地",
-   "prompt": "amusement park at night with carousel lights",
-   "group": "変わった場所",
-   "line": "夜の遊園地、きらきらしてる"
-  },
-  {
-   "name": "ボウリング場",
-   "prompt": "bowling alley with neon lights",
-   "group": "変わった場所",
-   "line": "ボウリング、今日こそストライク"
-  },
-  {
-   "name": "スキー場",
-   "prompt": "snowy ski slope",
-   "group": "変わった場所",
-   "line": "スキー場、寒いけど楽しい"
-  },
-  {
-   "name": "かまくらの中",
-   "prompt": "inside a snow kamakura igloo with a small lantern",
-   "group": "変わった場所",
-   "line": "かまくらの中、思ったよりあったかい"
-  },
-  {
-   "name": "夜の温泉街",
-   "prompt": "hot spring town street with steam at night",
-   "group": "変わった場所",
-   "line": "夜の温泉街、湯気と灯りがいい感じ"
-  },
-  {
-   "name": "屋台",
-   "prompt": "food stall at night with paper lanterns",
-   "group": "変わった場所",
-   "line": "屋台で、あったかいものを一杯"
-  },
-  {
-   "name": "昼のオフィス",
-   "prompt": "modern office with desks and large windows, daytime",
-   "group": "室内",
-   "line": "お昼のオフィス、今日も一日がんばる"
-  },
-  {
-   "name": "会議室",
-   "prompt": "meeting room with a long table and a whiteboard",
-   "group": "室内",
-   "line": "会議室、もうひと踏ん張り"
-  },
-  {
-   "name": "オフィスのエレベーター前",
-   "prompt": "office elevator hall with marble walls",
-   "group": "室内",
-   "line": "エレベーター待ちの、ちょっとした時間"
-  },
-  {
-   "name": "コワーキングスペース",
-   "prompt": "bright coworking space with long desks and plants",
-   "group": "室内",
-   "line": "コワーキングで、集中モード"
-  },
-  {
-   "name": "カフェのカウンターの中",
-   "prompt": "behind the counter of a cozy cafe with an espresso machine",
-   "group": "室内",
-   "line": "カウンターの中から見る景色"
-  },
-  {
-   "name": "カフェのテラス席",
-   "prompt": "cafe terrace with small tables, daytime",
-   "group": "街",
-   "line": "テラス席で、外の空気とコーヒー"
-  },
-  {
-   "name": "オフィス街の歩道",
-   "prompt": "sidewalk in a modern business district with glass office buildings",
-   "group": "街",
-   "line": "オフィス街を、早足で"
-  },
-  {
-   "name": "ビルのエントランス",
-   "prompt": "lobby entrance of a modern office building, glass doors, marble floor",
-   "group": "室内",
-   "line": "ビルのエントランス、今日もよろしく"
-  },
-  {
-   "name": "夜のオフィス街",
-   "prompt": "business district at night, lit office windows, street lights",
-   "group": "街",
-   "line": "夜のオフィス街、灯りがきれい"
-  },
-  {
-   "name": "オフィスの屋上テラス",
-   "prompt": "rooftop terrace of an office building with city skyline",
-   "group": "街",
-   "line": "屋上テラスで、ちょっと息抜き"
-  },
-  {
-   "name": "受付ロビー",
-   "prompt": "bright reception lobby of a company with a long counter",
-   "group": "室内",
-   "line": "受付のロビー、背すじがのびる"
-  },
-  {
-   "name": "冬のオフィス街",
-   "prompt": "business district in winter, illuminated trees, cold evening",
-   "group": "街",
-   "line": "冬のオフィス街、マフラーが手放せない"
-  },
-  {
-   "name": "原宿の路地",
-   "prompt": "narrow colorful street in Harajuku with small shops and signs",
-   "group": "街",
-   "line": "原宿の路地、ちょっと探検"
-  },
-  {
-   "name": "グラフィティの壁",
-   "prompt": "street with a colorful graffiti wall",
-   "group": "街",
-   "line": "カラフルな壁の前で、パシャリ"
-  },
-  {
-   "name": "スケートパーク",
-   "prompt": "outdoor skatepark with concrete ramps",
-   "group": "街",
-   "line": "スケートパーク、見てるだけでも楽しい"
-  },
-  {
-   "name": "古着屋",
-   "prompt": "cozy vintage clothing store with racks of clothes",
-   "group": "室内",
-   "line": "古着屋で、宝探し"
-  },
-  {
-   "name": "アパレルショップの店内",
-   "prompt": "bright trendy apparel shop interior in Shibuya, clothing racks and mirrors",
-   "group": "室内",
-   "line": "新作が並ぶ店内、見てるだけで楽しい"
-  },
-  {
-   "name": "屋外のバスケットコート",
-   "prompt": "outdoor basketball court with a chain-link fence",
-   "group": "街",
-   "line": "バスケットコートで、ちょっとだけシュート"
-  },
-  {
-   "name": "雨の夜のネオン街",
-   "prompt": "neon-lit street at night in the rain, glowing reflections on wet pavement",
-   "group": "街",
-   "line": "雨の夜のネオン、にじんできれい"
-  },
-  {
-   "name": "雨の横断歩道",
-   "prompt": "city crosswalk in the rain, wet asphalt, blurred umbrellas",
-   "group": "街",
-   "line": "雨の横断歩道、傘の花"
-  },
-  {
-   "name": "商店街の軒下",
-   "prompt": "under the awning of an old shopping street shop, rain falling beyond",
-   "group": "街",
-   "line": "商店街の軒下で、雨宿り"
-  },
-  {
-   "name": "テニスコート",
-   "prompt": "outdoor tennis court with a green hard court and net",
-   "group": "変わった場所",
-   "line": "テニスコートで、ひと汗"
-  },
-  {
-   "name": "真夏の屋上",
-   "prompt": "rooftop on a hot summer day, blue sky and city skyline, heat haze",
-   "group": "変わった場所",
-   "line": "真夏の屋上、空が近い"
-  },
-  {
-   "name": "夜のランニングコース",
-   "prompt": "riverside running path at night with street lamps",
-   "group": "街",
-   "line": "夜のランニング、風が気持ちいい"
-  },
-  {
-   "name": "ジャングルの秘境の滝",
-   "prompt": "secluded jungle waterfall cascading into an emerald green pool, lush tropical rainforest, untouched nature",
-   "group": "大自然",
-   "line": "ジャングルの奥の滝、秘密の場所みたい"
-  },
-  {
-   "name": "渓流の岩場",
-   "prompt": "clear mountain stream flowing over smooth rocks, lush green forest, sunlight on the water, untouched nature",
-   "group": "大自然",
-   "line": "渓流の岩の上で、水の音を聞いてる"
-  },
-  {
-   "name": "森の中の湖",
-   "prompt": "calm crystal clear forest lake surrounded by tall pine trees, untouched nature",
-   "group": "大自然",
-   "line": "森の湖、鏡みたいにしずか"
-  },
-  {
-   "name": "山の湖の桟橋",
-   "prompt": "wooden dock on a clear mountain lake, green mountains in the background, vast nature",
-   "group": "大自然",
-   "line": "山の湖の桟橋、空気がおいしい"
-  },
-  {
-   "name": "青の洞窟",
-   "prompt": "sea cave with glowing turquoise water and light streaming through the entrance",
-   "group": "大自然",
-   "line": "青い光の洞窟、言葉が出なかった"
-  },
-  {
-   "name": "断崖に囲まれた入り江",
-   "prompt": "secluded cove surrounded by towering limestone cliffs, turquoise water, white sand, untouched nature",
-   "group": "大自然",
-   "line": "崖に囲まれた入り江、ひみつのビーチ"
-  },
-  {
-   "name": "無人島の白い砂浜",
-   "prompt": "deserted island beach with powdery white sand and dense palm jungle behind, untouched nature",
-   "group": "大自然",
-   "line": "無人島の白い砂浜、まっしろ"
-  },
-  {
-   "name": "海の真ん中の砂州",
-   "prompt": "narrow white sandbar in the middle of a turquoise sea, endless horizon, vast nature",
-   "group": "大自然",
-   "line": "海の真ん中の砂の道、不思議な景色"
-  },
-  {
-   "name": "マングローブの浅瀬",
-   "prompt": "shallow mangrove lagoon, clear water among green mangrove roots, untouched nature",
-   "group": "大自然",
-   "line": "マングローブの浅瀬を、そっと歩く"
-  },
-  {
-   "name": "熱帯雨林の天然プール",
-   "prompt": "natural rock pool in a tropical rainforest, ferns and hanging vines, clear water",
-   "group": "大自然",
-   "line": "森の中の天然プール、冷たくて気持ちいい"
-  },
-  {
-   "name": "ジャングルの川",
-   "prompt": "jungle river with clear green water and overhanging trees, untouched nature",
-   "group": "大自然",
-   "line": "ジャングルの川で、水遊び"
-  },
-  {
-   "name": "山あいの露天の岩風呂",
-   "prompt": "natural outdoor hot spring among large rocks in a mountain forest, light steam, vast nature",
-   "group": "大自然",
-   "line": "山あいの露天風呂、景色ごとごちそう"
-  },
-  {
-   "name": "高原の湖のほとり",
-   "prompt": "alpine lakeshore with snow-capped mountains reflected in the clear water, vast nature",
-   "group": "大自然",
-   "line": "高原の湖のほとり、風がさわやか"
-  },
-  {
-   "name": "花が咲く草原",
-   "prompt": "vast green meadow full of wildflowers under a big blue sky, vast nature",
-   "group": "大自然",
-   "line": "花の草原で、寝ころびたい"
-  },
-  {
-   "name": "海を見下ろす草の崖",
-   "prompt": "grassy clifftop high above the ocean, wildflowers swaying in the wind, vast nature",
-   "group": "大自然",
-   "line": "崖の上の草原、海の風が強い"
-  },
-  {
-   "name": "入り江を見下ろす丘",
-   "prompt": "green hill overlooking a turquoise bay and small jungle islands, vast nature",
-   "group": "大自然",
-   "line": "入り江を見下ろす丘で、ひと休み"
-  },
-  {
-   "name": "南国の森の小道",
-   "prompt": "narrow path through a lush tropical forest with giant leaves, dappled light, untouched nature",
-   "group": "大自然",
-   "line": "南国の森の小道、どこまでも歩けそう"
-  },
-  {
-   "name": "地底湖",
-   "prompt": "underground cave lake with crystal clear blue water and rock formations",
-   "group": "大自然",
-   "line": "地底の湖、神秘的すぎる"
-  },
-  {
-   "name": "波に洗われる大岩",
-   "prompt": "large flat rock on a wild shore with waves washing around it, vast ocean, untouched nature",
-   "group": "大自然",
-   "line": "大きな岩に、波がざぶん"
-  },
-  {
-   "name": "火山島の黒い岩場",
-   "prompt": "black volcanic rocks by a clear blue sea, green volcanic island in the background, vast nature",
-   "group": "大自然",
-   "line": "黒い岩と青い海、火山の島"
-  },
-  {
-   "name": "新幹線の車内",
-   "prompt": "inside a shinkansen bullet train, window seat, daytime",
-   "group": "室内",
-   "line": "出張の新幹線、窓の外が気持ちいい"
-  },
-  {
-   "name": "空港ラウンジ",
-   "prompt": "airport lounge with large windows and airplanes outside",
-   "group": "室内",
-   "line": "空港のラウンジで、出発前にひと仕事"
-  },
-  {
-   "name": "自宅の作業デスク",
-   "prompt": "cozy home office desk with a laptop, a monitor and small plants",
-   "group": "室内",
-   "line": "今日はおうちで集中する日"
-  },
-  {
-   "name": "ホテルのロビー",
-   "prompt": "elegant hotel lobby with a marble floor and soft lights",
-   "group": "室内",
-   "line": "ホテルのロビーで待ち合わせ"
-  },
-  {
-   "name": "展示会場",
-   "prompt": "busy exhibition hall with booths and banners",
-   "group": "室内",
-   "line": "展示会、人が多くてびっくり"
-  },
-  {
-   "name": "カフェの個室席",
-   "prompt": "private booth seat in a quiet cafe",
-   "group": "室内",
-   "line": "個室のカフェで打ち合わせ"
-  },
-  {
-   "name": "駅前の広場",
-   "prompt": "station front plaza in the morning with commuters",
-   "group": "街",
-   "line": "朝の駅前、今日もがんばろ"
-  },
-  {
-   "name": "下北沢の街",
-   "prompt": "Shimokitazawa street with small shops and cafes",
-   "group": "街",
-   "line": "下北沢、歩くだけでたのしい"
-  },
-  {
-   "name": "かわいいキッチン",
-   "prompt": "bright cute kitchen with pastel dishes and a small stove",
-   "group": "室内",
-   "line": "今日はおうちで甘いもの作る"
-  },
-  {
-   "name": "パンケーキのカフェ",
-   "prompt": "cute pastel pancake cafe with small round tables",
-   "group": "室内",
-   "line": "パンケーキ、ふわふわすぎた"
-  },
-  {
-   "name": "mia の部屋",
-   "prompt": "cozy apartment room at night with a TV, game controllers and snacks on a low table",
-   "group": "室内",
-   "line": "今日は mia の部屋でゲーム会"
-  },
-  {
-   "name": "公園のブランコ",
-   "prompt": "quiet park playground with swings",
-   "group": "街",
-   "line": "ブランコ、ひさしぶりに乗った"
-  },
-  {
-   "name": "夜のヤシ並木の通り",
-   "prompt": "palm tree lined residential street at night, street lights, parked cars",
-   "group": "街",
-   "line": "夜の散歩、ちょっとだけ遠回り"
-  },
-  {
-   "name": "夜のカフェの前の歩道",
-   "prompt": "sidewalk in front of a cafe at night, warm light from the window",
-   "group": "街",
-   "line": "カフェの帰り道、まだ帰りたくない"
-  },
-  {
-   "name": "曇りの白い砂浜",
-   "prompt": "white sand beach on an overcast day, pale gray sky, calm sea",
-   "group": "街",
-   "line": "曇りの海も、ちょっと好きかも"
-  },
-  {
-   "name": "美容院",
-   "prompt": "bright modern hair salon with large mirrors and salon chairs",
-   "group": "室内",
-   "line": "美容院のあとは、なんか無敵"
-  },
-  {
-   "name": "グレーの壁の前",
-   "prompt": "in front of a plain gray textured wall, concrete wall corner, soft daylight",
-   "group": "室内",
-   "line": "なんでもない壁の前でパシャリ"
-  },
-  {
-   "name": "こたつのある和室",
-   "prompt": "cozy japanese tatami room with a kotatsu table, mandarin oranges on the table, warm light",
-   "group": "室内",
-   "line": "こたつから出られない"
-  },
-  {
-   "name": "千葉の海（夜明け）",
-   "prompt": "quiet japanese surf beach in Chiba at dawn, soft pastel sky, gentle waves rolling in, wet sand",
-   "group": "街",
-   "line": "夜明けの海、だれもいない"
-  },
-  {
-   "name": "サーフショップ",
-   "prompt": "small surf shop interior with surfboards lined up on wooden racks, wetsuits hanging, warm sunlight",
-   "group": "室内",
-   "line": "サーフショップで店番"
-  },
-  {
-   "name": "漁船の上",
-   "prompt": "on the deck of a small japanese fishing boat at sea, ropes and buoys, morning light",
-   "group": "街",
-   "line": "じいちゃんの船に乗った"
-  },
-  {
-   "name": "縁側（和風の平屋）",
-   "prompt": "engawa veranda of an old japanese one-story wooden house facing a small garden, soft daylight",
-   "group": "室内",
-   "line": "縁側でひなたぼっこ"
-  },
-  {
-   "name": "昔ながらの台所",
-   "prompt": "kitchen of an old japanese wooden house, wooden counters, earthen floor, window light",
-   "group": "室内",
-   "line": "台所で魚をさばく"
-  },
-  {
-   "name": "畳の部屋（布団）",
-   "prompt": "traditional japanese tatami room in an old wooden house, futon laid out, shoji screens, soft light",
-   "group": "室内",
-   "line": "畳の部屋でごろごろ"
-  },
-  {
-   "name": "宮殿の舞踏会場",
-   "prompt": "grand palace ballroom with crystal chandeliers, gilded walls and a polished marble floor",
-   "group": "室内",
-   "line": "舞踏会なんて、柄じゃないのに"
-  },
-  {
-   "name": "大理石の大階段",
-   "prompt": "grand marble staircase in a palace with a red carpet and golden railings",
-   "group": "室内",
-   "line": "この階段、ドレスだとちょっとこわい"
-  },
-  {
-   "name": "シャンデリアのホール",
-   "prompt": "elegant palace hall with a huge crystal chandelier and tall arched windows",
-   "group": "室内",
-   "line": "シャンデリア、まぶしすぎ"
-  },
-  {
-   "name": "宮殿の庭園",
-   "prompt": "formal palace garden with fountains and neatly trimmed hedges, palace in the background",
-   "group": "街",
-   "line": "庭園の噴水、ずっと見てられる"
-  },
-  {
-   "name": "鏡の間",
-   "prompt": "palace hall of mirrors with gold ornaments and chandeliers",
-   "group": "室内",
-   "line": "鏡だらけで、どこを見ても自分"
-  },
-  {
-   "name": "玉座の間",
-   "prompt": "palace throne room with a red velvet throne, tall columns and gold details",
-   "group": "室内",
-   "line": "今日だけ、女王様"
-  },
-  {
-   "name": "夜景の屋上テラス",
-   "prompt": "rooftop terrace at night with a glass railing, sparkling city lights skyline in the background",
-   "group": "街",
-   "line": "夜景、ひとりじめ"
-  },
-  {
-   "name": "海の見えるガーデンプール",
-   "prompt": "resort garden pool with clear turquoise water, green lawn and tropical hedges, deep blue ocean beyond",
-   "group": "街",
-   "line": "プールの向こうに海。ずるい景色"
-  },
-  {
-   "name": "グレー背景のスタジオ",
-   "prompt": "photo studio, in front of a plain gray wall backdrop, seamless soft gray background",
-   "group": "室内",
-   "line": "今日はスタジオで撮影"
-  },
-  {
-   "name": "下北沢のレコードショップ",
-   "prompt": "small independent record shop in Shimokitazawa, wooden crates full of vinyl LP records, album covers on the walls, warm tungsten light",
-   "group": "室内",
-   "line": "今日はレコード屋のバイトの日🎶"
-  },
-  {
-   "name": "夜のレコードバー",
-   "prompt": "cozy retro record bar at night, a wall of vinyl records behind a wooden counter, a turntable, warm amber lamps",
-   "group": "室内",
-   "line": "マスターのバー、今夜もにぎやか"
-  },
-  {
-   "name": "夜の中華街の路地",
-   "prompt": "narrow chinatown alley at night, red paper lanterns overhead, glowing restaurant menu signs",
-   "group": "街",
-   "line": "ちょうちんの下で、夜ごはん探し"
-  },
-  {
-   "name": "夕方の横断歩道",
-   "prompt": "wide zebra crosswalk in a tree-lined city street at golden hour, warm low sunlight",
-   "group": "街",
-   "line": "信号待ちに、ちょっとだけ自撮り"
-  },
-  {
-   "name": "夜のホテルの部屋（金の鏡の壁）",
-   "prompt": "dim hotel suite at night, smoky gold mirrored wall panels, gray sofa with striped cushions",
-   "group": "室内",
-   "line": "鏡の壁の部屋で、ひと休み"
-  },
-  {
-   "name": "日本舞踊の稽古場",
-   "prompt": "traditional Japanese dance rehearsal room with a polished wooden floor, shoji screens and soft daylight, a folding screen in the corner",
-   "group": "室内",
-   "line": "稽古場の床は、いつも冷たい"
-  },
-  {
-   "name": "濃紺の背景のスタジオ",
-   "prompt": "dark photo studio with a deep navy blue seamless backdrop, dim moody atmosphere",
-   "group": "室内",
-   "line": "今日は、暗いスタジオで"
-  },
-  {
-   "name": "金屏風の舞台",
-   "prompt": "grand traditional Japanese stage with a large gold leaf folding screen behind her, red felt carpet on the floor, polished wooden stage",
-   "group": "室内",
-   "line": "金屏風の前に立つと、背すじがのびます"
-  },
-  {
-   "name": "古い木の塀とベンチ",
-   "prompt": "weathered wooden fence and an old wooden bench in a sunny garden, dappled green leaves",
-   "group": "街",
-   "line": "木のベンチで、日なたぼっこ"
-  },
-  {
-   "name": "夜の桟橋（電球の灯り）",
-   "prompt": "wooden boardwalk pier at night with rope railings, warm string lights and glowing lamp posts overhead, dark sea and distant lights behind",
-   "group": "街",
-   "line": "夜の桟橋、電球の灯りがあったかい"
-  },
-  {
-   "name": "ヤシの庭のテラス",
-   "prompt": "sunny tropical garden terrace with tall palm trees and big banana leaves, pale stone tile floor, crisp blue sky",
-   "group": "街",
-   "line": "ヤシの木の下で、日差しをひとりじめ"
-  },
-  {
-   "name": "白い壁ぎわのタイルの小道",
-   "prompt": "sunlit cream stucco wall beside a terracotta tile walkway, soft dappled shade from trees",
-   "group": "街",
-   "line": "白い壁にもたれて、ひと休み"
-  },
-  {
-   "name": "葉の影の白い壁と階段",
-   "prompt": "white wall and white stairs with dappled palm leaf shadows in warm low sunlight",
-   "group": "室内",
-   "line": "白い壁に、葉っぱの影がゆれてる"
-  },
-  {
-   "name": "山の見えるプールサイド（アーチ窓）",
-   "prompt": "bright poolside terrace with tall arched windows and green mountains beyond, wet stone floor",
-   "group": "街",
-   "line": "山を見ながら、プールでひと休み"
-  },
-  {
-   "name": "コンクリート壁のロフト（木の棚）",
-   "prompt": "loft room with grey concrete walls, rustic wooden shelves and a worn brown leather sofa",
-   "group": "室内",
-   "line": "コンクリートの部屋で、のんびり"
-  },
-  {
-   "name": "夜の緑の茂み",
-   "prompt": "lush dark green foliage at night lit by a soft camera flash",
-   "group": "街",
-   "line": "夜の緑の中で、ちょっと冒険"
-  },
-  {
-   "name": "海の見える客室露天風呂（バルコニー）",
-   "prompt": "private open-air hot spring bath on a hotel balcony overlooking a calm blue sea and distant islands, stone tub with a spout",
-   "group": "街",
-   "line": "海を見ながら、お部屋の露天風呂"
-  },
-  {
-   "name": "日なたのウッドデッキ",
-   "prompt": "sunny weathered wooden deck with a wooden bench, bright summer light",
-   "group": "街",
-   "line": "ウッドデッキで、ひなたぼっこ"
-  },
-  {
-   "name": "古いガレージ（クラシックカー）",
-   "prompt": "old garage with grey walls, tool shelves and a white vintage car",
-   "group": "室内",
-   "line": "ガレージで、ちょっと秘密基地ごっこ"
-  },
-  {
-   "name": "白い布のドレープの前",
-   "prompt": "soft white fabric drapes hanging behind her, gentle side light, airy studio",
-   "group": "室内",
-   "line": "白いカーテンの中で、ひと息"
-  },
-  {
-   "name": "夜のリビング（ランプと本棚）",
-   "prompt": "cozy living room at night with a warm floor lamp, a cream sofa and dark wooden bookshelves",
-   "group": "室内",
-   "line": "夜のリビングで、ひとりの時間"
-  },
-  {
-   "name": "コンクリート打ちっぱなしの屋内プール",
-   "prompt": "minimalist indoor pool with bare grey concrete walls and a skylight, wet pale floor",
-   "group": "室内",
-   "line": "コンクリートのプールで、ひと泳ぎ"
-  },
-  {
-   "name": "窓ぎわのダイナー（昼）",
-   "prompt": "casual diner by a big street-side window in daylight, dark leather chairs and small tables",
-   "group": "室内",
-   "line": "窓ぎわの席で、ひと休み"
-  },
-  {
-   "name": "ドラム缶の並ぶ空き地",
-   "prompt": "sunny vacant lot with rusty blue oil drums, wire cages and dappled tree shade",
-   "group": "街",
-   "line": "ドラム缶の空き地で、ちょっと冒険"
-  },
-  {
-   "name": "旅館の和室（行灯の灯り）",
-   "prompt": "traditional ryokan tatami room at night with shoji screens and glowing paper andon lanterns, a futon on the floor",
-   "group": "室内",
-   "line": "旅館の夜、行灯の灯りがやさしい"
-  },
-  {
-   "name": "赤いダマスク柄の壁（アンティークの椅子）",
-   "prompt": "in front of a deep red velvet damask wallpaper with gold baroque patterns, an antique black wooden chair",
-   "group": "室内",
-   "line": "赤い壁紙の前で、今日はお人形みたいに"
-  },
-  {
-   "name": "白い壁と木のテーブルのカフェ（焼き菓子）",
-   "prompt": "small cozy cafe with a plain white wall, a wooden table and wooden bench seat, a cream puff on a green-rimmed plate and an iced cafe au lait in a tall glass",
-   "group": "室内",
-   "line": "シュークリーム、どこから食べるか迷う"
-  },
-  {
-   "name": "海の見える芝生の庭（パラソル）",
-   "prompt": "green lawn garden with a low stone wall by the sea, white and blue beach parasols, mountains on the horizon, bright summer sun",
-   "group": "海・プール",
-   "line": "芝生の向こうに、夏の海"
-  },
-  {
-   "name": "ぬいぐるみのある部屋（白いカーテン）",
-   "prompt": "cozy bedroom with soft white sheer curtains, fluffy plush toys and a vase of pampas grass, bright soft daylight",
-   "group": "室内",
-   "line": "ぬいぐるみに囲まれて、だらだらの日"
-  },
-  {
-   "name": "プリの写真だらけの壁（鏡の前）",
-   "prompt": "small room with a wall covered in photo booth sticker photos and polaroids, a full-length mirror, a purple curtain",
-   "group": "室内",
-   "line": "プリの壁、思い出だらけ"
-  },
-  {
-   "name": "夜のブランド街の交差点",
-   "prompt": "busy city crosswalk at night in front of glowing luxury storefronts, yellow road markings, a red pole and a metal railing, crowds in the background",
-   "group": "街",
-   "line": "夜の街、ちょっとだけ背のびして"
-  },
-  {
-   "name": "黒い木の壁の前",
-   "prompt": "in front of a dark black wooden panel wall, dim moody light",
-   "group": "室内",
-   "line": "暗い壁の前で、ひと呼吸"
-  },
-  {
-   "name": "夜の車の後部座席（アンビエントライト）",
-   "prompt": "back seat of a luxury car at night, cream leather seats, a purple ambient light strip on the door, city lights outside the window",
-   "group": "室内",
-   "line": "帰りの車、ちょっとだけ眠い"
-  },
-  {
-   "name": "板張りの壁と革のソファ",
-   "prompt": "small room with a weathered wooden plank wall and a worn brown leather sofa, soft dim light",
-   "group": "室内",
-   "line": "板張りの部屋、なんか落ち着く"
-  },
-  {
-   "name": "夜のレンガの壁ぞいの歩道",
-   "prompt": "sidewalk along a brick wall at night, city street lights and buildings in the background",
-   "group": "街",
-   "line": "夜の歩道、レンガの壁がいい感じ"
-  },
-  {
-   "name": "ステッカーだらけの赤い自販機の前（路地）",
-   "prompt": "narrow Tokyo side street, a red vending machine covered in stickers, dark tiled wall beside it, daytime",
-   "group": "街",
-   "line": "ステッカーだらけの自販機、好きなやつ"
-  },
-  {
-   "name": "白い道場（明るい窓）",
-   "prompt": "bright minimalist white martial arts dojo with tall windows, soft daylight streaming in, pale wooden floor",
-   "group": "室内",
-   "line": "道場の朝、空気がしゃきっとする"
-  },
-  {
-   "name": "夕方の暗い部屋（ブラインド）",
-   "prompt": "dim room at dusk with half-closed window blinds, bare wall, minimal furniture",
-   "group": "室内",
-   "line": "ブラインドの隙間から、夕方"
-  },
-  {
-   "name": "夜のホテルの高層階の窓辺",
-   "prompt": "high-floor hotel room at night by a floor-to-ceiling window, blurred city lights far below",
-   "group": "室内",
-   "line": "高いところの夜は、静か"
-  },
-  {
-   "name": "キャンドルの灯りの部屋",
-   "prompt": "dark room lit only by a cluster of candles on a low table, deep shadows",
-   "group": "室内",
-   "line": "灯りは、ろうそくだけ"
-  },
-  {
-   "name": "黒い背景のスタジオ（スモーク）",
-   "prompt": "pitch black studio background with thin drifting haze",
-   "group": "室内",
-   "line": "黒の中に、ひとり"
-  },
-  {
-   "name": "雨の夜の窓辺",
-   "prompt": "by a rain-streaked window at night, water droplets on the glass, blurred street lights outside",
-   "group": "室内",
-   "line": "雨の夜は、窓のそばで"
-  },
-  {
-   "name": "暗いドレッサーの前（鏡）",
-   "prompt": "dark room in front of a vintage dressing table mirror with a single small lamp",
-   "group": "室内",
-   "line": "鏡の中の自分と、目が合う"
-  },
-  {
-   "name": "窓ひとつの部屋（モノクロ）",
-   "prompt": "bare room with a single window, plain wall, quiet minimal space",
-   "group": "室内",
-   "line": "窓ひとつ、それで十分"
-  },
-  {
-   "name": "漆黒の背景（光のない闇）",
-   "prompt": "pitch black void background, no visible walls or floor, total darkness around her",
-   "group": "室内",
-   "line": "闇の中で"
-  },
-  {
-   "name": "黒いベルベットの幕の前",
-   "prompt": "in front of heavy black velvet curtains that disappear into darkness",
-   "group": "室内",
-   "line": "黒い幕の前で、静かに"
-  },
-  {
-   "name": "青灰色の壁と白い窓の部屋",
-   "prompt": "quiet room with muted blue-gray walls and white-framed frosted glass windows, white crown molding",
-   "group": "室内",
-   "line": "静かな色の部屋。窓の光だけで足りる"
-  },
-  {
-   "name": "籐のランプと白い布のリゾート部屋",
-   "prompt": "airy resort room with pale yellow-green walls, a dark woven rattan pendant lamp and draped white gauze curtains",
-   "group": "室内",
-   "line": "白い布がゆれる部屋で、のんびり"
-  },
-  {
-   "name": "黒い柱と緑の庭の軒先",
-   "prompt": "under the eaves of an old house beside a dark wooden pillar, lush green garden in the background",
-   "group": "街",
-   "line": "柱にもたれて、庭の緑をながめる"
-  },
-  {
-   "name": "行灯と茶器のある和の部屋",
-   "prompt": "dim Japanese-style room with a glowing paper lantern, a black teapot on a low dark wooden table, white blossom branches in a vase",
-   "group": "室内",
-   "line": "お茶を一杯。灯りがやわらかい"
-  },
-  {
-   "name": "赤い窓枠のテラス",
-   "prompt": "sunny paved terrace in front of a building with large red-framed glass windows",
-   "group": "街",
-   "line": "赤い窓枠がかわいくて、ここで立ち止まった"
-  },
-  {
-   "name": "夜の海辺の車の中",
-   "prompt": "inside a car parked by the beach at night, black leather seat, dark sea with white waves and distant harbor lights seen through the side window",
-   "group": "室内",
-   "line": "夜の海、車の中から聞いてる"
-  },
-  {
-   "name": "窓辺のレースカーテン（朝の部屋）",
-   "prompt": "bright room by a large window with sheer white lace curtains, soft morning daylight",
-   "group": "室内",
-   "line": "朝の窓辺、カーテン越しの光"
-  },
-  {
-   "name": "赤い窓枠のビーチハウスのテラス",
-   "prompt": "terrace of a beach house with red window frames, tiled floor, bright sunny day",
-   "group": "海・プール",
-   "line": "ビーチハウスのテラス、日差しが強い"
-  },
-  {
-   "name": "夕方の庭（ゴールデンアワー）",
-   "prompt": "garden at golden hour, warm low sunlight through trees, blurred greenery and a wrought iron chair",
-   "group": "街",
-   "line": "夕方の庭、光が全部オレンジ"
-  },
-  {
-   "name": "和室の茶卓（行灯と桜の枝）",
-   "prompt": "traditional japanese room at night with a low dark wooden tea table, a black iron teapot, a paper lantern and white cherry blossom branches",
-   "group": "室内",
-   "line": "行灯と桜、静かな夜"
-  },
-  {
-   "name": "緑の木陰の柱のそば",
-   "prompt": "shaded veranda beside a dark wooden pillar, lush green trees behind, dappled summer light",
-   "group": "街",
-   "line": "木陰、風が気持ちいい"
-  },
-  {
-   "name": "天蓋付きベッドの部屋（白い蚊帳）",
-   "prompt": "bright bedroom with a canopy bed draped in sheer white netting, a woven pendant lamp, soft daylight",
-   "group": "室内",
-   "line": "天蓋のベッド、ちょっとお姫様"
-  },
-  {
-   "name": "グレーの壁と二つの窓の寝室",
-   "prompt": "quiet bedroom with blue-grey walls, two tall white-framed frosted windows, white waffle bedspread, soft diffused daylight",
-   "group": "室内",
-   "line": "グレーの部屋、静かな午後"
-  },
-  {
-   "name": "曇り空のインフィニティプール",
-   "prompt": "infinity pool edge overlooking a pale calm sea, layered soft gray clouds, dark green tropical trees at the side",
-   "group": "海・プール",
-   "line": "曇りの海も、静かでいい"
-  },
-  {
-   "name": "深夜のバーのカウンター（ボトルの棚）",
-   "prompt": "dark late-night bar counter with rows of unlabeled glass bottles glowing on the back shelves",
-   "group": "室内",
-   "line": "深夜のバー、氷の音だけ"
-  },
-  {
-   "name": "閉店後のカフェのカウンター",
-   "prompt": "closed coffee shop at night, dark wooden counter, chairs stacked in the shadows",
-   "group": "室内",
-   "line": "閉店後のカフェは、別の場所みたい"
-  },
-  {
-   "name": "写真の暗室",
-   "prompt": "photographic darkroom with prints hanging on a line and developing trays, dark walls",
-   "group": "室内",
-   "line": "暗室で、写真が浮かび上がるのを待つ"
-  },
-  {
-   "name": "夜のタクシーの後部座席",
-   "prompt": "back seat of a taxi at night, window beside her with blurred city lights outside",
-   "group": "室内",
-   "line": "夜のタクシー、街が流れていく"
-  },
-  {
-   "name": "夜の地下駐車場（コンクリートの柱）",
-   "prompt": "empty underground parking garage, bare concrete pillars disappearing into darkness",
-   "group": "室内",
-   "line": "地下は、足音がよく響く"
-  },
-  {
-   "name": "誰もいない小さな劇場の客席",
-   "prompt": "empty small theater with rows of dark red velvet seats, dark auditorium",
-   "group": "室内",
-   "line": "誰もいない客席、いちばんいい席"
-  },
-  {
-   "name": "古い洋館の階段（夜）",
-   "prompt": "dark wooden staircase in an old western-style mansion at night, carved banister, tall window",
-   "group": "室内",
-   "line": "古い洋館の階段、きしむ音まで好き"
-  },
-  {
-   "name": "霧の夜の石橋",
-   "prompt": "old stone bridge at night in thick fog, railing fading into the mist",
-   "group": "街",
-   "line": "霧の夜、向こう側が見えない"
-  },
-  {
-   "name": "雨に濡れた夜の裏通り",
-   "prompt": "wet narrow back street at night, puddles reflecting colored light, blurred background",
-   "group": "街",
-   "line": "雨上がりの裏通り、光がにじむ"
-  },
-  {
-   "name": "夜の水族館の大水槽の前",
-   "prompt": "in front of a huge dark aquarium tank at night, silhouettes of fish drifting behind the glass",
-   "group": "室内",
-   "line": "閉館前の水族館、青い時間"
-  },
-  {
-   "name": "白いアーチの石造りのスパ（屋内プール）",
-   "prompt": "minimal limestone spa corridor with a tall arched niche, wooden slat screen, calm indoor pool glowing beside the walkway",
-   "group": "室内",
-   "line": "スパの廊下、足音まで静か"
-  },
-  {
-   "name": "緑の鎧戸のバルコニー（オリーブの木）",
-   "prompt": "narrow balcony with weathered green wooden shutters open on both sides, wrought iron railing, olive trees and greenery right outside",
-   "group": "屋外",
-   "line": "鎧戸を開けたら、一面のみどり"
-  },
-  {
-   "name": "古い食器棚のある台所（赤いしましまのマグ）",
-   "prompt": "vintage wooden dish cupboard with stacked white plates, glasses and red striped mugs, cream wall, quiet morning kitchen",
-   "group": "室内",
-   "line": "この食器棚、ずっと見ていられる"
-  },
-  {
-   "name": "ベージュのカーテンとソファの夜の部屋",
-   "prompt": "cozy room at night with long beige curtains, taupe fabric sofa and cream cushions, a little green plant at the edge",
-   "group": "室内",
-   "line": "夜のソファ、ここが定位置"
-  },
-  {
-   "name": "閉店後のブティックの試着室（大きな鏡）",
-   "prompt": "private boutique fitting room with a tall mirror, heavy charcoal curtain and warm side lights",
-   "group": "室内",
-   "line": "試着室の鏡は、嘘をつかない"
-  },
-  {
-   "name": "黒い革のソファのラウンジ（夜）",
-   "prompt": "dark private lounge with a long black leather sofa, smoked glass table and low amber lamps",
-   "group": "室内",
-   "line": "革のソファは、冷たいくらいがいい"
-  },
-  {
-   "name": "コンクリートの部屋とモノトーンのベッド",
-   "prompt": "minimal concrete bedroom with charcoal bed linen, one floor lamp and a large window",
-   "group": "室内",
-   "line": "余計なものを置かない部屋"
-  },
-  {
-   "name": "夜景の見えるバスルームの前の洗面台",
-   "prompt": "dark marble bathroom vanity with a wide backlit mirror and city lights in the window",
-   "group": "室内",
-   "line": "洗面台の鏡に、夜景が映る"
-  },
-  {
-   "name": "古い本棚と革の椅子の書斎",
-   "prompt": "old study with floor-to-ceiling dark wooden bookshelves, a worn leather armchair and a brass desk lamp",
-   "group": "室内",
-   "line": "読みかけの本が、三冊"
-  },
-  {
-   "name": "開店前のコーヒースタンド（朝の青い光）",
-   "prompt": "small espresso bar before opening, steel espresso machine, stools up on the counter, blue early morning light",
-   "group": "室内",
-   "line": "開店前の、誰もいない時間"
-  },
-  {
-   "name": "ホテルの長い廊下（じゅうたん）",
-   "prompt": "long quiet hotel corridor with patterned carpet, dark wood doors and wall sconces",
-   "group": "室内",
-   "line": "長い廊下。足音は、しない"
-  },
-  {
-   "name": "夜のエレベーターの中（鏡の壁）",
-   "prompt": "inside an elevator with bronze mirrored walls and a soft ceiling light at night",
-   "group": "室内",
-   "line": "一階まで、あと少し"
-  },
-  {
-   "name": "コンクリートの非常階段（夕方）",
-   "prompt": "exterior concrete emergency staircase with a steel handrail, evening city behind",
-   "group": "街",
-   "line": "非常階段の風が好き"
-  },
-  {
-   "name": "夜の高架下（オレンジの灯り）",
-   "prompt": "under an elevated railway at night, concrete pillars, orange sodium lights and wet asphalt",
-   "group": "街",
-   "line": "高架下。電車の音だけ"
-  },
-  {
-   "name": "古いアパートの屋上（給水塔）",
-   "prompt": "old apartment rooftop with a water tower, low wall and hazy dusk skyline",
-   "group": "街",
-   "line": "屋上で一枚だけ撮った"
-  },
-  {
-   "name": "冬の海沿いの防波堤（曇り）",
-   "prompt": "long concrete breakwater beside a gray winter sea under an overcast sky",
-   "group": "街",
-   "line": "冬の海は、黙ってくれる"
-  },
-  {
-   "name": "木の腰壁とアーチの古いホテルの廊下（真鍮の壁灯）",
-   "prompt": "old grand hotel corridor with dark mahogany wainscoting, arched cream ceiling and glowing brass wall sconces",
-   "group": "室内",
-   "line": "古いホテルの廊下、映画みたいだった"
-  },
-  {
-   "name": "グレーのタイルの洗面所（大きな鏡）",
-   "prompt": "modern washroom with large gray tiles, a wide mirror and a white basin, dark doorway behind",
-   "group": "室内",
-   "line": "洗面所の鏡で、今日の一枚"
-  },
-  {
-   "name": "黄土色の塗り壁の古い酒場",
-   "prompt": "old tavern corner with rough ochre plaster wall, dark wood wainscoting and one warm lamp",
-   "group": "室内",
-   "line": "古い酒場の壁、いい色してる"
-  },
-  {
-   "name": "祭りの提灯がさがる街角（昼）",
-   "prompt": "city street corner in the daytime with white paper festival lanterns hanging above a wooden fence, low buildings behind",
-   "group": "街",
-   "line": "街に提灯がさがってた、お祭りの前の日"
-  },
-  {
-   "name": "夜の暗いテラス（遠くに小さな灯り）",
-   "prompt": "dark outdoor terrace at night, almost black background with a few tiny distant bokeh lights",
-   "group": "街",
-   "line": "夜のテラス、遠くの灯りだけ"
-  },
-  {
-   "name": "ホテルのバー（曲がった石のカウンター）",
-   "prompt": "elegant hotel bar with a curved polished stone counter, backlit shelves of bottles, warm wall lamps, blurred guests in the background",
-   "group": "室内",
-   "line": "大人のバーに、ちょっとだけ背伸び"
-  },
-  {
-   "name": "日なたのウォータースライダー",
-   "prompt": "sunny outdoor water slide channel with smooth concrete walls and shallow rushing water",
-   "group": "海・プール",
-   "line": "ウォータースライダー、思ったより速かった！"
-  },
-  {
-   "name": "白いスタジオ（金属のバーと暖かい灯り）",
-   "prompt": "spacious cream-white dance studio with a low metal ballet barre and warm round lamps at the side",
-   "group": "室内",
-   "line": "白いスタジオで、ちょっと休憩"
-  },
-  {
-   "name": "真っ白な部屋（白い柱）",
-   "prompt": "pure white minimalist room with tall white columns and soft daylight shadows",
-   "group": "室内",
-   "line": "まっしろな部屋、音までやわらかい"
-  },
-  {
-   "name": "青く光る夜の海（満月と星空）",
-   "prompt": "tropical beach at night with glowing blue bioluminescent waves along the shore, palm tree silhouettes, full moon and starry sky, tiny warm torches far away",
-   "group": "海・プール",
-   "line": "波が青く光ってた。夢みたいな夜"
-  },
-  {
-   "name": "石積みの塀とみかんの木の道",
-   "prompt": "quiet residential street with a gray block wall, black iron fence and dark green orange trees with a few oranges",
-   "group": "街",
-   "line": "塀の向こう、みかんがなってた"
-  },
-  {
-   "name": "ビーチの緑の小屋（やしの木）",
-   "prompt": "tropical beach hut bar with green painted wooden posts, a canvas roof, dark wooden railing and palm trees behind",
-   "group": "海・プール",
-   "line": "ビーチの小屋で、音楽だけ聴いてた"
-  },
-  {
-   "name": "淡いブルーグレーの無地の壁（証明写真風）",
-   "prompt": "plain pale blue-gray seamless studio backdrop, clean and minimal",
-   "group": "室内",
-   "line": "証明写真みたいに、ちゃんと座ってみた"
-  },
-  {
-   "name": "古い木のテーブルの喫茶店（緑のソファ）",
-   "prompt": "old dim coffee shop with a worn dark wooden table, olive green booth seat, vintage speakers and framed picture on the wall",
-   "group": "室内",
-   "line": "古い喫茶店、時間がゆっくり"
-  },
-  {
-   "name": "金の屏風の和室（松の絵）",
-   "prompt": "traditional tatami room with a large antique gold folding screen painted with pine trees",
-   "group": "室内",
-   "line": "金の屏風の前、背すじがのびる"
-  },
-  {
-   "name": "銀色のカーテンと青いじゅうたんの部屋",
-   "prompt": "room with shimmering silver-white curtains covering the wall and a deep blue carpet on the floor",
-   "group": "室内",
-   "line": "銀のカーテンに、青いじゅうたん"
-  },
-  {
-   "name": "夜の神社の大きな賽銭箱の前（朱塗りの扉）",
-   "prompt": "stone steps in front of a large old bronze shrine offertory box at night, vermilion wooden doors with gold fittings behind, an open red paper umbrella on the ground",
-   "group": "街",
-   "line": "夜の神社、しんとしてた"
-  },
-  {
-   "name": "南国の道ばた、開いた車のドア越し",
-   "prompt": "tropical roadside seen past an open car door, green mountains, palm trees and an empty road behind, light cloudy daytime",
-   "group": "街",
-   "line": "車を止めて、ちょっと休憩"
-  },
-  {
-   "name": "白い枝と赤い実の茂み（前ボケ）",
-   "prompt": "among pale frosted white branches with small red berries, strongly blurred white foliage in the foreground framing her face",
-   "group": "街",
-   "line": "白い枝の向こうに、赤い実"
-  },
-  {
-   "name": "白いシーツの上（真上から）",
-   "prompt": "lying area of rumpled white cotton sheets and pillows filling the background",
-   "group": "室内",
-   "line": "今日はもう、起きない日"
-  },
-  {
-   "name": "ガラス張りのカフェの前（街角）",
-   "prompt": "sidewalk in front of a glass-fronted cafe with large white lettering on the window, overcast city daytime",
-   "group": "街",
-   "line": "いつものカフェの前で"
-  },
-  {
-   "name": "水上ヴィラの見える透明な浅瀬",
-   "prompt": "crystal clear turquoise shallow water over white sand, overwater villas and palm trees in the distance",
-   "group": "街",
-   "line": "水が透明すぎて、足元まで見える"
-  },
-  {
-   "name": "ベージュの壁とモールディングの部屋",
-   "prompt": "plain beige wall with classic white wall molding panels, soft indoor light",
-   "group": "室内",
-   "line": "なにもない壁が、いちばん落ち着く"
-  },
-  {
-   "name": "ライン照明の黒いラウンジ（夜）",
-   "prompt": "dark black lounge interior at night with rows of linear white LED lights on the ceiling, blurred people in the background",
-   "group": "室内",
-   "line": "今夜は少しだけ、遅くまで"
-  }
- ]
+  "source": "MLHNK Studio",
+  "updated": "2026-12-18",
+  "places": [
+    {
+      "name": "南国のビーチ",
+      "prompt": "tropical beach with turquoise sea",
+      "group": "海・プール",
+      "line": "青い海、白い砂。ここで一日ぼーっとしたい"
+    },
+    {
+      "name": "砂浜",
+      "prompt": "sandy beach",
+      "group": "海・プール",
+      "line": "裸足で砂の上を歩くの、気持ちいい"
+    },
+    {
+      "name": "インフィニティプール",
+      "prompt": "infinity pool overlooking the ocean",
+      "group": "海・プール",
+      "line": "空と海の境目が、どこかわからなくなる"
+    },
+    {
+      "name": "ホテルのプールサイド",
+      "prompt": "luxury hotel poolside with palm trees",
+      "group": "海・プール",
+      "line": "プールサイドで、のんびり読書タイム"
+    },
+    {
+      "name": "ヨットのデッキ",
+      "prompt": "yacht deck with ocean horizon",
+      "group": "海・プール",
+      "line": "風が気持ちいい。ちょっとだけ船の上"
+    },
+    {
+      "name": "岩場の海辺",
+      "prompt": "rocky seaside",
+      "group": "海・プール",
+      "line": "岩の上で、波の音だけ聞いてた"
+    },
+    {
+      "name": "木の桟橋",
+      "prompt": "wooden pier by the sea",
+      "group": "海・プール",
+      "line": "桟橋の先っぽまで、歩いてみた"
+    },
+    {
+      "name": "浅いラグーン",
+      "prompt": "shallow clear lagoon, ankle-deep water",
+      "group": "海・プール",
+      "line": "足首まで透きとおる水、ずっとここにいたい"
+    },
+    {
+      "name": "滝つぼ",
+      "prompt": "tropical waterfall pool in a lush jungle",
+      "group": "海・プール",
+      "line": "滝の音で、頭のなかがからっぽになった"
+    },
+    {
+      "name": "ビーチバー",
+      "prompt": "beach bar with string lights",
+      "group": "海・プール",
+      "line": "夕方のビーチバーで、ひと休み"
+    },
+    {
+      "name": "屋上プール",
+      "prompt": "rooftop pool with city skyline",
+      "group": "海・プール",
+      "line": "空にいちばん近いプール、見つけた"
+    },
+    {
+      "name": "ビーチのハンモック",
+      "prompt": "hammock between palm trees on the beach",
+      "group": "海・プール",
+      "line": "ハンモックでゆらゆら、もう動けない"
+    },
+    {
+      "name": "海辺のシャワー",
+      "prompt": "outdoor shower by the beach",
+      "group": "海・プール",
+      "line": "海のあとのシャワー、さっぱり"
+    },
+    {
+      "name": "砂丘",
+      "prompt": "sand dunes by the sea",
+      "group": "海・プール",
+      "line": "砂丘の上、風の音しか聞こえない"
+    },
+    {
+      "name": "ヴィラのテラス",
+      "prompt": "private villa terrace with a plunge pool",
+      "group": "海・プール",
+      "line": "テラスで朝ごはん、こういう日がいい"
+    },
+    {
+      "name": "露天のジャグジー",
+      "prompt": "private outdoor jacuzzi",
+      "group": "海・プール",
+      "line": "夜のジャグジー、あったかくて出られない"
+    },
+    {
+      "name": "ライフガードタワー",
+      "prompt": "wooden lifeguard tower on the beach",
+      "group": "海・プール",
+      "line": "見張り台にのぼってみた。景色が最高"
+    },
+    {
+      "name": "リゾートの部屋",
+      "prompt": "bright resort room with sheer curtains and an ocean view",
+      "group": "室内",
+      "line": "リゾートの部屋で、ちょっとだけごろごろ"
+    },
+    {
+      "name": "ホテルの窓辺",
+      "prompt": "hotel room by a large window with a city view",
+      "group": "室内",
+      "line": "窓辺で、朝の光を浴びてる"
+    },
+    {
+      "name": "白いベッドルーム",
+      "prompt": "bedroom with white sheets",
+      "group": "室内",
+      "line": "白いシーツの上で、ゆっくり起きる朝"
+    },
+    {
+      "name": "夜のカフェ",
+      "prompt": "cozy cafe with warm lighting",
+      "group": "室内",
+      "line": "夜のカフェで、もうひと仕事"
+    },
+    {
+      "name": "ジム",
+      "prompt": "modern gym with mirrors",
+      "group": "室内",
+      "line": "今日はちゃんと体を動かした"
+    },
+    {
+      "name": "夜の東京の路地",
+      "prompt": "Tokyo back street at night",
+      "group": "街",
+      "line": "夜の路地、ちょっと寄り道"
+    },
+    {
+      "name": "夏祭り",
+      "prompt": "summer festival with paper lanterns",
+      "group": "街",
+      "line": "夏祭りの音がすると、そわそわする"
+    },
+    {
+      "name": "キャンピングカーの中",
+      "prompt": "inside a cozy camper van, wooden interior, small windows, fairy lights",
+      "group": "変わった場所",
+      "line": "車の中が、今日の仕事場"
+    },
+    {
+      "name": "嵐の海辺",
+      "prompt": "stormy beach, dark clouds, huge crashing waves",
+      "group": "変わった場所",
+      "line": "嵐の海、ちょっとこわいけど目がはなせない"
+    },
+    {
+      "name": "雪原",
+      "prompt": "snowy field, everything covered in white snow",
+      "group": "変わった場所",
+      "line": "一面の雪、音がぜんぶ吸いこまれる"
+    },
+    {
+      "name": "雪山のログハウス",
+      "prompt": "log cabin interior with a fireplace, snow outside the window",
+      "group": "変わった場所",
+      "line": "ログハウスで、暖炉の前から動けない"
+    },
+    {
+      "name": "ログハウスのウッドデッキ（雪）",
+      "prompt": "snow-covered wooden deck of a mountain cabin",
+      "group": "変わった場所",
+      "line": "雪のデッキで、白い息"
+    },
+    {
+      "name": "雨のバス停",
+      "prompt": "bus stop in the rain at night",
+      "group": "変わった場所",
+      "line": "雨宿りのバス停、ちょっと好きな時間"
+    },
+    {
+      "name": "誰もいない電車",
+      "prompt": "empty train carriage, seats and hanging straps",
+      "group": "変わった場所",
+      "line": "誰もいない電車、ひとりじめ"
+    },
+    {
+      "name": "夜のコインランドリー",
+      "prompt": "laundromat at night, rows of washing machines",
+      "group": "変わった場所",
+      "line": "洗濯が終わるまで、ぼーっとしてた"
+    },
+    {
+      "name": "夜のガソリンスタンド",
+      "prompt": "retro gas station at night, neon signs",
+      "group": "変わった場所",
+      "line": "深夜のガソリンスタンド、なんだか映画みたい"
+    },
+    {
+      "name": "温室",
+      "prompt": "glass greenhouse full of tropical plants",
+      "group": "変わった場所",
+      "line": "温室の中だけ、もう春"
+    },
+    {
+      "name": "誰もいない映画館",
+      "prompt": "empty movie theater with red velvet seats",
+      "group": "変わった場所",
+      "line": "誰もいない映画館で、ひとり上映会"
+    },
+    {
+      "name": "砂漠",
+      "prompt": "desert with rolling sand dunes, vast sky",
+      "group": "変わった場所",
+      "line": "どこまでも続く砂の丘"
+    },
+    {
+      "name": "オタク部屋",
+      "prompt": "cozy messy otaku room with figure shelves and a gaming PC",
+      "group": "変わった場所",
+      "line": "好きなものに囲まれた、わたしの部屋"
+    },
+    {
+      "name": "深夜のコンビニ",
+      "prompt": "convenience store at night, bright fluorescent lights, snack shelves",
+      "group": "変わった場所",
+      "line": "深夜のコンビニ、つい寄っちゃう"
+    },
+    {
+      "name": "キッチン",
+      "prompt": "bright home kitchen with a counter",
+      "group": "室内",
+      "line": "今日はちょっとだけ料理した"
+    },
+    {
+      "name": "夜のオフィス",
+      "prompt": "empty office at night, desk and a large window with city lights",
+      "group": "室内",
+      "line": "夜のオフィス、あと少しだけがんばる"
+    },
+    {
+      "name": "リビング",
+      "prompt": "cozy living room with a soft sofa and a low table",
+      "group": "室内",
+      "line": "リビングで、のんびりおうち時間"
+    },
+    {
+      "name": "車の助手席",
+      "prompt": "passenger seat of a car, daytime",
+      "group": "変わった場所",
+      "line": "助手席から見る景色が好き"
+    },
+    {
+      "name": "電気街",
+      "prompt": "busy electronics district street with colorful signs, daytime",
+      "group": "街",
+      "line": "電気街、歩いてるだけで楽しい"
+    },
+    {
+      "name": "夕暮れのヤシ並木のビーチ",
+      "prompt": "beach at sunset with palm tree silhouettes",
+      "group": "海・プール",
+      "line": "夕暮れのヤシ並木、きれいすぎる"
+    },
+    {
+      "name": "パラソルのあるビーチ",
+      "prompt": "beach with a big striped parasol and beach chairs",
+      "group": "海・プール",
+      "line": "パラソルの下で、日焼け止め塗りなおし"
+    },
+    {
+      "name": "花が浮かぶプール",
+      "prompt": "pool with floating flowers, tropical resort",
+      "group": "海・プール",
+      "line": "花が浮かぶプール、夢みたい"
+    },
+    {
+      "name": "サンゴ礁の浅瀬",
+      "prompt": "clear shallow water over a coral reef",
+      "group": "海・プール",
+      "line": "サンゴが見える浅瀬、透明すぎる"
+    },
+    {
+      "name": "ロフトの部屋",
+      "prompt": "loft apartment with big windows and a bed",
+      "group": "室内",
+      "line": "ロフトで、こっそり作業"
+    },
+    {
+      "name": "ウォークインクローゼット",
+      "prompt": "walk-in closet with a full-length mirror and clothes racks",
+      "group": "室内",
+      "line": "クローゼットの前で、今日の服に迷う"
+    },
+    {
+      "name": "和室",
+      "prompt": "traditional japanese tatami room with a futon and sliding paper doors",
+      "group": "室内",
+      "line": "和室で、正座してお茶を一杯"
+    },
+    {
+      "name": "カラオケルーム",
+      "prompt": "karaoke room with neon lights and a microphone",
+      "group": "室内",
+      "line": "カラオケで、ひとりで歌いまくり"
+    },
+    {
+      "name": "ホテルのバーラウンジ",
+      "prompt": "hotel bar lounge with dim lights and a city view",
+      "group": "室内",
+      "line": "ホテルのバーで、ちょっと背伸び"
+    },
+    {
+      "name": "本屋カフェ",
+      "prompt": "bookstore cafe with wooden shelves",
+      "group": "室内",
+      "line": "本屋カフェで、一冊だけのつもりが"
+    },
+    {
+      "name": "水族館のトンネル",
+      "prompt": "aquarium tunnel with blue light and fish swimming overhead",
+      "group": "室内",
+      "line": "水族館のトンネル、海の中を歩いてるみたい"
+    },
+    {
+      "name": "展望台",
+      "prompt": "observation deck with a panoramic city view through glass",
+      "group": "室内",
+      "line": "展望台から、街がぜんぶ見える"
+    },
+    {
+      "name": "ゲームセンター",
+      "prompt": "arcade game center with neon lights and claw machines",
+      "group": "変わった場所",
+      "line": "ゲームセンター、ついつい長居"
+    },
+    {
+      "name": "夜のスクランブル交差点",
+      "prompt": "busy scramble crossing at night, city lights",
+      "group": "街",
+      "line": "夜の交差点、人の波にまぎれて"
+    },
+    {
+      "name": "イルミネーションの並木道",
+      "prompt": "street with christmas illumination at night",
+      "group": "街",
+      "line": "イルミネーションの道、ゆっくり歩く"
+    },
+    {
+      "name": "桜並木",
+      "prompt": "cherry blossom lined street, petals falling",
+      "group": "街",
+      "line": "桜のトンネル、毎年楽しみにしてる"
+    },
+    {
+      "name": "紅葉の公園",
+      "prompt": "park with autumn leaves and a wooden bench",
+      "group": "街",
+      "line": "紅葉の公園、足もとまで赤い"
+    },
+    {
+      "name": "観覧車の前",
+      "prompt": "amusement park with a big ferris wheel",
+      "group": "街",
+      "line": "観覧車の前で、ちょっと迷う"
+    },
+    {
+      "name": "駅のホーム",
+      "prompt": "train station platform, daytime",
+      "group": "変わった場所",
+      "line": "駅のホームで、電車を待つ時間"
+    },
+    {
+      "name": "夜の立体駐車場",
+      "prompt": "empty parking garage at night with fluorescent lights",
+      "group": "変わった場所",
+      "line": "夜の駐車場、しずかで好き"
+    },
+    {
+      "name": "夕焼けのビル屋上",
+      "prompt": "rooftop of a building at sunset, city skyline",
+      "group": "変わった場所",
+      "line": "夕焼けの屋上、今日もおつかれさま"
+    },
+    {
+      "name": "洗車場",
+      "prompt": "driveway car wash with a hose and soap suds, sunny day",
+      "group": "変わった場所",
+      "line": "洗車場って、なんだかわくわくする"
+    },
+    {
+      "name": "プライベートビーチ",
+      "prompt": "secluded private beach with white sand and clear water",
+      "group": "海・プール",
+      "line": "誰もいないビーチ、ひとりじめ"
+    },
+    {
+      "name": "夜のプール",
+      "prompt": "pool at night with glowing underwater lights",
+      "group": "海・プール",
+      "line": "夜のプール、水がきらきらしてる"
+    },
+    {
+      "name": "波打ちぎわ",
+      "prompt": "water's edge with gentle waves",
+      "group": "海・プール",
+      "line": "波打ちぎわで、足だけ海に"
+    },
+    {
+      "name": "海の家",
+      "prompt": "japanese beach hut with tatami seating and shaved ice",
+      "group": "海・プール",
+      "line": "海の家で、かき氷タイム"
+    },
+    {
+      "name": "小さなボートの上",
+      "prompt": "small wooden boat on calm turquoise water",
+      "group": "海・プール",
+      "line": "小さなボートで、海の上にぷかぷか"
+    },
+    {
+      "name": "岩の天然プール",
+      "prompt": "natural rock pool by the sea",
+      "group": "海・プール",
+      "line": "岩に囲まれた天然のプール、見つけた"
+    },
+    {
+      "name": "海を見下ろす崖",
+      "prompt": "seaside cliff overlooking the ocean",
+      "group": "海・プール",
+      "line": "崖の上から見る海、色がちがう"
+    },
+    {
+      "name": "屋内プール",
+      "prompt": "indoor pool with a glass ceiling",
+      "group": "海・プール",
+      "line": "屋内プールで、ひと泳ぎ"
+    },
+    {
+      "name": "白いバスルーム",
+      "prompt": "bright bathroom with a large mirror and white tiles",
+      "group": "室内",
+      "line": "白いバスルームで、ゆっくり身支度"
+    },
+    {
+      "name": "ベランダ",
+      "prompt": "small apartment balcony with potted plants",
+      "group": "室内",
+      "line": "ベランダで、夜風にあたる"
+    },
+    {
+      "name": "ヨガスタジオ",
+      "prompt": "yoga studio with a wooden floor and big windows",
+      "group": "室内",
+      "line": "ヨガで、体をのばす時間"
+    },
+    {
+      "name": "ダンススタジオ",
+      "prompt": "dance studio with wall mirrors",
+      "group": "室内",
+      "line": "鏡の前で、ちょっとだけ踊ってみた"
+    },
+    {
+      "name": "図書館",
+      "prompt": "quiet library with tall bookshelves",
+      "group": "室内",
+      "line": "図書館の静けさ、集中できる"
+    },
+    {
+      "name": "美術館",
+      "prompt": "white minimalist art gallery",
+      "group": "室内",
+      "line": "美術館で、ゆっくり一周"
+    },
+    {
+      "name": "撮影スタジオ",
+      "prompt": "photo studio with a white backdrop and softbox lights",
+      "group": "室内",
+      "line": "撮影スタジオ、ちょっと緊張する"
+    },
+    {
+      "name": "ホテルのスイート",
+      "prompt": "luxury hotel suite with a king-size bed and city view",
+      "group": "室内",
+      "line": "スイートの窓から、夜景がきれい"
+    },
+    {
+      "name": "古民家カフェ",
+      "prompt": "old japanese house cafe with wooden beams",
+      "group": "室内",
+      "line": "古民家カフェで、ほっとひと息"
+    },
+    {
+      "name": "レトロ喫茶店",
+      "prompt": "retro coffee shop with red velvet seats",
+      "group": "室内",
+      "line": "レトロな喫茶店で、クリームソーダ"
+    },
+    {
+      "name": "カクテルバー",
+      "prompt": "dim cocktail bar with a wooden counter",
+      "group": "室内",
+      "line": "カクテルバーで、ちょっとだけ大人の夜"
+    },
+    {
+      "name": "夜のネオン街",
+      "prompt": "neon-lit alley with glowing signs at night",
+      "group": "街",
+      "line": "ネオンの街、夜はこれから"
+    },
+    {
+      "name": "昔ながらの商店街",
+      "prompt": "old shopping arcade street",
+      "group": "街",
+      "line": "昔ながらの商店街、歩くと落ちつく"
+    },
+    {
+      "name": "神社の参道",
+      "prompt": "shrine approach lined with red torii gates",
+      "group": "街",
+      "line": "参道をゆっくり歩く朝"
+    },
+    {
+      "name": "石畳の古い町並み",
+      "prompt": "stone-paved old town street with wooden houses",
+      "group": "街",
+      "line": "石畳の町並み、どこを切りとっても絵になる"
+    },
+    {
+      "name": "川沿いの遊歩道",
+      "prompt": "riverside promenade with trees",
+      "group": "街",
+      "line": "川沿いを、のんびりおさんぽ"
+    },
+    {
+      "name": "公園のベンチ",
+      "prompt": "park bench under green trees",
+      "group": "街",
+      "line": "公園のベンチで、ひと休み"
+    },
+    {
+      "name": "歩道橋",
+      "prompt": "pedestrian bridge over a busy road",
+      "group": "街",
+      "line": "歩道橋の上から、車の流れを見てた"
+    },
+    {
+      "name": "夜の港",
+      "prompt": "harbor at night with city lights reflecting on the water",
+      "group": "街",
+      "line": "夜の港、灯りが水にゆれてる"
+    },
+    {
+      "name": "ひまわり畑",
+      "prompt": "sunflower field under a blue sky",
+      "group": "変わった場所",
+      "line": "ひまわり畑、背の高さにびっくり"
+    },
+    {
+      "name": "ラベンダー畑",
+      "prompt": "lavender field in bloom",
+      "group": "変わった場所",
+      "line": "ラベンダーの香りに包まれてる"
+    },
+    {
+      "name": "夕暮れの踏切",
+      "prompt": "railroad crossing at sunset",
+      "group": "変わった場所",
+      "line": "夕暮れの踏切、なんだか切ない"
+    },
+    {
+      "name": "コンクリートの倉庫",
+      "prompt": "industrial warehouse with concrete walls",
+      "group": "変わった場所",
+      "line": "倉庫のコンクリート、ちょっとかっこいい"
+    },
+    {
+      "name": "夜の遊園地",
+      "prompt": "amusement park at night with carousel lights",
+      "group": "変わった場所",
+      "line": "夜の遊園地、きらきらしてる"
+    },
+    {
+      "name": "ボウリング場",
+      "prompt": "bowling alley with neon lights",
+      "group": "変わった場所",
+      "line": "ボウリング、今日こそストライク"
+    },
+    {
+      "name": "スキー場",
+      "prompt": "snowy ski slope",
+      "group": "変わった場所",
+      "line": "スキー場、寒いけど楽しい"
+    },
+    {
+      "name": "かまくらの中",
+      "prompt": "inside a snow kamakura igloo with a small lantern",
+      "group": "変わった場所",
+      "line": "かまくらの中、思ったよりあったかい"
+    },
+    {
+      "name": "夜の温泉街",
+      "prompt": "hot spring town street with steam at night",
+      "group": "変わった場所",
+      "line": "夜の温泉街、湯気と灯りがいい感じ"
+    },
+    {
+      "name": "屋台",
+      "prompt": "food stall at night with paper lanterns",
+      "group": "変わった場所",
+      "line": "屋台で、あったかいものを一杯"
+    },
+    {
+      "name": "昼のオフィス",
+      "prompt": "modern office with desks and large windows, daytime",
+      "group": "室内",
+      "line": "お昼のオフィス、今日も一日がんばる"
+    },
+    {
+      "name": "会議室",
+      "prompt": "meeting room with a long table and a whiteboard",
+      "group": "室内",
+      "line": "会議室、もうひと踏ん張り"
+    },
+    {
+      "name": "オフィスのエレベーター前",
+      "prompt": "office elevator hall with marble walls",
+      "group": "室内",
+      "line": "エレベーター待ちの、ちょっとした時間"
+    },
+    {
+      "name": "コワーキングスペース",
+      "prompt": "bright coworking space with long desks and plants",
+      "group": "室内",
+      "line": "コワーキングで、集中モード"
+    },
+    {
+      "name": "カフェのカウンターの中",
+      "prompt": "behind the counter of a cozy cafe with an espresso machine",
+      "group": "室内",
+      "line": "カウンターの中から見る景色"
+    },
+    {
+      "name": "カフェのテラス席",
+      "prompt": "cafe terrace with small tables, daytime",
+      "group": "街",
+      "line": "テラス席で、外の空気とコーヒー"
+    },
+    {
+      "name": "オフィス街の歩道",
+      "prompt": "sidewalk in a modern business district with glass office buildings",
+      "group": "街",
+      "line": "オフィス街を、早足で"
+    },
+    {
+      "name": "ビルのエントランス",
+      "prompt": "lobby entrance of a modern office building, glass doors, marble floor",
+      "group": "室内",
+      "line": "ビルのエントランス、今日もよろしく"
+    },
+    {
+      "name": "夜のオフィス街",
+      "prompt": "business district at night, lit office windows, street lights",
+      "group": "街",
+      "line": "夜のオフィス街、灯りがきれい"
+    },
+    {
+      "name": "オフィスの屋上テラス",
+      "prompt": "rooftop terrace of an office building with city skyline",
+      "group": "街",
+      "line": "屋上テラスで、ちょっと息抜き"
+    },
+    {
+      "name": "受付ロビー",
+      "prompt": "bright reception lobby of a company with a long counter",
+      "group": "室内",
+      "line": "受付のロビー、背すじがのびる"
+    },
+    {
+      "name": "冬のオフィス街",
+      "prompt": "business district in winter, illuminated trees, cold evening",
+      "group": "街",
+      "line": "冬のオフィス街、マフラーが手放せない"
+    },
+    {
+      "name": "原宿の路地",
+      "prompt": "narrow colorful street in Harajuku with small shops and signs",
+      "group": "街",
+      "line": "原宿の路地、ちょっと探検"
+    },
+    {
+      "name": "グラフィティの壁",
+      "prompt": "street with a colorful graffiti wall",
+      "group": "街",
+      "line": "カラフルな壁の前で、パシャリ"
+    },
+    {
+      "name": "スケートパーク",
+      "prompt": "outdoor skatepark with concrete ramps",
+      "group": "街",
+      "line": "スケートパーク、見てるだけでも楽しい"
+    },
+    {
+      "name": "古着屋",
+      "prompt": "cozy vintage clothing store with racks of clothes",
+      "group": "室内",
+      "line": "古着屋で、宝探し"
+    },
+    {
+      "name": "アパレルショップの店内",
+      "prompt": "bright trendy apparel shop interior in Shibuya, clothing racks and mirrors",
+      "group": "室内",
+      "line": "新作が並ぶ店内、見てるだけで楽しい"
+    },
+    {
+      "name": "屋外のバスケットコート",
+      "prompt": "outdoor basketball court with a chain-link fence",
+      "group": "街",
+      "line": "バスケットコートで、ちょっとだけシュート"
+    },
+    {
+      "name": "雨の夜のネオン街",
+      "prompt": "neon-lit street at night in the rain, glowing reflections on wet pavement",
+      "group": "街",
+      "line": "雨の夜のネオン、にじんできれい"
+    },
+    {
+      "name": "雨の横断歩道",
+      "prompt": "city crosswalk in the rain, wet asphalt, blurred umbrellas",
+      "group": "街",
+      "line": "雨の横断歩道、傘の花"
+    },
+    {
+      "name": "商店街の軒下",
+      "prompt": "under the awning of an old shopping street shop, rain falling beyond",
+      "group": "街",
+      "line": "商店街の軒下で、雨宿り"
+    },
+    {
+      "name": "テニスコート",
+      "prompt": "outdoor tennis court with a green hard court and net",
+      "group": "変わった場所",
+      "line": "テニスコートで、ひと汗"
+    },
+    {
+      "name": "真夏の屋上",
+      "prompt": "rooftop on a hot summer day, blue sky and city skyline, heat haze",
+      "group": "変わった場所",
+      "line": "真夏の屋上、空が近い"
+    },
+    {
+      "name": "夜のランニングコース",
+      "prompt": "riverside running path at night with street lamps",
+      "group": "街",
+      "line": "夜のランニング、風が気持ちいい"
+    },
+    {
+      "name": "ジャングルの秘境の滝",
+      "prompt": "secluded jungle waterfall cascading into an emerald green pool, lush tropical rainforest, untouched nature",
+      "group": "大自然",
+      "line": "ジャングルの奥の滝、秘密の場所みたい"
+    },
+    {
+      "name": "渓流の岩場",
+      "prompt": "clear mountain stream flowing over smooth rocks, lush green forest, sunlight on the water, untouched nature",
+      "group": "大自然",
+      "line": "渓流の岩の上で、水の音を聞いてる"
+    },
+    {
+      "name": "森の中の湖",
+      "prompt": "calm crystal clear forest lake surrounded by tall pine trees, untouched nature",
+      "group": "大自然",
+      "line": "森の湖、鏡みたいにしずか"
+    },
+    {
+      "name": "山の湖の桟橋",
+      "prompt": "wooden dock on a clear mountain lake, green mountains in the background, vast nature",
+      "group": "大自然",
+      "line": "山の湖の桟橋、空気がおいしい"
+    },
+    {
+      "name": "青の洞窟",
+      "prompt": "sea cave with glowing turquoise water and light streaming through the entrance",
+      "group": "大自然",
+      "line": "青い光の洞窟、言葉が出なかった"
+    },
+    {
+      "name": "断崖に囲まれた入り江",
+      "prompt": "secluded cove surrounded by towering limestone cliffs, turquoise water, white sand, untouched nature",
+      "group": "大自然",
+      "line": "崖に囲まれた入り江、ひみつのビーチ"
+    },
+    {
+      "name": "無人島の白い砂浜",
+      "prompt": "deserted island beach with powdery white sand and dense palm jungle behind, untouched nature",
+      "group": "大自然",
+      "line": "無人島の白い砂浜、まっしろ"
+    },
+    {
+      "name": "海の真ん中の砂州",
+      "prompt": "narrow white sandbar in the middle of a turquoise sea, endless horizon, vast nature",
+      "group": "大自然",
+      "line": "海の真ん中の砂の道、不思議な景色"
+    },
+    {
+      "name": "マングローブの浅瀬",
+      "prompt": "shallow mangrove lagoon, clear water among green mangrove roots, untouched nature",
+      "group": "大自然",
+      "line": "マングローブの浅瀬を、そっと歩く"
+    },
+    {
+      "name": "熱帯雨林の天然プール",
+      "prompt": "natural rock pool in a tropical rainforest, ferns and hanging vines, clear water",
+      "group": "大自然",
+      "line": "森の中の天然プール、冷たくて気持ちいい"
+    },
+    {
+      "name": "ジャングルの川",
+      "prompt": "jungle river with clear green water and overhanging trees, untouched nature",
+      "group": "大自然",
+      "line": "ジャングルの川で、水遊び"
+    },
+    {
+      "name": "山あいの露天の岩風呂",
+      "prompt": "natural outdoor hot spring among large rocks in a mountain forest, light steam, vast nature",
+      "group": "大自然",
+      "line": "山あいの露天風呂、景色ごとごちそう"
+    },
+    {
+      "name": "高原の湖のほとり",
+      "prompt": "alpine lakeshore with snow-capped mountains reflected in the clear water, vast nature",
+      "group": "大自然",
+      "line": "高原の湖のほとり、風がさわやか"
+    },
+    {
+      "name": "花が咲く草原",
+      "prompt": "vast green meadow full of wildflowers under a big blue sky, vast nature",
+      "group": "大自然",
+      "line": "花の草原で、寝ころびたい"
+    },
+    {
+      "name": "海を見下ろす草の崖",
+      "prompt": "grassy clifftop high above the ocean, wildflowers swaying in the wind, vast nature",
+      "group": "大自然",
+      "line": "崖の上の草原、海の風が強い"
+    },
+    {
+      "name": "入り江を見下ろす丘",
+      "prompt": "green hill overlooking a turquoise bay and small jungle islands, vast nature",
+      "group": "大自然",
+      "line": "入り江を見下ろす丘で、ひと休み"
+    },
+    {
+      "name": "南国の森の小道",
+      "prompt": "narrow path through a lush tropical forest with giant leaves, dappled light, untouched nature",
+      "group": "大自然",
+      "line": "南国の森の小道、どこまでも歩けそう"
+    },
+    {
+      "name": "地底湖",
+      "prompt": "underground cave lake with crystal clear blue water and rock formations",
+      "group": "大自然",
+      "line": "地底の湖、神秘的すぎる"
+    },
+    {
+      "name": "波に洗われる大岩",
+      "prompt": "large flat rock on a wild shore with waves washing around it, vast ocean, untouched nature",
+      "group": "大自然",
+      "line": "大きな岩に、波がざぶん"
+    },
+    {
+      "name": "火山島の黒い岩場",
+      "prompt": "black volcanic rocks by a clear blue sea, green volcanic island in the background, vast nature",
+      "group": "大自然",
+      "line": "黒い岩と青い海、火山の島"
+    },
+    {
+      "name": "新幹線の車内",
+      "prompt": "inside a shinkansen bullet train, window seat, daytime",
+      "group": "室内",
+      "line": "出張の新幹線、窓の外が気持ちいい"
+    },
+    {
+      "name": "空港ラウンジ",
+      "prompt": "airport lounge with large windows and airplanes outside",
+      "group": "室内",
+      "line": "空港のラウンジで、出発前にひと仕事"
+    },
+    {
+      "name": "自宅の作業デスク",
+      "prompt": "cozy home office desk with a laptop, a monitor and small plants",
+      "group": "室内",
+      "line": "今日はおうちで集中する日"
+    },
+    {
+      "name": "ホテルのロビー",
+      "prompt": "elegant hotel lobby with a marble floor and soft lights",
+      "group": "室内",
+      "line": "ホテルのロビーで待ち合わせ"
+    },
+    {
+      "name": "展示会場",
+      "prompt": "busy exhibition hall with booths and banners",
+      "group": "室内",
+      "line": "展示会、人が多くてびっくり"
+    },
+    {
+      "name": "カフェの個室席",
+      "prompt": "private booth seat in a quiet cafe",
+      "group": "室内",
+      "line": "個室のカフェで打ち合わせ"
+    },
+    {
+      "name": "駅前の広場",
+      "prompt": "station front plaza in the morning with commuters",
+      "group": "街",
+      "line": "朝の駅前、今日もがんばろ"
+    },
+    {
+      "name": "下北沢の街",
+      "prompt": "Shimokitazawa street with small shops and cafes",
+      "group": "街",
+      "line": "下北沢、歩くだけでたのしい"
+    },
+    {
+      "name": "かわいいキッチン",
+      "prompt": "bright cute kitchen with pastel dishes and a small stove",
+      "group": "室内",
+      "line": "今日はおうちで甘いもの作る"
+    },
+    {
+      "name": "パンケーキのカフェ",
+      "prompt": "cute pastel pancake cafe with small round tables",
+      "group": "室内",
+      "line": "パンケーキ、ふわふわすぎた"
+    },
+    {
+      "name": "mia の部屋",
+      "prompt": "cozy apartment room at night with a TV, game controllers and snacks on a low table",
+      "group": "室内",
+      "line": "今日は mia の部屋でゲーム会"
+    },
+    {
+      "name": "公園のブランコ",
+      "prompt": "quiet park playground with swings",
+      "group": "街",
+      "line": "ブランコ、ひさしぶりに乗った"
+    },
+    {
+      "name": "夜のヤシ並木の通り",
+      "prompt": "palm tree lined residential street at night, street lights, parked cars",
+      "group": "街",
+      "line": "夜の散歩、ちょっとだけ遠回り"
+    },
+    {
+      "name": "夜のカフェの前の歩道",
+      "prompt": "sidewalk in front of a cafe at night, warm light from the window",
+      "group": "街",
+      "line": "カフェの帰り道、まだ帰りたくない"
+    },
+    {
+      "name": "曇りの白い砂浜",
+      "prompt": "white sand beach on an overcast day, pale gray sky, calm sea",
+      "group": "街",
+      "line": "曇りの海も、ちょっと好きかも"
+    },
+    {
+      "name": "美容院",
+      "prompt": "bright modern hair salon with large mirrors and salon chairs",
+      "group": "室内",
+      "line": "美容院のあとは、なんか無敵"
+    },
+    {
+      "name": "グレーの壁の前",
+      "prompt": "in front of a plain gray textured wall, concrete wall corner, soft daylight",
+      "group": "室内",
+      "line": "なんでもない壁の前でパシャリ"
+    },
+    {
+      "name": "こたつのある和室",
+      "prompt": "cozy japanese tatami room with a kotatsu table, mandarin oranges on the table, warm light",
+      "group": "室内",
+      "line": "こたつから出られない"
+    },
+    {
+      "name": "千葉の海（夜明け）",
+      "prompt": "quiet japanese surf beach in Chiba at dawn, soft pastel sky, gentle waves rolling in, wet sand",
+      "group": "街",
+      "line": "夜明けの海、だれもいない"
+    },
+    {
+      "name": "サーフショップ",
+      "prompt": "small surf shop interior with surfboards lined up on wooden racks, wetsuits hanging, warm sunlight",
+      "group": "室内",
+      "line": "サーフショップで店番"
+    },
+    {
+      "name": "漁船の上",
+      "prompt": "on the deck of a small japanese fishing boat at sea, ropes and buoys, morning light",
+      "group": "街",
+      "line": "じいちゃんの船に乗った"
+    },
+    {
+      "name": "縁側（和風の平屋）",
+      "prompt": "engawa veranda of an old japanese one-story wooden house facing a small garden, soft daylight",
+      "group": "室内",
+      "line": "縁側でひなたぼっこ"
+    },
+    {
+      "name": "昔ながらの台所",
+      "prompt": "kitchen of an old japanese wooden house, wooden counters, earthen floor, window light",
+      "group": "室内",
+      "line": "台所で魚をさばく"
+    },
+    {
+      "name": "畳の部屋（布団）",
+      "prompt": "traditional japanese tatami room in an old wooden house, futon laid out, shoji screens, soft light",
+      "group": "室内",
+      "line": "畳の部屋でごろごろ"
+    },
+    {
+      "name": "宮殿の舞踏会場",
+      "prompt": "grand palace ballroom with crystal chandeliers, gilded walls and a polished marble floor",
+      "group": "室内",
+      "line": "舞踏会なんて、柄じゃないのに"
+    },
+    {
+      "name": "大理石の大階段",
+      "prompt": "grand marble staircase in a palace with a red carpet and golden railings",
+      "group": "室内",
+      "line": "この階段、ドレスだとちょっとこわい"
+    },
+    {
+      "name": "シャンデリアのホール",
+      "prompt": "elegant palace hall with a huge crystal chandelier and tall arched windows",
+      "group": "室内",
+      "line": "シャンデリア、まぶしすぎ"
+    },
+    {
+      "name": "宮殿の庭園",
+      "prompt": "formal palace garden with fountains and neatly trimmed hedges, palace in the background",
+      "group": "街",
+      "line": "庭園の噴水、ずっと見てられる"
+    },
+    {
+      "name": "鏡の間",
+      "prompt": "palace hall of mirrors with gold ornaments and chandeliers",
+      "group": "室内",
+      "line": "鏡だらけで、どこを見ても自分"
+    },
+    {
+      "name": "玉座の間",
+      "prompt": "palace throne room with a red velvet throne, tall columns and gold details",
+      "group": "室内",
+      "line": "今日だけ、女王様"
+    },
+    {
+      "name": "夜景の屋上テラス",
+      "prompt": "rooftop terrace at night with a glass railing, sparkling city lights skyline in the background",
+      "group": "街",
+      "line": "夜景、ひとりじめ"
+    },
+    {
+      "name": "海の見えるガーデンプール",
+      "prompt": "resort garden pool with clear turquoise water, green lawn and tropical hedges, deep blue ocean beyond",
+      "group": "街",
+      "line": "プールの向こうに海。ずるい景色"
+    },
+    {
+      "name": "グレー背景のスタジオ",
+      "prompt": "photo studio, in front of a plain gray wall backdrop, seamless soft gray background",
+      "group": "室内",
+      "line": "今日はスタジオで撮影"
+    },
+    {
+      "name": "下北沢のレコードショップ",
+      "prompt": "small independent record shop in Shimokitazawa, wooden crates full of vinyl LP records, album covers on the walls, warm tungsten light",
+      "group": "室内",
+      "line": "今日はレコード屋のバイトの日🎶"
+    },
+    {
+      "name": "夜のレコードバー",
+      "prompt": "cozy retro record bar at night, a wall of vinyl records behind a wooden counter, a turntable, warm amber lamps",
+      "group": "室内",
+      "line": "マスターのバー、今夜もにぎやか"
+    },
+    {
+      "name": "夜の中華街の路地",
+      "prompt": "narrow chinatown alley at night, red paper lanterns overhead, glowing restaurant menu signs",
+      "group": "街",
+      "line": "ちょうちんの下で、夜ごはん探し"
+    },
+    {
+      "name": "夕方の横断歩道",
+      "prompt": "wide zebra crosswalk in a tree-lined city street at golden hour, warm low sunlight",
+      "group": "街",
+      "line": "信号待ちに、ちょっとだけ自撮り"
+    },
+    {
+      "name": "夜のホテルの部屋（金の鏡の壁）",
+      "prompt": "dim hotel suite at night, smoky gold mirrored wall panels, gray sofa with striped cushions",
+      "group": "室内",
+      "line": "鏡の壁の部屋で、ひと休み"
+    },
+    {
+      "name": "日本舞踊の稽古場",
+      "prompt": "traditional Japanese dance rehearsal room with a polished wooden floor, shoji screens and soft daylight, a folding screen in the corner",
+      "group": "室内",
+      "line": "稽古場の床は、いつも冷たい"
+    },
+    {
+      "name": "濃紺の背景のスタジオ",
+      "prompt": "dark photo studio with a deep navy blue seamless backdrop, dim moody atmosphere",
+      "group": "室内",
+      "line": "今日は、暗いスタジオで"
+    },
+    {
+      "name": "金屏風の舞台",
+      "prompt": "grand traditional Japanese stage with a large gold leaf folding screen behind her, red felt carpet on the floor, polished wooden stage",
+      "group": "室内",
+      "line": "金屏風の前に立つと、背すじがのびます"
+    },
+    {
+      "name": "古い木の塀とベンチ",
+      "prompt": "weathered wooden fence and an old wooden bench in a sunny garden, dappled green leaves",
+      "group": "街",
+      "line": "木のベンチで、日なたぼっこ"
+    },
+    {
+      "name": "夜の桟橋（電球の灯り）",
+      "prompt": "wooden boardwalk pier at night with rope railings, warm string lights and glowing lamp posts overhead, dark sea and distant lights behind",
+      "group": "街",
+      "line": "夜の桟橋、電球の灯りがあったかい"
+    },
+    {
+      "name": "ヤシの庭のテラス",
+      "prompt": "sunny tropical garden terrace with tall palm trees and big banana leaves, pale stone tile floor, crisp blue sky",
+      "group": "街",
+      "line": "ヤシの木の下で、日差しをひとりじめ"
+    },
+    {
+      "name": "白い壁ぎわのタイルの小道",
+      "prompt": "sunlit cream stucco wall beside a terracotta tile walkway, soft dappled shade from trees",
+      "group": "街",
+      "line": "白い壁にもたれて、ひと休み"
+    },
+    {
+      "name": "葉の影の白い壁と階段",
+      "prompt": "white wall and white stairs with dappled palm leaf shadows in warm low sunlight",
+      "group": "室内",
+      "line": "白い壁に、葉っぱの影がゆれてる"
+    },
+    {
+      "name": "山の見えるプールサイド（アーチ窓）",
+      "prompt": "bright poolside terrace with tall arched windows and green mountains beyond, wet stone floor",
+      "group": "街",
+      "line": "山を見ながら、プールでひと休み"
+    },
+    {
+      "name": "コンクリート壁のロフト（木の棚）",
+      "prompt": "loft room with grey concrete walls, rustic wooden shelves and a worn brown leather sofa",
+      "group": "室内",
+      "line": "コンクリートの部屋で、のんびり"
+    },
+    {
+      "name": "夜の緑の茂み",
+      "prompt": "lush dark green foliage at night lit by a soft camera flash",
+      "group": "街",
+      "line": "夜の緑の中で、ちょっと冒険"
+    },
+    {
+      "name": "海の見える客室露天風呂（バルコニー）",
+      "prompt": "private open-air hot spring bath on a hotel balcony overlooking a calm blue sea and distant islands, stone tub with a spout",
+      "group": "街",
+      "line": "海を見ながら、お部屋の露天風呂"
+    },
+    {
+      "name": "日なたのウッドデッキ",
+      "prompt": "sunny weathered wooden deck with a wooden bench, bright summer light",
+      "group": "街",
+      "line": "ウッドデッキで、ひなたぼっこ"
+    },
+    {
+      "name": "古いガレージ（クラシックカー）",
+      "prompt": "old garage with grey walls, tool shelves and a white vintage car",
+      "group": "室内",
+      "line": "ガレージで、ちょっと秘密基地ごっこ"
+    },
+    {
+      "name": "白い布のドレープの前",
+      "prompt": "soft white fabric drapes hanging behind her, gentle side light, airy studio",
+      "group": "室内",
+      "line": "白いカーテンの中で、ひと息"
+    },
+    {
+      "name": "夜のリビング（ランプと本棚）",
+      "prompt": "cozy living room at night with a warm floor lamp, a cream sofa and dark wooden bookshelves",
+      "group": "室内",
+      "line": "夜のリビングで、ひとりの時間"
+    },
+    {
+      "name": "コンクリート打ちっぱなしの屋内プール",
+      "prompt": "minimalist indoor pool with bare grey concrete walls and a skylight, wet pale floor",
+      "group": "室内",
+      "line": "コンクリートのプールで、ひと泳ぎ"
+    },
+    {
+      "name": "窓ぎわのダイナー（昼）",
+      "prompt": "casual diner by a big street-side window in daylight, dark leather chairs and small tables",
+      "group": "室内",
+      "line": "窓ぎわの席で、ひと休み"
+    },
+    {
+      "name": "ドラム缶の並ぶ空き地",
+      "prompt": "sunny vacant lot with rusty blue oil drums, wire cages and dappled tree shade",
+      "group": "街",
+      "line": "ドラム缶の空き地で、ちょっと冒険"
+    },
+    {
+      "name": "旅館の和室（行灯の灯り）",
+      "prompt": "traditional ryokan tatami room at night with shoji screens and glowing paper andon lanterns, a futon on the floor",
+      "group": "室内",
+      "line": "旅館の夜、行灯の灯りがやさしい"
+    },
+    {
+      "name": "赤いダマスク柄の壁（アンティークの椅子）",
+      "prompt": "in front of a deep red velvet damask wallpaper with gold baroque patterns, an antique black wooden chair",
+      "group": "室内",
+      "line": "赤い壁紙の前で、今日はお人形みたいに"
+    },
+    {
+      "name": "白い壁と木のテーブルのカフェ（焼き菓子）",
+      "prompt": "small cozy cafe with a plain white wall, a wooden table and wooden bench seat, a cream puff on a green-rimmed plate and an iced cafe au lait in a tall glass",
+      "group": "室内",
+      "line": "シュークリーム、どこから食べるか迷う"
+    },
+    {
+      "name": "海の見える芝生の庭（パラソル）",
+      "prompt": "green lawn garden with a low stone wall by the sea, white and blue beach parasols, mountains on the horizon, bright summer sun",
+      "group": "海・プール",
+      "line": "芝生の向こうに、夏の海"
+    },
+    {
+      "name": "ぬいぐるみのある部屋（白いカーテン）",
+      "prompt": "cozy bedroom with soft white sheer curtains, fluffy plush toys and a vase of pampas grass, bright soft daylight",
+      "group": "室内",
+      "line": "ぬいぐるみに囲まれて、だらだらの日"
+    },
+    {
+      "name": "プリの写真だらけの壁（鏡の前）",
+      "prompt": "small room with a wall covered in photo booth sticker photos and polaroids, a full-length mirror, a purple curtain",
+      "group": "室内",
+      "line": "プリの壁、思い出だらけ"
+    },
+    {
+      "name": "夜のブランド街の交差点",
+      "prompt": "busy city crosswalk at night in front of glowing luxury storefronts, yellow road markings, a red pole and a metal railing, crowds in the background",
+      "group": "街",
+      "line": "夜の街、ちょっとだけ背のびして"
+    },
+    {
+      "name": "黒い木の壁の前",
+      "prompt": "in front of a dark black wooden panel wall, dim moody light",
+      "group": "室内",
+      "line": "暗い壁の前で、ひと呼吸"
+    },
+    {
+      "name": "夜の車の後部座席（アンビエントライト）",
+      "prompt": "back seat of a luxury car at night, cream leather seats, a purple ambient light strip on the door, city lights outside the window",
+      "group": "室内",
+      "line": "帰りの車、ちょっとだけ眠い"
+    },
+    {
+      "name": "板張りの壁と革のソファ",
+      "prompt": "small room with a weathered wooden plank wall and a worn brown leather sofa, soft dim light",
+      "group": "室内",
+      "line": "板張りの部屋、なんか落ち着く"
+    },
+    {
+      "name": "夜のレンガの壁ぞいの歩道",
+      "prompt": "sidewalk along a brick wall at night, city street lights and buildings in the background",
+      "group": "街",
+      "line": "夜の歩道、レンガの壁がいい感じ"
+    },
+    {
+      "name": "ステッカーだらけの赤い自販機の前（路地）",
+      "prompt": "narrow Tokyo side street, a red vending machine covered in stickers, dark tiled wall beside it, daytime",
+      "group": "街",
+      "line": "ステッカーだらけの自販機、好きなやつ"
+    },
+    {
+      "name": "白い道場（明るい窓）",
+      "prompt": "bright minimalist white martial arts dojo with tall windows, soft daylight streaming in, pale wooden floor",
+      "group": "室内",
+      "line": "道場の朝、空気がしゃきっとする"
+    },
+    {
+      "name": "夕方の暗い部屋（ブラインド）",
+      "prompt": "dim room at dusk with half-closed window blinds, bare wall, minimal furniture",
+      "group": "室内",
+      "line": "ブラインドの隙間から、夕方"
+    },
+    {
+      "name": "夜のホテルの高層階の窓辺",
+      "prompt": "high-floor hotel room at night by a floor-to-ceiling window, blurred city lights far below",
+      "group": "室内",
+      "line": "高いところの夜は、静か"
+    },
+    {
+      "name": "キャンドルの灯りの部屋",
+      "prompt": "dark room lit only by a cluster of candles on a low table, deep shadows",
+      "group": "室内",
+      "line": "灯りは、ろうそくだけ"
+    },
+    {
+      "name": "黒い背景のスタジオ（スモーク）",
+      "prompt": "pitch black studio background with thin drifting haze",
+      "group": "室内",
+      "line": "黒の中に、ひとり"
+    },
+    {
+      "name": "雨の夜の窓辺",
+      "prompt": "by a rain-streaked window at night, water droplets on the glass, blurred street lights outside",
+      "group": "室内",
+      "line": "雨の夜は、窓のそばで"
+    },
+    {
+      "name": "暗いドレッサーの前（鏡）",
+      "prompt": "dark room in front of a vintage dressing table mirror with a single small lamp",
+      "group": "室内",
+      "line": "鏡の中の自分と、目が合う"
+    },
+    {
+      "name": "窓ひとつの部屋（モノクロ）",
+      "prompt": "bare room with a single window, plain wall, quiet minimal space",
+      "group": "室内",
+      "line": "窓ひとつ、それで十分"
+    },
+    {
+      "name": "漆黒の背景（光のない闇）",
+      "prompt": "pitch black void background, no visible walls or floor, total darkness around her",
+      "group": "室内",
+      "line": "闇の中で"
+    },
+    {
+      "name": "黒いベルベットの幕の前",
+      "prompt": "in front of heavy black velvet curtains that disappear into darkness",
+      "group": "室内",
+      "line": "黒い幕の前で、静かに"
+    },
+    {
+      "name": "青灰色の壁と白い窓の部屋",
+      "prompt": "quiet room with muted blue-gray walls and white-framed frosted glass windows, white crown molding",
+      "group": "室内",
+      "line": "静かな色の部屋。窓の光だけで足りる"
+    },
+    {
+      "name": "籐のランプと白い布のリゾート部屋",
+      "prompt": "airy resort room with pale yellow-green walls, a dark woven rattan pendant lamp and draped white gauze curtains",
+      "group": "室内",
+      "line": "白い布がゆれる部屋で、のんびり"
+    },
+    {
+      "name": "黒い柱と緑の庭の軒先",
+      "prompt": "under the eaves of an old house beside a dark wooden pillar, lush green garden in the background",
+      "group": "街",
+      "line": "柱にもたれて、庭の緑をながめる"
+    },
+    {
+      "name": "行灯と茶器のある和の部屋",
+      "prompt": "dim Japanese-style room with a glowing paper lantern, a black teapot on a low dark wooden table, white blossom branches in a vase",
+      "group": "室内",
+      "line": "お茶を一杯。灯りがやわらかい"
+    },
+    {
+      "name": "赤い窓枠のテラス",
+      "prompt": "sunny paved terrace in front of a building with large red-framed glass windows",
+      "group": "街",
+      "line": "赤い窓枠がかわいくて、ここで立ち止まった"
+    },
+    {
+      "name": "夜の海辺の車の中",
+      "prompt": "inside a car parked by the beach at night, black leather seat, dark sea with white waves and distant harbor lights seen through the side window",
+      "group": "室内",
+      "line": "夜の海、車の中から聞いてる"
+    },
+    {
+      "name": "窓辺のレースカーテン（朝の部屋）",
+      "prompt": "bright room by a large window with sheer white lace curtains, soft morning daylight",
+      "group": "室内",
+      "line": "朝の窓辺、カーテン越しの光"
+    },
+    {
+      "name": "赤い窓枠のビーチハウスのテラス",
+      "prompt": "terrace of a beach house with red window frames, tiled floor, bright sunny day",
+      "group": "海・プール",
+      "line": "ビーチハウスのテラス、日差しが強い"
+    },
+    {
+      "name": "夕方の庭（ゴールデンアワー）",
+      "prompt": "garden at golden hour, warm low sunlight through trees, blurred greenery and a wrought iron chair",
+      "group": "街",
+      "line": "夕方の庭、光が全部オレンジ"
+    },
+    {
+      "name": "和室の茶卓（行灯と桜の枝）",
+      "prompt": "traditional japanese room at night with a low dark wooden tea table, a black iron teapot, a paper lantern and white cherry blossom branches",
+      "group": "室内",
+      "line": "行灯と桜、静かな夜"
+    },
+    {
+      "name": "緑の木陰の柱のそば",
+      "prompt": "shaded veranda beside a dark wooden pillar, lush green trees behind, dappled summer light",
+      "group": "街",
+      "line": "木陰、風が気持ちいい"
+    },
+    {
+      "name": "天蓋付きベッドの部屋（白い蚊帳）",
+      "prompt": "bright bedroom with a canopy bed draped in sheer white netting, a woven pendant lamp, soft daylight",
+      "group": "室内",
+      "line": "天蓋のベッド、ちょっとお姫様"
+    },
+    {
+      "name": "グレーの壁と二つの窓の寝室",
+      "prompt": "quiet bedroom with blue-grey walls, two tall white-framed frosted windows, white waffle bedspread, soft diffused daylight",
+      "group": "室内",
+      "line": "グレーの部屋、静かな午後"
+    },
+    {
+      "name": "曇り空のインフィニティプール",
+      "prompt": "infinity pool edge overlooking a pale calm sea, layered soft gray clouds, dark green tropical trees at the side",
+      "group": "海・プール",
+      "line": "曇りの海も、静かでいい"
+    },
+    {
+      "name": "深夜のバーのカウンター（ボトルの棚）",
+      "prompt": "dark late-night bar counter with rows of unlabeled glass bottles glowing on the back shelves",
+      "group": "室内",
+      "line": "深夜のバー、氷の音だけ"
+    },
+    {
+      "name": "閉店後のカフェのカウンター",
+      "prompt": "closed coffee shop at night, dark wooden counter, chairs stacked in the shadows",
+      "group": "室内",
+      "line": "閉店後のカフェは、別の場所みたい"
+    },
+    {
+      "name": "写真の暗室",
+      "prompt": "photographic darkroom with prints hanging on a line and developing trays, dark walls",
+      "group": "室内",
+      "line": "暗室で、写真が浮かび上がるのを待つ"
+    },
+    {
+      "name": "夜のタクシーの後部座席",
+      "prompt": "back seat of a taxi at night, window beside her with blurred city lights outside",
+      "group": "室内",
+      "line": "夜のタクシー、街が流れていく"
+    },
+    {
+      "name": "夜の地下駐車場（コンクリートの柱）",
+      "prompt": "empty underground parking garage, bare concrete pillars disappearing into darkness",
+      "group": "室内",
+      "line": "地下は、足音がよく響く"
+    },
+    {
+      "name": "誰もいない小さな劇場の客席",
+      "prompt": "empty small theater with rows of dark red velvet seats, dark auditorium",
+      "group": "室内",
+      "line": "誰もいない客席、いちばんいい席"
+    },
+    {
+      "name": "古い洋館の階段（夜）",
+      "prompt": "dark wooden staircase in an old western-style mansion at night, carved banister, tall window",
+      "group": "室内",
+      "line": "古い洋館の階段、きしむ音まで好き"
+    },
+    {
+      "name": "霧の夜の石橋",
+      "prompt": "old stone bridge at night in thick fog, railing fading into the mist",
+      "group": "街",
+      "line": "霧の夜、向こう側が見えない"
+    },
+    {
+      "name": "雨に濡れた夜の裏通り",
+      "prompt": "wet narrow back street at night, puddles reflecting colored light, blurred background",
+      "group": "街",
+      "line": "雨上がりの裏通り、光がにじむ"
+    },
+    {
+      "name": "夜の水族館の大水槽の前",
+      "prompt": "in front of a huge dark aquarium tank at night, silhouettes of fish drifting behind the glass",
+      "group": "室内",
+      "line": "閉館前の水族館、青い時間"
+    },
+    {
+      "name": "白いアーチの石造りのスパ（屋内プール）",
+      "prompt": "minimal limestone spa corridor with a tall arched niche, wooden slat screen, calm indoor pool glowing beside the walkway",
+      "group": "室内",
+      "line": "スパの廊下、足音まで静か"
+    },
+    {
+      "name": "緑の鎧戸のバルコニー（オリーブの木）",
+      "prompt": "narrow balcony with weathered green wooden shutters open on both sides, wrought iron railing, olive trees and greenery right outside",
+      "group": "屋外",
+      "line": "鎧戸を開けたら、一面のみどり"
+    },
+    {
+      "name": "古い食器棚のある台所（赤いしましまのマグ）",
+      "prompt": "vintage wooden dish cupboard with stacked white plates, glasses and red striped mugs, cream wall, quiet morning kitchen",
+      "group": "室内",
+      "line": "この食器棚、ずっと見ていられる"
+    },
+    {
+      "name": "ベージュのカーテンとソファの夜の部屋",
+      "prompt": "cozy room at night with long beige curtains, taupe fabric sofa and cream cushions, a little green plant at the edge",
+      "group": "室内",
+      "line": "夜のソファ、ここが定位置"
+    },
+    {
+      "name": "閉店後のブティックの試着室（大きな鏡）",
+      "prompt": "private boutique fitting room with a tall mirror, heavy charcoal curtain and warm side lights",
+      "group": "室内",
+      "line": "試着室の鏡は、嘘をつかない"
+    },
+    {
+      "name": "黒い革のソファのラウンジ（夜）",
+      "prompt": "dark private lounge with a long black leather sofa, smoked glass table and low amber lamps",
+      "group": "室内",
+      "line": "革のソファは、冷たいくらいがいい"
+    },
+    {
+      "name": "コンクリートの部屋とモノトーンのベッド",
+      "prompt": "minimal concrete bedroom with charcoal bed linen, one floor lamp and a large window",
+      "group": "室内",
+      "line": "余計なものを置かない部屋"
+    },
+    {
+      "name": "夜景の見えるバスルームの前の洗面台",
+      "prompt": "dark marble bathroom vanity with a wide backlit mirror and city lights in the window",
+      "group": "室内",
+      "line": "洗面台の鏡に、夜景が映る"
+    },
+    {
+      "name": "古い本棚と革の椅子の書斎",
+      "prompt": "old study with floor-to-ceiling dark wooden bookshelves, a worn leather armchair and a brass desk lamp",
+      "group": "室内",
+      "line": "読みかけの本が、三冊"
+    },
+    {
+      "name": "開店前のコーヒースタンド（朝の青い光）",
+      "prompt": "small espresso bar before opening, steel espresso machine, stools up on the counter, blue early morning light",
+      "group": "室内",
+      "line": "開店前の、誰もいない時間"
+    },
+    {
+      "name": "ホテルの長い廊下（じゅうたん）",
+      "prompt": "long quiet hotel corridor with patterned carpet, dark wood doors and wall sconces",
+      "group": "室内",
+      "line": "長い廊下。足音は、しない"
+    },
+    {
+      "name": "夜のエレベーターの中（鏡の壁）",
+      "prompt": "inside an elevator with bronze mirrored walls and a soft ceiling light at night",
+      "group": "室内",
+      "line": "一階まで、あと少し"
+    },
+    {
+      "name": "コンクリートの非常階段（夕方）",
+      "prompt": "exterior concrete emergency staircase with a steel handrail, evening city behind",
+      "group": "街",
+      "line": "非常階段の風が好き"
+    },
+    {
+      "name": "夜の高架下（オレンジの灯り）",
+      "prompt": "under an elevated railway at night, concrete pillars, orange sodium lights and wet asphalt",
+      "group": "街",
+      "line": "高架下。電車の音だけ"
+    },
+    {
+      "name": "古いアパートの屋上（給水塔）",
+      "prompt": "old apartment rooftop with a water tower, low wall and hazy dusk skyline",
+      "group": "街",
+      "line": "屋上で一枚だけ撮った"
+    },
+    {
+      "name": "冬の海沿いの防波堤（曇り）",
+      "prompt": "long concrete breakwater beside a gray winter sea under an overcast sky",
+      "group": "街",
+      "line": "冬の海は、黙ってくれる"
+    },
+    {
+      "name": "木の腰壁とアーチの古いホテルの廊下（真鍮の壁灯）",
+      "prompt": "old grand hotel corridor with dark mahogany wainscoting, arched cream ceiling and glowing brass wall sconces",
+      "group": "室内",
+      "line": "古いホテルの廊下、映画みたいだった"
+    },
+    {
+      "name": "グレーのタイルの洗面所（大きな鏡）",
+      "prompt": "modern washroom with large gray tiles, a wide mirror and a white basin, dark doorway behind",
+      "group": "室内",
+      "line": "洗面所の鏡で、今日の一枚"
+    },
+    {
+      "name": "黄土色の塗り壁の古い酒場",
+      "prompt": "old tavern corner with rough ochre plaster wall, dark wood wainscoting and one warm lamp",
+      "group": "室内",
+      "line": "古い酒場の壁、いい色してる"
+    },
+    {
+      "name": "祭りの提灯がさがる街角（昼）",
+      "prompt": "city street corner in the daytime with white paper festival lanterns hanging above a wooden fence, low buildings behind",
+      "group": "街",
+      "line": "街に提灯がさがってた、お祭りの前の日"
+    },
+    {
+      "name": "夜の暗いテラス（遠くに小さな灯り）",
+      "prompt": "dark outdoor terrace at night, almost black background with a few tiny distant bokeh lights",
+      "group": "街",
+      "line": "夜のテラス、遠くの灯りだけ"
+    },
+    {
+      "name": "ホテルのバー（曲がった石のカウンター）",
+      "prompt": "elegant hotel bar with a curved polished stone counter, backlit shelves of bottles, warm wall lamps, blurred guests in the background",
+      "group": "室内",
+      "line": "大人のバーに、ちょっとだけ背伸び"
+    },
+    {
+      "name": "日なたのウォータースライダー",
+      "prompt": "sunny outdoor water slide channel with smooth concrete walls and shallow rushing water",
+      "group": "海・プール",
+      "line": "ウォータースライダー、思ったより速かった！"
+    },
+    {
+      "name": "白いスタジオ（金属のバーと暖かい灯り）",
+      "prompt": "spacious cream-white dance studio with a low metal ballet barre and warm round lamps at the side",
+      "group": "室内",
+      "line": "白いスタジオで、ちょっと休憩"
+    },
+    {
+      "name": "真っ白な部屋（白い柱）",
+      "prompt": "pure white minimalist room with tall white columns and soft daylight shadows",
+      "group": "室内",
+      "line": "まっしろな部屋、音までやわらかい"
+    },
+    {
+      "name": "青く光る夜の海（満月と星空）",
+      "prompt": "tropical beach at night with glowing blue bioluminescent waves along the shore, palm tree silhouettes, full moon and starry sky, tiny warm torches far away",
+      "group": "海・プール",
+      "line": "波が青く光ってた。夢みたいな夜"
+    },
+    {
+      "name": "石積みの塀とみかんの木の道",
+      "prompt": "quiet residential street with a gray block wall, black iron fence and dark green orange trees with a few oranges",
+      "group": "街",
+      "line": "塀の向こう、みかんがなってた"
+    },
+    {
+      "name": "ビーチの緑の小屋（やしの木）",
+      "prompt": "tropical beach hut bar with green painted wooden posts, a canvas roof, dark wooden railing and palm trees behind",
+      "group": "海・プール",
+      "line": "ビーチの小屋で、音楽だけ聴いてた"
+    },
+    {
+      "name": "淡いブルーグレーの無地の壁（証明写真風）",
+      "prompt": "plain pale blue-gray seamless studio backdrop, clean and minimal",
+      "group": "室内",
+      "line": "証明写真みたいに、ちゃんと座ってみた"
+    },
+    {
+      "name": "古い木のテーブルの喫茶店（緑のソファ）",
+      "prompt": "old dim coffee shop with a worn dark wooden table, olive green booth seat, vintage speakers and framed picture on the wall",
+      "group": "室内",
+      "line": "古い喫茶店、時間がゆっくり"
+    },
+    {
+      "name": "金の屏風の和室（松の絵）",
+      "prompt": "traditional tatami room with a large antique gold folding screen painted with pine trees",
+      "group": "室内",
+      "line": "金の屏風の前、背すじがのびる"
+    },
+    {
+      "name": "銀色のカーテンと青いじゅうたんの部屋",
+      "prompt": "room with shimmering silver-white curtains covering the wall and a deep blue carpet on the floor",
+      "group": "室内",
+      "line": "銀のカーテンに、青いじゅうたん"
+    },
+    {
+      "name": "夜の神社の大きな賽銭箱の前（朱塗りの扉）",
+      "prompt": "stone steps in front of a large old bronze shrine offertory box at night, vermilion wooden doors with gold fittings behind, an open red paper umbrella on the ground",
+      "group": "街",
+      "line": "夜の神社、しんとしてた"
+    },
+    {
+      "name": "南国の道ばた、開いた車のドア越し",
+      "prompt": "tropical roadside seen past an open car door, green mountains, palm trees and an empty road behind, light cloudy daytime",
+      "group": "街",
+      "line": "車を止めて、ちょっと休憩"
+    },
+    {
+      "name": "白い枝と赤い実の茂み（前ボケ）",
+      "prompt": "among pale frosted white branches with small red berries, strongly blurred white foliage in the foreground framing her face",
+      "group": "街",
+      "line": "白い枝の向こうに、赤い実"
+    },
+    {
+      "name": "白いシーツの上（真上から）",
+      "prompt": "lying area of rumpled white cotton sheets and pillows filling the background",
+      "group": "室内",
+      "line": "今日はもう、起きない日"
+    },
+    {
+      "name": "ガラス張りのカフェの前（街角）",
+      "prompt": "sidewalk in front of a glass-fronted cafe with large white lettering on the window, overcast city daytime",
+      "group": "街",
+      "line": "いつものカフェの前で"
+    },
+    {
+      "name": "水上ヴィラの見える透明な浅瀬",
+      "prompt": "crystal clear turquoise shallow water over white sand, overwater villas and palm trees in the distance",
+      "group": "街",
+      "line": "水が透明すぎて、足元まで見える"
+    },
+    {
+      "name": "ベージュの壁とモールディングの部屋",
+      "prompt": "plain beige wall with classic white wall molding panels, soft indoor light",
+      "group": "室内",
+      "line": "なにもない壁が、いちばん落ち着く"
+    },
+    {
+      "name": "ライン照明の黒いラウンジ（夜）",
+      "prompt": "dark black lounge interior at night with rows of linear white LED lights on the ceiling, blurred people in the background",
+      "group": "室内",
+      "line": "今夜は少しだけ、遅くまで"
+    },
+    {
+      "name": "星空の下の青く光る花畑（湖と山）",
+      "prompt": "night meadow of glowing blue lily flowers under a starry sky with the Milky Way, a calm lake and dark mountains in the distance",
+      "group": "街",
+      "line": "星の下で、花がひかってた"
+    },
+    {
+      "name": "岩壁の下の透明な湖",
+      "prompt": "crystal-clear turquoise lake at the foot of a towering rocky cliff, green water plants visible under the surface, tall cypress trees, bright blue sky with white clouds",
+      "group": "街",
+      "line": "水が澄みすぎて、空がふたつある"
+    },
+    {
+      "name": "夜の光る波打ち際と椰子の小島",
+      "prompt": "night beach with glowing blue bioluminescent waves along a narrow sandbar leading to a small palm-tree island with warm lights, starry sky",
+      "group": "街",
+      "line": "波が青くひかる夜"
+    },
+    {
+      "name": "レンガの花壇と芝生（秋の公園）",
+      "prompt": "autumn park with a low red brick planter edge to sit on, green lawn with fallen yellow leaves, trimmed shrubs, a glass building in the background",
+      "group": "街",
+      "line": "落ち葉の上で、ひと休み"
+    }
+  ]
 }
