@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": {
   "outfit": [
    {
@@ -6162,6 +6162,166 @@
    {
     "name": "歩道のふちに座って落ち葉で口元を隠す",
     "prompt": "sitting on the edge of the sidewalk curb, legs stretched out together, holding a yellow leaf over her mouth, smiling eyes"
+   },
+   {
+    "name": "ブランケットにくるまってマグを持つ",
+    "prompt": "sitting on a sofa with her knees pulled up, wrapped in a soft knit blanket, holding a warm mug with both hands"
+   },
+   {
+    "name": "デスクの端に腰かけてノートPCを片腕に",
+    "prompt": "sitting on the edge of a desk, a laptop balanced on one forearm, legs crossed at the ankles, looking at the camera"
+   },
+   {
+    "name": "仕事椅子で背もたれに倒れて伸び",
+    "prompt": "leaning far back in an office chair, stretching both arms overhead, eyes half closed"
+   },
+   {
+    "name": "夜ふかし：ベッドでうつぶせ、ノートPCの光",
+    "prompt": "lying on her stomach on a bed at night, propped on her elbows in front of an open laptop, screen glow on her face"
+   },
+   {
+    "name": "床に座って書類を広げ、ペンを唇に",
+    "prompt": "sitting cross-legged on the floor with papers spread around her, holding a pen to her lips, thinking"
+   },
+   {
+    "name": "マフラーにあごをうずめ、両手はポケット",
+    "prompt": "standing with her chin buried in a thick scarf, both hands in her coat pockets, shoulders slightly raised from the cold"
+   },
+   {
+    "name": "マグを両手で包んで息をふきかける",
+    "prompt": "holding a mug close to her face with both hands, gently blowing on it"
+   },
+   {
+    "name": "自販機の前にしゃがんでボタンを選ぶ",
+    "prompt": "crouching in front of a glowing vending machine, one finger near the buttons, looking back at the camera"
+   },
+   {
+    "name": "階段の途中で靴ひもを結ぶ",
+    "prompt": "sitting on a step of an outdoor staircase, bending forward to tie her shoelace, looking up at the camera"
+   },
+   {
+    "name": "カウンターに両肘をついて身を乗り出す",
+    "prompt": "leaning forward over a counter on both elbows, chin near her hands, close to the camera"
+   },
+   {
+    "name": "床にあおむけで、スマホを顔の上に持つ",
+    "prompt": "lying on her back on a rug, holding a smartphone above her face with both hands, hair spread out"
+   },
+   {
+    "name": "コートのポケットに手を入れたまま小さくジャンプ",
+    "prompt": "hopping a little on the spot with her hands in her coat pockets to keep warm, laughing"
+   },
+   {
+    "name": "本棚の前でつま先立ちして本を取る",
+    "prompt": "standing on tiptoe in front of a tall bookshelf, reaching up for a book, looking back over her shoulder"
+   },
+   {
+    "name": "横断歩道を笑いながら小走り",
+    "prompt": "jogging lightly across a crosswalk, laughing, hair moving"
+   },
+   {
+    "name": "こたつの天板にあごをのせる",
+    "prompt": "sitting at a low heated table with a blanket over her legs, resting her chin on the tabletop, looking up at the camera"
+   },
+   {
+    "name": "ヒーターの前にしゃがんで手をかざす",
+    "prompt": "crouching in front of a small heater, holding her hands out to warm them, smiling"
+   },
+   {
+    "name": "床でゆっくり上体をひねるストレッチ",
+    "prompt": "sitting on a yoga mat doing a slow seated twist stretch, looking over her shoulder at the camera, toned core"
+   },
+   {
+    "name": "鏡の前でピアスをつける",
+    "prompt": "standing in front of a mirror putting on an earring, head tilted, glancing at the camera"
+   },
+   {
+    "name": "窓ガラスに額をつけて外の雪を見る",
+    "prompt": "leaning her forehead against a cold window, looking out at falling snow, hands on the glass"
+   },
+   {
+    "name": "両手を口元に当てて息で温める",
+    "prompt": "cupping both hands in front of her mouth, breathing on them to warm them, eyes on the camera"
+   },
+   {
+    "name": "試着室のカーテンから顔だけ出す",
+    "prompt": "peeking out from behind a fitting room curtain, only her face and one hand visible, smiling"
+   },
+   {
+    "name": "たたんだニットを胸に抱えて笑う",
+    "prompt": "hugging a neatly folded sweater to her chest with both arms, smiling sweetly"
+   },
+   {
+    "name": "ハンガーの服を体にあてて「どう？」",
+    "prompt": "holding a dress on a hanger against her body, head tilted, asking for an opinion"
+   },
+   {
+    "name": "クッションを抱いて床にぺたんと座る",
+    "prompt": "sitting on the floor with her legs folded to the side, hugging a big cushion, chin resting on it"
+   },
+   {
+    "name": "両手で頬をはさむ",
+    "prompt": "standing, pressing both palms to her cheeks, eyes wide and smiling"
+   },
+   {
+    "name": "指でフレームを作ってのぞく",
+    "prompt": "making a rectangle frame with her fingers and looking at the camera through it, one eye closed"
+   },
+   {
+    "name": "片足を後ろに上げて立つ",
+    "prompt": "standing with one foot kicked up behind her, hands clasped in front, cheerful"
+   },
+   {
+    "name": "ソファにあおむけで、スマホを見上げて笑う",
+    "prompt": "lying on her back on a sofa, holding a smartphone above her face, laughing"
+   },
+   {
+    "name": "振り向きざまに手をこちらへのばす",
+    "prompt": "walking ahead, turning back and reaching one hand toward the camera as if to lead the viewer"
+   },
+   {
+    "name": "長いマフラーの端を差し出す",
+    "prompt": "offering one end of her long knit scarf toward the camera, smiling shyly"
+   },
+   {
+    "name": "カメラの袖をつまむように手をのばす",
+    "prompt": "reaching toward the camera with one hand as if pinching the viewer's sleeve, looking up"
+   },
+   {
+    "name": "机に腕を組んで頭をのせ、横目で見上げる",
+    "prompt": "resting her head sideways on her folded arms on a table, looking up at the camera"
+   },
+   {
+    "name": "カップを両手で持ってふーふーする",
+    "prompt": "holding a cup with both hands and blowing on it, cheeks slightly puffed"
+   },
+   {
+    "name": "帽子を深くかぶって片目だけ見せる",
+    "prompt": "pulling her hat down low with one hand, only one eye visible, playful smile"
+   },
+   {
+    "name": "両手を後ろに組んでつま先立ち",
+    "prompt": "standing on tiptoe with her hands clasped behind her back, leaning slightly toward the camera"
+   },
+   {
+    "name": "ベッドに座って枕を抱え、上目づかい",
+    "prompt": "sitting on a bed hugging a pillow, chin on the pillow, looking up at the camera"
+   },
+   {
+    "name": "朝：あくびしながら伸び",
+    "prompt": "stretching her arms up while yawning in the morning, eyes squeezed shut"
+   },
+   {
+    "name": "階段の一段上から手を差し出す",
+    "prompt": "standing one step up on a staircase, reaching a hand down toward the camera, smiling"
+   },
+   {
+    "name": "しゃがんで両手で頬杖、見上げる",
+    "prompt": "crouching down with her chin resting in both hands, looking up at the camera"
+   },
+   {
+    "name": "ひざ立ちで両手をひざに、小首をかしげる",
+    "prompt": "kneeling upright on a rug with both hands on her thighs, head tilted"
    }
   ],
   "cam": [
