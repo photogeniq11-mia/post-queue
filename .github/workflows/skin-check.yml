@@ -1,0 +1,44 @@
+name: skin-check
+# 肌補正の比べ画像を作る（手で動かす）。new_ref のブランチの kit_core.py を「新」、main を「今」として並べる
+on:
+  workflow_dispatch:
+    inputs:
+      new_ref:
+        description: "新しい補正が入ったブランチ"
+        default: "sharp-skin"
+      ids:
+        description: "比べるドライブのファイル id（空なら 済み の新しい画像から4枚）"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: skin-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-kit.txt
+      - run: sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || true
+      - name: make
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: |
+          git fetch --depth 1 origin "${{ inputs.new_ref }}"
+          git show FETCH_HEAD:kit_core.py > _new_kit.py
+          cp kit_core.py _old_kit.py
+          rm -rf tools/skin_check/out
+          python tools/skin_check/compare.py _old_kit.py _new_kit.py ${{ inputs.ids }}
+      - name: push
+        run: |
+          git config user.name "skin-check"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A tools/skin_check/out
+          git commit -m "肌補正の比べ画像" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
