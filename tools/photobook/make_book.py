@@ -1,13 +1,16 @@
 """写真集を作るスクリプト（画質上げ → 印刷用PDF・眺める用PDF）。
 
 使い方:
-    python tools/photobook/make_book.py          # 確認 → 最初の3枚だけ作って check_before_after.png を出して止まる
-    python tools/photobook/make_book.py --all    # 残りも作って PDF を2つ作る
+    python tools/photobook/make_book.py          # 確認 → 肌の面積が大きい5枚で、肌補正の前後を並べた check_skin.png を出して止まる
+    python tools/photobook/make_book.py --all    # 全部作って PDF を2つ作る（肌補正の強さが変わったものは作り直す）
 
-画質上げ:
-    幅 1536px 以上の写真 … LANCZOS で 1800×2700 にして軽くシャープ
-    それより小さい写真  … Real-ESRGAN x4 で拡大してから 1800×2700 に縮めて保存
-    （GPU で Real-ESRGAN が動かなければ LANCZOS＋シャープに自動で切りかえ）
+画質上げ（1枚ずつ）:
+    1. 肌補正（投稿キットの kit_core.smooth_skin、強さ SKIN_STRENGTH）
+    2. 拡大して 1800×2700 にそろえる
+       幅 1536px 以上の写真 … LANCZOS で 1800×2700 にして軽くシャープ
+       それより小さい写真  … Real-ESRGAN x4 で拡大してから 1800×2700 に縮める
+       （GPU で Real-ESRGAN が動かなければ LANCZOS＋シャープに自動で切りかえ）
+    3. 拡大のあと、もう一度肌補正（強さ SKIN_STRENGTH の半分。拡大で出たざらつきをならす）
 
 2冊目を作るときは、下の「設定」の CSV・出力先・表紙の文字を替えるだけでよい。
 """
@@ -53,7 +56,12 @@ ESRGAN_URL = ("https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0
               "realesrgan-ncnn-vulkan-20220424-windows.zip")
 BIN_DIR = HERE / "bin"
 LANCZOS_MIN_WIDTH = 1536     # この幅以上の写真は Real-ESRGAN を使わず LANCZOS で PRINT_PX にする
-CHECK_COUNT = 3              # 先に作って見比べる枚数
+
+# 肌補正（投稿キットの kit_core.smooth_skin を使う）。拡大前に SKIN_STRENGTH、拡大後にその半分をかける
+SKIN_STRENGTH = 0.45         # 最初は kit_settings.json の「肌補正の強さ」と同じ。0 で補正なし
+SKIN_CHECK_PHOTOS = {4: (0.55, 0.72, 0.95, 0.98)}   # 見比べに必ず入れる写真 {順番: 拡大して見る枠（幅・高さに対する割合）}
+SKIN_CHECK_CHAPTER = "水着"  # 残りはこの章から、肌の面積が大きい写真を選ぶ
+SKIN_CHECK_COUNT = 5         # 見比べの枚数（合計）
 
 # 表紙の文字（ゴシック系。上から順に探す）
 COVER_FONTS = [r"C:\Windows\Fonts\YuGothM.ttc", r"C:\Windows\Fonts\NotoSansJP-VF.ttf",
@@ -107,28 +115,81 @@ def to_page_size(im):
     return ImageOps.fit(im.convert("RGB"), PRINT_PX, Image.LANCZOS)
 
 
-def upscale_esrgan(exe, src, dst):
-    """Real-ESRGAN x4 → PRINT_PX に縮めて保存（4倍の大きな PNG は残さない）。"""
-    tmp = dst.with_suffix(".esrgan_tmp.png")
-    cmd = [str(exe), "-i", str(src), "-o", str(tmp), "-n", ESRGAN_MODEL, "-s", str(SCALE), "-f", "png"]
+def upscale_esrgan(exe, im, tmp_dir):
+    """Real-ESRGAN x4 → PRINT_PX に縮めて返す（4倍の大きな PNG は残さない）。失敗したら None。"""
+    src, big = tmp_dir / "_esrgan_in.png", tmp_dir / "_esrgan_out.png"
+    im.save(src)
+    cmd = [str(exe), "-i", str(src), "-o", str(big), "-n", ESRGAN_MODEL, "-s", str(SCALE), "-f", "png"]
     r = subprocess.run(cmd, cwd=exe.parent, capture_output=True)
     try:
-        if r.returncode != 0 or not tmp.exists():
-            return False
-        with Image.open(src) as a, Image.open(tmp) as b:
-            if b.size != (a.width * SCALE, a.height * SCALE):
-                return False
-            to_page_size(b).save(dst)
-        return True
+        if r.returncode != 0 or not big.exists():
+            return None
+        with Image.open(big) as b:
+            if b.size != (im.width * SCALE, im.height * SCALE):
+                return None
+            return to_page_size(b)
     finally:
-        tmp.unlink(missing_ok=True)
+        src.unlink(missing_ok=True)
+        big.unlink(missing_ok=True)
 
 
-def upscale_lanczos(src, dst):
+def upscale_lanczos(im):
     """LANCZOS で PRINT_PX にして、軽くシャープ。"""
-    with Image.open(src) as im:
-        page = to_page_size(im)
-    page.filter(ImageFilter.UnsharpMask(radius=1.2, percent=50, threshold=2)).save(dst)
+    return to_page_size(im).filter(ImageFilter.UnsharpMask(radius=1.2, percent=50, threshold=2))
+
+
+# ------------------------------ 肌補正 ------------------------------
+_kit = None
+
+
+def kit():
+    """投稿キットの kit_core（肌補正）を、kit_settings.json の設定で読みこむ。"""
+    global _kit
+    if _kit is None:
+        sys.path.insert(0, str(REPO))
+        import kit_core
+        kit_core.set_conf(json.loads((REPO / "kit_settings.json").read_text(encoding="utf-8")))
+        _kit = kit_core
+    return _kit
+
+
+def smooth(im, strength):
+    """PIL の画像に kit_core.smooth_skin をかける（BGR の numpy 配列にして渡す）。"""
+    if strength <= 0:
+        return im
+    import numpy as np
+    bgr = np.ascontiguousarray(np.asarray(im.convert("RGB"))[:, :, ::-1])
+    out = kit().smooth_skin(bgr, strength)
+    return Image.fromarray(np.ascontiguousarray(out[:, :, ::-1]))
+
+
+# ------------------------------ 1枚を仕上げる ------------------------------
+class Upscaler:
+    """肌補正（拡大前）→ 拡大して PRINT_PX → 肌補正（拡大後・半分の強さ）。"""
+
+    def __init__(self, tmp_dir):
+        self.tmp_dir = tmp_dir
+        self.exe = None
+        self.use_gpu = True
+
+    def make(self, src, skin):
+        with Image.open(src) as im:
+            im = im.convert("RGB")
+        big_enough = im.width >= LANCZOS_MIN_WIDTH
+        im = smooth(im, skin)
+        page = None
+        if not big_enough and self.use_gpu:
+            self.exe = self.exe or find_esrgan()
+            page = upscale_esrgan(self.exe, im, self.tmp_dir) if self.exe else None
+            if page is None:
+                print("  Real-ESRGAN（GPU）が使えなかったので、LANCZOS＋シャープに切りかえます。")
+                self.use_gpu = False
+        if page is not None:
+            method = "Real-ESRGAN"
+        else:
+            page = upscale_lanczos(im)
+            method = "LANCZOS（元が大きい）" if big_enough else "LANCZOS（GPU が使えず代わり）"
+        return smooth(page, skin / 2), method
 
 
 def upscaled_path(no, name):
@@ -136,67 +197,95 @@ def upscaled_path(no, name):
 
 
 def upscale_all(items):
+    """upscaled フォルダを作る。肌補正の強さが今の SKIN_STRENGTH と違うもの（古いもの）は作り直す。"""
     UPSCALED_DIR.mkdir(parents=True, exist_ok=True)
     log = json.loads(METHOD_LOG.read_text(encoding="utf-8")) if METHOD_LOG.exists() else {}
-    exe = None
-    use_gpu = True
+    up = Upscaler(UPSCALED_DIR)
     for i, (no, _, name) in enumerate(items, 1):
         dst = upscaled_path(no, name)
-        if dst.exists() and dst.name in log:
+        entry = log.get(dst.name)
+        if dst.exists() and isinstance(entry, dict) and entry.get("skin") == SKIN_STRENGTH:
             continue
-        src = SRC_DIR / name
-        method = None
-        with Image.open(src) as im:
-            big_enough = im.width >= LANCZOS_MIN_WIDTH
-        if not big_enough and use_gpu:
-            exe = exe or find_esrgan()
-            if exe and upscale_esrgan(exe, src, dst):
-                method = "Real-ESRGAN"
-            else:
-                print("  Real-ESRGAN（GPU）が使えなかったので、LANCZOS＋シャープに切りかえます。")
-                use_gpu = False
-        if method is None:
-            upscale_lanczos(src, dst)
-            method = "LANCZOS（元が大きい）" if big_enough else "LANCZOS（GPU が使えず代わり）"
-        log[dst.name] = method
+        page, method = up.make(SRC_DIR / name, SKIN_STRENGTH)
+        page.save(dst)
+        log[dst.name] = {"method": method, "skin": SKIN_STRENGTH}
         METHOD_LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"  [{i}/{len(items)}] {dst.name}  ({method})")
+        print(f"  [{i}/{len(items)}] {dst.name}  ({method}, 肌補正 {SKIN_STRENGTH})")
     return log
 
 
-# ------------------------------ 見比べ ------------------------------
-def make_check(items):
-    tile_w = 600
+# ------------------------------ 肌補正の見比べ ------------------------------
+def skin_ratio(im):
+    """肌の色に入る画素の割合（kit_core と同じ YCrCb の範囲）。"""
+    import numpy as np
+    ycc = np.asarray(im.convert("RGB").resize((200, 300)).convert("YCbCr")).astype(int)
+    cb, cr = ycc[:, :, 1], ycc[:, :, 2]
+    return float(((cr > 135) & (cr < 180) & (cb > 80) & (cb < 135)).mean())
+
+
+def skin_crop_box(im):
+    """首から下で、いちばん肌が集まっているあたりの枠（拡大して見る用）。"""
+    import numpy as np
+    small = im.convert("RGB").resize((90, 135)).convert("YCbCr")
+    ycc = np.asarray(small).astype(int)
+    m = ((ycc[:, :, 2] > 135) & (ycc[:, :, 2] < 180) & (ycc[:, :, 1] > 80) & (ycc[:, :, 1] < 135)).astype("uint8") * 255
+    m = np.asarray(Image.fromarray(m).filter(ImageFilter.BoxBlur(10))).astype(float)
+    m[: int(m.shape[0] * 0.30)] = 0                      # 顔のあたりは外す
+    y, x = np.unravel_index(m.argmax(), m.shape)
+    cw = im.width // 4
+    ch = cw * 3 // 2
+    cx = min(max(int((x + 0.5) * im.width / 90), cw // 2), im.width - cw // 2)
+    cy = min(max(int((y + 0.5) * im.height / 135), ch // 2), im.height - ch // 2)
+    return (cx - cw // 2, cy - ch // 2, cx + cw // 2, cy + ch // 2)
+
+
+def make_skin_check(order):
+    fixed = [(0, no, name) for no, _, name in order if no in SKIN_CHECK_PHOTOS]
+    cands = [(no, name) for no, chapter, name in order if chapter == SKIN_CHECK_CHAPTER and no not in SKIN_CHECK_PHOTOS]
+    with_ratio = []
+    for no, name in cands:
+        with Image.open(SRC_DIR / name) as im:
+            with_ratio.append((skin_ratio(im), no, name))
+    chosen = sorted(with_ratio, reverse=True)[:max(SKIN_CHECK_COUNT - len(fixed), 0)]
+    picks = sorted(fixed + chosen, key=lambda t: t[1])
+    print("見比べる写真: " + "、".join(f"{no}番" for _, no, _ in picks))
+
+    tmp_dir = OUT_DIR / "_check_skin"
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    log = json.loads(METHOD_LOG.read_text(encoding="utf-8")) if METHOD_LOG.exists() else {}
+    up = Upscaler(tmp_dir)
+    tile_w = 450
+    tile_h = tile_w * PRINT_PX[1] // PRINT_PX[0]
     rows = []
-    for no, _, name in items:
-        before = Image.open(SRC_DIR / name).convert("RGB")
-        after = Image.open(upscaled_path(no, name)).convert("RGB")
-        tile_h = tile_w * after.height // after.width
-        full_b = before.resize((tile_w, tile_h), Image.LANCZOS)
-        full_a = after.resize((tile_w, tile_h), Image.LANCZOS)
-        # 顔のあたり（上寄りの中央）を拡大して見る
-        cw = after.width // 5
-        cx, cy = after.width // 2, int(after.height * 0.16)
-        box = (cx - cw // 2, cy - cw * 3 // 4, cx + cw // 2, cy + cw * 3 // 4)
-        crop_a = after.crop(box).resize((tile_w, tile_h), Image.LANCZOS)
-        k = before.width / after.width
-        bbox = tuple(int(v * k) for v in box)
-        crop_b = before.crop(bbox).resize((tile_w, tile_h), Image.BICUBIC)
-        rows.append([full_b, full_a, crop_b, crop_a])
+    for i, (_, no, name) in enumerate(picks, 1):
+        old = upscaled_path(no, name)
+        entry = log.get(old.name)
+        if old.exists() and (isinstance(entry, str) or (isinstance(entry, dict) and not entry.get("skin"))):
+            before = Image.open(old).convert("RGB")        # 補正なしで作ってあるものを使い回す
+        else:
+            before, _ = up.make(SRC_DIR / name, 0)
+        after, method = up.make(SRC_DIR / name, SKIN_STRENGTH)
+        if no in SKIN_CHECK_PHOTOS:
+            fx0, fy0, fx1, fy1 = SKIN_CHECK_PHOTOS[no]
+            box = (int(after.width * fx0), int(after.height * fy0), int(after.width * fx1), int(after.height * fy1))
+        else:
+            box = skin_crop_box(after)
+        rows.append([before.resize((tile_w, tile_h), Image.LANCZOS), after.resize((tile_w, tile_h), Image.LANCZOS),
+                     ImageOps.fit(before.crop(box), (tile_w, tile_h), Image.LANCZOS),
+                     ImageOps.fit(after.crop(box), (tile_w, tile_h), Image.LANCZOS)])
+        print(f"  [{i}/{len(picks)}] {no}番 ({method})")
+    shutil.rmtree(tmp_dir, ignore_errors=True)
+
     label_h = 40
-    W = tile_w * 4
-    H = label_h + sum(r[0].height for r in rows)
-    sheet = Image.new("RGB", (W, H), "white")
+    sheet = Image.new("RGB", (tile_w * 4, label_h + tile_h * len(rows)), "white")
     d = ImageDraw.Draw(sheet)
     font = ImageFont.truetype(COVER_FONTS[0], 22) if Path(COVER_FONTS[0]).exists() else ImageFont.load_default()
-    for i, t in enumerate(["拡大前", "拡大後", "拡大前（顔のあたり）", "拡大後（顔のあたり）"]):
+    for i, t in enumerate(["補正前", f"補正後（強さ {SKIN_STRENGTH}）", "補正前（肌のアップ）", "補正後（肌のアップ）"]):
         d.text((i * tile_w + 10, 8), t, fill="black", font=font)
-    y = label_h
-    for r in rows:
-        for i, im in enumerate(r):
-            sheet.paste(im, (i * tile_w, y))
-        y += r[0].height
-    out = OUT_DIR / "check_before_after.png"
+    for r, row in enumerate(rows):
+        for i, im in enumerate(row):
+            sheet.paste(im, (i * tile_w, label_h + r * tile_h))
+    out = OUT_DIR / "check_skin.png"
     sheet.save(out)
     return out
 
@@ -249,9 +338,7 @@ def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
     if not args.all:
-        first = order[:CHECK_COUNT]
-        upscale_all(first)
-        out = make_check(first)
+        out = make_skin_check(order)
         print(f"\n見比べ画像: {out}")
         print("肌の感じを確認して、よければ --all をつけてもう一度実行してください。")
         return
@@ -275,7 +362,7 @@ def main():
 
     methods = {}
     for no, _, name in order:
-        m = log.get(upscaled_path(no, name).name, "?")
+        m = log.get(upscaled_path(no, name).name, {}).get("method", "?")
         methods[m] = methods.get(m, 0) + 1
     print("\n=== できあがり ===")
     print("拡大の方法:", "、".join(f"{m} {c}枚" for m, c in methods.items()))
