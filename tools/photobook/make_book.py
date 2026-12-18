@@ -15,8 +15,10 @@
     体の肌の部分だけ補正後の画素を使う（顔・髪・服・背景は補正前のまま）
 
 ページの組み方:
-    LAYOUT_CSV（ページ,種類,章,扉の文字,写真1〜写真4）があれば、種類ごとに組む
-    （全面／余白つき1枚／2枚／4枚／扉）。なければ1ページ1枚で ORDER_CSV の順。
+    LAYOUT_CSV（ページ,種類,章,扉の文字,写真1〜写真4[,余白の色]）があれば、種類ごとに組む
+    （全面／余白つき1枚／小さい1枚／2枚／ずらし2枚／大小3枚／4枚／扉）。
+    「余白の色」は 黒・白・濃いグレー か #RRGGBB。空なら PAPER_COLOR。
+    「英文」「英文の位置（上／下）」があれば、余白に1行入れる（見開きの外側にそろえる）。なければ1ページ1枚で ORDER_CSV の順。
 
 2冊目を作るときは、下の「設定」の CSV・出力先・表紙を替えるだけでよい。
 """
@@ -33,7 +35,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 # ============================== 設定 ==============================
 HERE = Path(__file__).resolve().parent
@@ -42,7 +44,7 @@ PICTURES = Path(os.path.expandvars(r"%USERPROFILE%\Pictures"))
 
 SRC_DIR = PICTURES / "Studio" / "lei"              # 材料の写真
 ORDER_CSV = HERE / "lei1_80枚の順番.csv"            # 順番（順番,章,ファイル名,ドライブのid）
-LAYOUT_CSV = HERE / "lei1_ページ割り.csv"           # ページ割り（ページ,種類,章,扉の文字,写真1〜写真4）。
+LAYOUT_CSV = HERE / "lei1_ページ割り_案2.csv"         # ページ割り（ページ,種類,章,扉の文字,写真1〜写真4）。
                                                     # なければ（または「種類」列がなければ）1ページ1枚で ORDER_CSV の順
 OUT_DIR = PICTURES / "Studio" / "写真集_lei1"       # 出力先
 BOOK_NAME = "lei1"                                  # PDF のファイル名の頭
@@ -74,17 +76,31 @@ SKIN_CHECK_BOX = {4: (0.55, 0.72, 0.95, 0.98),      # check_skin2.png で体を�
                   15: (0.25, 0.75, 0.65, 0.99)}     # 書いていない写真は首から下の肌が多いところを自動で選ぶ
 
 # ページの組み方（1800×2700 のときの位置。ほかの大きさでは比率で）
-PAPER_COLOR = "#FAF9F6"
+PAPER_COLOR = "#FAF9F6"      # 余白の色（ふつう）。ページ割りの「余白の色」列で、ページごとに変えられる
+PAPER_NAMES = {"黒": "#0E0E0F", "白": "#FFFFFF", "濃いグレー": "#2A2A2C"}   # 「余白の色」列に書ける名前（#RRGGBB も可）
 LAYOUT_BOXES = {
     "余白つき1枚": [(270, 330, 1260, 1890)],                                  # (左, 上, 幅, 高さ)
     "2枚": [(150, 844, 675, 1012), (975, 844, 675, 1012)],
     "4枚": [(150, 240, 720, 1080), (930, 240, 720, 1080), (150, 1380, 720, 1080), (930, 1380, 720, 1080)],
+    "小さい1枚": [(510, 675, 780, 1170)],                                     # 余白で間をとる
+    "ずらし2枚": [(150, 170, 780, 1170), (870, 1360, 780, 1170)],            # 左上と右下に大きめに
+    "大小3枚": [(120, 585, 1020, 1530), (1200, 585, 480, 720), (1200, 1395, 480, 720)],  # 写真1が大
 }
 DOOR_BG = "#0E0E0F"
-DOOR_TITLE_COLOR = "#F2F2F2"
-DOOR_SUB_COLOR = "#A0A0A0"
-DOOR_TITLE_PX, DOOR_SUB_PX = 180, 48
-DOOR_FONTS = [r"C:\Windows\Fonts\segoeuil.ttf", r"C:\Windows\Fonts\arial.ttf"]
+DOOR_TITLE_COLOR = "#E8D9B5"            # シャンパンゴールド
+DOOR_SUB_COLOR = "#B89B5E"
+DOOR_TITLE_PX, DOOR_SUB_PX = 300, 40
+DOOR_SUB_TRACKING = 16       # 「CHAPTER n」の字間（1800 幅のときの px）
+FONT_DIR = r"C:\Windows\Fonts" + "\\"
+DOOR_FONTS = [FONT_DIR + "ITCEDSCR.TTF", FONT_DIR + "segoeuil.ttf", FONT_DIR + "arial.ttf"]   # 扉の章名：Edwardian Script（筆記体）
+DOOR_SUB_FONTS = [FONT_DIR + "BOD_R.TTF", FONT_DIR + "segoeuil.ttf"]                        # 「CHAPTER n」：Bodoni
+# 余白の英文（ページ割りの「英文」「英文の位置」列）。見開きの外側にそろえる（左ページは左寄せ、右ページは右寄せ）
+CAPTION_PX = 44
+CAPTION_COLOR = "#8E7B55"          # 明るい余白のとき（くすんだゴールド）
+CAPTION_COLOR_DARK = "#A08A5E"     # 暗い余白のとき
+CAPTION_FONTS = [FONT_DIR + "GARAIT.TTF", FONT_DIR + "segoeuil.ttf"]   # 英文：Garamond Italic
+CAPTION_TRACKING = 1
+CAPTION_EDGE = 165                 # 紙の端から文字の中心まで（余白がせまいときは余白の真ん中）
 OVERVIEW_COLS = 8            # pages_overview.png の1行のページ数
 
 # 表紙の文字（ゴシック系。上から順に探す）
@@ -390,17 +406,71 @@ def render_page(page, size):
         im = Image.new("RGB", size, DOOR_BG)
         d = ImageDraw.Draw(im)
         cx, cy = size[0] / 2, size[1] / 2
-        d.text((cx, cy - 40 * k), page["title"], fill=DOOR_TITLE_COLOR,
-               font=first_font(DOOR_FONTS, round(DOOR_TITLE_PX * k)), anchor="ms")
-        d.text((cx, cy + 50 * k), f"CHAPTER {page['chapter']}", fill=DOOR_SUB_COLOR,
-               font=first_font(DOOR_FONTS, round(DOOR_SUB_PX * k)), anchor="mt")
+        tfont = first_font(DOOR_FONTS, round(DOOR_TITLE_PX * k))
+        d.text((cx, cy - 40 * k), page["title"], fill=DOOR_TITLE_COLOR, font=tfont, anchor="ms")
+        descent = tfont.getmetrics()[1]                     # 筆記体の下に伸びる線（y や g）の深さ。どの扉も同じ高さにそろえる
+        sub_y = max(cy + 50 * k, cy - 40 * k + descent * 1.0 + 30 * k)
+        draw_tracked(d, (cx, sub_y), f"CHAPTER {page['chapter']}", DOOR_SUB_COLOR,
+                     first_font(DOOR_SUB_FONTS, round(DOOR_SUB_PX * k)), "mt", DOOR_SUB_TRACKING * k)
         return im
-    im = Image.new("RGB", size, PAPER_COLOR)
-    for path, (x, y, w, h) in zip(page["photos"], LAYOUT_BOXES[kind]):
+    paper = page.get("paper") or PAPER_COLOR
+    im = Image.new("RGB", size, paper)
+    for path, (x, y, w, h) in zip(page["photos"], page_boxes(page)):
         box = (round(w * k), round(h * k))
         with Image.open(path) as ph:
             im.paste(ImageOps.fit(ph.convert("RGB"), box, Image.LANCZOS), (round(x * k), round(y * k)))
+    if page.get("caption"):
+        draw_caption(im, page, paper, k)
     return im
+
+
+def draw_tracked(d, xy, text, fill, font, anchor, tracking):
+    """字間 tracking をあけて1行書く。anchor は Pillow と同じ2文字（横 l/m/r、縦 t/m/s など）。"""
+    if not tracking:
+        d.text(xy, text, fill=fill, font=font, anchor=anchor)
+        return
+    widths = [font.getlength(ch) for ch in text]
+    total = sum(widths) + tracking * (len(text) - 1)
+    x = xy[0] - {"l": 0, "m": total / 2, "r": total}[anchor[0]]
+    for ch, w in zip(text, widths):
+        d.text((x, xy[1]), ch, fill=fill, font=font, anchor="l" + anchor[1])
+        x += w + tracking
+
+
+def page_boxes(page):
+    """写真の枠。ずらし2枚は左ページ（偶数）で左右を反転し、空いた角がいつも外側（綴じ目と反対）に来るようにする。"""
+    boxes = LAYOUT_BOXES[page["kind"]]
+    if page["kind"] == "ずらし2枚" and page.get("no", 1) % 2 == 0:
+        return [(PRINT_PX[0] - x - w, y, w, h) for x, y, w, h in boxes]
+    return boxes
+
+
+def draw_caption(im, page, paper, k):
+    """余白に英文を1行。左ページ（偶数）は写真の左端にそろえて左寄せ、右ページ（奇数）は右端にそろえて右寄せ。"""
+    boxes = page_boxes(page)
+    W, H = PRINT_PX
+    even = page.get("no", 0) % 2 == 0
+    left = min(b[0] for b in boxes)
+    right = max(b[0] + b[2] for b in boxes)
+    top = min(b[1] for b in boxes)
+    bottom = max(b[1] + b[3] for b in boxes)
+    under = page.get("caption_pos") == "下"
+    if page["kind"] == "ずらし2枚":                 # 写真のない角に入れる（上は外側の角、下は綴じ目側の角）
+        (x1, y1, w1, h1), (x2, y2, w2, h2) = boxes
+        if under:
+            x, anchor = (right, "rm") if even else (left, "lm")
+            y = (y1 + h1 + H) / 2 + 200
+        else:
+            x, y, anchor = (left, y1 + 90, "lm") if even else (right, y1 + 90, "rm")
+    else:
+        band = (H - bottom) if under else top
+        dy = min(band / 2, CAPTION_EDGE)
+        y = H - dy if under else dy
+        x, anchor = (left, "lm") if page.get("no", 0) % 2 == 0 else (right, "rm")
+    lum = sum(ImageColor.getrgb(paper)) / 3
+    color = CAPTION_COLOR_DARK if lum < 100 else CAPTION_COLOR
+    draw_tracked(ImageDraw.Draw(im), (x * k, y * k), page["caption"], color,
+                 first_font(CAPTION_FONTS, max(round(CAPTION_PX * k), 6)), anchor, CAPTION_TRACKING * k)
 
 
 def make_pdf(pages, size, quality, out):
@@ -418,30 +488,34 @@ def make_pdf(pages, size, quality, out):
     return n
 
 
-def make_overview(pages):
-    """全ページを小さく並べた pages_overview.png（1行に OVERVIEW_COLS ページ）。"""
-    tw, th, gap, label = 240, 360, 24, 34
+def make_overview(pages, out):
+    """全ページを見開きで並べた一覧（1行に OVERVIEW_COLS ページ。表紙は1ページ目の右側、以降は 偶数=左・奇数=右）。"""
+    tw, th, gap, label = 240, 360, 36, 34
     cols = OVERVIEW_COLS
-    rows = (len(pages) + cols - 1) // cols
-    sheet = Image.new("RGB", (gap + cols * (tw + gap), gap + rows * (th + label + gap)), "#DDDCD8")
+    slots = len(pages) + 1                          # 0番目の枠（表紙の左）は空ける
+    rows = (slots + cols - 1) // cols
+    W = gap + cols * tw + (cols // 2 - 1) * gap + gap
+    sheet = Image.new("RGB", (W, gap + rows * (th + label + gap)), "#DDDCD8")
     d = ImageDraw.Draw(sheet)
     font = first_font(COVER_FONTS, 20)
     for i, p in enumerate(pages):
-        x = gap + (i % cols) * (tw + gap)
-        y = gap + (i // cols) * (th + label + gap)
+        slot = i + 1
+        col, row = slot % cols, slot // cols
+        x = gap + col * tw + (col // 2) * gap       # 見開きの2ページはくっつけ、見開きどうしは離す
+        y = gap + row * (th + label + gap)
         sheet.paste(render_page(p, (tw, th)), (x, y))
         name = "表紙" if i == 0 else f"{i + 1}  {p['kind']}"
-        d.text((x, y + th + 6), name, fill="#333333", font=font)
-    out = OUT_DIR / "pages_overview.png"
+        d.text((x + 4, y + th + 6), name, fill="#333333", font=font)
     sheet.save(out)
     return out
 
 
-def load_layout(order):
+def load_layout(order, layout_csv=None):
     """LAYOUT_CSV があればそのページ割り、なければ 1ページ1枚。表紙を除いたページのリストを返す。"""
     by_name = {name: upscaled_path(no, name) for no, _, name in order}
-    if LAYOUT_CSV and Path(LAYOUT_CSV).exists():
-        with open(LAYOUT_CSV, encoding="utf-8-sig", newline="") as f:
+    layout_csv = Path(layout_csv or LAYOUT_CSV) if (layout_csv or LAYOUT_CSV) else None
+    if layout_csv and layout_csv.exists():
+        with open(layout_csv, encoding="utf-8-sig", newline="") as f:
             rows = list(csv.DictReader(f))
         if rows and "種類" in rows[0]:
             pages, chapter, used, errors = [], 0, [], []
@@ -458,7 +532,17 @@ def load_layout(order):
                 missing = [n for n in names if n not in by_name]
                 errors += [f"{r['ページ']}ページ: {n} が {ORDER_CSV.name} にありません" for n in missing]
                 used += names
-                pages.append({"kind": kind, "photos": [by_name.get(n) for n in names]})
+                paper = (r.get("余白の色") or "").strip()
+                if paper and paper not in PAPER_NAMES and not (paper.startswith("#") and len(paper) == 7):
+                    errors.append(f"{r['ページ']}ページ: 余白の色「{paper}」がわかりません（{'・'.join(PAPER_NAMES)} か #RRGGBB）")
+                caption = (r.get("英文") or "").strip()
+                pos = (r.get("英文の位置") or "下").strip()
+                if caption and kind == "全面":
+                    errors.append(f"{r['ページ']}ページ: 全面のページには英文を入れられません")
+                if caption and pos not in ("上", "下"):
+                    errors.append(f"{r['ページ']}ページ: 英文の位置「{pos}」は 上 か 下")
+                pages.append({"kind": kind, "photos": [by_name.get(n) for n in names], "no": int(r["ページ"]),
+                              "paper": PAPER_NAMES.get(paper, paper) or None, "caption": caption, "caption_pos": pos})
             if errors:
                 print("ページ割りに問題があります:")
                 for e in errors:
@@ -466,7 +550,7 @@ def load_layout(order):
                 sys.exit(1)
             unused = [n for n in by_name if n not in used]
             dup = sorted({n for n in used if used.count(n) > 1})
-            print(f"ページ割り: {LAYOUT_CSV.name}（{len(pages)} ページ、写真 {len(used)} 枚）")
+            print(f"ページ割り: {layout_csv.name}（{len(pages)} ページ、写真 {len(used)} 枚）")
             if unused:
                 print(f"  ページ割りに入っていない写真が {len(unused)} 枚あります:", "、".join(unused))
             if dup:
@@ -478,6 +562,8 @@ def load_layout(order):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true", help="PDF まで作る（つけないときは upscaled と check_skin2.png まで）")
+    ap.add_argument("--layout", help="LAYOUT_CSV のかわりに使うページ割りの CSV")
+    ap.add_argument("--overview-only", action="store_true", help="PDF は作らず、ページの一覧画像だけ作る")
     args = ap.parse_args()
 
     order = load_order()
@@ -485,7 +571,7 @@ def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
     log = upscale_all(order)
-    if not args.all:
+    if not (args.all or args.overview_only):
         if SKIN_FIX_ORDERS:
             out = make_skin_check(order)
             print(f"\n見比べ画像: {out}")
@@ -500,14 +586,18 @@ def main():
         cover_page = {"kind": "全面", "photos": [cover]}
     else:
         cover_page = {"kind": "全面", "photos": [upscaled_path(*order[0][::2])], "cover": True}
-    pages = [cover_page] + load_layout(order)
+    pages = [cover_page] + load_layout(order, args.layout)
+    overview_path = OUT_DIR / ("pages_overview.png" if not args.layout else f"pages_overview_{Path(args.layout).stem}.png")
+    if args.overview_only:
+        print(f"{len(pages)}ページ。ページの一覧: {make_overview(pages, overview_path)}")
+        return
     print("\nPDF を作っています…")
     results = []
     for kind, size, q in [("print", PRINT_PX, PRINT_QUALITY), ("view", VIEW_PX, VIEW_QUALITY)]:
         out = OUT_DIR / f"{BOOK_NAME}_{kind}.pdf"
         n = make_pdf(pages, size, q, out)
         results.append((out, n))
-    overview = make_overview(pages)
+    overview = make_overview(pages, overview_path)
 
     methods = {}
     for no, _, name in order:
