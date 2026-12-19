@@ -14,14 +14,14 @@ on:
         description: "キャラ（LoRA フォルダのファイル名）"
         default: "lei"
       scale:
-        description: "LoRA の強さ"
-        default: "0.75"
+        description: "LoRA の強さ（Turbo は 1.0）"
+        default: "1.0"
       count:
         description: "枚数（1〜8）"
         default: "4"
       prompt:
-        description: "プロンプト"
-        default: "leijp, 1girl, solo, japanese woman, early 20s, long straight black hair, almond-shaped eyes, slightly droopy eyes, natural makeup, soft rose lip tint, full lips, calm cool expression, eyes open, clear gaze, tall woman, voluptuous figure, heavy full natural bust, narrow waist, wearing a cream cable-knit sweater and a brown apron, barista behind the counter of a cozy tokyo cafe, morning light through the window, holding a latte cup, photo, flawless smooth glowing skin, soft luminous skin, shallow depth of field"
+        description: "プロンプト（Turbo は文章で書くとよく効く）"
+        default: "leijp. A breathtakingly beautiful Japanese woman in her early twenties with a cool, elegant aura, like a top fashion model. She has long, straight, glossy jet-black hair, almond-shaped slightly droopy eyes with a calm clear gaze, soft rose lips, and a small refined face. Her skin is flawless, porcelain-smooth and dewy, glowing with soft luminous highlights on her cheeks and collarbones. She is tall with a voluptuous figure and a full natural bust. She wears a cream cable-knit sweater and a brown barista apron, standing behind the counter of a cozy Tokyo cafe, holding a latte cup. Soft golden morning light streams through the window, creating a gentle glow and creamy bokeh. High-end beauty editorial photograph, shot on 85mm lens, shallow depth of field, ultra detailed."
       negative:
         description: "ネガティブ"
         default: "lowres, blurry, bad anatomy, extra fingers, extra arms, extra legs, deformed hands, watermark, text, logo, cartoon, anime, 3d render"
