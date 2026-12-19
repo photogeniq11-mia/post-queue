@@ -9,7 +9,7 @@ fal で lei（など）の LoRA を試す（GitHub Actions の fal-test で動�
 
   入力は環境変数：CHAR, SCALE, COUNT, PROMPT, NEGATIVE, SEED, STEPS, CFG
 """
-import os, sys, json, time, datetime, urllib.request
+import os, sys, json, time, datetime, urllib.request, urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -18,6 +18,21 @@ import drive_kit as dk  # noqa: E402
 import fal_client  # noqa: E402
 
 MODEL = "fal-ai/z-image/base/lora"
+
+
+def list_models(q):
+    """fal で使えるモデルの一覧（名前に q を含むもの）を出す"""
+    url = "https://api.fal.ai/v1/models?" + urllib.parse.urlencode({"q": q, "limit": 50})
+    req = urllib.request.Request(url, headers={"Authorization": "Key " + os.environ["FAL_KEY"]})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            j = json.loads(r.read().decode())
+    except Exception as e:
+        print(f"一覧を取れませんでした：{e}")
+        return
+    for m in j.get("models", []):
+        meta = m.get("metadata") or {}
+        print(f"  {m.get('endpoint_id')}  [{meta.get('status', '')}]  {meta.get('display_name', '')}")
 JST = datetime.timezone(datetime.timedelta(hours=9))
 
 
@@ -32,6 +47,13 @@ def main():
     auth = json.loads(os.environ.get("GDRIVE_AUTH", "{}") or "{}")
     if not auth.get("refresh_token"):
         sys.exit("GDRIVE_AUTH が Secrets にありません")
+
+    global MODEL
+    MODEL = env("MODEL", MODEL)
+    print("fal の z-image のモデル一覧：")
+    list_models("z-image")
+    if env("LIST_ONLY", "") == "1":
+        return
 
     char = env("CHAR", "lei")
     scale = float(env("SCALE", "0.75"))

@@ -4,6 +4,12 @@ name: fal-test
 on:
   workflow_dispatch:
     inputs:
+      model:
+        description: "fal のモデル"
+        default: "fal-ai/z-image/base/lora"
+      list_only:
+        description: "1 ならモデル一覧を出すだけ（作らない）"
+        default: ""
       char:
         description: "キャラ（LoRA フォルダのファイル名）"
         default: "lei"
@@ -48,6 +54,8 @@ jobs:
         env:
           GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
+          MODEL: ${{ inputs.model }}
+          LIST_ONLY: ${{ inputs.list_only }}
           CHAR: ${{ inputs.char }}
           SCALE: ${{ inputs.scale }}
           COUNT: ${{ inputs.count }}
