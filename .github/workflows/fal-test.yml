@@ -1,0 +1,59 @@
+name: fal-test
+# fal で LoRA を試す（手で動かす）。ドライブ「mia投稿／LoRA」の <キャラ>.safetensors を使い、
+# できた写真は「mia投稿／fal試し」に入る。料金は 768x1152 で1枚 約0.011ドル
+on:
+  workflow_dispatch:
+    inputs:
+      char:
+        description: "キャラ（LoRA フォルダのファイル名）"
+        default: "lei"
+      scale:
+        description: "LoRA の強さ"
+        default: "0.75"
+      count:
+        description: "枚数（1〜8）"
+        default: "4"
+      prompt:
+        description: "プロンプト"
+        default: "leijp, 1girl, solo, japanese woman, early 20s, long straight black hair, almond-shaped eyes, slightly droopy eyes, natural makeup, soft rose lip tint, full lips, calm cool expression, eyes open, clear gaze, tall woman, voluptuous figure, heavy full natural bust, narrow waist, wearing a cream cable-knit sweater and a brown apron, barista behind the counter of a cozy tokyo cafe, morning light through the window, holding a latte cup, photo, flawless smooth glowing skin, soft luminous skin, shallow depth of field"
+      negative:
+        description: "ネガティブ"
+        default: "lowres, blurry, bad anatomy, extra fingers, extra arms, extra legs, deformed hands, watermark, text, logo, cartoon, anime, 3d render"
+      seed:
+        description: "シード（空ならおまかせ。数字なら1枚ごとに+1）"
+        default: ""
+      steps:
+        description: "ステップ"
+        default: "28"
+      cfg:
+        description: "CFG"
+        default: "5"
+permissions:
+  contents: read
+concurrency:
+  group: fal-test
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fal-client
+      - name: make
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          CHAR: ${{ inputs.char }}
+          SCALE: ${{ inputs.scale }}
+          COUNT: ${{ inputs.count }}
+          PROMPT: ${{ inputs.prompt }}
+          NEGATIVE: ${{ inputs.negative }}
+          SEED: ${{ inputs.seed }}
+          STEPS: ${{ inputs.steps }}
+          CFG: ${{ inputs.cfg }}
+        run: python tools/fal_test/run.py
