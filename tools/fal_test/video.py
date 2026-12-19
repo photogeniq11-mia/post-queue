@@ -69,7 +69,7 @@ def main():
         args = {"image_url": img_url, "prompt": prompt, "resolution": res_, "duration": secs,
                 "negative_prompt": neg, "enable_safety_checker": False}
     else:  # Wan 2.2 A14B
-        args = {"image_url": img_url, "prompt": prompt, "resolution": res_, "num_frames": 16 * secs + 1,
+        args = {"image_url": img_url, "prompt": prompt, "resolution": res_, "num_frames": min(16 * secs + 1, 161),  # 2.2 は最大161コマ（約10秒）
                 "negative_prompt": neg, "enable_safety_checker": False, "enable_output_safety_checker": False}
         if env("BEST", "") == "1":  # 時間とお金は少し増えるが、いちばんきれいに
             args.update({"num_inference_steps": 40, "acceleration": "none", "video_quality": "maximum",
