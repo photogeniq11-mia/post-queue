@@ -1819,6 +1819,12 @@
    "prompt": "sunny Parisian street with cream stone buildings and wrought-iron balconies, a cafe with a plain red awning and outdoor tables, young trees, soft natural daylight",
    "group": "街",
    "line": "この街の光は、やさしい"
+  },
+  {
+   "name": "すだれ越しの夜の内湯（木の湯船）",
+   "prompt": "dim private indoor hot spring bath at night, wooden tub, bamboo blinds and dark wood walls, warm amber glow, light steam",
+   "group": "室内",
+   "line": "湯けむりの向こうで"
   }
  ]
 }

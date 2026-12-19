@@ -3850,6 +3850,14 @@
    {
     "name": "クリーム地に青い小花柄のキャミワンピ",
     "prompt": "cream camisole sundress with a small blue floral print, thin straps, straight modest neckline, opaque lined fabric"
+   },
+   {
+    "name": "ロイヤルブルーにピンク縁取りの三角ビキニ",
+    "prompt": "royal blue triangle bikini with hot pink piping, opaque fabric"
+   },
+   {
+    "name": "グレーの短丈フーディ＋青白ボーダーのビキニ",
+    "prompt": "oversized cropped heather gray hoodie worn over a blue and white striped string bikini, opaque fabric"
    }
   ],
   "light": [
@@ -4144,6 +4152,10 @@
    {
     "name": "星明かりと青い光（夜の屋外）",
     "prompt": "night under a starry sky with the Milky Way, deep blue ambient glow lighting her face softly, cool blue tones"
+   },
+   {
+    "name": "障子越しの琥珀色の灯り",
+    "prompt": "warm amber light glowing through a paper screen in a dim room, soft golden skin tones, deep shadows"
    }
   ],
   "pose": [
@@ -6330,6 +6342,22 @@
    {
     "name": "少し前かがみでカメラを見上げる（寄り）",
     "prompt": "close-up, leaning slightly toward the camera with her chin lowered, looking up into the lens, hair falling around her face"
+   },
+   {
+    "name": "指先を下唇に当てて横を見る",
+    "prompt": "standing straight, one fingertip resting on her lower lip, glancing off to the side, other arm relaxed"
+   },
+   {
+    "name": "柱にもたれて小首をかしげて笑う",
+    "prompt": "leaning one shoulder against a pillar, head tilted, bright friendly smile at the camera"
+   },
+   {
+    "name": "壁に頭をあずけて片ひざを立てて見つめる",
+    "prompt": "sitting against a wall with one knee raised, head resting back on the wall, hair falling over her face, quiet gaze at the camera"
+   },
+   {
+    "name": "肩まで湯につかり、腕を組んで見つめる",
+    "prompt": "sitting shoulder-deep in the bath water, arms folded in front of her, wet hair tied back, calm gaze at the camera"
    }
   ],
   "cam": [
