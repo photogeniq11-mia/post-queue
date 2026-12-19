@@ -3858,6 +3858,10 @@
    {
     "name": "グレーの短丈フーディ＋青白ボーダーのビキニ",
     "prompt": "oversized cropped heather gray hoodie worn over a blue and white striped string bikini, opaque fabric"
+   },
+   {
+    "name": "紺白ボーダーのバンドゥビキニ",
+    "prompt": "navy and white striped bandeau bikini with a twisted front, opaque fabric"
    }
   ],
   "light": [
@@ -4156,6 +4160,18 @@
    {
     "name": "障子越しの琥珀色の灯り",
     "prompt": "warm amber light glowing through a paper screen in a dim room, soft golden skin tones, deep shadows"
+   },
+   {
+    "name": "明るい窓の逆光（白く飛ぶ）",
+    "prompt": "bright overexposed window behind her, airy white glow, soft rim light on her hair"
+   },
+   {
+    "name": "夕方の空の逆光（シルエット）",
+    "prompt": "backlit against a pale early evening sky, her figure in soft silhouette, calm muted tones"
+   },
+   {
+    "name": "夜のバーのピンクと赤のボケ",
+    "prompt": "night bar interior with pink and red bokeh lights behind her, soft magenta glow on her skin"
    }
   ],
   "pose": [
@@ -6358,6 +6374,22 @@
    {
     "name": "肩まで湯につかり、腕を組んで見つめる",
     "prompt": "sitting shoulder-deep in the bath water, arms folded in front of her, wet hair tied back, calm gaze at the camera"
+   },
+   {
+    "name": "ソファにひざ立ちで片手を頭に",
+    "prompt": "kneeling upright on a sofa cushion, one hand in her hair on top of her head, other hand at her shoulder, looking at the camera"
+   },
+   {
+    "name": "横向きのシルエットでパレオを持つ",
+    "prompt": "standing in profile against the bright sky, holding a long sarong loosely at her side, head turned slightly toward the camera, silhouette"
+   },
+   {
+    "name": "片腕を頭の後ろに上げてカメラを見る",
+    "prompt": "one arm raised behind her head, body angled slightly, playful look at the camera"
+   },
+   {
+    "name": "キッチンでけん玉で遊ぶ",
+    "prompt": "standing in a home kitchen, leaning forward with focus, playing with a wooden kendama toy, trying to catch the ball"
    }
   ],
   "cam": [

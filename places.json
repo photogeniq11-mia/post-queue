@@ -1825,6 +1825,18 @@
    "prompt": "dim private indoor hot spring bath at night, wooden tub, bamboo blinds and dark wood walls, warm amber glow, light steam",
    "group": "室内",
    "line": "湯けむりの向こうで"
+  },
+  {
+   "name": "明るい窓辺のレトロな格子柄ソファ",
+   "prompt": "retro wooden-frame sofa with beige and brown square-pattern cushions in front of a large bright window, sheer white curtain",
+   "group": "室内",
+   "line": "古いソファが、いちばん落ち着く"
+  },
+  {
+   "name": "夕方の屋上インフィニティプール（港と街）",
+   "prompt": "rooftop infinity pool in the early evening overlooking a wide harbor and city skyline, dark sun loungers, herringbone stone deck, pale sky",
+   "group": "街",
+   "line": "港の街が、ゆっくり暗くなる"
   }
  ]
 }
