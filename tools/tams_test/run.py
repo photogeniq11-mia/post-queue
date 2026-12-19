@@ -28,7 +28,8 @@ TOKEN = env("TAMS_TOKEN")
 def call(method, path, body=None):
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(BASE + path, data=data, method=method, headers={
-        "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json", "Accept": "application/json"})
+        "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json", "Accept": "application/json",
+        "User-Agent": "tams-client/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             return r.status, json.loads(r.read().decode() or "{}")
