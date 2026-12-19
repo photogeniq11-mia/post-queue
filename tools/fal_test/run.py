@@ -109,7 +109,8 @@ def main():
         try:
             res = fal_client.subscribe(MODEL, arguments=args)
         except Exception as e:  # 1枚失敗しても残りは続ける
-            print(f"  失敗：{e}")
+            body = getattr(getattr(e, "response", None), "text", "")
+            print(f"  失敗：{e!r} {body[:800]}")
             log.append(f"{i + 1}: 失敗 {e}")
             continue
         img = res["images"][0]
