@@ -60,6 +60,7 @@ def main():
     count = max(1, min(int(env("COUNT", "4")), 8))
     steps = int(env("STEPS", "8"))
     cfg = float(env("CFG", "1"))
+    width, height = (int(x) for x in env("SIZE", "1024x1536").lower().split("x"))
     seed = env("SEED", "")
     prompt = env("PROMPT", "")
     negative = env("NEGATIVE", "")
@@ -87,14 +88,14 @@ def main():
     print("  上げました")
 
     stamp = datetime.datetime.now(JST).strftime("%Y%m%d-%H%M")
-    log = [f"{stamp}  {MODEL}", f"キャラ {char} / LoRA {scale} / {steps}ステップ / CFG {cfg} / 768x1152",
+    log = [f"{stamp}  {MODEL}", f"キャラ {char} / LoRA {scale} / {steps}ステップ / CFG {cfg} / {width}x{height}",
            f"プロンプト: {prompt}", f"ネガティブ: {negative}", ""]
     made = 0
     for i in range(count):
         args = {
             "prompt": prompt,
             "negative_prompt": negative,
-            "image_size": {"width": 768, "height": 1152},
+            "image_size": {"width": width, "height": height},
             "num_inference_steps": steps,
             "guidance_scale": cfg,
             "num_images": 1,

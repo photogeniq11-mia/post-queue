@@ -28,6 +28,9 @@ on:
       seed:
         description: "シード（空ならおまかせ。数字なら1枚ごとに+1）"
         default: ""
+      size:
+        description: "大きさ（横x縦）"
+        default: "1024x1536"
       steps:
         description: "ステップ（Turbo は 8 くらい）"
         default: "8"
@@ -62,6 +65,7 @@ jobs:
           PROMPT: ${{ inputs.prompt }}
           NEGATIVE: ${{ inputs.negative }}
           SEED: ${{ inputs.seed }}
+          SIZE: ${{ inputs.size }}
           STEPS: ${{ inputs.steps }}
           CFG: ${{ inputs.cfg }}
         run: python tools/fal_test/run.py
