@@ -19,8 +19,8 @@ on:
         description: "画質（2.2 は 480p/580p/720p、2.7・3.0 は 1080p も）"
         default: "720p"
       best:
-        description: "1 なら Wan 2.2 を最高画質の設定で（少し高い）"
-        default: ""
+        description: "1 なら Wan 2.2 を最高画質の設定で（あきおさん 12/19「ギリOK」の設定）"
+        default: "1"
       seed:
         description: "シード（空ならおまかせ）"
         default: ""
