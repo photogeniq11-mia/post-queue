@@ -3866,6 +3866,22 @@
    {
     "name": "くすみピンクに白水玉のビキニ（リング前結び）",
     "prompt": "dusty rose pink bikini with small white polka dots, thin straps, small ring and tie at the front, opaque fabric"
+   },
+   {
+    "name": "白ビキニに赤ひも＋ずり落ちた赤パーカー",
+    "prompt": "white triangle bikini with thin red strings, oversized red zip hoodie slipping off both shoulders, opaque fabric"
+   },
+   {
+    "name": "パステルのペイズリー柄ビキニ（スカラップ）",
+    "prompt": "pastel blue and pink paisley print triangle bikini with scalloped edges and side ties, opaque fabric"
+   },
+   {
+    "name": "蝶の羽プリントの三角ビキニ",
+    "prompt": "butterfly wing print triangle bikini in lime green, sky blue and black, black string ties, opaque fabric"
+   },
+   {
+    "name": "黒のクロスホルターワンピース水着",
+    "prompt": "black one-piece swimsuit with thin straps crossing at the neck in a halter, plunging front panel, opaque fabric"
    }
   ],
   "light": [
@@ -6402,6 +6418,22 @@
    {
     "name": "冷たい水のカップを口元に当てて上目づかい",
     "prompt": "holding a clear plastic cup of ice water against her lips, looking up at the camera through her bangs, relaxed"
+   },
+   {
+    "name": "床に座って小首をかしげる",
+    "prompt": "sitting on the floor with legs folded to one side, one hand on the floor behind her, head tilted, soft gaze at the camera"
+   },
+   {
+    "name": "両手を体の前で軽く重ねて立つ",
+    "prompt": "standing with hips slightly angled, both hands lightly together in front of her waist, calm look at the camera"
+   },
+   {
+    "name": "プールサイドに座って片手をつく",
+    "prompt": "sitting on the pool edge, leaning on one hand, legs bent to the side near the water, direct gaze at the camera"
+   },
+   {
+    "name": "手を後ろで組んで笑う",
+    "prompt": "standing straight with both hands clasped behind her back, shy bright smile, head slightly tilted"
    }
   ],
   "cam": [

@@ -1837,6 +1837,30 @@
    "prompt": "rooftop infinity pool in the early evening overlooking a wide harbor and city skyline, dark sun loungers, herringbone stone deck, pale sky",
    "group": "街",
    "line": "港の街が、ゆっくり暗くなる"
+  },
+  {
+   "name": "明るいリビングの床（緑のソファ）",
+   "prompt": "bright airy living room, soft rug on the floor, green velvet sofa in the background, large window with diffused daylight",
+   "group": "室内",
+   "line": "休みの日は、床がいちばん"
+  },
+  {
+   "name": "白く色あせた木の板壁",
+   "prompt": "whitewashed weathered wooden plank wall with faded paint, bright soft daylight",
+   "group": "室内",
+   "line": "古い板の色が、好き"
+  },
+  {
+   "name": "南国ヴィラの小さなプール（ライトアップ）",
+   "prompt": "small private plunge pool in a tropical villa courtyard, lush tropical plants and palms, white walls, warm uplights glowing in the greenery, dark teal water",
+   "group": "街",
+   "line": "しずかな中庭の、小さなプール"
+  },
+  {
+   "name": "コンクリート壁のボクシングジム",
+   "prompt": "minimal boxing gym with a pale concrete wall, a whitewashed wooden pillar, a black punching bag hanging at the side, soft daylight",
+   "group": "室内",
+   "line": "今日は、ちょっとだけ練習"
   }
  ]
 }
