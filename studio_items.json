@@ -3882,6 +3882,14 @@
    {
     "name": "黒のクロスホルターワンピース水着",
     "prompt": "black one-piece swimsuit with thin straps crossing at the neck in a halter, plunging front panel, opaque fabric"
+   },
+   {
+    "name": "クリームのかぎ編みビキニ＋デニムジャケット＋デニムショーパン",
+    "prompt": "cream crochet triangle bikini top, oversized light blue denim jacket slipping off the shoulders, frayed denim cutoff shorts buttoned, opaque fabric"
+   },
+   {
+    "name": "曼荼羅柄のビキニ＋麦わらのカウボーイハット",
+    "prompt": "yellow and mauve mandala print string bikini, straw cowboy hat, thin gold bangle, opaque fabric"
    }
   ],
   "light": [
@@ -4196,6 +4204,14 @@
    {
     "name": "軒下の日陰のやわらかい光",
     "prompt": "soft natural light in open shade under the eaves, warm reflections from old wood, gentle even skin tones"
+   },
+   {
+    "name": "木もれ日のフィルム調",
+    "prompt": "bright sunlight filtering through green leaves, warm film photo tones, soft bokeh, light grain"
+   },
+   {
+    "name": "モノクロ（白黒フィルム）",
+    "prompt": "black and white photograph, soft film grain, gentle contrast"
    }
   ],
   "pose": [
@@ -6434,6 +6450,22 @@
    {
     "name": "手を後ろで組んで笑う",
     "prompt": "standing straight with both hands clasped behind her back, shy bright smile, head slightly tilted"
+   },
+   {
+    "name": "手すりにもたれて片手をポケットに",
+    "prompt": "leaning casually against a wooden railing, one hand in her pocket, relaxed confident look"
+   },
+   {
+    "name": "岸に座って肩越しに振り返る",
+    "prompt": "sitting on the sand at the water's edge, looking back over her shoulder at the camera, soft smile"
+   },
+   {
+    "name": "赤い布を風になびかせる",
+    "prompt": "standing and holding a flowing red fabric that billows in the wind behind her, graceful arms"
+   },
+   {
+    "name": "前髪が目にかかって首をかしげる（寄り）",
+    "prompt": "close-up, bangs falling softly over one eye, head tilted, calm gaze into the camera"
    }
   ],
   "cam": [

@@ -1861,6 +1861,24 @@
    "prompt": "minimal boxing gym with a pale concrete wall, a whitewashed wooden pillar, a black punching bag hanging at the side, soft daylight",
    "group": "室内",
    "line": "今日は、ちょっとだけ練習"
+  },
+  {
+   "name": "森のウッドデッキ（木の手すり）",
+   "prompt": "wooden deck with a rustic wooden railing in a lush green forest, tall trees, fresh morning air",
+   "group": "街",
+   "line": "森の空気で、深呼吸"
+  },
+  {
+   "name": "白い砂の岸と透明な浅瀬（ヤシの島）",
+   "prompt": "white sand shore with crystal clear turquoise shallow water, palm trees on a small tropical island, bright sunny day",
+   "group": "海・プール",
+   "line": "水の色が、こんなにも青い"
+  },
+  {
+   "name": "夏の木立と青空",
+   "prompt": "summer grove of green trees under a clear blue sky, soft breeze, dappled sunlight",
+   "group": "街",
+   "line": "風が気持ちいい日"
   }
  ]
 }
