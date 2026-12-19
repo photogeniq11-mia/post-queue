@@ -3862,6 +3862,10 @@
    {
     "name": "紺白ボーダーのバンドゥビキニ",
     "prompt": "navy and white striped bandeau bikini with a twisted front, opaque fabric"
+   },
+   {
+    "name": "くすみピンクに白水玉のビキニ（リング前結び）",
+    "prompt": "dusty rose pink bikini with small white polka dots, thin straps, small ring and tie at the front, opaque fabric"
    }
   ],
   "light": [
@@ -4172,6 +4176,10 @@
    {
     "name": "夜のバーのピンクと赤のボケ",
     "prompt": "night bar interior with pink and red bokeh lights behind her, soft magenta glow on her skin"
+   },
+   {
+    "name": "軒下の日陰のやわらかい光",
+    "prompt": "soft natural light in open shade under the eaves, warm reflections from old wood, gentle even skin tones"
    }
   ],
   "pose": [
@@ -6390,6 +6398,10 @@
    {
     "name": "キッチンでけん玉で遊ぶ",
     "prompt": "standing in a home kitchen, leaning forward with focus, playing with a wooden kendama toy, trying to catch the ball"
+   },
+   {
+    "name": "冷たい水のカップを口元に当てて上目づかい",
+    "prompt": "holding a clear plastic cup of ice water against her lips, looking up at the camera through her bangs, relaxed"
    }
   ],
   "cam": [
