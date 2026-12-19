@@ -13,8 +13,8 @@ on:
         description: "動きのプロンプト"
         default: "she slowly tilts her head and smiles softly, hair gently moving in the breeze, water rippling, cinematic, natural motion"
       seconds:
-        description: "秒数"
-        default: "5"
+        description: "秒数（2.2 は最大10）"
+        default: "10"
       resolution:
         description: "画質（2.2 は 480p/580p/720p、2.7・3.0 は 1080p も）"
         default: "720p"
