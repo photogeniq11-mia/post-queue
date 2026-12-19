@@ -18,7 +18,28 @@ from run import list_models, env  # noqa: E402
 JST = datetime.timezone(datetime.timedelta(hours=9))
 
 
+def sheet(mp4, dest):
+    """動画のコマを横に並べた1枚の画像を作る（中身の確かめ用）"""
+    import subprocess, imageio_ffmpeg
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    subprocess.run([ff, "-y", "-i", str(mp4), "-vf",
+                    "fps=6,scale=256:-1,tile=6x1", "-frames:v", "1",
+                    str(dest)], check=True, capture_output=True)
+
+
 def main():
+    if env("SHEET_OF", ""):
+        auth = json.loads(os.environ.get("GDRIVE_AUTH", "{}") or "{}")
+        dr = dk.Drive(auth)
+        out_dir = dr.folder("fal試し", dk.root_id(dr))
+        work = Path("/tmp/fal_video"); work.mkdir(parents=True, exist_ok=True)
+        mp4 = work / "in.mp4"
+        dr.download(env("SHEET_OF", ""), mp4)
+        jpg = work / "sheet.jpg"
+        sheet(mp4, jpg)
+        dr.upload(jpg, out_dir, "コマ_" + env("SHEET_NAME", "video") + ".jpg", "image/jpeg")
+        print("コマの画像をドライブに入れました")
+        return
     model = env("MODEL", "fal-ai/wan/v2.2-a14b/image-to-video")
     print("fal の wan のモデル一覧：")
     list_models("wan image-to-video")
@@ -60,6 +81,10 @@ def main():
     print(f"  {dest.stat().st_size // 1024} KB")
     dr.upload(dest, out_dir, name, "video/mp4")
     print(f"{name} をドライブに入れました")
+    jpg = work / "sheet.jpg"
+    sheet(dest, jpg)
+    dr.upload(jpg, out_dir, "コマ_" + name.replace(".mp4", ".jpg"), "image/jpeg")
+    print("コマの画像もドライブに入れました")
 
 
 if __name__ == "__main__":
