@@ -1,0 +1,46 @@
+name: fal-video
+# fal の Wan で、ドライブの写真1枚から動画を作って試す（手で動かす）。動画は「mia投稿／fal試し」に入る
+on:
+  workflow_dispatch:
+    inputs:
+      file_id:
+        description: "ドライブの写真のファイル id"
+        required: true
+      prompt:
+        description: "動きのプロンプト"
+        default: "she slowly tilts her head and smiles softly, hair gently moving in the breeze, water rippling, cinematic, natural motion"
+      frames:
+        description: "コマ数（17〜161、16コマで約1秒）"
+        default: "17"
+      resolution:
+        description: "画質（480p / 580p / 720p）"
+        default: "480p"
+      model:
+        description: "fal のモデル"
+        default: "fal-ai/wan/v2.2-a14b/image-to-video"
+permissions:
+  contents: read
+concurrency:
+  group: fal-video
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fal-client
+      - name: make
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          FILE_ID: ${{ inputs.file_id }}
+          PROMPT: ${{ inputs.prompt }}
+          FRAMES: ${{ inputs.frames }}
+          RESOLUTION: ${{ inputs.resolution }}
+          MODEL: ${{ inputs.model }}
+        run: python tools/fal_test/video.py

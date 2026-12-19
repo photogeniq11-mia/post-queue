@@ -1,0 +1,66 @@
+# -*- coding: utf-8 -*-
+"""
+fal の Wan で、ドライブの写真1枚から動画を作って試す（GitHub Actions の fal-video で動く）
+
+  入力は環境変数：FILE_ID（ドライブの写真）, MODEL, PROMPT, FRAMES, RESOLUTION
+  できた動画はドライブ「mia投稿／fal試し」に入る
+"""
+import os, sys, json, datetime, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import drive_kit as dk  # noqa: E402
+import fal_client  # noqa: E402
+from run import list_models, env  # noqa: E402
+
+JST = datetime.timezone(datetime.timedelta(hours=9))
+
+
+def main():
+    model = env("MODEL", "fal-ai/wan/v2.2-a14b/image-to-video")
+    print("fal の wan のモデル一覧：")
+    list_models("wan image-to-video")
+    auth = json.loads(os.environ.get("GDRIVE_AUTH", "{}") or "{}")
+    dr = dk.Drive(auth)
+    root = dk.root_id(dr)
+    out_dir = dr.folder("fal試し", root)
+    fid = env("FILE_ID", "")
+    if not fid:
+        sys.exit("FILE_ID が空です")
+    work = Path("/tmp/fal_video")
+    work.mkdir(parents=True, exist_ok=True)
+    src = work / "src.png"
+    dr.download(fid, src)
+    print("写真を fal に上げます…")
+    img_url = fal_client.upload_file(str(src))
+    args = {
+        "image_url": img_url,
+        "prompt": env("PROMPT", ""),
+        "num_frames": int(env("FRAMES", "17")),
+        "resolution": env("RESOLUTION", "480p"),
+        "enable_safety_checker": False,
+        "enable_output_safety_checker": False,
+    }
+    print(f"{model} で作っています…（{args['num_frames']}コマ、{args['resolution']}）")
+    try:
+        res = fal_client.subscribe(model, arguments=args)
+    except Exception as e:
+        body = getattr(getattr(e, "response", None), "text", "")
+        sys.exit(f"失敗：{e!r} {body[:800]}")
+    print("返事：", json.dumps({k: v for k, v in res.items() if k != "video"}, ensure_ascii=False)[:500])
+    url = (res.get("video") or {}).get("url")
+    if not url:
+        sys.exit("動画が返ってきませんでした")
+    stamp = datetime.datetime.now(JST).strftime("%Y%m%d-%H%M")
+    name = f"{stamp}_video_{args['resolution']}_{args['num_frames']}f.mp4"
+    dest = work / name
+    urllib.request.urlretrieve(url, dest)
+    print(f"  {dest.stat().st_size // 1024} KB")
+    dr.upload(dest, out_dir, name, "video/mp4")
+    print(f"{name} をドライブに入れました")
+
+
+if __name__ == "__main__":
+    main()
