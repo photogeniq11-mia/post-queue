@@ -22,8 +22,10 @@ def sheet(mp4, dest):
     """動画のコマを横に並べた1枚の画像を作る（中身の確かめ用）"""
     import subprocess, imageio_ffmpeg
     ff = imageio_ffmpeg.get_ffmpeg_exe()
+    _, secs = imageio_ffmpeg.count_frames_and_secs(str(mp4))
+    rate = round(6 / max(secs, 0.5), 3)  # 動画の最初から最後まで、6コマを等間隔に
     subprocess.run([ff, "-y", "-i", str(mp4), "-vf",
-                    "fps=6,scale=256:-1,tile=6x1", "-frames:v", "1",
+                    f"fps={rate},scale=256:-1,tile=6x1", "-frames:v", "1",
                     str(dest)], check=True, capture_output=True)
 
 
