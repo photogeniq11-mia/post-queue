@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 import drive_kit as dk  # noqa: E402
 import fal_client  # noqa: E402
 
-MODEL = "fal-ai/z-image/base/lora"
+MODEL = "fal-ai/z-image/turbo/lora"  # base/lora は 2026-12 時点で終了（410 Gone）
 
 
 def list_models(q):
@@ -58,8 +58,8 @@ def main():
     char = env("CHAR", "lei")
     scale = float(env("SCALE", "0.75"))
     count = max(1, min(int(env("COUNT", "4")), 8))
-    steps = int(env("STEPS", "28"))
-    cfg = float(env("CFG", "5"))
+    steps = int(env("STEPS", "8"))
+    cfg = float(env("CFG", "1"))
     seed = env("SEED", "")
     prompt = env("PROMPT", "")
     negative = env("NEGATIVE", "")

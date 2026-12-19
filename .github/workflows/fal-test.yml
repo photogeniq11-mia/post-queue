@@ -6,7 +6,7 @@ on:
     inputs:
       model:
         description: "fal のモデル"
-        default: "fal-ai/z-image/base/lora"
+        default: "fal-ai/z-image/turbo/lora"   # base/lora は fal で終了（410）
       list_only:
         description: "1 ならモデル一覧を出すだけ（作らない）"
         default: ""
@@ -29,11 +29,11 @@ on:
         description: "シード（空ならおまかせ。数字なら1枚ごとに+1）"
         default: ""
       steps:
-        description: "ステップ"
-        default: "28"
+        description: "ステップ（Turbo は 8 くらい）"
+        default: "8"
       cfg:
-        description: "CFG"
-        default: "5"
+        description: "CFG（Turbo は 1）"
+        default: "1"
 permissions:
   contents: read
 concurrency:
