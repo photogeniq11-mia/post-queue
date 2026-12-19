@@ -1,0 +1,54 @@
+name: tams-test
+# TensorArt の API（TAMS）で Z-Image＋LoRA を試す（手で動かす）。run を 1 にしたときだけ作る（クレジットを使う）
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: "1 なら実際に1枚作る（空なら、使えるかの確かめと見積もりだけ）"
+        default: ""
+      model_id:
+        description: "ベースモデルの id（tensor.art のモデルのページの番号）"
+        default: "941245612576252259"
+      lora_id:
+        description: "LoRA の id"
+        default: "1075631967434703852"
+      scale:
+        description: "LoRA の強さ"
+        default: "0.75"
+      prompt:
+        description: "プロンプト"
+        default: "leijp, 1girl, solo, japanese woman, early 20s, long straight black hair, almond-shaped eyes, slightly droopy eyes, natural makeup, soft rose lip tint, full lips, calm cool expression, eyes open, clear gaze, voluptuous figure, heavy full natural bust, narrow waist, wearing a cream cable-knit sweater and a brown apron, barista behind the counter of a cozy tokyo cafe, morning light through the window, holding a latte cup, photo, flawless smooth glowing skin, soft luminous skin, shallow depth of field"
+      negative:
+        description: "ネガティブ"
+        default: "lowres, blurry, bad anatomy, extra fingers, deformed hands, watermark, text, cartoon, anime"
+      sampler:
+        description: "サンプラー（空ならおまかせ）"
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: tams-test
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: make
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+          TAMS_TOKEN: ${{ secrets.TAMS_TOKEN }}
+          TAMS_LORA_KEY: ${{ secrets.TAMS_LORA_KEY }}
+          RUN: ${{ inputs.run }}
+          MODEL_ID: ${{ inputs.model_id }}
+          LORA_ID: ${{ inputs.lora_id }}
+          SCALE: ${{ inputs.scale }}
+          PROMPT: ${{ inputs.prompt }}
+          NEGATIVE: ${{ inputs.negative }}
+          SAMPLER: ${{ inputs.sampler }}
+        run: python tools/tams_test/run.py
