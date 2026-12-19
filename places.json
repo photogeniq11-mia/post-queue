@@ -1813,6 +1813,12 @@
    "prompt": "street lined with golden ginkgo trees, old stone wall along the road, brick sidewalk with fallen yellow leaves, clear sky",
    "group": "街",
    "line": "黄色い道を、もう少しだけ"
+  },
+  {
+   "name": "パリ風のカフェ通り（赤い日よけ）",
+   "prompt": "sunny Parisian street with cream stone buildings and wrought-iron balconies, a cafe with a plain red awning and outdoor tables, young trees, soft natural daylight",
+   "group": "街",
+   "line": "この街の光は、やさしい"
   }
  ]
 }

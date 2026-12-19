@@ -3846,6 +3846,10 @@
    {
     "name": "レコードバーの和服（クリームの縞）",
     "prompt": "cream kimono with thin pale pink and beige vertical stripes, deep navy obi, white collar, sleeves tied back with a cord, worn properly and fully closed"
+   },
+   {
+    "name": "クリーム地に青い小花柄のキャミワンピ",
+    "prompt": "cream camisole sundress with a small blue floral print, thin straps, straight modest neckline, opaque lined fabric"
    }
   ],
   "light": [
@@ -6322,6 +6326,10 @@
    {
     "name": "ひざ立ちで両手をひざに、小首をかしげる",
     "prompt": "kneeling upright on a rug with both hands on her thighs, head tilted"
+   },
+   {
+    "name": "少し前かがみでカメラを見上げる（寄り）",
+    "prompt": "close-up, leaning slightly toward the camera with her chin lowered, looking up into the lens, hair falling around her face"
    }
   ],
   "cam": [
