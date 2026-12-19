@@ -58,15 +58,26 @@ def main():
     dr.download(fid, src)
     print("写真を fal に上げます…")
     img_url = fal_client.upload_file(str(src))
-    args = {
-        "image_url": img_url,
-        "prompt": env("PROMPT", ""),
-        "num_frames": int(env("FRAMES", "17")),
-        "resolution": env("RESOLUTION", "480p"),
-        "enable_safety_checker": False,
-        "enable_output_safety_checker": False,
-    }
-    print(f"{model} で作っています…（{args['num_frames']}コマ、{args['resolution']}）")
+    res_ = env("RESOLUTION", "720p")
+    secs = int(env("SECONDS", "5"))
+    prompt = env("PROMPT", "")
+    neg = env("NEGATIVE", "blurry, low quality, distorted face, deformed hands, flicker, jitter, morphing")
+    if "wan-3.0" in model:
+        args = {"start_image_url": img_url, "prompt": prompt, "resolution": res_, "duration": secs,
+                "aspect_ratio": "adaptive", "audio": False, "enable_safety_checker": False}
+    elif "v2.7" in model or "v2.6" in model or "wan-25" in model:
+        args = {"image_url": img_url, "prompt": prompt, "resolution": res_, "duration": secs,
+                "negative_prompt": neg, "enable_safety_checker": False}
+    else:  # Wan 2.2 A14B
+        args = {"image_url": img_url, "prompt": prompt, "resolution": res_, "num_frames": 16 * secs + 1,
+                "negative_prompt": neg, "enable_safety_checker": False, "enable_output_safety_checker": False}
+        if env("BEST", "") == "1":  # 時間とお金は少し増えるが、いちばんきれいに
+            args.update({"num_inference_steps": 40, "acceleration": "none", "video_quality": "maximum",
+                         "interpolator_model": "film", "num_interpolated_frames": 1})
+    args["seed"] = int(env("SEED", "0")) or None
+    if args["seed"] is None:
+        del args["seed"]
+    print(f"{model} で作っています…（{secs}秒、{res_}）")
     try:
         res = fal_client.subscribe(model, arguments=args)
     except Exception as e:
@@ -77,7 +88,8 @@ def main():
     if not url:
         sys.exit("動画が返ってきませんでした")
     stamp = datetime.datetime.now(JST).strftime("%Y%m%d-%H%M")
-    name = f"{stamp}_video_{args['resolution']}_{args['num_frames']}f.mp4"
+    tag = model.replace("fal-ai/", "").replace("alibaba/", "").replace("/image-to-video", "").replace("/", "-")
+    name = f"{stamp}_{tag}_{res_}_{secs}s{'_best' if env('BEST', '') == '1' else ''}.mp4"
     dest = work / name
     urllib.request.urlretrieve(url, dest)
     print(f"  {dest.stat().st_size // 1024} KB")
