@@ -8,7 +8,7 @@ on:
         default: ""
       model_id:
         description: "ベースモデルの id（tensor.art のモデルのページの番号）"
-        default: "941245612576252259"
+        default: "959022159018112911"   # Z-Image base-bf16（CHECKPOINT）
       lora_id:
         description: "LoRA の id"
         default: "1075631967434703852"
