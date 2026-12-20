@@ -2017,6 +2017,42 @@
    "prompt": "sandy beach volleyball court with a net, ocean behind, golden hour",
    "group": "街",
    "line": "ビーチバレー、また負けた〜。Next time!"
+  },
+  {
+   "name": "昭和の商店街の路地",
+   "prompt": "narrow old Japanese shopping street alley with faded shop signs, hanging lanterns and bicycles, quiet afternoon",
+   "group": "街",
+   "line": "古い看板、つい撮っちゃう。"
+  },
+  {
+   "name": "海沿いのローカル線の駅",
+   "prompt": "small rural train station platform by the sea, old wooden bench, rusty railings, calm ocean behind",
+   "group": "街",
+   "line": "次の電車まで、四十分。"
+  },
+  {
+   "name": "夕方の踏切",
+   "prompt": "railway crossing in a quiet residential town, crossing gate and signal, overhead wires against the sky",
+   "group": "街",
+   "line": "踏切の音、なんか好き。"
+  },
+  {
+   "name": "冬の海の防波堤",
+   "prompt": "concrete seawall along a grey winter sea, empty beach, overcast sky, a lone lighthouse in the distance",
+   "group": "街",
+   "line": "冬の海は、静かでいい。"
+  },
+  {
+   "name": "中古カメラ屋",
+   "prompt": "tiny cluttered used camera shop, glass cases full of vintage film cameras and lenses, warm lamps",
+   "group": "室内",
+   "line": "今日は見るだけ。たぶん。"
+  },
+  {
+   "name": "古い喫茶店の窓ぎわ",
+   "prompt": "old-fashioned Japanese kissaten cafe by the window, wooden booths, a cup of coffee and a roll of film on the table",
+   "group": "室内",
+   "line": "フィルム、あと三枚。"
   }
  ]
 }
