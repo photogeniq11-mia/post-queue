@@ -57,6 +57,11 @@ def publish(folder, post):
     ai = "true" if post.get("ai_label", True) else "false"
     cap = post.get("caption", "")
     kind, media = post["type"], post["media"]
+    if kind == "story":  # 写真（又は動画）1つをストーリーズだけに出す（キャプションは出ない）
+        key = "video_url" if media[0].lower().endswith((".mp4", ".mov")) else "image_url"
+        cid = api("POST", f"{UID}/media", {"media_type": "STORIES", key: url_of(folder, media[0])})["id"]
+        wait_ready(cid, 600 if key == "video_url" else 120)
+        return api("POST", f"{UID}/media_publish", {"creation_id": cid}).get("id", ""), "", None
     if kind == "reel":
         cid = api("POST", f"{UID}/media", {"media_type": "REELS", "video_url": url_of(folder, media[0]),
                                             "caption": cap, "share_to_feed": "true", "is_ai_generated": ai})["id"]
@@ -151,7 +156,7 @@ def main():
             mid, link, story = publish(d.name, post)
             if story is not None:
                 rec["story"] = story
-            if time.time() - START < 15 * 60:  # 時間切れで記録を残せず二重投稿になるのを防ぐ
+            if post["type"] != "story" and time.time() - START < 15 * 60:  # 時間切れで記録を残せず二重投稿になるのを防ぐ
                 th = threads_post.send(post, [url_of(d.name, m) for m in post["media"]])
                 if th is not None:
                     rec["threads"] = th

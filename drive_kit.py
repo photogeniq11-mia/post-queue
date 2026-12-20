@@ -238,12 +238,12 @@ def sheet_rows(ins):
     new_days = set()  # queue／done に新作（再投稿でないもの）がある日
     def add(state, d, name):
         when = datetime.datetime.fromisoformat(d.get("when", "1970-01-01T00:00:00+09:00")).astimezone(JST)
-        m = re.match(r"\d{8}-\d{4}-([a-z]+)-(reel|feed)", name)
+        m = re.match(r"\d{8}-\d{4}-([a-z]+)-(reel|feed|story|carousel)", name)
         who = m[1] if m else ""
-        typ = {"reel": "リール", "carousel": "フィード", "image": "フィード"}.get(d.get("type", ""), d.get("type", ""))
+        typ = {"reel": "リール", "carousel": "フィード", "image": "フィード", "story": "ストーリー"}.get(d.get("type", ""), d.get("type", ""))
         # 印がなくても、19:00 のフィードは再投稿とみなす
         repost = d.get("repost") is True or (typ == "フィード" and f"{when:%H:%M}" == "19:00")
-        if not repost and not state.startswith("❌"):
+        if not repost and typ != "ストーリー" and not state.startswith("❌"):
             new_days.add(when.date())
         cap = (d.get("caption") or "").split("\n\n#")[0].replace("\n", " ")
         rec = ins.get("posts", {}).get(name, {}) if state.startswith("✅") else {}

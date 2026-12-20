@@ -44,7 +44,7 @@ def is_repost(d):
 
 
 def kind_of(name, d):
-    t = "リール" if d.get("type") == "reel" else "フィード"
+    t = {"reel": "リール", "story": "ストーリー"}.get(d.get("type"), "フィード")
     m = re.match(r"\d{8}-\d{4}-([a-z]+)-", name)
     return f"{m[1] if m else '?'} の{t}{'（再投稿）' if is_repost(d) else ''}"
 
@@ -66,7 +66,7 @@ def check_today(now):
 
 def check_stock(now):
     """明日から、新作の予約が切れ目なく続く日数"""
-    days = {when_of(d).date() for _, d in load_posts("queue") if not is_repost(d)}
+    days = {when_of(d).date() for _, d in load_posts("queue") if not is_repost(d) and d.get("type") != "story"}
     n, day = 0, now.date() + datetime.timedelta(days=1)
     while day in days:
         n, day = n + 1, day + datetime.timedelta(days=1)
