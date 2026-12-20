@@ -2083,6 +2083,24 @@
    "prompt": "grand ballroom of a luxury ocean liner, polished wooden dance floor, gold columns, crystal chandeliers, ocean night view through tall windows",
    "group": "室内",
    "line": "今夜は、海の上の舞踏会"
+  },
+  {
+   "name": "海が見える大きな窓辺（ホテルの内湯）",
+   "prompt": "bright hotel bathing room with a large dark-framed window overlooking the sea, wide stone window ledge, pale turquoise bath water below",
+   "group": "室内",
+   "line": "窓の向こうは、ずっと海"
+  },
+  {
+   "name": "淡いグレーの塗り壁",
+   "prompt": "plain pale gray textured plaster wall, soft diffused daylight",
+   "group": "室内",
+   "line": "しずかな壁の前で"
+  },
+  {
+   "name": "ゲーミングチェアのある配信部屋",
+   "prompt": "cozy streaming room with a black gaming chair, a large monitor glowing behind her, white vertical blinds with daylight",
+   "group": "室内",
+   "line": "今日はおうちでゲームの日"
   }
  ]
 }

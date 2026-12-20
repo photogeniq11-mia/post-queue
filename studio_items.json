@@ -4198,6 +4198,18 @@
    {
     "name": "サイケ：ネオンのストライプのミニワンピ",
     "prompt": "mini dress with wavy neon stripes in pink, orange, yellow, green and blue, puff sleeves, modest neckline, opaque fabric, colorful platform boots"
+   },
+   {
+    "name": "ベージュのレース縁どりブラセット（下着風）",
+    "prompt": "soft beige triangle bralette with delicate lace trim and matching low bottoms, lingerie-style set, opaque lined fabric"
+   },
+   {
+    "name": "ティールのビキニ（白と編み込みのホルター紐）",
+    "prompt": "muted teal triangle bikini with braided teal and white halter straps, opaque fabric"
+   },
+   {
+    "name": "水色のフリルバンドー＋白いドットのショーパン",
+    "prompt": "light blue ruffled bandeau top with white lace frills and tiny red heart buttons, white puffy high-waist shorts with navy polka dots, opaque fabric"
    }
   ],
   "light": [
@@ -4564,6 +4576,10 @@
    {
     "name": "シャンデリアの金のきらめき",
     "prompt": "warm golden light from crystal chandeliers, sparkling highlights and glints, rich luxurious glow on her skin"
+   },
+   {
+    "name": "白く飛んだ窓の逆光（ハイキー）",
+    "prompt": "bright high-key backlight from a large window, airy overexposed background, soft luminous skin"
    }
   ],
   "pose": [
@@ -6986,6 +7002,18 @@
    {
     "name": "カメラを胸の前で両手で持つ",
     "prompt": "standing still, holding the film camera with both hands at chest height, cool direct gaze at the camera"
+   },
+   {
+    "name": "窓辺の段に座って片手をつく",
+    "prompt": "sitting sideways on a wide window ledge, one hand resting on the ledge behind her, knees together, calm gaze at the camera"
+   },
+   {
+    "name": "壁にもたれて片腕を頭にのせる",
+    "prompt": "leaning back against a wall with one forearm resting on top of her head, steady direct gaze"
+   },
+   {
+    "name": "椅子で両手を上げて髪をまとめる",
+    "prompt": "sitting on a chair with both hands raised behind her head, tying her hair up with a scrunchie"
    }
   ],
   "cam": [
