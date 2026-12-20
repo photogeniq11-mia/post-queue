@@ -3902,6 +3902,22 @@
    {
     "name": "青い迷彩柄のビキニ",
     "prompt": "light blue and navy camouflage print triangle bikini, opaque fabric"
+   },
+   {
+    "name": "デニムキャミ（ウッドビーズの肩ひも）＋生成りのカーディガン",
+    "prompt": "dark denim camisole with a frayed raw top edge and colorful wooden bead straps, loose cream knit cardigan worn open, delicate silver pendant necklace"
+   },
+   {
+    "name": "黒レースの半袖クロップトップ＋ベージュのパンツ",
+    "prompt": "black lace cap-sleeve cropped top with a sweetheart neckline and full opaque black lining, beige high-waist trousers"
+   },
+   {
+    "name": "クリームのレースブラレット＋ショーツ（下着風）",
+    "prompt": "cream lace bralette with matching high-waist bottoms, lingerie-style loungewear set, opaque lined fabric"
+   },
+   {
+    "name": "赤・黄・水色の波ボーダーのビキニ",
+    "prompt": "triangle string bikini with wavy red, yellow, sky blue and white horizontal stripes, white strings, opaque fabric"
    }
   ],
   "light": [
@@ -4232,6 +4248,14 @@
    {
     "name": "きらめく海の真昼の日差し",
     "prompt": "bright midday sun sparkling on the sea, glittering water highlights, clear blue sky"
+   },
+   {
+    "name": "ベッドに差しこむ金色の朝日",
+    "prompt": "warm golden morning sunlight streaming onto white bedsheets, soft glow on her skin"
+   },
+   {
+    "name": "夜のフラッシュ自撮り",
+    "prompt": "direct phone flash at night, glowing skin, dark background with colorful bokeh lights"
    }
   ],
   "pose": [
@@ -6498,6 +6522,14 @@
    {
     "name": "砂浜にうつぶせで海をながめる",
     "prompt": "lying on her stomach on the sand propped up on her elbows, gazing out at the sea"
+   },
+   {
+    "name": "自撮り風に腕をのばして首をかしげる",
+    "prompt": "selfie-style shot, one arm reaching toward the camera, head tilted, soft gaze into the lens"
+   },
+   {
+    "name": "白い掛け布団を頭からかぶって座る",
+    "prompt": "sitting on a bed with a big white duvet draped over her head and shoulders, holding its edges with both hands, playful smile"
    }
   ],
   "cam": [

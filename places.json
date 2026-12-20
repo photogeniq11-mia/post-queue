@@ -1891,6 +1891,24 @@
    "prompt": "sunny snowy field with soft snow mounds, white birch trees in the background, clear winter day",
    "group": "変わった場所",
    "line": "雪がまぶしい。ちょっとだけ寒い"
+  },
+  {
+   "name": "倉庫型スーパーの通路",
+   "prompt": "wide aisle of a big warehouse store with tall orange steel racks stacked with boxes, bright ceiling lights, a shopping cart nearby",
+   "group": "変わった場所",
+   "line": "まとめ買いの日。カートがすぐいっぱい"
+  },
+  {
+   "name": "高層ビルが見える屋内プール",
+   "prompt": "indoor pool with tall dark-framed windows overlooking a hazy city skyline, pale stone deck, blue tiled water, soft daylight",
+   "group": "海・プール",
+   "line": "街を見ながら、ひと泳ぎ"
+  },
+  {
+   "name": "夜のビーチ（遠くの街の灯り）",
+   "prompt": "sandy beach at night, dark sky, trees with warm and purple lights along the shore, distant city lights across the bay",
+   "group": "海・プール",
+   "line": "夜の海風が、ちょうどいい"
   }
  ]
 }
