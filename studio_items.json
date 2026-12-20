@@ -4017,31 +4017,31 @@
    },
    {
     "name": "サイケ：70年代スワール柄のミニワンピ",
-    "prompt": "1970s psychedelic swirl print mini dress in hot pink, orange and purple, long flared sleeves, modest neckline, opaque fabric"
+    "prompt": "1970s psychedelic swirl print mini dress in a riot of many vivid colors (hot pink, orange, yellow, lime green, turquoise, electric blue and purple), long flared sleeves, modest neckline, opaque fabric, rainbow beaded necklaces"
    },
    {
     "name": "サイケ：タイダイT＋デニムショーパン",
-    "prompt": "oversized rainbow tie-dye t-shirt, light denim shorts, chunky platform sneakers, opaque fabric"
+    "prompt": "oversized full-spectrum rainbow spiral tie-dye t-shirt in red, orange, yellow, green, blue and violet, light denim shorts with colorful patches, rainbow platform sneakers, opaque fabric"
    },
    {
     "name": "サイケ：アシッド柄ブルゾン＋黒スキニー",
-    "prompt": "neon acid-print bomber jacket in lime green and magenta over a black crop top that fully covers her chest, black skinny jeans, chunky sneakers"
+    "prompt": "neon acid-print bomber jacket in lime green, magenta, electric blue, orange and yellow over a hot pink top that fully covers her chest, purple flared jeans, multicolored chunky sneakers"
    },
    {
     "name": "サイケ：ホログラムのプリーツミニ＋ふわふわカーデ",
-    "prompt": "iridescent holographic pleated mini skirt, fuzzy lilac cropped cardigan fully buttoned, white platform sneakers"
+    "prompt": "iridescent rainbow holographic pleated mini skirt, fuzzy color-block cropped cardigan in pink, yellow, mint, sky blue and lilac fully buttoned, colorful platform sneakers"
    },
    {
     "name": "サイケ：マーブル柄シャツ＋フレアパンツ",
-    "prompt": "liquid marble print satin shirt in teal, violet and orange, buttoned up, high-waisted flared trousers"
+    "prompt": "liquid marble print satin shirt swirling with teal, violet, orange, magenta and gold, buttoned up, high-waisted flared trousers in bright orange"
    },
    {
     "name": "サイケ：ゆがんだチェッカー柄のセットアップ",
-    "prompt": "warped checkerboard print co-ord set, cropped shirt buttoned up and wide-leg pants in pink and mint green"
+    "prompt": "warped checkerboard print co-ord set in pink, mint green, yellow, orange and lavender, cropped shirt buttoned up and wide-leg pants"
    },
    {
     "name": "サイケ：フラワーパワーのワンピ＋カラフルなファーコート",
-    "prompt": "retro flower power print midi dress with opaque lining, colorful faux fur coat in pink and orange"
+    "prompt": "retro flower power print midi dress in a riot of many vivid colors (hot pink, orange, yellow, lime green, turquoise, electric blue and purple) with opaque lining, multicolored rainbow-striped faux fur coat"
    },
    {
     "name": "カウガール：デニムシャツ＋ジーンズ",
@@ -4450,6 +4450,154 @@
    {
     "name": "クロームブラックの編み上げ",
     "prompt": "glossy chrome black metallic lace-up bikini top with crossed cords at the front and a lace-up side bottom, opaque fabric"
+   },
+   {
+    "name": "黒のフォックスファー襟のロングコート",
+    "prompt": "black floor-length wool coat with a huge black faux fox fur collar, black turtleneck, black slim trousers, pointed heeled boots"
+   },
+   {
+    "name": "白のファーのロングコート＋黒のタートル",
+    "prompt": "long ivory faux fur coat, black turtleneck knit dress, black knee-high stiletto boots"
+   },
+   {
+    "name": "シルバーフォックスのロングコート",
+    "prompt": "long silver-grey faux fox fur coat worn closed, charcoal knit dress, silver earrings"
+   },
+   {
+    "name": "黒レザーのロングコート（ファー襟・ファー袖）",
+    "prompt": "long black leather trench coat with oversized black faux fur collar and fur cuffs, belted at the waist, black thigh-high boots over black trousers"
+   },
+   {
+    "name": "キャメルのロングコート＋ファーのストール",
+    "prompt": "long camel wool coat with a voluminous cream faux fur stole draped over her shoulders, black turtleneck, black leather pants"
+   },
+   {
+    "name": "ボルドーのベルベットのロングコート（黒ファー）",
+    "prompt": "long deep burgundy velvet coat with black faux fur trim on the collar and hem, black turtleneck, black heeled boots"
+   },
+   {
+    "name": "アイスブルーのファーのロングコート",
+    "prompt": "long pale ice-blue faux fur coat, white turtleneck, white slim trousers, silver heeled boots"
+   },
+   {
+    "name": "黒のファーのロングコートを肩がけ＋オールブラック",
+    "prompt": "long black shaggy faux fur coat draped over her shoulders, fitted black turtleneck, black leather trousers, sunglasses pushed up on her head"
+   },
+   {
+    "name": "サイケ：虹色パッチワークのワンピ",
+    "prompt": "patchwork mini dress made of bright patches in every color of the rainbow, long sleeves, modest neckline, opaque fabric, colorful tights"
+   },
+   {
+    "name": "サイケ：万華鏡柄のシャツワンピ",
+    "prompt": "kaleidoscope print shirt dress in hot pink, turquoise, yellow, orange and violet, buttoned up, wide multicolor belt"
+   },
+   {
+    "name": "サイケ：ペイズリーのセットアップ＋カラフル小物",
+    "prompt": "bold multicolor paisley print co-ord set in orange, magenta, teal, lime and purple, rainbow round sunglasses, stacks of colorful bangles"
+   },
+   {
+    "name": "サイケ：グラデーションのニット＋カラーデニム",
+    "prompt": "oversized rainbow gradient knit sweater fading from red through yellow and green to blue and purple, bright yellow flared jeans"
+   },
+   {
+    "name": "サイケ：ネオンのストライプのミニワンピ",
+    "prompt": "mini dress with wavy neon stripes in pink, orange, yellow, green and blue, puff sleeves, modest neckline, opaque fabric, colorful platform boots"
+   },
+   {
+    "name": "ペイズリーのスポーティ",
+    "prompt": "navy and gold paisley print sporty scoop-neck bikini, opaque fabric"
+   },
+   {
+    "name": "銀の二本ひも（花の刺しゅう）",
+    "prompt": "shiny silver metallic bikini with delicate double side straps on the hips, with tonal floral embroidery, fully lined, opaque fabric"
+   },
+   {
+    "name": "オレンジのチェーンひも",
+    "prompt": "orange triangle bikini with thin gold chain straps, opaque fabric"
+   },
+   {
+    "name": "セージの二本ひも",
+    "prompt": "muted sage green bikini with delicate double side straps on the hips, opaque fabric"
+   },
+   {
+    "name": "シルバーの編み上げサイドのビキニ",
+    "prompt": "shiny silver metallic bikini with lace-up sides, minimal coverage"
+   },
+   {
+    "name": "黒×白のスポーティ（ベロア）",
+    "prompt": "black sporty scoop-neck bikini, with white contrast trim edging along every edge, velvet fabric, opaque fabric"
+   },
+   {
+    "name": "黒×金のホルター（パール）",
+    "prompt": "black halter neck bikini, tied behind the neck, with thin gold trim along every edge, decorated with small pearls, opaque fabric"
+   },
+   {
+    "name": "白×黒の編み上げ（ラメ）",
+    "prompt": "white lace-up bikini top with crossed cords at the front and a lace-up side bottom, with black contrast trim edging along every edge, shimmering lurex fabric, opaque fabric"
+   },
+   {
+    "name": "メタリックパープルの前結び",
+    "prompt": "metallic purple front-tie bikini top with a side-tie bottom, opaque fabric"
+   },
+   {
+    "name": "紺×黄のハイウエスト",
+    "prompt": "navy blue bikini top and high-waisted bikini bottom, with bright yellow contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "白×紺のボタニカルのハイネック",
+    "prompt": "white with navy blue botanical leaf print high-neck bikini top and matching bottoms, opaque fabric"
+   },
+   {
+    "name": "白×紺のボタニカルのワイヤー入り",
+    "prompt": "white with navy blue botanical leaf print underwire balconette bikini, opaque fabric"
+   },
+   {
+    "name": "レオパードのブラジリアン",
+    "prompt": "leopard print small triangle bikini top with a brazilian-cut tie-side bottom, opaque fabric"
+   },
+   {
+    "name": "白×紺のボタニカルのホルター",
+    "prompt": "white with navy blue botanical leaf print halter neck bikini, tied behind the neck, opaque fabric"
+   },
+   {
+    "name": "白×紺のギャザーのホルター",
+    "prompt": "white ruched halter triangle bikini with a high-cut bottom, with navy blue contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "白×黒のウエスト巻きひも（フリンジ）",
+    "prompt": "white triangle bikini with long straps wrapped and crossed around her waist, with black contrast trim edging along every edge, fringe trim, opaque fabric"
+   },
+   {
+    "name": "白×紺のクロスストラップ",
+    "prompt": "white criss-cross strappy bikini, with navy blue contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "黒地に桜の背中見せ",
+    "prompt": "black with pale pink cherry blossom print bikini with thin straps crisscrossing over her open back, opaque fabric"
+   },
+   {
+    "name": "白×紺のボタニカルのフリル",
+    "prompt": "white with navy blue botanical leaf print ruffle bikini, opaque fabric"
+   },
+   {
+    "name": "タータンのひも",
+    "prompt": "green and navy tartan plaid thin string bikini, side-tie bottom, opaque fabric"
+   },
+   {
+    "name": "黄のリング付き",
+    "prompt": "sunshine yellow bikini with gold ring details, opaque fabric"
+   },
+   {
+    "name": "エメラルドのウエスト巻きひも（レース）",
+    "prompt": "emerald green triangle bikini with long straps wrapped and crossed around her waist, lace with opaque lining, opaque fabric"
+   },
+   {
+    "name": "セージのフロントひねり",
+    "prompt": "muted sage green twist-front bikini top with a high-cut bottom, opaque fabric"
+   },
+   {
+    "name": "タイダイのブラジリアン（シャーリング）",
+    "prompt": "pastel tie-dye small triangle bikini top with a brazilian-cut tie-side bottom, smocked shirred fabric, opaque fabric"
    }
   ],
   "light": [
@@ -4791,7 +4939,7 @@
    },
    {
     "name": "サイケなネオンの色光",
-    "prompt": "vivid magenta and cyan neon gel lighting, colorful psychedelic color grading, saturated hues"
+    "prompt": "multicolor neon gel lighting in magenta, cyan, yellow, orange and violet, colorful psychedelic color grading, highly saturated rainbow hues"
    },
    {
     "name": "虹色のプリズム光",
