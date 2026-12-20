@@ -3890,6 +3890,18 @@
    {
     "name": "曼荼羅柄のビキニ＋麦わらのカウボーイハット",
     "prompt": "yellow and mauve mandala print string bikini, straw cowboy hat, thin gold bangle, opaque fabric"
+   },
+   {
+    "name": "ラベンダーのホルタービキニ",
+    "prompt": "lavender triangle halter bikini with thin side-tie strings, smooth opaque fabric"
+   },
+   {
+    "name": "黒ビキニ（ピンクの紐）＋白いスノーブーツ",
+    "prompt": "black triangle bikini with hot pink halter and side-tie strings, chunky white snow boots, white knit mittens, opaque fabric"
+   },
+   {
+    "name": "青い迷彩柄のビキニ",
+    "prompt": "light blue and navy camouflage print triangle bikini, opaque fabric"
    }
   ],
   "light": [
@@ -4212,6 +4224,14 @@
    {
     "name": "モノクロ（白黒フィルム）",
     "prompt": "black and white photograph, soft film grain, gentle contrast"
+   },
+   {
+    "name": "雪の照り返しの冬の日差し",
+    "prompt": "bright winter sunlight reflecting off white snow, crisp clear shadows, luminous skin"
+   },
+   {
+    "name": "きらめく海の真昼の日差し",
+    "prompt": "bright midday sun sparkling on the sea, glittering water highlights, clear blue sky"
    }
   ],
   "pose": [
@@ -6466,6 +6486,18 @@
    {
     "name": "前髪が目にかかって首をかしげる（寄り）",
     "prompt": "close-up, bangs falling softly over one eye, head tilted, calm gaze into the camera"
+   },
+   {
+    "name": "椅子に座って両手で肩ひもをつまむ",
+    "prompt": "sitting on a chair facing the camera, lightly pinching both shoulder straps with her fingers, big bright laugh"
+   },
+   {
+    "name": "雪にひざをついて目を伏せる",
+    "prompt": "kneeling in the snow with one hand resting behind her, eyes cast down with a shy smile"
+   },
+   {
+    "name": "砂浜にうつぶせで海をながめる",
+    "prompt": "lying on her stomach on the sand propped up on her elbows, gazing out at the sea"
    }
   ],
   "cam": [

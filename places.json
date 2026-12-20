@@ -1879,6 +1879,18 @@
    "prompt": "summer grove of green trees under a clear blue sky, soft breeze, dappled sunlight",
    "group": "街",
    "line": "風が気持ちいい日"
+  },
+  {
+   "name": "白い壁の会議室（ブラインドの窓）",
+   "prompt": "plain office meeting room with white walls, a window with white blinds, gray carpet, a black office chair, bright even daylight",
+   "group": "室内",
+   "line": "今日は、ちょっとだけ撮影会"
+  },
+  {
+   "name": "晴れた雪原と白樺の林",
+   "prompt": "sunny snowy field with soft snow mounds, white birch trees in the background, clear winter day",
+   "group": "変わった場所",
+   "line": "雪がまぶしい。ちょっとだけ寒い"
   }
  ]
 }
