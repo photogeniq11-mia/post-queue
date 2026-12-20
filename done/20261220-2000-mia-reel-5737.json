@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-20T20:00:00+09:00",
+  "folder": "20261220-2000-mia-reel-5737",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2026-12-20T20:00:00+09:00",
   "caption": "いつもの店員さん、lei さんっていうらしい☕ 名前を聞くだけで、1週間通った。\n\n#mia_tokyo #フリーランス #東京 #AIモデル",
-  "ai_label": true,
-  "story": true,
   "tags": {
     "場所": "カフェのテラス席",
     "服": "キャメルのスーツ＋白T",
@@ -15,5 +11,18 @@
     "表情": "やわらかい笑顔",
     "アングル": "斜め45度",
     "テロップ": "いつもの店員さん、\nlei さんっていうらしい"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "17886015834631402"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "17963779476015272",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhKwDjJBZzP"
+  },
+  "ok": true,
+  "media_id": "18101477093132241",
+  "permalink": "https://www.instagram.com/reel/DhKv7ZqNiD6/",
+  "posted_at": "2026-12-20T11:03:31.453708+00:00"
 }
