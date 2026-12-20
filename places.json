@@ -2053,6 +2053,36 @@
    "prompt": "old-fashioned Japanese kissaten cafe by the window, wooden booths, a cup of coffee and a roll of film on the table",
    "group": "室内",
    "line": "フィルム、あと三枚。"
+  },
+  {
+   "name": "オペラハウスのボックス席",
+   "prompt": "private box seat in a grand opera house, red velvet chairs, gilded balconies and a huge crystal chandelier, the stage glowing below",
+   "group": "室内",
+   "line": "幕が上がる前の、この静けさが好き"
+  },
+  {
+   "name": "アールデコの豪華なホテルロビー",
+   "prompt": "opulent art deco hotel lobby, black marble floor, gold geometric details, tall mirrored columns, glowing brass lamps",
+   "group": "室内",
+   "line": "待ち合わせは、ここで"
+  },
+  {
+   "name": "金の装飾のサロン",
+   "prompt": "lavish baroque salon with gold leaf moldings, silk damask walls, antique gilded furniture, crystal candelabras",
+   "group": "室内",
+   "line": "金色の部屋。少しだけ背のびして"
+  },
+  {
+   "name": "キャンドルの灯る夜のガラス温室",
+   "prompt": "victorian glass conservatory at night filled with hundreds of candles, lush palms and white orchids",
+   "group": "室内",
+   "line": "キャンドルの灯り、きりがないくらい"
+  },
+  {
+   "name": "豪華客船のボールルーム",
+   "prompt": "grand ballroom of a luxury ocean liner, polished wooden dance floor, gold columns, crystal chandeliers, ocean night view through tall windows",
+   "group": "室内",
+   "line": "今夜は、海の上の舞踏会"
   }
  ]
 }
