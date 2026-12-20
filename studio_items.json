@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": {
   "outfit": [
    {
@@ -3918,6 +3918,358 @@
    {
     "name": "赤・黄・水色の波ボーダーのビキニ",
     "prompt": "triangle string bikini with wavy red, yellow, sky blue and white horizontal stripes, white strings, opaque fabric"
+   },
+   {
+    "name": "ブロケードのジャケット＋黒スラックス",
+    "prompt": "cropped gold and ivory floral brocade jacket buttoned over a fitted black top, black slim trousers, opaque fabric"
+   },
+   {
+    "name": "オーカーイエローのニット＋グレーのミディ",
+    "prompt": "ochre yellow fine-gauge crew-neck knit sweater, charcoal gray wool midi skirt, opaque fabric"
+   },
+   {
+    "name": "チョコのノーカラー・ショートコート＋デニム",
+    "prompt": "compact cropped collarless chocolate brown wool coat with a fitted shape over a cream knit top, straight blue jeans"
+   },
+   {
+    "name": "ファンネルネックのレザージャケット＋ざっくりニット",
+    "prompt": "black leather jacket with a high funnel neck, dropped shoulders and a drawstring waist over a chunky cream knit sweater, black straight trousers"
+   },
+   {
+    "name": "コンパクトなショートダウン＋ウールミニ",
+    "prompt": "fitted cropped glossy black puffer jacket with a compact shape over a gray knit top, charcoal wool mini skirt, black knee-high boots"
+   },
+   {
+    "name": "ロイヤルパープルのサテンジャカード＋黒ワイドパンツ",
+    "prompt": "royal purple satin jacquard blouse with a soft bow at the neck, buttoned up, black tailored wide-leg trousers, opaque fabric"
+   },
+   {
+    "name": "ファー襟のツイードコート＋黒ニットワンピ",
+    "prompt": "long gray tweed coat with a fluffy faux fur collar and cuffs over a fitted black knit midi dress"
+   },
+   {
+    "name": "リブニット＋ダブルウエストのワイドパンツ",
+    "prompt": "fitted ivory ribbed knit top tucked into high-waisted gray wide-leg trousers with a double waistband, office casual style"
+   },
+   {
+    "name": "シャギーニット＋コーデュロイパンツ",
+    "prompt": "fluffy shaggy brushed moss green knit sweater, brown corduroy straight trousers"
+   },
+   {
+    "name": "赤のレースブラウス＋黒サテンのミディ",
+    "prompt": "deep red lace long-sleeve high-neck blouse with an opaque red lining, black satin midi skirt"
+   },
+   {
+    "name": "エスプレッソのワントーン（コート＋タートル）",
+    "prompt": "espresso brown fine knit turtleneck and matching brown wide-leg trousers under a long espresso brown wool coat, tonal outfit"
+   },
+   {
+    "name": "80年代風のスキージャケット",
+    "prompt": "retro 80s style white puffer ski jacket with color-block stripes zipped up to the chin, fitted black ski pants, white knit headband"
+   },
+   {
+    "name": "ブローチ付きの紺カーデ＋プリーツミディ",
+    "prompt": "fitted navy cardigan buttoned up with a sparkling vintage-style brooch at the chest, cream pleated midi skirt"
+   },
+   {
+    "name": "クリームのレトロなハイウエストビキニ（金ボタン）",
+    "prompt": "cream retro balconette bikini top and high-waisted bikini bottoms with small gold buttons, fully lined opaque fabric"
+   },
+   {
+    "name": "黒ビキニ＋アイボリーのかぎ編みロングカバーアップ",
+    "prompt": "black triangle bikini, fully lined, under a long ivory crochet cover-up dress, resort style"
+   },
+   {
+    "name": "白いコックコート（charlotte）",
+    "prompt": "white double-breasted chef coat fully buttoned and closed up to the neck with a mandarin collar, nothing visible underneath, sleeves rolled to the elbow, slim black trousers"
+   },
+   {
+    "name": "リネンのエプロン＋白ブラウス",
+    "prompt": "white cotton blouse with a high round crew neckline and no buttons at the front, sleeves rolled up, natural beige linen bib apron covering the chest, tied at the waist, light blue jeans"
+   },
+   {
+    "name": "花柄ワンピ＋白エプロン",
+    "prompt": "light floral print midi sundress with thin straps under a white cotton apron"
+   },
+   {
+    "name": "ボーダーのバスクシャツ＋ビストロエプロン",
+    "prompt": "navy and white breton striped long-sleeve top, dark denim, short navy bistro apron tied at the waist"
+   },
+   {
+    "name": "青ストライプのシャツ（袖まくり）＋クリームのパンツ",
+    "prompt": "blue and white striped button-up shirt buttoned up to the collarbone and tucked in, sleeves rolled up, cream high-waisted trousers"
+   },
+   {
+    "name": "マルシェのトレンチ＋白T＋デニム",
+    "prompt": "beige trench coat worn open over a plain white t-shirt, straight blue jeans, white sneakers"
+   },
+   {
+    "name": "巫女装束（白衣＋緋袴）",
+    "prompt": "traditional Japanese shrine maiden miko outfit, white kimono top with wide sleeves, bright red pleated hakama trousers, white tabi socks, wooden zori sandals, long hair tied low with a white paper ribbon, worn properly and fully closed, chest fully covered"
+   },
+   {
+    "name": "巫女の神楽装束（千早）",
+    "prompt": "shrine maiden kagura dance costume, opaque white chihaya over-robe with a delicate green pine print over a white kimono top, red pleated hakama, small gold floral headdress with dangling ornaments, worn properly and fully closed, chest fully covered"
+   },
+   {
+    "name": "巫女装束＋白の羽織（冬）",
+    "prompt": "miko outfit with a white kimono top and red pleated hakama under a thick padded white haori jacket, white tabi socks, worn properly and fully closed, chest fully covered"
+   },
+   {
+    "name": "サイケ：70年代スワール柄のミニワンピ",
+    "prompt": "1970s psychedelic swirl print mini dress in hot pink, orange and purple, long flared sleeves, modest neckline, opaque fabric"
+   },
+   {
+    "name": "サイケ：タイダイT＋デニムショーパン",
+    "prompt": "oversized rainbow tie-dye t-shirt, light denim shorts, chunky platform sneakers, opaque fabric"
+   },
+   {
+    "name": "サイケ：アシッド柄ブルゾン＋黒スキニー",
+    "prompt": "neon acid-print bomber jacket in lime green and magenta over a black crop top that fully covers her chest, black skinny jeans, chunky sneakers"
+   },
+   {
+    "name": "サイケ：ホログラムのプリーツミニ＋ふわふわカーデ",
+    "prompt": "iridescent holographic pleated mini skirt, fuzzy lilac cropped cardigan fully buttoned, white platform sneakers"
+   },
+   {
+    "name": "サイケ：マーブル柄シャツ＋フレアパンツ",
+    "prompt": "liquid marble print satin shirt in teal, violet and orange, buttoned up, high-waisted flared trousers"
+   },
+   {
+    "name": "サイケ：ゆがんだチェッカー柄のセットアップ",
+    "prompt": "warped checkerboard print co-ord set, cropped shirt buttoned up and wide-leg pants in pink and mint green"
+   },
+   {
+    "name": "サイケ：フラワーパワーのワンピ＋カラフルなファーコート",
+    "prompt": "retro flower power print midi dress with opaque lining, colorful faux fur coat in pink and orange"
+   },
+   {
+    "name": "カウガール：デニムシャツ＋ジーンズ",
+    "prompt": "light denim western shirt buttoned up to the collarbone and tucked in, straight blue jeans with a brown leather belt and silver buckle, brown cowboy boots, tan cowboy hat"
+   },
+   {
+    "name": "カウガール：フリンジのスエードジャケット",
+    "prompt": "tan suede fringe jacket over a cream cotton blouse buttoned up to the collarbone, flared blue jeans, brown cowboy boots, tan cowboy hat"
+   },
+   {
+    "name": "カウガール：赤ギンガムシャツ＋デニムスカート",
+    "prompt": "red gingham western shirt buttoned up to the collarbone and tucked in, knee-length denim skirt, brown cowboy boots, straw cowboy hat"
+   },
+   {
+    "name": "ダンス：クロップパーカー＋カーゴ",
+    "prompt": "cropped black hoodie, baggy olive cargo pants, white high-top sneakers"
+   },
+   {
+    "name": "ダンス：トラックジャケット＋ジョガー",
+    "prompt": "black sports bra under a black zip-up track jacket zipped halfway, gray jogger pants, chunky sneakers"
+   },
+   {
+    "name": "ダンス：大きいT＋バイカーショーツ",
+    "prompt": "oversized plain white t-shirt knotted at the side, black biker shorts, white sneakers"
+   },
+   {
+    "name": "ゴスペル：聖歌隊のローブ",
+    "prompt": "burgundy choir robe with a gold satin stole draped over the shoulders, worn properly and fully closed"
+   },
+   {
+    "name": "ゴスペル：白のワンピース（日曜礼拝）",
+    "prompt": "elegant white midi dress with short sleeves and a modest neckline, small gold necklace"
+   },
+   {
+    "name": "ビーチバレー：スポーツビキニ（オレンジ）",
+    "prompt": "orange sporty bikini with a racerback crop top and matching bottoms, opaque fabric, sports sunglasses pushed up on her head"
+   },
+   {
+    "name": "ビーチバレー：黒×ネオンイエロー",
+    "prompt": "black sporty bikini with neon yellow trim and a wide elastic band, matching bottoms, athletic fit, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：白×赤のチーム水着",
+    "prompt": "white athletic bikini with red side panels and a small team number on the hip, sporty crop top, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：ターコイズのクロップ",
+    "prompt": "turquoise sporty crop top bikini with a zip front fully closed, matching bottoms, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：ネイビーのレーサーバック",
+    "prompt": "navy blue racerback sports bikini with white piping, matching bottoms, visor cap, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：ホットピンクのスポーツビキニ",
+    "prompt": "hot pink sporty bikini with a thick underband, matching bottoms, sweatband on her wrist, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：迷彩のスポーツビキニ",
+    "prompt": "khaki camouflage sporty bikini top with matching bottoms, athletic fit, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：パープル×ゴールド",
+    "prompt": "purple sporty bikini with gold trim, matching bottoms, gold hoop earrings, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：ライムのワンショルダー",
+    "prompt": "lime green one-shoulder sporty bikini top with matching bottoms, athletic fit, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：黒のワンピース水着（スポーツ）",
+    "prompt": "black athletic one-piece swimsuit with a high neck and a racerback, sporty cut, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：ラッシュガード（白）＋ビキニボトム",
+    "prompt": "white short-sleeve cropped rash guard fully zipped, with navy bikini bottoms, opaque fabric"
+   },
+   {
+    "name": "ビーチバレー：タンク＋ショーツ",
+    "prompt": "white athletic tank top, navy volleyball shorts, barefoot"
+   },
+   {
+    "name": "くすみブルーのブラジリアン",
+    "prompt": "dusty blue small triangle bikini top with a brazilian-cut tie-side bottom, opaque fabric"
+   },
+   {
+    "name": "水色×白のウエスト巻きひも",
+    "prompt": "light blue triangle bikini with long straps wrapped and crossed around her waist, with white contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "白×紺のボタニカルのチェーンひも（シャーリング）",
+    "prompt": "white with navy blue botanical leaf print triangle bikini with thin gold chain straps, smocked shirred fabric, opaque fabric"
+   },
+   {
+    "name": "ワインレッドのワンショルダー",
+    "prompt": "deep wine red one-shoulder bikini, opaque fabric"
+   },
+   {
+    "name": "ターコイズのひも",
+    "prompt": "turquoise thin string bikini, side-tie bottom, opaque fabric"
+   },
+   {
+    "name": "白×紺のフロントひねり（ラインストーンのひも）",
+    "prompt": "white twist-front bikini top with a high-cut bottom, with navy blue contrast trim edging along every edge, with rhinestone straps, opaque fabric"
+   },
+   {
+    "name": "レモンのリング三連",
+    "prompt": "white lemon print halter bikini with gold rings at the center and on both hips, opaque fabric"
+   },
+   {
+    "name": "白×黒の前結び",
+    "prompt": "white front-tie bikini top with a side-tie bottom, with black contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "白×紺のボタニカルの深めワイヤー",
+    "prompt": "white with navy blue botanical leaf print plunging underwire bikini top with thin double straps and a low-rise tie bottom, opaque fabric"
+   },
+   {
+    "name": "白×黒のマイクロ",
+    "prompt": "tiny white micro bikini, minimal coverage, with black contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "レインボーのリング三連（スタッズ）",
+    "prompt": "multicolor rainbow striped halter bikini with gold rings at the center and on both hips, edged with tiny gold studs, opaque fabric"
+   },
+   {
+    "name": "黒のハイレグ",
+    "prompt": "black triangle bikini top and high-cut bikini bottom that lengthens her legs, opaque fabric"
+   },
+   {
+    "name": "白×紺のボタニカルのリング三連",
+    "prompt": "white with navy blue botanical leaf print halter bikini with gold rings at the center and on both hips, opaque fabric"
+   },
+   {
+    "name": "メタリックパープルのワイヤー入り",
+    "prompt": "metallic purple underwire balconette bikini, opaque fabric"
+   },
+   {
+    "name": "クロームブラックのワイヤー入り（ビジュー）",
+    "prompt": "glossy chrome black metallic underwire balconette bikini, with small crystal embellishment at the center, opaque fabric"
+   },
+   {
+    "name": "銀の背中見せ",
+    "prompt": "shiny silver metallic bikini with thin straps crisscrossing over her open back, opaque fabric"
+   },
+   {
+    "name": "オレンジのチェーンひも（レース）",
+    "prompt": "orange triangle bikini with thin gold chain straps, lace with opaque lining, opaque fabric"
+   },
+   {
+    "name": "マゼンタのワンショルダー",
+    "prompt": "vivid magenta one-shoulder bikini, opaque fabric"
+   },
+   {
+    "name": "ボルドー×金の前結び",
+    "prompt": "burgundy front-tie bikini top with a side-tie bottom, with thin gold trim along every edge, opaque fabric"
+   },
+   {
+    "name": "紺×黄のチェーンひも",
+    "prompt": "navy blue triangle bikini with thin gold chain straps, with bright yellow contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "白×黒のリング三連",
+    "prompt": "white halter bikini with gold rings at the center and on both hips, with black contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "黒×白の前結び（リブ）",
+    "prompt": "black front-tie bikini top with a side-tie bottom, with white contrast trim edging along every edge, ribbed fabric, opaque fabric"
+   },
+   {
+    "name": "チャコールのワンショルダー",
+    "prompt": "charcoal gray one-shoulder bikini, opaque fabric"
+   },
+   {
+    "name": "黒×白のブラジリアン（リブ）",
+    "prompt": "black small triangle bikini top with a brazilian-cut tie-side bottom, with white contrast trim edging along every edge, ribbed fabric, opaque fabric"
+   },
+   {
+    "name": "水玉のリング付き",
+    "prompt": "white with navy polka dot bikini with gold ring details, opaque fabric"
+   },
+   {
+    "name": "カモフラのリング三連（シャーリング）",
+    "prompt": "olive camouflage print halter bikini with gold rings at the center and on both hips, smocked shirred fabric, opaque fabric"
+   },
+   {
+    "name": "黄×紺のバンドゥ",
+    "prompt": "bright yellow strapless bandeau bikini top with matching bottoms, with navy blue contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "チャコールのチェーンひも",
+    "prompt": "charcoal gray triangle bikini with thin gold chain straps, opaque fabric"
+   },
+   {
+    "name": "オリーブのハイレグ",
+    "prompt": "olive green triangle bikini top and high-cut bikini bottom that lengthens her legs, opaque fabric"
+   },
+   {
+    "name": "タイダイのハイレグ",
+    "prompt": "pastel tie-dye triangle bikini top and high-cut bikini bottom that lengthens her legs, opaque fabric"
+   },
+   {
+    "name": "ホログラムのハイレグ（フリンジ）",
+    "prompt": "iridescent holographic triangle bikini top and high-cut bikini bottom that lengthens her legs, fringe trim, opaque fabric"
+   },
+   {
+    "name": "白×黒のウエスト巻きひも",
+    "prompt": "white triangle bikini with long straps wrapped and crossed around her waist, with black contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "くすみブルーの編み上げ",
+    "prompt": "dusty blue lace-up bikini top with crossed cords at the front and a lace-up side bottom, opaque fabric"
+   },
+   {
+    "name": "セージのマイクロ",
+    "prompt": "tiny muted sage green micro bikini, minimal coverage, opaque fabric"
+   },
+   {
+    "name": "水色のクロスストラップ",
+    "prompt": "sky blue criss-cross strappy bikini, opaque fabric"
+   },
+   {
+    "name": "白×黒のひも",
+    "prompt": "white thin string bikini, side-tie bottom, with black contrast trim edging along every edge, opaque fabric"
+   },
+   {
+    "name": "青×オレンジの抽象柄のスポーティ",
+    "prompt": "blue, white and orange abstract print sporty scoop-neck bikini, opaque fabric"
    }
   ],
   "light": [
@@ -4256,6 +4608,18 @@
    {
     "name": "夜のフラッシュ自撮り",
     "prompt": "direct phone flash at night, glowing skin, dark background with colorful bokeh lights"
+   },
+   {
+    "name": "サイケなネオンの色光",
+    "prompt": "vivid magenta and cyan neon gel lighting, colorful psychedelic color grading, saturated hues"
+   },
+   {
+    "name": "虹色のプリズム光",
+    "prompt": "rainbow prism light flares across the frame, dreamy iridescent glow, saturated colors"
+   },
+   {
+    "name": "ブラックライトの紫",
+    "prompt": "ultraviolet blacklight purple glow, fluorescent colors glowing in the dark"
    }
   ],
   "pose": [
@@ -6530,6 +6894,130 @@
    {
     "name": "白い掛け布団を頭からかぶって座る",
     "prompt": "sitting on a bed with a big white duvet draped over her head and shoulders, holding its edges with both hands, playful smile"
+   },
+   {
+    "name": "クリームを絞る",
+    "prompt": "piping whipped cream onto a cake with a piping bag at the counter, focused, glancing up at the camera"
+   },
+   {
+    "name": "マカロンを並べる",
+    "prompt": "arranging pastel macarons on a tray at the counter, gentle smile"
+   },
+   {
+    "name": "生地をこねる（頬に粉）",
+    "prompt": "kneading dough on a floured counter, flour on her hands, a little flour on her cheek, laughing"
+   },
+   {
+    "name": "スプーンで味見",
+    "prompt": "tasting chocolate sauce from a small spoon at the counter, eyes bright"
+   },
+   {
+    "name": "鍋をかき混ぜて振り向く",
+    "prompt": "stirring a pot of soup on the stove with a wooden spoon, looking over her shoulder at the camera"
+   },
+   {
+    "name": "オーブンからタルトを出す",
+    "prompt": "taking a golden fruit tart out of the oven with oven mitts, proud smile"
+   },
+   {
+    "name": "ケーキの箱を両手で持つ",
+    "prompt": "holding a small white cake box with a ribbon in both hands in front of her, sweet smile"
+   },
+   {
+    "name": "バゲットのかごを抱えて歩く",
+    "prompt": "walking with a wicker basket of baguettes and flowers on her arm"
+   },
+   {
+    "name": "焼き菓子のお皿を差し出す",
+    "prompt": "holding out a plate of fresh madeleines toward the camera, smiling"
+   },
+   {
+    "name": "カフェオレのボウルを両手で",
+    "prompt": "sitting at a table holding a bowl of cafe au lait with both hands, elbows on the table"
+   },
+   {
+    "name": "竹ぼうきで境内を掃く",
+    "prompt": "sweeping the shrine grounds with a traditional bamboo broom, glancing at the camera"
+   },
+   {
+    "name": "お守りを両手で差し出す",
+    "prompt": "holding out a small omamori charm with both hands toward the camera, gentle smile"
+   },
+   {
+    "name": "神楽鈴を掲げて舞う",
+    "prompt": "performing a graceful kagura dance holding up a kagura bell with long colorful ribbons"
+   },
+   {
+    "name": "手を前で重ねて立つ（巫女）",
+    "prompt": "standing with hands folded neatly in front, calm upright posture, looking at the camera"
+   },
+   {
+    "name": "ピースを目元に（サイケ）",
+    "prompt": "peace sign next to her eye, playful wide grin"
+   },
+   {
+    "name": "くるっと回る（サイケ）",
+    "prompt": "spinning around playfully, hair and clothes swirling with motion"
+   },
+   {
+    "name": "カラフルなサングラスをずらす",
+    "prompt": "lowering colorful heart-shaped sunglasses to look over them at the camera, teasing smile"
+   },
+   {
+    "name": "両手を上げて踊る",
+    "prompt": "dancing with both arms raised, carefree joyful expression"
+   },
+   {
+    "name": "壁にもたれて風船ガム",
+    "prompt": "leaning against the wall blowing a pink bubble gum bubble, looking at the camera"
+   },
+   {
+    "name": "木の柵に腰かける",
+    "prompt": "sitting on a wooden ranch fence, one boot on the lower rail, smiling at the camera"
+   },
+   {
+    "name": "ハットのつばに手をかける",
+    "prompt": "one hand touching the brim of her cowboy hat, playful smile at the camera"
+   },
+   {
+    "name": "馬をなでる",
+    "prompt": "gently stroking the neck of a brown horse beside her, looking at the camera"
+   },
+   {
+    "name": "干し草に座ってりんごを持つ",
+    "prompt": "sitting on a hay bale holding a red apple, cheerful expression"
+   },
+   {
+    "name": "ダンス：ヒップホップの決めポーズ",
+    "prompt": "striking a confident hip-hop dance pose mid-move, one arm extended, knees bent, energetic"
+   },
+   {
+    "name": "ダンス：鏡の前でストレッチ",
+    "prompt": "stretching one arm overhead in front of the studio mirror, looking back at the camera"
+   },
+   {
+    "name": "ダンス：髪をなびかせてターン",
+    "prompt": "spinning in a dance turn with her long black hair swinging out"
+   },
+   {
+    "name": "ゴスペル：目を閉じて歌う",
+    "prompt": "singing with her eyes closed and one hand raised, full of joy"
+   },
+   {
+    "name": "ゴスペル：楽譜を胸に抱えて笑う",
+    "prompt": "holding a choir songbook against her chest, warm big smile"
+   },
+   {
+    "name": "ビーチバレー：ボールを片手に立つ",
+    "prompt": "holding a volleyball against her hip with one hand, confident smile"
+   },
+   {
+    "name": "ビーチバレー：サーブの構え",
+    "prompt": "about to serve a volleyball, ball tossed up above her, focused expression"
+   },
+   {
+    "name": "ビーチバレー：ハイタッチ",
+    "prompt": "raising one hand for a high five toward the camera, laughing"
    }
   ],
   "cam": [

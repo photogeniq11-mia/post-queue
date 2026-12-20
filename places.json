@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "places": [
   {
    "name": "南国のビーチ",
@@ -1909,6 +1909,114 @@
    "prompt": "sandy beach at night, dark sky, trees with warm and purple lights along the shore, distant city lights across the bay",
    "group": "海・プール",
    "line": "夜の海風が、ちょうどいい"
+  },
+  {
+   "name": "パティスリーの厨房（朝）",
+   "prompt": "small French patisserie kitchen in the morning, marble counter dusted with flour, piping bags, trays of macarons and croissants, copper pans, flour drifting in the light",
+   "group": "室内",
+   "line": "朝の厨房、粉の匂いが好きです。"
+  },
+  {
+   "name": "パティスリーのショーケースの前",
+   "prompt": "inside a cozy little pastry shop, glass display case full of colorful cakes and fruit tarts, warm lights",
+   "group": "室内",
+   "line": "今日のおすすめは、いちごのタルトです。"
+  },
+  {
+   "name": "自宅の小さなキッチン（朝）",
+   "prompt": "small bright apartment kitchen with white tiles, wooden shelves with glass jars, a pot of soup on the stove, fresh vegetables and herbs on the counter",
+   "group": "室内",
+   "line": "今日は、ポトフをことこと煮込んでいます。"
+  },
+  {
+   "name": "窓ぎわのダイニング（焼き菓子と紅茶）",
+   "prompt": "sunny dining table by the window with homemade tarts and madeleines, a teapot and cups, linen tablecloth",
+   "group": "室内",
+   "line": "焼きたてのタルト、いっしょにどうですか？"
+  },
+  {
+   "name": "朝のマルシェ",
+   "prompt": "open-air morning farmers market, stalls of fresh vegetables, fruits and flowers, wicker baskets, baguettes",
+   "group": "街",
+   "line": "朝のマルシェで、野菜とお花を。"
+  },
+  {
+   "name": "神社の境内（朝）",
+   "prompt": "quiet Japanese Shinto shrine grounds in the morning, stone lanterns, a wooden shrine hall with a thick shimenawa rope, raked gravel path, tall cedar trees",
+   "group": "街",
+   "line": "朝の境内は、空気がしんとしてます。"
+  },
+  {
+   "name": "朱の鳥居が続く参道",
+   "prompt": "stone path lined with rows of vermilion torii gates, soft daylight filtering between them",
+   "group": "街",
+   "line": "鳥居をくぐると、背すじが伸びます。"
+  },
+  {
+   "name": "神楽殿",
+   "prompt": "traditional wooden kagura dance stage at a Shinto shrine, paper lanterns, white and red curtains",
+   "group": "室内",
+   "line": "神楽の舞台に、立たせてもろてます。"
+  },
+  {
+   "name": "ネオンのゲームセンター",
+   "prompt": "retro game arcade full of colorful neon lights and glowing game machines",
+   "group": "室内",
+   "line": "ゲーセンのネオン、テンション上がるっちゃん！"
+  },
+  {
+   "name": "カラフルな壁画の裏通り",
+   "prompt": "Harajuku-style back street with a huge colorful psychedelic mural on the wall",
+   "group": "街",
+   "line": "この壁画、ずっと撮りたかったと〜。"
+  },
+  {
+   "name": "ブラックライトの部屋",
+   "prompt": "room lit by ultraviolet blacklight, glowing fluorescent posters and neon paint splashes on the walls",
+   "group": "室内",
+   "line": "ブラックライトで服が光っとるやろ？"
+  },
+  {
+   "name": "ミラーボールのレトロなラウンジ",
+   "prompt": "retro 1970s lounge with a disco mirror ball, colorful light spots scattered across the room, velvet sofas",
+   "group": "室内",
+   "line": "ミラーボールの下で、ちょっと昭和気分っちゃね。"
+  },
+  {
+   "name": "牧場の木の柵（夕方）",
+   "prompt": "rustic ranch with a wooden fence, green pasture, horses grazing in the distance, golden hour",
+   "group": "街",
+   "line": "牧場の夕方、風が気持ちいいです。"
+  },
+  {
+   "name": "赤い納屋の前",
+   "prompt": "in front of a red wooden barn with hay bales, countryside, sunny day",
+   "group": "街",
+   "line": "干し草の、いい香り。Très bien！"
+  },
+  {
+   "name": "ダンススタジオ（鏡張り）",
+   "prompt": "dance studio with a wall of mirrors, wooden floor, a ballet barre, warm overhead lights",
+   "group": "室内",
+   "line": "スタジオ貸し切りや！今日もがんばるで💪"
+  },
+  {
+   "name": "夜のストリート（ダンス）",
+   "prompt": "urban street at night with a colorful graffiti wall and neon lights, wet pavement",
+   "group": "街",
+   "line": "夜のストリートで、ちょっと踊ってきた✨"
+  },
+  {
+   "name": "教会の聖歌隊席",
+   "prompt": "inside a bright church with wooden pews and stained glass windows, a choir stand",
+   "group": "室内",
+   "line": "日曜はゴスペル。声出すと元気出るねん🙌"
+  },
+  {
+   "name": "ビーチバレーのコート（夕方）",
+   "prompt": "sandy beach volleyball court with a net, ocean behind, golden hour",
+   "group": "街",
+   "line": "ビーチバレー、また負けた〜。Next time!"
   }
  ]
 }
