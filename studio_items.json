@@ -4210,6 +4210,26 @@
    {
     "name": "水色のフリルバンドー＋白いドットのショーパン",
     "prompt": "light blue ruffled bandeau top with white lace frills and tiny red heart buttons, white puffy high-waist shorts with navy polka dots, opaque fabric"
+   },
+   {
+    "name": "ラベンダーにライムの縁どりビキニ",
+    "prompt": "pale lavender triangle bikini with thin lime green piping, opaque fabric"
+   },
+   {
+    "name": "白地にピンクの小花柄ビキニ",
+    "prompt": "white string bikini with a small pink and green floral print, side ties, opaque fabric"
+   },
+   {
+    "name": "黒のつやつやビキニ",
+    "prompt": "glossy black halter string bikini with side ties, opaque fabric"
+   },
+   {
+    "name": "プラム色のクロスホルタービキニ（金のリング）",
+    "prompt": "deep plum criss-cross halter bikini with small gold ring details, opaque fabric"
+   },
+   {
+    "name": "ブラウンのビキニ＋カーゴパンツ",
+    "prompt": "chocolate brown halter bikini top, loose brown cargo pants with side tie strings, opaque fabric"
    }
   ],
   "light": [
@@ -4580,6 +4600,10 @@
    {
     "name": "白く飛んだ窓の逆光（ハイキー）",
     "prompt": "bright high-key backlight from a large window, airy overexposed background, soft luminous skin"
+   },
+   {
+    "name": "水しぶきが光る暗いシャワーの光",
+    "prompt": "dark low-key lighting with a single warm light from above, glistening water droplets on her skin"
    }
   ],
   "pose": [
@@ -7094,6 +7118,18 @@
    {
     "name": "うつぶせで足をぱたぱた、雑誌を読む",
     "prompt": "lying on her stomach on a rug reading a magazine, feet kicking up behind her, happy"
+   },
+   {
+    "name": "少し前かがみで首をかしげ、片手を胸もとに",
+    "prompt": "standing and leaning forward slightly with her head tilted, one hand lightly at her chest, sweet shy smile"
+   },
+   {
+    "name": "シャワーの下で濡れ髪をかき上げる",
+    "prompt": "standing under a stream of shower water, one hand running through her wet hair, calm gaze"
+   },
+   {
+    "name": "両手のひらをカメラに向けておどける",
+    "prompt": "playfully holding both palms out toward the camera, arms stretched, cheeky smile"
    }
   ],
   "cam": [
