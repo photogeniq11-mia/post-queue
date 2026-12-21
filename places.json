@@ -2149,6 +2149,12 @@
    "prompt": "elegant city avenue at night lined with trees wrapped in warm champagne-gold fairy lights, autumn leaves still on the branches, tall glass office buildings with lit windows",
    "group": "街",
    "line": "金色の並木道、帰りたくないな"
+  },
+  {
+   "name": "南国の浜辺（遠くの山とヤシ並木）",
+   "prompt": "golden sand beach with turquoise water, a green volcanic headland in the distance, rows of palm trees and beach umbrellas, bright blue sky with fluffy clouds",
+   "group": "海・プール",
+   "line": "ヤシの木と青い海、夢みたい"
   }
  ]
 }

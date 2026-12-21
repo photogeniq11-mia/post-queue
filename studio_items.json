@@ -4246,6 +4246,14 @@
    {
     "name": "白の細ひもビキニ（つや肌）",
     "prompt": "small white triangle string bikini with thin halter straps, thick opaque white fabric, glossy wet-look glowing skin with water droplets"
+   },
+   {
+    "name": "グレーのツイード調クロスビキニ",
+    "prompt": "light gray tweed-textured halter bikini with a twisted criss-cross front and cutouts at the sides, opaque fabric"
+   },
+   {
+    "name": "深緑のスポーツブラ型ビキニ（白い縁どり）",
+    "prompt": "sporty dark green racerback crop bikini top and matching bottoms with white trim bands, plain without text, opaque fabric"
    }
   ],
   "light": [
@@ -7194,6 +7202,14 @@
    {
     "name": "顔を少し上げて横目で見下ろす（寄り）",
     "prompt": "close-up, chin slightly raised and head tilted back, eyes glancing down sideways at the camera, lips softly parted"
+   },
+   {
+    "name": "両手でピースしてはにかむ",
+    "prompt": "standing with a peace sign in each hand at shoulder height, shy closed-lip smile, head slightly tilted"
+   },
+   {
+    "name": "両手をあごの下にそえて首をかしげる",
+    "prompt": "both hands curled under her chin, head tilted, big bright smile at the camera"
    }
   ],
   "cam": [
