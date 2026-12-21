@@ -7154,6 +7154,18 @@
    {
     "name": "髪をなびかせて首をかしげる（寄り）",
     "prompt": "close-up, head tilted with long hair swinging across her shoulder, lips slightly parted, looking at the camera"
+   },
+   {
+    "name": "手を後ろに回して首をかしげ、にっこり",
+    "prompt": "standing with both hands tucked behind her back, head tilted to one side, big bright smile at the camera"
+   },
+   {
+    "name": "胸もとに手をそえて首をかしげる（寄り）",
+    "prompt": "close-up, one hand resting lightly at the center of her neckline, head tilted, lips slightly parted, direct gaze"
+   },
+   {
+    "name": "ベッドで片ひざを立てて後ろに手をつく",
+    "prompt": "sitting on a bed leaning back on both hands, one knee raised and both knees angled to the same side, cool direct gaze"
    }
   ],
   "cam": [
