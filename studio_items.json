@@ -4238,6 +4238,10 @@
    {
     "name": "アクアのホルタービキニ",
     "prompt": "aqua blue halter string bikini with side ties, opaque fabric"
+   },
+   {
+    "name": "ベージュのノースリーブハイネックリブニット",
+    "prompt": "fitted beige sleeveless mock-neck ribbed knit top, smooth opaque fabric"
    }
   ],
   "light": [
@@ -4620,6 +4624,18 @@
    {
     "name": "夜の部屋のフィルムフラッシュ",
     "prompt": "direct on-camera flash in a dim room at night, 35mm film grain, slightly faded colors"
+   },
+   {
+    "name": "夕方の金色の日差し（つややかな肌）",
+    "prompt": "warm golden late-afternoon sunlight, glossy glowing skin with soft highlights"
+   },
+   {
+    "name": "シャンパンゴールドのイルミネーション",
+    "prompt": "night scene lit by warm champagne-gold fairy lights in the trees, soft golden bokeh"
+   },
+   {
+    "name": "暗がりのひとすじの光（ローキー）",
+    "prompt": "dark low-key portrait, a single soft light from the side, deep black background"
    }
   ],
   "pose": [
@@ -7166,6 +7182,14 @@
    {
     "name": "ベッドで片ひざを立てて後ろに手をつく",
     "prompt": "sitting on a bed leaning back on both hands, one knee raised and both knees angled to the same side, cool direct gaze"
+   },
+   {
+    "name": "片手を腰に、片腕を体の前に回す",
+    "prompt": "standing with one hand on her hip and the other arm wrapped across her waist, body slightly turned, confident gaze"
+   },
+   {
+    "name": "顔を少し上げて横目で見下ろす（寄り）",
+    "prompt": "close-up, chin slightly raised and head tilted back, eyes glancing down sideways at the camera, lips softly parted"
    }
   ],
   "cam": [

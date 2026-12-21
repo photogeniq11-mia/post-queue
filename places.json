@@ -2137,6 +2137,18 @@
    "prompt": "weathered wooden deck in a garden, green leaves glowing behind with soft bokeh, warm afternoon sun",
    "group": "街",
    "line": "庭のデッキで、うとうと"
+  },
+  {
+   "name": "異国の宮殿のプールテラス",
+   "prompt": "sunny palace pool terrace with stone steps, red patterned floor cushions, brass lanterns, red hibiscus flowers, sparkling blue tiled pool",
+   "group": "海・プール",
+   "line": "宮殿みたいなプールで、ちょっとお姫さま気分"
+  },
+  {
+   "name": "イルミネーションの並木道（夜のオフィス街）",
+   "prompt": "elegant city avenue at night lined with trees wrapped in warm champagne-gold fairy lights, autumn leaves still on the branches, tall glass office buildings with lit windows",
+   "group": "街",
+   "line": "金色の並木道、帰りたくないな"
   }
  ]
 }
