@@ -2125,6 +2125,18 @@
    "prompt": "wet wooden deck of a jungle villa with a small infinity pool, tall tropical trees, white curtains on a pavilion",
    "group": "海・プール",
    "line": "森の中のプール、ぜいたくな朝"
+  },
+  {
+   "name": "曇り空の海とインフィニティプール",
+   "prompt": "edge of an infinity pool blending into a calm gray-blue sea, soft cloudy sky, a tropical tree at the side",
+   "group": "海・プール",
+   "line": "曇りの日の海も、好き"
+  },
+  {
+   "name": "木もれ日の庭の木のデッキ",
+   "prompt": "weathered wooden deck in a garden, green leaves glowing behind with soft bokeh, warm afternoon sun",
+   "group": "街",
+   "line": "庭のデッキで、うとうと"
   }
  ]
 }

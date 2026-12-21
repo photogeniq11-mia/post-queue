@@ -4230,6 +4230,14 @@
    {
     "name": "ブラウンのビキニ＋カーゴパンツ",
     "prompt": "chocolate brown halter bikini top, loose brown cargo pants with side tie strings, opaque fabric"
+   },
+   {
+    "name": "生成りのレース幅広ストラップのブラ（下着風）",
+    "prompt": "cream lace bralette with wide lace straps and a small front clasp, lingerie-style, opaque lined fabric"
+   },
+   {
+    "name": "アクアのホルタービキニ",
+    "prompt": "aqua blue halter string bikini with side ties, opaque fabric"
    }
   ],
   "light": [
@@ -4604,6 +4612,14 @@
    {
     "name": "水しぶきが光る暗いシャワーの光",
     "prompt": "dark low-key lighting with a single warm light from above, glistening water droplets on her skin"
+   },
+   {
+    "name": "曇り空の海辺のやわらかい光",
+    "prompt": "soft diffused light under a cloudy sky by the sea, gentle muted tones"
+   },
+   {
+    "name": "夜の部屋のフィルムフラッシュ",
+    "prompt": "direct on-camera flash in a dim room at night, 35mm film grain, slightly faded colors"
    }
   ],
   "pose": [
@@ -7130,6 +7146,14 @@
    {
     "name": "両手のひらをカメラに向けておどける",
     "prompt": "playfully holding both palms out toward the camera, arms stretched, cheeky smile"
+   },
+   {
+    "name": "木のデッキに腕をのせて頬をつける（寄り）",
+    "prompt": "close-up, lying on her side on a wooden deck with her cheek resting on her outstretched arm, dreamy gaze at the camera"
+   },
+   {
+    "name": "髪をなびかせて首をかしげる（寄り）",
+    "prompt": "close-up, head tilted with long hair swinging across her shoulder, lips slightly parted, looking at the camera"
    }
   ],
   "cam": [
