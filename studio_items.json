@@ -4254,6 +4254,18 @@
    {
     "name": "深緑のスポーツブラ型ビキニ（白い縁どり）",
     "prompt": "sporty dark green racerback crop bikini top and matching bottoms with white trim bands, plain without text, opaque fabric"
+   },
+   {
+    "name": "牛柄のホルタービキニ",
+    "prompt": "white triangle halter bikini with a black cow spot print, thin black straps, opaque fabric"
+   },
+   {
+    "name": "白黒チェックのビキニ",
+    "prompt": "black and white plaid triangle string bikini with white piping, opaque fabric"
+   },
+   {
+    "name": "水玉フリルのバンドゥビキニ（前リボン）",
+    "prompt": "white bandeau bikini with small navy polka dots, navy ruffle trim, a front tie bow, ruffled side-tie bottoms, opaque fabric"
    }
   ],
   "light": [
@@ -4648,6 +4660,10 @@
    {
     "name": "暗がりのひとすじの光（ローキー）",
     "prompt": "dark low-key portrait, a single soft light from the side, deep black background"
+   },
+   {
+    "name": "夜のプールの青い光",
+    "prompt": "dark room lit by glowing turquoise pool light from below, cool blue reflections on her skin"
    }
   ],
   "pose": [
@@ -7214,6 +7230,14 @@
    {
     "name": "プールサイドで腕を胸の下に回し、片手を腰に",
     "prompt": "standing by the pool with her body turned three-quarters, one forearm resting across her waist just under her chest, the other hand on her hip, chin lowered, confident sideways glance, wet glistening skin"
+   },
+   {
+    "name": "プールのふちに片手をついて座り、体を斜めに",
+    "prompt": "sitting on the edge of a pool with one hand on the floor behind her, body leaning to one side, legs together dipped in the water, calm gaze"
+   },
+   {
+    "name": "腰を傾けて立ち、ひもを指でつまんで首をかしげる",
+    "prompt": "standing with her hips tilted to one side, fingers lightly holding the side tie of her bikini, head tilted, sweet smile"
    }
   ],
   "cam": [

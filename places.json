@@ -2155,6 +2155,12 @@
    "prompt": "golden sand beach with turquoise water, a green volcanic headland in the distance, rows of palm trees and beach umbrellas, bright blue sky with fluffy clouds",
    "group": "海・プール",
    "line": "ヤシの木と青い海、夢みたい"
+  },
+  {
+   "name": "夜景が見える夜の室内プール",
+   "prompt": "dim indoor pool at night with glowing turquoise water, large windows showing a city skyline with lights, dark wood ceiling, long curtains",
+   "group": "海・プール",
+   "line": "夜景を見ながら、ひとりじめのプール"
   }
  ]
 }
