@@ -4286,6 +4286,18 @@
    {
     "name": "ピンクのフリルニットカーディガン＋キャミ",
     "prompt": "soft pink ruffled knit cardigan with bell sleeves and a ribbon tie, over a matching pink camisole, opaque fabric, pink ruffled shorts"
+   },
+   {
+    "name": "黒の刺繍レースのブラレット（下着風）",
+    "prompt": "black bralette with embroidered floral lace over an opaque black lining, thin straps, matching black bottoms, lingerie-style"
+   },
+   {
+    "name": "白のカットアウトマキシワンピ（蝶のチェーンベルト）",
+    "prompt": "white jersey maxi dress with knotted cutouts at the waist, thin straps, a silver butterfly chain belt, opaque white arm sleeves, opaque fabric"
+   },
+   {
+    "name": "青いモヘアの透かし編みニット＋ラベンダーのキャミ",
+    "prompt": "fluffy cornflower blue open-knit mohair sweater layered over a smooth lavender satin camisole, opaque fabric"
    }
   ],
   "light": [
@@ -4696,6 +4708,10 @@
    {
     "name": "薄暮の窓明かりとランプ",
     "prompt": "dusk blue light from large windows mixed with a warm lamp glow indoors"
+   },
+   {
+    "name": "窓辺のやわらかい逆光（白いカーテン）",
+    "prompt": "soft bright backlight from a window with sheer white curtains, gentle glow on her hair"
    }
   ],
   "pose": [
@@ -7286,6 +7302,14 @@
    {
     "name": "雨の中で髪をかき上げて横を見上げる",
     "prompt": "standing in the rain, one hand pushing back her wet hair, looking up to the side, rain drops on her skin"
+   },
+   {
+    "name": "高い位置から自撮り（見上げる）",
+    "prompt": "high-angle selfie taken from above with one arm extended, she looks up at the lens with a calm sultry gaze, floor visible below"
+   },
+   {
+    "name": "肩ごしにしずかに見る（顔と肩の寄り）",
+    "prompt": "close-up of face and shoulder, looking back over her shoulder with a cool steady gaze"
    }
   ],
   "cam": [
@@ -7634,6 +7658,10 @@
    {
     "name": "しずかにまっすぐ見つめる（少し物憂げ）",
     "prompt": "calm gentle gaze straight into the camera, relaxed soft eyes, lips lightly closed, faint wistful expression, a soft pink blush on her cheeks and around the eyes"
+   },
+   {
+    "name": "まっすぐ射抜く視線（寄り）",
+    "prompt": "intense direct gaze into the camera, lips slightly parted, rosy flushed cheeks, serious and alluring"
    }
   ]
  }

@@ -2185,6 +2185,24 @@
    "prompt": "luxury high-rise living room at dusk with floor-to-ceiling windows and city lights, an arched chrome floor lamp, white flowers in a glass vase, gray sofa",
    "group": "室内",
    "line": "夜景のリビングで、ゆっくり"
+  },
+  {
+   "name": "緑のじゅうたんの洋館の部屋",
+   "prompt": "old western-style room with a green carpet, sheer white curtains, a cream antique chair, bright window behind her",
+   "group": "室内",
+   "line": "古い洋館の、しずかな午後"
+  },
+  {
+   "name": "グレーの石タイルのモダンな玄関ホール",
+   "prompt": "modern house entrance hall with large gray stone floor tiles, white walls with black trim, a wooden door, soft daylight",
+   "group": "室内",
+   "line": "出かける前に、一枚"
+  },
+  {
+   "name": "くすんだピンクの壁とグレーの床",
+   "prompt": "plain dusty rose pink wall with a light gray carpet floor, soft even light, minimal studio",
+   "group": "室内",
+   "line": "ピンクの壁の前で"
   }
  ]
 }
