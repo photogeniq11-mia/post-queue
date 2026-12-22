@@ -4266,6 +4266,26 @@
    {
     "name": "水玉フリルのバンドゥビキニ（前リボン）",
     "prompt": "white bandeau bikini with small navy polka dots, navy ruffle trim, a front tie bow, ruffled side-tie bottoms, opaque fabric"
+   },
+   {
+    "name": "赤茶ボーダーに白いふちのビキニ",
+    "prompt": "rust red and brown striped triangle bikini with white piping and thin white straps, opaque fabric"
+   },
+   {
+    "name": "水色のひもビキニ",
+    "prompt": "pale sky blue triangle string bikini with side ties, opaque fabric"
+   },
+   {
+    "name": "紺のひもビキニ",
+    "prompt": "deep navy blue triangle string bikini with side ties, opaque fabric"
+   },
+   {
+    "name": "白にピンクラインの長袖ラッシュガード＋ビキニ",
+    "prompt": "cropped white long-sleeve zip-up rash guard with pink piping, thick opaque fabric without logos, white bikini bottoms with pink side ties"
+   },
+   {
+    "name": "ピンクのフリルニットカーディガン＋キャミ",
+    "prompt": "soft pink ruffled knit cardigan with bell sleeves and a ribbon tie, over a matching pink camisole, opaque fabric, pink ruffled shorts"
    }
   ],
   "light": [
@@ -4664,6 +4684,18 @@
    {
     "name": "夜のプールの青い光",
     "prompt": "dark room lit by glowing turquoise pool light from below, cool blue reflections on her skin"
+   },
+   {
+    "name": "真夏の日差しと水面の照り返し",
+    "prompt": "strong midsummer sunlight with bright reflections bouncing off the water onto her face"
+   },
+   {
+    "name": "雨の日のしっとりした光",
+    "prompt": "soft gray rainy-day light, glistening wet skin and hair, misty background"
+   },
+   {
+    "name": "薄暮の窓明かりとランプ",
+    "prompt": "dusk blue light from large windows mixed with a warm lamp glow indoors"
    }
   ],
   "pose": [
@@ -7238,6 +7270,22 @@
    {
     "name": "腰を傾けて立ち、ひもを指でつまんで首をかしげる",
     "prompt": "standing with her hips tilted to one side, fingers lightly holding the side tie of her bikini, head tilted, sweet smile"
+   },
+   {
+    "name": "プールのふちに腕をのせて頭をあずけ、片手を額に",
+    "prompt": "in the pool water resting her head on her arm along the pool edge, other hand shading her forehead, wet hair, bright smile"
+   },
+   {
+    "name": "ひじ掛け椅子で片ひざを抱えて首をかしげる",
+    "prompt": "sitting in a large armchair hugging one knee to her chest with both hands, head tilted, soft gaze"
+   },
+   {
+    "name": "ベッドで両手を後ろにつき、肩に頬をよせる",
+    "prompt": "sitting on a bed leaning back on both hands, cheek tilted against her own shoulder, dreamy gaze at the camera"
+   },
+   {
+    "name": "雨の中で髪をかき上げて横を見上げる",
+    "prompt": "standing in the rain, one hand pushing back her wet hair, looking up to the side, rain drops on her skin"
    }
   ],
   "cam": [
@@ -7582,6 +7630,10 @@
    {
     "name": "片目を閉じて微笑む（ウインク）",
     "prompt": "playful wink with one eye closed, soft closed-lip smile"
+   },
+   {
+    "name": "しずかにまっすぐ見つめる（少し物憂げ）",
+    "prompt": "calm gentle gaze straight into the camera, relaxed soft eyes, lips lightly closed, faint wistful expression, a soft pink blush on her cheeks and around the eyes"
    }
   ]
  }

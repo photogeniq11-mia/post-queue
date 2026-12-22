@@ -2161,6 +2161,30 @@
    "prompt": "dim indoor pool at night with glowing turquoise water, large windows showing a city skyline with lights, dark wood ceiling, long curtains",
    "group": "海・プール",
    "line": "夜景を見ながら、ひとりじめのプール"
+  },
+  {
+   "name": "洋館の革張りアンティークチェア",
+   "prompt": "old western-style mansion room with a carved wooden tufted brown leather armchair, heavy curtains with gold tassels, soft window light",
+   "group": "室内",
+   "line": "古い洋館で、ちょっとおすまし"
+  },
+  {
+   "name": "街を見下ろすガラス張りのテラス（木の天井と電球）",
+   "prompt": "glass-walled rooftop terrace room with a wooden ceiling and hanging warm bulbs, white bed, view over city apartment buildings, cloudy daylight",
+   "group": "室内",
+   "line": "空に近い部屋で、のんびり"
+  },
+  {
+   "name": "雨のヤシ林の浜（サーフボード）",
+   "prompt": "tropical palm grove by the beach in heavy rain, a surfboard with a hibiscus painting leaning on a palm trunk, wet sand",
+   "group": "海・プール",
+   "line": "雨の海も、わるくない"
+  },
+  {
+   "name": "夜景の見える高層階のリビング",
+   "prompt": "luxury high-rise living room at dusk with floor-to-ceiling windows and city lights, an arched chrome floor lamp, white flowers in a glass vase, gray sofa",
+   "group": "室内",
+   "line": "夜景のリビングで、ゆっくり"
   }
  ]
 }
