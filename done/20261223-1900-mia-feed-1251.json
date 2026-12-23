@@ -1,13 +1,8 @@
 {
-  "when": "2026-12-23T19:00:00+09:00",
+  "folder": "20261223-1900-mia-feed-1251",
   "type": "carousel",
-  "media": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg"
-  ],
+  "when": "2026-12-23T19:00:00+09:00",
   "caption": "いつものカフェ、何日も通ったから服がぜんぶちがう☕ お気に入りはどれ？\n\n#mia_tokyo #フリーランス #東京 #AIモデル",
-  "ai_label": true,
   "repost": true,
   "tags": {
     "場所": "カフェのテラス席",
@@ -16,5 +11,14 @@
     "光": "朝のやわらかい光",
     "表情": "やわらかい笑顔",
     "アングル": "斜め45度"
-  }
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "17901614400416876",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhSXptkkRa9"
+  },
+  "ok": true,
+  "media_id": "17920057554560312",
+  "permalink": "https://www.instagram.com/p/DhSXluTjS0m/",
+  "posted_at": "2026-12-23T10:03:55.442042+00:00"
 }
