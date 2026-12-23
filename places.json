@@ -2209,6 +2209,12 @@
    "prompt": "bright sunny poolside of a white villa with tall columns and glass doors, pale stone deck, blue water, green trees",
    "group": "海・プール",
    "line": "真っ白なヴィラで、夏休み気分"
+  },
+  {
+   "name": "濃い木目の壁と窓のある部屋",
+   "prompt": "room with dark wood paneled walls and a tall window with patterned curtains, soft natural daylight",
+   "group": "室内",
+   "line": "木の壁の部屋で、窓の光をあびて"
   }
  ]
 }

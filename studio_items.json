@@ -4314,6 +4314,22 @@
    {
     "name": "白地のハイビスカス柄ビキニ（金のリング）",
     "prompt": "white halter bikini with a pink hibiscus print, small gold rings at the straps, side ties, opaque fabric"
+   },
+   {
+    "name": "黒のゴシックなメイド風ドレス（白いフリルのえり・銀のチェーン）",
+    "prompt": "black gothic maid-inspired dress for an adult woman, white ruffled lace jabot collar, black leather belts with silver chains, wine red ribbons, layered ruffle skirt just above the knee, opaque fabric"
+   },
+   {
+    "name": "クリーム地にこげ茶の水玉のフリルブラウス",
+    "prompt": "cream blouse with dark brown polka dots and brown ruffle trim at the collar and cuffs, opaque fabric, tucked into a brown skirt"
+   },
+   {
+    "name": "白いシフォンのフリルのロングワンピ（裏地つき）",
+    "prompt": "long white chiffon dress with soft tiered ruffles and flutter sleeves, buttoned closed at the front, full opaque lining"
+   },
+   {
+    "name": "クリーム地にこげ茶の水玉のフリル三角ビキニ",
+    "prompt": "cream triangle bikini with dark brown polka dots and brown ruffle trim, halter ties, full coverage cups, opaque fabric"
    }
   ],
   "light": [
@@ -4732,6 +4748,10 @@
    {
     "name": "カーテン越しの縞の光と影",
     "prompt": "sunlight through curtains casting soft stripes of light and shadow across her and the floor, calm gray and deep green tones"
+   },
+   {
+    "name": "髪のふちが金色に光る逆光（グレー茶の無地背景）",
+    "prompt": "warm golden rim light from behind outlining her hair, plain gray-brown studio backdrop, soft muted shadows"
    }
   ],
   "pose": [
@@ -7342,6 +7362,14 @@
    {
     "name": "床に横向きに寝て、カメラを見上げる（寄り）",
     "prompt": "close-up, lying on her side on the floor in striped window light, head resting near her arm, dreamy gaze up at the camera"
+   },
+   {
+    "name": "前かがみに座って首をかしげ、長い髪を垂らす",
+    "prompt": "sitting and leaning forward toward the camera, head tilted to one side, very long hair falling over her shoulders, calm still gaze"
+   },
+   {
+    "name": "ローアングル：窓辺で片腕を頭の後ろに（見下ろす）",
+    "prompt": "low angle shot from below, standing by a window, one arm raised behind her head, the other hand holding the edge of her dress, legs together, calm gaze down at the camera"
    }
   ],
   "cam": [
@@ -7694,6 +7722,10 @@
    {
     "name": "まっすぐ射抜く視線（寄り）",
     "prompt": "intense direct gaze into the camera, lips slightly parted, rosy flushed cheeks, serious and alluring"
+   },
+   {
+    "name": "口を閉じたやわらかい笑顔",
+    "prompt": "soft gentle closed-mouth smile, relaxed warm eyes looking at the camera"
    }
   ]
  }
