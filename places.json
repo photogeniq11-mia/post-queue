@@ -2245,6 +2245,24 @@
    "prompt": "snowy alpine village street, wooden chalets with snow-covered roofs, mountains behind, bright sunny winter day",
    "group": "大自然",
    "line": "雪の村で、まぶしい朝"
+  },
+  {
+   "name": "ランプと白い花のある上品なリビング",
+   "prompt": "elegant living room with a cream sofa, warm table lamps, white lilies in a vase, antique wooden furniture",
+   "group": "室内",
+   "line": "上品な部屋で、ゆっくり"
+  },
+  {
+   "name": "白い壁と茶色の革の椅子の部屋",
+   "prompt": "white paneled wall with a brown leather armchair and an antique wooden dresser, soft daylight",
+   "group": "室内",
+   "line": "革の椅子のある部屋で"
+  },
+  {
+   "name": "日なたの道路（光と影）",
+   "prompt": "sunny city street with gray asphalt, crisp shadows of buildings, bright afternoon",
+   "group": "街",
+   "line": "日なたの道で、ひとやすみ"
   }
  ]
 }

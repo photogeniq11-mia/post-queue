@@ -4362,6 +4362,46 @@
    {
     "name": "白い長そでボディスーツ＋ファーのボレロ＋スノーブーツ",
     "prompt": "white long-sleeve scoop neck bodysuit with regular cut legs, white faux fur cropped bolero, white chunky snow boots, opaque fabric, winter resort look"
+   },
+   {
+    "name": "白Tシャツ＋ストレートデニム（きれいめ）",
+    "prompt": "plain fitted white crew neck t-shirt tucked into light blue straight jeans, simple and clean"
+   },
+   {
+    "name": "黒リボンのハット＋黒のハイネック＋黒革のロング手袋",
+    "prompt": "black wide-brim hat with a black ribbon band, black fitted high neck long-sleeve top, long black leather gloves, chic monochrome look"
+   },
+   {
+    "name": "白いえりの白黒ボーダーのポロニット",
+    "prompt": "black and white striped short-sleeve knit polo with a white collar, fitted, opaque"
+   },
+   {
+    "name": "赤地に金の龍のチャイナドレス",
+    "prompt": "red satin qipao with a high mandarin collar and gold dragon embroidery, sleeveless, knee length, opaque"
+   },
+   {
+    "name": "グレーのファーのコート（肩を落として）",
+    "prompt": "fluffy gray faux fur coat worn slipping off one shoulder over a gray strapless top, glamorous"
+   },
+   {
+    "name": "古代エジプト風の衣装（黒と金の頭飾り）",
+    "prompt": "ancient Egyptian queen costume, black and gold striped headdress, jeweled gold broad collar necklace, gold arm cuffs, white draped linen gown covering the chest, gold belt"
+   },
+   {
+    "name": "黒のジャケット＋黒のインナー（ワインレッドのネイル）",
+    "prompt": "oversized black zip jacket over a black crew neck top, wine red nail polish, casual"
+   },
+   {
+    "name": "ベージュのリブニットのベアトップ＋白のワイドパンツ",
+    "prompt": "beige ribbed knit strapless tube top, high-waisted white wide-leg pants, summer street look, opaque"
+   },
+   {
+    "name": "古代エジプト風の衣装（深いVのドレープ）",
+    "prompt": "ancient Egyptian queen costume, black and gold striped headdress, jeweled gold broad collar, gold arm cuffs, white draped linen gown with a deep V neckline, opaque"
+   },
+   {
+    "name": "赤地に金の龍のチャイナドレス（腰のカットアウト）",
+    "prompt": "red satin halter qipao with gold dragon embroidery, small cutout at the waist, side slit, opaque"
    }
   ],
   "light": [
@@ -4796,6 +4836,14 @@
    {
     "name": "暗めの青緑の自然光",
     "prompt": "dim cool teal-green natural light from a window, quiet moody tones"
+   },
+   {
+    "name": "壁に濃い影が落ちるスポットの光",
+    "prompt": "hard spotlight from the side casting a deep dark shadow of her on the plain wall"
+   },
+   {
+    "name": "日なたの強い光とくっきりした影",
+    "prompt": "bright direct afternoon sun, crisp hard shadows, warm skin highlights"
    }
   ],
   "pose": [
@@ -7458,6 +7506,30 @@
    {
     "name": "高い位置から撮られて、上目づかいで強く見る",
     "prompt": "high angle shot from above, she stands looking up at the camera with strong upturned eyes, arms relaxed at her sides"
+   },
+   {
+    "name": "ソファで首をかしげ、口を少し開けて見る",
+    "prompt": "sitting on a sofa, head tilted, lips slightly parted, soft dreamy eyes at the camera, hair falling over one shoulder"
+   },
+   {
+    "name": "手袋の指で髪にふれ、横へ視線を流す（傾けた自撮り）",
+    "prompt": "slightly tilted selfie angle, gloved fingertips touching her hair near her temple, gaze drifting to the side"
+   },
+   {
+    "name": "ファーを肩から落とし、肩ごしに振り返る",
+    "prompt": "looking back over her bare shoulder with the fur coat slipping down, closed-lip smile, chin near her shoulder"
+   },
+   {
+    "name": "前髪の横の髪をかきあげ、まっすぐ見る",
+    "prompt": "one hand lifting the hair beside her bangs, elbow up, looking straight into the camera"
+   },
+   {
+    "name": "ポニーテールで小首をかしげ、静かに見る（白背景）",
+    "prompt": "bust shot against a white background, low ponytail with loose strands, head slightly tilted, calm quiet gaze at the camera"
+   },
+   {
+    "name": "窓の逆光で、目もとの横にピースして自撮り",
+    "prompt": "selfie in bright window backlight, peace sign held beside her eye, playful scrunched smile"
    }
   ],
   "cam": [
@@ -7834,6 +7906,18 @@
    {
     "name": "上目づかいの強い目",
     "prompt": "strong intense upturned eyes looking up at the camera, serious lips"
+   },
+   {
+    "name": "口を少し開けた、やわらかい目",
+    "prompt": "soft dreamy eyes, lips slightly parted, gentle relaxed look"
+   },
+   {
+    "name": "物憂げに横へ流す視線",
+    "prompt": "melancholic gaze drifting to the side, lips softly closed"
+   },
+   {
+    "name": "目を細めた、いたずらっぽい笑顔",
+    "prompt": "playful scrunched-eye grin, teasing smile"
    }
   ]
  }
