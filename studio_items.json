@@ -7370,6 +7370,22 @@
    {
     "name": "ローアングル：窓辺で片腕を頭の後ろに（見下ろす）",
     "prompt": "low angle shot from below, standing by a window, one arm raised behind her head, the other hand holding the edge of her dress, legs together, calm gaze down at the camera"
+   },
+   {
+    "name": "ふんわり：風でスカートがふくらむ窓辺に立つ",
+    "prompt": "standing by a window, a soft breeze lifting the long ruffled skirt and sleeves into gentle billows, hair drifting, quiet strong gaze at the camera"
+   },
+   {
+    "name": "ふんわり：スカートの裾をつまんでゆっくり歩く",
+    "prompt": "walking slowly toward the camera, one hand lightly lifting the hem of her long flowing skirt, fabric swaying, calm direct gaze"
+   },
+   {
+    "name": "ふんわり：髪をかきあげて振り向く（寄り）",
+    "prompt": "close-up from the side, she turns her head toward the camera while sweeping her windblown hair back with one hand, flutter sleeve drifting, strong quiet eyes"
+   },
+   {
+    "name": "ふんわり：窓の光の中で目を伏せる",
+    "prompt": "standing in soft window light, eyes lowered, one hand resting at her collarbone, sheer curtain and dress ruffles moving softly around her"
    }
   ],
   "cam": [
