@@ -4402,6 +4402,22 @@
    {
     "name": "赤地に金の龍のチャイナドレス（腰のカットアウト）",
     "prompt": "red satin halter qipao with gold dragon embroidery, small cutout at the waist, side slit, opaque"
+   },
+   {
+    "name": "くすんだ紺のレトロな小花柄ワンピース（白いえり）",
+    "prompt": "dusty navy retro dress with a small floral print, white rounded collar, puff sleeves, knee length, opaque"
+   },
+   {
+    "name": "ラベンダーのふんわりモヘアニット＋グレーのスカート",
+    "prompt": "soft fluffy lavender mohair sweater, gray pleated midi skirt, cozy"
+   },
+   {
+    "name": "青・グレー・黒のしまのバンドゥビキニ",
+    "prompt": "blue gray and black striped bandeau bikini with black buckle details, opaque fabric"
+   },
+   {
+    "name": "白いかぎ編みふちのホルタービキニ（裏地つき）",
+    "prompt": "white halter bikini with crochet lace trim, fully lined opaque fabric"
    }
   ],
   "light": [
@@ -4844,6 +4860,10 @@
    {
     "name": "日なたの強い光とくっきりした影",
     "prompt": "bright direct afternoon sun, crisp hard shadows, warm skin highlights"
+   },
+   {
+    "name": "暗めのやわらかい室内光（木目の壁）",
+    "prompt": "dim soft warm indoor light, wood paneled wall, gentle shadows"
    }
   ],
   "pose": [
@@ -7530,6 +7550,18 @@
    {
     "name": "窓の逆光で、目もとの横にピースして自撮り",
     "prompt": "selfie in bright window backlight, peace sign held beside her eye, playful scrunched smile"
+   },
+   {
+    "name": "両手を軽く上げて、まっすぐ見る",
+    "prompt": "standing at the water's edge, both hands lightly raised in front of her chest, fingers relaxed, looking straight into the camera"
+   },
+   {
+    "name": "波打ちぎわで腕を枕に横になり、カメラを見る",
+    "prompt": "lying on her side on the wet sand at the water's edge, head resting on her outstretched arm, legs together, quiet gaze at the camera, water droplets on her skin"
+   },
+   {
+    "name": "横座りで肩に手を添え、困ったように見る",
+    "prompt": "sitting with legs folded to one side, one hand resting lightly on her shoulder, slightly troubled shy eyes at the camera"
    }
   ],
   "cam": [
@@ -7918,6 +7950,14 @@
    {
     "name": "目を細めた、いたずらっぽい笑顔",
     "prompt": "playful scrunched-eye grin, teasing smile"
+   },
+   {
+    "name": "少し困ったような目",
+    "prompt": "slightly troubled shy eyes, eyebrows a little raised, lips softly closed"
+   },
+   {
+    "name": "落ち着いたほほえみ",
+    "prompt": "calm relaxed smile with closed lips, confident"
    }
   ]
  }

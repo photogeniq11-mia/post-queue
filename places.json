@@ -2263,6 +2263,24 @@
    "prompt": "sunny city street with gray asphalt, crisp shadows of buildings, bright afternoon",
    "group": "街",
    "line": "日なたの道で、ひとやすみ"
+  },
+  {
+   "name": "足跡の残る真昼の砂浜",
+   "prompt": "sandy beach with footprints in the sand, bright midday sun, hard shadows",
+   "group": "海・プール",
+   "line": "足跡だらけの砂浜で、ひなたぼっこ"
+  },
+  {
+   "name": "夕日の青緑の波打ちぎわ（ヤシの岬）",
+   "prompt": "turquoise waves breaking on the shore at sunset, palm-covered headland in the distance, golden sky",
+   "group": "海・プール",
+   "line": "夕日の波打ちぎわで"
+  },
+  {
+   "name": "果物と花柄のレトロな壁紙の部屋",
+   "prompt": "room with vintage wallpaper of fruit and flowers in faded warm colors, dark corners",
+   "group": "室内",
+   "line": "レトロな壁紙の部屋で"
   }
  ]
 }
