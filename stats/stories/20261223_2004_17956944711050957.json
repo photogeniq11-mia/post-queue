@@ -4,16 +4,16 @@
   "permalink": "https://www.instagram.com/stories/mia.tokyo.freelancer/4058440461288749217",
   "posted_jst": "2026-12-23 20:04",
   "weekday": "水",
-  "checked_jst": "2026-12-24 05:16",
+  "checked_jst": "2026-12-24 06:15",
   "metrics": {},
   "errors": {
-    "reach": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AS-e-WyCYk9mCF6MI9DtWA6\"}}",
-    "views": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7a092298mLprB6rlIQcaUv\"}}",
-    "replies": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvjzFGcvyEVY9EPYnqKBkZV\"}}",
-    "shares": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Agml3MJ1P-H0HvkL3rL4oMB\"}}",
-    "total_interactions": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"App-Me70BNVjj1ZHQp2Ebk8\"}}",
-    "follows": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AV--pmfSUAazXJIJe9bp_hP\"}}",
-    "profile_visits": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATOiritOD_jmt5r5_fp44ra\"}}",
-    "navigation": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Alfu2idFHmIK3GMVfOWFaGM\"}}"
+    "reach": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbOrUmx4tB1rtDA5ptCf1jW\"}}",
+    "views": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkWLnjPw4_AKvPxV5wnUhxi\"}}",
+    "replies": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcjO-bbFc5TDHbhLDTQB8j2\"}}",
+    "shares": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AU_rXYNjdno0D0SM2bRZB2l\"}}",
+    "total_interactions": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcV75e9DHOqa-EOHPITaRlk\"}}",
+    "follows": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AusWnhzhiK307uzHI5WIAY6\"}}",
+    "profile_visits": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMpwkCbftIbsfUjKw9cLTxU\"}}",
+    "navigation": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ahm4fUakBHjpm0oJFo0mtPo\"}}"
   }
 }
