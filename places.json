@@ -2203,6 +2203,12 @@
    "prompt": "plain dusty rose pink wall with a light gray carpet floor, soft even light, minimal studio",
    "group": "室内",
    "line": "ピンクの壁の前で"
+  },
+  {
+   "name": "白い柱のヴィラのプールサイド",
+   "prompt": "bright sunny poolside of a white villa with tall columns and glass doors, pale stone deck, blue water, green trees",
+   "group": "海・プール",
+   "line": "真っ白なヴィラで、夏休み気分"
   }
  ]
 }

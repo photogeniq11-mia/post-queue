@@ -4298,6 +4298,22 @@
    {
     "name": "青いモヘアの透かし編みニット＋ラベンダーのキャミ",
     "prompt": "fluffy cornflower blue open-knit mohair sweater layered over a smooth lavender satin camisole, opaque fabric"
+   },
+   {
+    "name": "紺地のひまわり柄キャミワンピ",
+    "prompt": "navy blue cami sundress with a bright yellow sunflower print, knee length, opaque cotton"
+   },
+   {
+    "name": "白地にピンクのハイビスカス柄サマーワンピ",
+    "prompt": "white halter-neck summer dress with a vivid pink hibiscus and green leaf print, flowy midi skirt, opaque fabric"
+   },
+   {
+    "name": "紺地のひまわり柄ビキニ",
+    "prompt": "navy blue bralette bikini with a yellow sunflower print and strappy sides, opaque fabric"
+   },
+   {
+    "name": "白地のハイビスカス柄ビキニ（金のリング）",
+    "prompt": "white halter bikini with a pink hibiscus print, small gold rings at the straps, side ties, opaque fabric"
    }
   ],
   "light": [
@@ -4712,6 +4728,10 @@
    {
     "name": "窓辺のやわらかい逆光（白いカーテン）",
     "prompt": "soft bright backlight from a window with sheer white curtains, gentle glow on her hair"
+   },
+   {
+    "name": "カーテン越しの縞の光と影",
+    "prompt": "sunlight through curtains casting soft stripes of light and shadow across her and the floor, calm gray and deep green tones"
    }
   ],
   "pose": [
@@ -7310,6 +7330,18 @@
    {
     "name": "肩ごしにしずかに見る（顔と肩の寄り）",
     "prompt": "close-up of face and shoulder, looking back over her shoulder with a cool steady gaze"
+   },
+   {
+    "name": "頬に指をあてて見上げる笑顔",
+    "prompt": "index finger touching her cheek, looking up and to the side with a big bright smile"
+   },
+   {
+    "name": "浮き輪を持ってプールの前に立つ",
+    "prompt": "standing by the pool holding a big clear float ring with rainbow glitter at her side, cheerful smile"
+   },
+   {
+    "name": "床に横向きに寝て、カメラを見上げる（寄り）",
+    "prompt": "close-up, lying on her side on the floor in striped window light, head resting near her arm, dreamy gaze up at the camera"
    }
   ],
   "cam": [
