@@ -2281,6 +2281,12 @@
    "prompt": "room with vintage wallpaper of fruit and flowers in faded warm colors, dark corners",
    "group": "室内",
    "line": "レトロな壁紙の部屋で"
+  },
+  {
+   "name": "真っ白な無地の背景（スタジオ）",
+   "prompt": "seamless pure white studio backdrop, clean minimal portrait setting",
+   "group": "室内",
+   "line": "真っ白な背景で、そのままの私"
   }
  ]
 }

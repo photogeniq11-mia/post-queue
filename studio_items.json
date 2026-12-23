@@ -4418,6 +4418,18 @@
    {
     "name": "白いかぎ編みふちのホルタービキニ（裏地つき）",
     "prompt": "white halter bikini with crochet lace trim, fully lined opaque fabric"
+   },
+   {
+    "name": "グレーのTシャツ＋白ふちのグレーのドルフィンパンツ",
+    "prompt": "heather gray crew neck t-shirt, matching gray dolphin shorts with white piping, barefoot, relaxed loungewear"
+   },
+   {
+    "name": "紺のリブニットのノースリーブフレアワンピ＋紺のパンプス",
+    "prompt": "navy ribbed knit sleeveless fit-and-flare mini dress with a crew neck, navy pointed pumps"
+   },
+   {
+    "name": "黒の細ひもキャミ＋細い銀のチェーン",
+    "prompt": "simple black thin-strap camisole top, delicate thin silver chain necklace, minimal"
    }
   ],
   "light": [
@@ -4864,6 +4876,10 @@
    {
     "name": "暗めのやわらかい室内光（木目の壁）",
     "prompt": "dim soft warm indoor light, wood paneled wall, gentle shadows"
+   },
+   {
+    "name": "白いスタジオのやわらかい拡散光",
+    "prompt": "soft even diffused white studio light, clean bright skin, minimal shadows"
    }
   ],
   "pose": [
@@ -7562,6 +7578,26 @@
    {
     "name": "横座りで肩に手を添え、困ったように見る",
     "prompt": "sitting with legs folded to one side, one hand resting lightly on her shoulder, slightly troubled shy eyes at the camera"
+   },
+   {
+    "name": "うつむいて手を後ろに組んで立つ（全身）",
+    "prompt": "full body, standing straight with feet close together, hands clasped behind her back, head bowed, eyes looking down"
+   },
+   {
+    "name": "横向きに立ってうつむく（手は後ろ）",
+    "prompt": "full body side view, standing in profile, hands loosely held behind her, head slightly bowed"
+   },
+   {
+    "name": "椅子に浅く座り、両手をひざに重ねる（正面）",
+    "prompt": "sitting upright on a simple chair facing the camera, knees together, both hands stacked on her knees, neutral calm look"
+   },
+   {
+    "name": "まっすぐ立って腕をおろす（正面の全身）",
+    "prompt": "full body front view, standing straight, arms relaxed at her sides, feet together, calm direct gaze"
+   },
+   {
+    "name": "空を見上げる顔（斜めの寄り）",
+    "prompt": "close-up, three-quarter view, chin lifted, gazing up at the sky, soft light on her face"
    }
   ],
   "cam": [
@@ -7958,6 +7994,22 @@
    {
     "name": "落ち着いたほほえみ",
     "prompt": "calm relaxed smile with closed lips, confident"
+   },
+   {
+    "name": "舌をちょっと出してウインク",
+    "prompt": "playful wink with one eye closed, tip of the tongue sticking out"
+   },
+   {
+    "name": "歯を見せて目を細める満面の笑み",
+    "prompt": "big bright toothy smile, eyes crinkled, genuinely happy"
+   },
+   {
+    "name": "伏し目でしずかに",
+    "prompt": "eyes cast down, calm quiet face, lips softly closed"
+   },
+   {
+    "name": "唇を少し開けた無表情でまっすぐ",
+    "prompt": "neutral blank expression, lips slightly parted, direct gaze into the camera"
    }
   ]
  }
