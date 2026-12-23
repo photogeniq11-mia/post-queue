@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-23T20:00:00+09:00",
+  "folder": "20261223-2000-mia-reel-6892",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2026-12-23T20:00:00+09:00",
   "caption": "夜の神社、しんとしてた🌿 こういう時間、けっこう好き\n\n#mia_tokyo #フリーランス #東京 #フリーランスの日常 #AIモデル",
-  "ai_label": true,
-  "story": true,
   "tags": {
     "場所": "夜の神社の大きな賽銭箱の前（朱塗りの扉）",
     "服": "クリスマスミニスカ＋白タートル",
@@ -15,5 +11,18 @@
     "表情": "やわらかい笑顔",
     "アングル": "全身（顔がぶれやすい）",
     "テロップ": "夜の神社、しんとしてた"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "17956944711050957"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "17961810792324871",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhSemBStMXo"
+  },
+  "ok": true,
+  "media_id": "17928141057224467",
+  "permalink": "https://www.instagram.com/reel/DhSedPZA6wx/",
+  "posted_at": "2026-12-23T11:04:52.166713+00:00"
 }
