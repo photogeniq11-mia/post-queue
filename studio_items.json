@@ -4330,6 +4330,30 @@
    {
     "name": "クリーム地にこげ茶の水玉のフリル三角ビキニ",
     "prompt": "cream triangle bikini with dark brown polka dots and brown ruffle trim, halter ties, full coverage cups, opaque fabric"
+   },
+   {
+    "name": "白いふわふわのモヘアカーディガン＋白のショートパンツ",
+    "prompt": "adult woman in a fluffy white mohair cardigan buttoned over a white tank top, white shorts, cozy and soft, opaque fabric"
+   },
+   {
+    "name": "金のメタリックなカウルネックのドレス",
+    "prompt": "gold metallic satin cowl neck dress with thin straps, the neckline and sides covered, opaque fabric, elegant evening look"
+   },
+   {
+    "name": "赤と白のノルディック柄ニット＋デニム",
+    "prompt": "adult woman in a red and white nordic pattern knit sweater, slim jeans, cozy winter look"
+   },
+   {
+    "name": "白いファーのボレロ＋白いニットワンピ＋白いスノーブーツ",
+    "prompt": "white faux fur cropped bolero jacket over a long-sleeve white knit mini dress, white chunky snow boots, opaque fabric, winter resort look"
+   },
+   {
+    "name": "赤と白のノルディック柄の三角ビキニ",
+    "prompt": "red and white nordic knit pattern triangle bikini, opaque fabric, full coverage cups"
+   },
+   {
+    "name": "金のメタリックな三角ビキニ",
+    "prompt": "shiny gold metallic triangle bikini, opaque fabric, full coverage cups"
    }
   ],
   "light": [
@@ -4752,6 +4776,18 @@
    {
     "name": "髪のふちが金色に光る逆光（グレー茶の無地背景）",
     "prompt": "warm golden rim light from behind outlining her hair, plain gray-brown studio backdrop, soft muted shadows"
+   },
+   {
+    "name": "水の光の網（青緑と金）",
+    "prompt": "rippling caustic water light patterns on her skin and the walls, teal and gold tones"
+   },
+   {
+    "name": "雪の照り返しと強い日ざし",
+    "prompt": "bright winter sun with strong reflected light from the snow, crisp clear air"
+   },
+   {
+    "name": "暗めの青緑の自然光",
+    "prompt": "dim cool teal-green natural light from a window, quiet moody tones"
    }
   ],
   "pose": [
@@ -7386,6 +7422,34 @@
    {
     "name": "ふんわり：窓の光の中で目を伏せる",
     "prompt": "standing in soft window light, eyes lowered, one hand resting at her collarbone, sheer curtain and dress ruffles moving softly around her"
+   },
+   {
+    "name": "床に横座りして首をかしげ、カメラを見上げる",
+    "prompt": "sitting on the floor with legs folded to one side, one hand on the floor, head tilted, looking up at the camera with lips slightly parted"
+   },
+   {
+    "name": "片ひじをついて体を傾け、まっすぐ見る",
+    "prompt": "leaning to one side resting on one elbow, body slightly tilted, chin level, steady confident gaze straight into the camera"
+   },
+   {
+    "name": "水面ぎりぎりの横顔、伏し目",
+    "prompt": "side profile with her face just at the water surface, eyes lowered, long dark hair spreading in the water, small bubbles, rippling caustic light on her skin and the wall"
+   },
+   {
+    "name": "木の壁に背中をあずけ、手を後ろに",
+    "prompt": "standing with her back against a wooden wall, hands tucked behind her, shoulders relaxed, quiet slightly uneasy gaze at the camera"
+   },
+   {
+    "name": "窓辺に腰かけ、あごを上げて外を見る横顔",
+    "prompt": "sitting on a window seat in side profile, one hand resting on the window frame, chin raised, gazing out of the window"
+   },
+   {
+    "name": "雪の上で片足を上げ、両手を広げて日ざしを浴びる",
+    "prompt": "standing in the snow with one foot lightly lifted behind her, arms spread out for balance, eyes closed, face tilted up to the sun"
+   },
+   {
+    "name": "高い位置から撮られて、上目づかいで強く見る",
+    "prompt": "high angle shot from above, she stands looking up at the camera with strong upturned eyes, arms relaxed at her sides"
    }
   ],
   "cam": [
@@ -7742,6 +7806,26 @@
    {
     "name": "口を閉じたやわらかい笑顔",
     "prompt": "soft gentle closed-mouth smile, relaxed warm eyes looking at the camera"
+   },
+   {
+    "name": "口を少し開けて、問いかけるように見上げる",
+    "prompt": "curious questioning look up at the camera, lips slightly parted, eyebrows a little raised"
+   },
+   {
+    "name": "しずかな自信のまなざし",
+    "prompt": "calm self-assured gaze straight into the camera, faint closed-lip smile"
+   },
+   {
+    "name": "少し不安げな、しずかな目",
+    "prompt": "quiet slightly uneasy eyes looking at the camera, lips softly closed"
+   },
+   {
+    "name": "目を閉じて日ざしを浴びる",
+    "prompt": "eyes closed, face tilted up to the sunlight, peaceful relaxed smile"
+   },
+   {
+    "name": "上目づかいの強い目",
+    "prompt": "strong intense upturned eyes looking up at the camera, serious lips"
    }
   ]
  }

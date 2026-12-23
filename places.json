@@ -2215,6 +2215,36 @@
    "prompt": "room with dark wood paneled walls and a tall window with patterned curtains, soft natural daylight",
    "group": "室内",
    "line": "木の壁の部屋で、窓の光をあびて"
+  },
+  {
+   "name": "薪ストーブとれんがの暖炉のある木の部屋（朝）",
+   "prompt": "cozy wooden cabin living room with a black wood-burning stove on a red brick hearth, pine floor, morning sunlight from the window",
+   "group": "室内",
+   "line": "朝のストーブの前で、ぬくぬく"
+  },
+  {
+   "name": "茶色のまだらな背景幕のスタジオ",
+   "prompt": "photo studio with a mottled warm brown painted canvas backdrop, soft moody light",
+   "group": "室内",
+   "line": "茶色の背景で、少しクラシックに"
+  },
+  {
+   "name": "夜景の見えるテラスの木の壁",
+   "prompt": "wooden wall of a terrace at night, white railing, city lights twinkling far below",
+   "group": "街",
+   "line": "夜景を背に、木の壁にもたれて"
+  },
+  {
+   "name": "緑が見える白い格子窓の窓辺",
+   "prompt": "deep white window seat with tall white mullioned windows, green trees outside, calm overcast daylight",
+   "group": "室内",
+   "line": "緑の見える窓辺で、ひと休み"
+  },
+  {
+   "name": "アルプス風の雪の村",
+   "prompt": "snowy alpine village street, wooden chalets with snow-covered roofs, mountains behind, bright sunny winter day",
+   "group": "大自然",
+   "line": "雪の村で、まぶしい朝"
   }
  ]
 }
