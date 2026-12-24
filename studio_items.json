@@ -4630,6 +4630,18 @@
    {
     "name": "エメラルドのワンショルダー水着（金のリング）",
     "prompt": "emerald green one-shoulder one-piece swimsuit with an asymmetric neckline and a gold ring detail at the hip, opaque fabric"
+   },
+   {
+    "name": "赤の三角ビキニ（白のふちどり）",
+    "prompt": "red triangle string bikini with crisp white piping trim, white side ties, opaque fabric"
+   },
+   {
+    "name": "紺と白の市松柄の三角ビキニ",
+    "prompt": "navy blue and white checkerboard pattern triangle bikini with white piping, opaque fabric"
+   },
+   {
+    "name": "オレンジ×グレーの迷彩柄の三角ビキニ",
+    "prompt": "orange, grey and white camouflage print triangle bikini with thin straps, opaque fabric"
    }
   ],
   "light": [
@@ -5096,6 +5108,14 @@
    {
     "name": "窓からのやわらかい横光",
     "prompt": "soft diffused side light from a large window"
+   },
+   {
+    "name": "室内の暖かい灯りと窓の外の青い夜",
+    "prompt": "warm indoor lamp glow on her skin contrasted with cool deep blue night through the window"
+   },
+   {
+    "name": "ランプひとつの灯りと黒髪の逆光",
+    "prompt": "dark room lit by a single warm bedside lamp behind her, glowing rim light on her dark hair, deep shadows"
    }
   ],
   "pose": [
@@ -7870,6 +7890,18 @@
    {
     "name": "ソファにもたれて手をひざで組み、上を見上げる（横顔）",
     "prompt": "reclining against a sofa, hands clasped on her lap, gazing up toward the window in profile"
+   },
+   {
+    "name": "敷物に座り、後ろに手をついて首をかしげる",
+    "prompt": "sitting on a beach blanket with knees together, leaning back on both hands, head tilted, soft gaze at the camera"
+   },
+   {
+    "name": "クリスマスツリーの横で、手を後ろで組んで立つ",
+    "prompt": "standing beside a Christmas tree by the window, hands clasped behind her back, calm gaze at the camera"
+   },
+   {
+    "name": "革のソファに深く座り、ひざをそろえて少し上から見上げる",
+    "prompt": "sitting deep in a leather sofa with knees together, looking up at the camera from slightly above, high angle, relaxed"
    }
   ],
   "cam": [
@@ -8282,6 +8314,10 @@
    {
     "name": "光を見上げるしずかな横顔",
     "prompt": "gazing up toward the light in profile, serene calm expression"
+   },
+   {
+    "name": "はにかんだ口を閉じた笑み",
+    "prompt": "shy closed-lip smile, slightly flushed cheeks, warm gaze"
    }
   ]
  }
