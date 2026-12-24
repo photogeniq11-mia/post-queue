@@ -2395,6 +2395,18 @@
    "prompt": "cozy room corner with a decorated Christmas tree with a glowing star, beside a tall window showing a deep blue snowy night",
    "group": "室内",
    "line": "ツリーの灯りと、窓の外の青い夜"
+  },
+  {
+   "name": "白い壁と銀のエレベーターの廊下",
+   "prompt": "clean modern apartment hallway with white walls and brushed silver elevator doors, soft overhead light",
+   "group": "室内",
+   "line": "エレベーター待ちの、ちょっとした時間"
+  },
+  {
+   "name": "夜景の見える屋上の夜のプール",
+   "prompt": "rooftop swimming pool at night with dark water, glass railing and distant city lights, palm leaves in the dark",
+   "group": "海・プール",
+   "line": "夜のプール、街の灯りが遠い"
   }
  ]
 }

@@ -4642,6 +4642,18 @@
    {
     "name": "オレンジ×グレーの迷彩柄の三角ビキニ",
     "prompt": "orange, grey and white camouflage print triangle bikini with thin straps, opaque fabric"
+   },
+   {
+    "name": "アイボリーのバンデージ風ミニワンピ（斜めの重ね布）",
+    "prompt": "ivory strapless bandage-style bodycon mini dress made of wide diagonally wrapped fabric bands overlapping with no gaps, fully covered, opaque fabric"
+   },
+   {
+    "name": "グレーのリブニットのスナップ長袖＋スウェット（そろい）",
+    "prompt": "grey ribbed knit fitted long-sleeve top with a row of silver snap buttons all fastened, matching grey drawstring sweatpants, cozy loungewear set"
+   },
+   {
+    "name": "ピンク×ワインのヒョウ柄の三角ビキニ",
+    "prompt": "pink and wine red leopard print triangle bikini with small silver rings, opaque fabric"
    }
   ],
   "light": [
@@ -7902,6 +7914,18 @@
    {
     "name": "革のソファに深く座り、ひざをそろえて少し上から見上げる",
     "prompt": "sitting deep in a leather sofa with knees together, looking up at the camera from slightly above, high angle, relaxed"
+   },
+   {
+    "name": "胸の前で両手を水平に重ね、踊るように構える",
+    "prompt": "standing with hands held flat and level in front of her chest like a dance move, elbows out, playful pose, looking at the camera"
+   },
+   {
+    "name": "体を少しひねって、横に視線を外す（傾けた構図）",
+    "prompt": "upper body slightly twisted, leaning back a little, gazing away to the side, quiet mood, tilted camera angle"
+   },
+   {
+    "name": "プールの中に立って、夜景を見る横顔",
+    "prompt": "standing waist-deep in the pool, turned sideways looking out at the city lights, wet hair, profile view"
    }
   ],
   "cam": [
@@ -8318,6 +8342,10 @@
    {
     "name": "はにかんだ口を閉じた笑み",
     "prompt": "shy closed-lip smile, slightly flushed cheeks, warm gaze"
+   },
+   {
+    "name": "視線を横に外したしずかな表情",
+    "prompt": "calm quiet expression, eyes looking away to the side, lips softly closed"
    }
   ]
  }
