@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "places": [
   {
    "name": "南国のビーチ",
@@ -2281,6 +2281,108 @@
    "prompt": "room with vintage wallpaper of fruit and flowers in faded warm colors, dark corners",
    "group": "室内",
    "line": "レトロな壁紙の部屋で"
+  },
+  {
+   "name": "夜景が見える夜の屋内プール",
+   "prompt": "dim indoor pool at night with glowing turquoise water, large windows showing a city skyline with lights, dark wood ceiling, long curtains",
+   "group": "室内",
+   "line": ""
+  },
+  {
+   "name": "朝の河川敷のランニングコース",
+   "prompt": "riverside running path in the early morning, wide river, grassy embankment, a bridge in the distance, light mist",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "陸上競技場のトラック",
+   "prompt": "red running track of an athletics stadium, white lane lines, empty stands, clear blue sky",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "夜明けの坂道（街を見下ろす）",
+   "prompt": "steep residential hill road at dawn overlooking the city, warm sunrise glow on the rooftops",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "赤ちょうちんの立ち飲み屋",
+   "prompt": "small standing bar izakaya with red paper lanterns, worn wooden counter, handwritten menu slips on the wall, warm light, night",
+   "group": "室内",
+   "line": ""
+  },
+  {
+   "name": "ガード下の居酒屋",
+   "prompt": "lively izakaya under the railway tracks, beer crates used as tables, red lanterns, smoky warm light, night",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "夜の銀座の裏通り",
+   "prompt": "narrow back street in Ginza at night, glowing shop signs, wet pavement with soft reflections",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "ホテルのバーカウンター（夜景）",
+   "prompt": "dimly lit hotel bar counter, rows of bottles, warm amber light, night city view through tall windows",
+   "group": "室内",
+   "line": ""
+  },
+  {
+   "name": "雨上がりの交差点のネオン",
+   "prompt": "neon-lit city crossroads after rain at night, colorful reflections on wet asphalt",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "高層ビルの屋上テラス（夜景）",
+   "prompt": "rooftop terrace at night with a sweeping city skyline view and warm string lights",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "タクシーを待つ夜の大通り",
+   "prompt": "wide avenue at night with tall streetlights and blurred taxi headlights",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "ジャズバーの奥の席",
+   "prompt": "corner booth in a dim jazz bar, small table lamp, blurred band on a small stage",
+   "group": "室内",
+   "line": ""
+  },
+  {
+   "name": "赤い革のチェスターフィールドチェアの暗い部屋",
+   "prompt": "dark moody room with a vintage red leather chesterfield armchair, dim background",
+   "group": "室内",
+   "line": ""
+  },
+  {
+   "name": "ヤシの木と白い砂浜（真昼の青空）",
+   "prompt": "white sand beach with tall palm trees, clear blue sky, tropical island",
+   "group": "街",
+   "line": ""
+  },
+  {
+   "name": "白いシーツのベッド（明るい窓）",
+   "prompt": "white bed sheets and pillows by a bright window, airy white bedroom",
+   "group": "室内",
+   "line": ""
+  },
+  {
+   "name": "白いタイルの壁（水しぶき）",
+   "prompt": "bright white tiled wall in a shower room, sparkling water spray in the light",
+   "group": "室内",
+   "line": ""
+  },
+  {
+   "name": "からし色のベルベットのソファ（窓辺）",
+   "prompt": "mustard yellow velvet sofa by a large window, soft daylight, minimal concrete room",
+   "group": "室内",
+   "line": ""
   }
  ]
 }
