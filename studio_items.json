@@ -4706,6 +4706,30 @@
    {
     "name": "白のニット＋白のフレアスカート",
     "prompt": "soft white knit sweater, white flared midi skirt"
+   },
+   {
+    "name": "こげ茶のジャケットを肩に羽織る＋生成りのレース縁トップス＋デニム",
+    "prompt": "dark brown jacket draped over her shoulders, ecru top with a lace-trimmed hem and no text, blue jeans"
+   },
+   {
+    "name": "ターコイズのサテンのシャツワンピ",
+    "prompt": "turquoise satin shirt dress, buttoned, belted at the waist, knee length"
+   },
+   {
+    "name": "オレンジのリブニット＋白のワイドパンツ",
+    "prompt": "bright orange ribbed knit top, white wide-leg trousers"
+   },
+   {
+    "name": "水色と白の縞のシャツ＋白のパンツ",
+    "prompt": "light blue and white striped cotton shirt, buttoned, white straight trousers"
+   },
+   {
+    "name": "ターコイズの三角ビキニ（無地）",
+    "prompt": "plain solid turquoise triangle bikini, classic cut, opaque fabric"
+   },
+   {
+    "name": "水色と白の縞の三角ビキニ",
+    "prompt": "light blue and white striped triangle bikini, classic cut, opaque fabric"
    }
   ],
   "light": [
@@ -5212,6 +5236,14 @@
    {
     "name": "大きな葉の木もれ日（南の島）",
     "prompt": "bright tropical sun filtering through big green leaves, dappled light and shadows"
+   },
+   {
+    "name": "緑の庭を背にした逆光",
+    "prompt": "bright natural backlight with a green garden behind her, glowing hair edges, airy"
+   },
+   {
+    "name": "ホテルの窓からの明るい昼の光",
+    "prompt": "bright clean daylight from a large hotel window, reflections on mirror and marble"
    }
   ],
   "pose": [
@@ -8066,6 +8098,22 @@
    {
     "name": "窓辺の白い椅子に座り、ほほえむ",
     "prompt": "sitting on a white wooden chair by the window, hands resting on her knees, soft smile at the camera"
+   },
+   {
+    "name": "柱に手をかけ、片腕を上げて立つ",
+    "prompt": "standing beside a pillar, one hand resting on it, the other arm raised to her head, relaxed confident stance"
+   },
+   {
+    "name": "窓辺で片腕を抱えて立つ",
+    "prompt": "standing by a window, hugging one arm across her body, soft shy gaze"
+   },
+   {
+    "name": "窓辺で片腕を抱え、まっすぐ見る",
+    "prompt": "standing by a bright window, one arm hugging the other across her waist, looking straight at the camera, calm"
+   },
+   {
+    "name": "両腕を頭の上で組み、目を閉じて横を向く",
+    "prompt": "both arms folded above her head, eyes closed, face turned to the side, relaxed in the breeze"
    }
   ],
   "cam": [

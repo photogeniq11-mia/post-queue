@@ -2467,6 +2467,30 @@
    "prompt": "bright window nook with wooden frames and frosted glass panes, garden greenery outside, a white wooden chair",
    "group": "室内",
    "line": "窓の外は、庭の緑"
+  },
+  {
+   "name": "白い塗り壁と曲げ木の椅子のカフェ",
+   "prompt": "small cafe with white plaster walls, bentwood chairs and a vase of fresh flowers on a little table",
+   "group": "室内",
+   "line": "白い壁のカフェで、ひと息"
+  },
+  {
+   "name": "六角形の鏡の壁と大理石のホテルの部屋（窓辺）",
+   "prompt": "luxury hotel room with a geometric hexagon-paneled mirror wall and white marble, seating area by a bright window",
+   "group": "室内",
+   "line": "鏡の壁に、窓の光"
+  },
+  {
+   "name": "白い柵のある街なかの屋上（くもり）",
+   "prompt": "city rooftop terrace with a white railing and pillars, surrounding buildings, overcast sky",
+   "group": "街",
+   "line": "くもりの日の屋上"
+  },
+  {
+   "name": "明るい緑の庭",
+   "prompt": "bright lush green garden with trees and soft greenery behind her",
+   "group": "街",
+   "line": "庭の緑がまぶしい"
   }
  ]
 }
