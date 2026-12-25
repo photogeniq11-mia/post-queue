@@ -4730,6 +4730,14 @@
    {
     "name": "水色と白の縞の三角ビキニ",
     "prompt": "light blue and white striped triangle bikini, classic cut, opaque fabric"
+   },
+   {
+    "name": "くすんだ紫のペイズリーの三角ビキニ（金のリング・横リボン）",
+    "prompt": "muted dusty purple paisley print triangle bikini with small gold rings and side ribbon ties, classic cut, opaque fabric"
+   },
+   {
+    "name": "ピンクの水玉×黄緑のフリルスカートつきビキニ",
+    "prompt": "pink polka dot bikini with lime green trim and a short ruffled skirt bottom, cute, opaque fabric"
    }
   ],
   "light": [
@@ -5244,6 +5252,14 @@
    {
     "name": "ホテルの窓からの明るい昼の光",
     "prompt": "bright clean daylight from a large hotel window, reflections on mirror and marble"
+   },
+   {
+    "name": "大きな窓からの明るい朝の光",
+    "prompt": "bright fresh morning light pouring through a large window and white curtains, airy and clean"
+   },
+   {
+    "name": "白く飛ぶ砂浜の逆光",
+    "prompt": "bright overexposed sunlit beach behind her, white glowing sand and sky, soft rim light on her hair"
    }
   ],
   "pose": [
@@ -8146,6 +8162,14 @@
    {
     "name": "膝立ち振り返り：背すじをのばして、ほほえんで振り返る",
     "prompt": "kneeling upright with her body turned away, back straight, knees together, hands resting on her thighs, looking back at the camera with a gentle smile"
+   },
+   {
+    "name": "膝立ち正面：片手で髪、片手をももに、首をかしげて笑う",
+    "prompt": "kneeling upright facing the camera on a white rug, knees together, one hand in her hair, the other resting on her thigh, head tilted with a big bright smile, camera at slightly low eye level"
+   },
+   {
+    "name": "片腕をお腹の前に添えて立つ",
+    "prompt": "standing relaxed, one arm resting lightly across her waist, the other at her side, soft smile at the camera"
    }
   ],
   "cam": [
@@ -8570,6 +8594,10 @@
    {
     "name": "少し見下ろす落ち着いた目線",
     "prompt": "calm slightly downward gaze at the camera, serene confident expression"
+   },
+   {
+    "name": "首をかしげた満面の笑顔",
+    "prompt": "head tilted, big beaming smile, eyes bright and happy"
    }
   ]
  }

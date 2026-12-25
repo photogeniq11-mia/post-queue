@@ -2491,6 +2491,12 @@
    "prompt": "bright lush green garden with trees and soft greenery behind her",
    "group": "街",
    "line": "庭の緑がまぶしい"
+  },
+  {
+   "name": "白い壁とカーテンの窓辺（白いラグ）",
+   "prompt": "bright white room with sheer white curtains by a large window, soft white rug on the floor",
+   "group": "室内",
+   "line": "朝の光で、部屋がまっしろ"
   }
  ]
 }
