@@ -4654,6 +4654,22 @@
    {
     "name": "ピンク×ワインのヒョウ柄の三角ビキニ",
     "prompt": "pink and wine red leopard print triangle bikini with small silver rings, opaque fabric"
+   },
+   {
+    "name": "シャンパンゴールドのニットワンピ",
+    "prompt": "champagne gold fine knit fitted long-sleeve midi dress, subtle sheen, opaque"
+   },
+   {
+    "name": "紺地に小花柄のシフォンブラウス＋白スカート",
+    "prompt": "navy chiffon blouse with a tiny red, pink and lime green floral print, fully buttoned, lined and opaque, white flared skirt"
+   },
+   {
+    "name": "紺のベルベットのノースリーブトップ＋黒のワイドパンツ",
+    "prompt": "navy blue velvet sleeveless top worn normally, black high-waist wide trousers"
+   },
+   {
+    "name": "藍と生成りのグラデのざっくりニットカーデ＋白T",
+    "prompt": "indigo, ecru and light blue ombre chunky open-knit cardigan over a plain white t-shirt, light blue jeans"
    }
   ],
   "light": [
@@ -5128,6 +5144,10 @@
    {
     "name": "ランプひとつの灯りと黒髪の逆光",
     "prompt": "dark room lit by a single warm bedside lamp behind her, glowing rim light on her dark hair, deep shadows"
+   },
+   {
+    "name": "夜の部屋の暖かい間接光",
+    "prompt": "warm soft indirect lighting in a room at night, cozy amber glow, gentle shadows"
    }
   ],
   "pose": [
@@ -7926,6 +7946,22 @@
    {
     "name": "プールの中に立って、夜景を見る横顔",
     "prompt": "standing waist-deep in the pool, turned sideways looking out at the city lights, wet hair, profile view"
+   },
+   {
+    "name": "アンティークの椅子に座り、片手で髪をかき上げる",
+    "prompt": "sitting upright in an antique wooden chair, knees together, one hand pushing her hair up, calm direct gaze"
+   },
+   {
+    "name": "ソファにもたれ、指先をこめかみに添えて見つめる",
+    "prompt": "reclining against a sofa cushion, fingertips resting at her temple, looking straight at the camera, close framing"
+   },
+   {
+    "name": "ソファに横向きにもたれ、目を閉じる（横顔）",
+    "prompt": "leaning sideways against a sofa back, eyes closed, face turned to the side in profile, relaxed"
+   },
+   {
+    "name": "カーデの前を両手で合わせて座り、首をかしげる",
+    "prompt": "sitting with knees together, holding the front of her cardigan closed with both hands, head tilted, soft gaze"
    }
   ],
   "cam": [

@@ -2407,6 +2407,30 @@
    "prompt": "rooftop swimming pool at night with dark water, glass railing and distant city lights, palm leaves in the dark",
    "group": "海・プール",
    "line": "夜のプール、街の灯りが遠い"
+  },
+  {
+   "name": "青とアイボリーの縞のカーテンとアンティーク家具の部屋",
+   "prompt": "quiet classic room with blue and ivory striped curtains tied back, antique dark wood furniture, soft window light",
+   "group": "室内",
+   "line": "古い家具の部屋で、しずかな午後"
+  },
+  {
+   "name": "植物柄の布張りソファ（窓辺）",
+   "prompt": "vintage sofa upholstered in a muted botanical print fabric by a window",
+   "group": "室内",
+   "line": "花柄のソファで、ひと休み"
+  },
+  {
+   "name": "茶色のスエードのソファ（木もれ日）",
+   "prompt": "soft brown suede sofa with striped dappled sunlight falling across it",
+   "group": "室内",
+   "line": "光のしまもようが、ゆれてる"
+  },
+  {
+   "name": "白いレンガの壁と観葉植物の部屋",
+   "prompt": "bright room with a white painted brick wall, potted tropical plants and warm wood furniture",
+   "group": "室内",
+   "line": "白いレンガと、緑と"
   }
  ]
 }
