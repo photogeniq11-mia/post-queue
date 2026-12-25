@@ -2497,6 +2497,30 @@
    "prompt": "bright white room with sheer white curtains by a large window, soft white rug on the floor",
    "group": "室内",
    "line": "朝の光で、部屋がまっしろ"
+  },
+  {
+   "name": "落書きのある灰色の壁のカフェ",
+   "prompt": "dim cafe with a gray concrete wall covered in graffiti, low wooden bench",
+   "group": "室内",
+   "line": "落書きの壁と、暗めのカフェ"
+  },
+  {
+   "name": "青白い光の静かな部屋",
+   "prompt": "quiet minimal room with pale blue-white light, bare wooden floor",
+   "group": "室内",
+   "line": "静かな部屋で、ひとりの時間"
+  },
+  {
+   "name": "日差しが床に落ちるソファの部屋",
+   "prompt": "cozy living room with a soft sofa, warm sunlight falling on the wooden floor",
+   "group": "室内",
+   "line": "日差しがのびる午後"
+  },
+  {
+   "name": "ガラスブロックの明るい窓辺",
+   "prompt": "bright room with a glass block window wall, soft diffused daylight",
+   "group": "室内",
+   "line": "ガラスブロックの窓、やわらかい光"
   }
  ]
 }

@@ -4738,6 +4738,26 @@
    {
     "name": "ピンクの水玉×黄緑のフリルスカートつきビキニ",
     "prompt": "pink polka dot bikini with lime green trim and a short ruffled skirt bottom, cute, opaque fabric"
+   },
+   {
+    "name": "白×ライムグリーンのひもの三角ビキニ",
+    "prompt": "white triangle bikini with bright lime green string ties, classic cut, opaque fabric"
+   },
+   {
+    "name": "ラベンダーのふわふわオフショルニット＋ロングスカート",
+    "prompt": "fluffy lavender off-the-shoulder knit sweater with a long flowing pale skirt, cozy"
+   },
+   {
+    "name": "からし色のベルベットのワンピース",
+    "prompt": "mustard yellow velvet midi dress with long sleeves, elegant and modest"
+   },
+   {
+    "name": "ボタンを留めたグレーのリブT＋デニム",
+    "prompt": "gray ribbed henley top with all buttons fastened, classic blue jeans"
+   },
+   {
+    "name": "水色×白パイピングの三角ビキニ",
+    "prompt": "light blue triangle bikini with white piping trim, sporty classic cut, opaque fabric"
    }
   ],
   "light": [
@@ -5260,6 +5280,22 @@
    {
     "name": "白く飛ぶ砂浜の逆光",
     "prompt": "bright overexposed sunlit beach behind her, white glowing sand and sky, soft rim light on her hair"
+   },
+   {
+    "name": "暗めのカフェの横光",
+    "prompt": "dim moody side light inside a cafe, soft shadows"
+   },
+   {
+    "name": "青白い静かな光",
+    "prompt": "pale blue-white quiet light, calm and cool tones"
+   },
+   {
+    "name": "床にのびる午後の日差し",
+    "prompt": "warm afternoon sunlight streaming in, bright patches of sun on the floor"
+   },
+   {
+    "name": "ガラスブロック越しのやわらかい光",
+    "prompt": "soft diffused daylight through a glass block window, bright and airy"
    }
   ],
   "pose": [
@@ -8170,6 +8206,58 @@
    {
     "name": "片腕をお腹の前に添えて立つ",
     "prompt": "standing relaxed, one arm resting lightly across her waist, the other at her side, soft smile at the camera"
+   },
+   {
+    "name": "真横から：台の端に腰かけて片ひざを立て、肩ごしに顔だけこちらへ",
+    "prompt": "seen from the side at eye level, sitting on the edge of a low wooden table with her body in profile, one knee drawn up high, the near arm stretched back with the hand resting on the table behind her, the other hand on the table edge beside her hip, shoulders turned slightly away, head turned over her shoulder to look straight into the camera, lips softly parted, cowboy shot"
+   },
+   {
+    "name": "斜め後ろ少し上から：床に横座りで両手を前につき、肩ごしに見る",
+    "prompt": "seen from slightly above and behind at a three-quarter angle, sitting on the floor with her legs folded together to one side, leaning forward with both hands on the floor in front of her, upper body twisted, looking back over her shoulder at the camera, face and shoulder line in focus"
+   },
+   {
+    "name": "ソファの背に腰かけ、背中ごしにメガネで見る（寄り）",
+    "prompt": "close shot from behind at shoulder height, perched on the back of a leather sofa with her back to the camera, upper body twisted, one arm folded loosely at her side, wearing round glasses, looking over her shoulder at the camera through her glasses with a slight knowing smile, framed from the waist up"
+   },
+   {
+    "name": "少し上から：床に座って両手をつき、前に身をのり出して首をかしげて笑う",
+    "prompt": "seen from slightly above, front view, sitting on the floor with her knees together and legs folded under her, both hands planted on the floor beside her, leaning a little toward the camera, head tilted, big bright smile, face in focus"
+   },
+   {
+    "name": "真横から：波打ちぎわで両腕を頭の上に、顔だけこちらへ",
+    "prompt": "seen from the side at eye level, standing in profile at the water's edge with waves behind her, both arms raised and folded above her head, wet hair falling down her back, chin slightly lowered, head turned to look at the camera with a soft pout, framed from the thighs up"
+   },
+   {
+    "name": "動き：振り向いた瞬間、髪がひるがえる",
+    "prompt": "caught mid-turn as she spins around toward the camera, hair flying through the air, candid motion"
+   },
+   {
+    "name": "動き：髪をかき上げながら歩いてくる",
+    "prompt": "walking toward the camera while sweeping her hair back with one hand, mid-stride, candid"
+   },
+   {
+    "name": "動き：水しぶきを上げて笑う",
+    "prompt": "kicking up a splash of water and laughing, droplets frozen in the air, candid motion"
+   },
+   {
+    "name": "動き：歩きながらこちらを見る",
+    "prompt": "walking past the camera, glancing at the lens mid-stride, natural candid motion"
+   },
+   {
+    "name": "体勢：あお向けに寝ころんでカメラを見上げる",
+    "prompt": "lying on her back on the floor, hair spread out around her head, looking up at the camera above her, hands resting by her face"
+   },
+   {
+    "name": "体勢：窓枠に腰かけて外を見る",
+    "prompt": "sitting sideways on a wide window sill with her knees drawn up together, gazing out of the window, then glancing at the camera"
+   },
+   {
+    "name": "体勢：壁にもたれて片足を曲げる",
+    "prompt": "leaning her back against a wall, one foot bent up flat against the wall, arms relaxed, looking at the camera"
+   },
+   {
+    "name": "体勢：ひざを抱えて座り、あごをのせる",
+    "prompt": "sitting on the floor hugging her knees together to her chest, chin resting on her knees, looking at the camera"
    }
   ],
   "cam": [
@@ -8248,6 +8336,58 @@
    {
     "name": "ローアングル（下から見上げる・大胆）",
     "prompt": "low angle shot from below, looking up at her, bright white background"
+   },
+   {
+    "name": "真横から・顔だけカメラへ",
+    "prompt": "from side, body in profile, head turned to look at the camera, cowboy shot"
+   },
+   {
+    "name": "斜め後ろの少し上から・肩ごし",
+    "prompt": "from slightly above and behind at an angle, looking back over her shoulder at the camera, upper body"
+   },
+   {
+    "name": "少し上から・身をのり出す正面",
+    "prompt": "slightly from above, front view, she leans toward the camera, face focus, upper body"
+   },
+   {
+    "name": "床すれすれから見上げる",
+    "prompt": "worm's-eye view, camera at floor level looking up at her, she looks down at the camera, ceiling or sky behind her, cowboy shot"
+   },
+   {
+    "name": "高い所から見下ろす（見上げる目線）",
+    "prompt": "high angle shot from far above looking down at her, she looks up at the camera, full body"
+   },
+   {
+    "name": "レンズに顔がぐっと近い",
+    "prompt": "extreme close-up, her face very close to the camera lens, slight wide-angle distortion, playful, face fills the frame"
+   },
+   {
+    "name": "レンズに手をのばす",
+    "prompt": "she reaches one hand toward the camera lens, the hand in the foreground softly blurred, wide-angle, upper body"
+   },
+   {
+    "name": "広い景色の中に小さく",
+    "prompt": "extreme wide shot, she stands small in a vast scenery, lots of negative space, full body"
+   },
+   {
+    "name": "カーテンごし",
+    "prompt": "shot through a sheer curtain in the foreground, soft fabric partly veiling the frame, shallow depth of field, upper body"
+   },
+   {
+    "name": "グラスごし",
+    "prompt": "shot past a glass in the foreground, blurred glass and bokeh reflections at the edge of the frame, upper body"
+   },
+   {
+    "name": "葉っぱごし",
+    "prompt": "shot through green leaves in the foreground, blurred foliage framing her, shallow depth of field, cowboy shot"
+   },
+   {
+    "name": "鏡ごし",
+    "prompt": "her reflection in a mirror, shot over the edge of the mirror, mirror framing, upper body"
+   },
+   {
+    "name": "濡れたガラスごし",
+    "prompt": "shot through a rain-wet window, water droplets on the glass in the foreground, soft focus behind, upper body"
    }
   ],
   "expr": [
