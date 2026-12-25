@@ -4690,6 +4690,22 @@
    {
     "name": "黄色×黒の警告テープ柄のストリートジャケット＋黒パンツ",
     "prompt": "oversized streetwear bomber jacket with bold yellow and black hazard-stripe panels, zipped, black cargo pants"
+   },
+   {
+    "name": "黒の長袖トップス＋黒パンツ（シンプル）",
+    "prompt": "plain black fitted long-sleeve top, black straight trousers, minimal"
+   },
+   {
+    "name": "くすんだ青のリブニットワンピ（ひざ下）",
+    "prompt": "dusty blue ribbed knit long-sleeve dress with a modest neckline, below-the-knee length, fitted"
+   },
+   {
+    "name": "生成りのかぎ針編みビーチワンピ（房飾り）",
+    "prompt": "ecru crochet knit beach cover-up dress with tassel fringe hem, lined underneath, opaque"
+   },
+   {
+    "name": "白のニット＋白のフレアスカート",
+    "prompt": "soft white knit sweater, white flared midi skirt"
    }
   ],
   "light": [
@@ -5188,6 +5204,14 @@
    {
     "name": "目元だけに差す細い金の光",
     "prompt": "a thin band of golden light falling across her eyes only, the rest of her face in deep shadow"
+   },
+   {
+    "name": "青白い強い逆光と煙",
+    "prompt": "strong cold blue-white backlight through thick haze, she is almost a silhouette, dramatic rays"
+   },
+   {
+    "name": "大きな葉の木もれ日（南の島）",
+    "prompt": "bright tropical sun filtering through big green leaves, dappled light and shadows"
    }
   ],
   "pose": [
@@ -8026,6 +8050,22 @@
    {
     "name": "こぶしをカメラに突き出して笑う（遠近）",
     "prompt": "throwing a playful punch toward the camera, fist close to the lens in strong wide-angle perspective, big open-mouth grin"
+   },
+   {
+    "name": "煙の中でシルエットになり、あごを上げる",
+    "prompt": "standing in haze, one hand behind her head and the other on her hip, chin raised, face in profile, body mostly in silhouette"
+   },
+   {
+    "name": "革のソファに座り、目を伏せる",
+    "prompt": "sitting on a leather sofa, knees together, eyes cast down, quiet calm mood"
+   },
+   {
+    "name": "流木に腰かけ、木もれ日を見上げる",
+    "prompt": "sitting on a piece of driftwood with knees together, looking up into dappled sunlight through big leaves"
+   },
+   {
+    "name": "窓辺の白い椅子に座り、ほほえむ",
+    "prompt": "sitting on a white wooden chair by the window, hands resting on her knees, soft smile at the camera"
    }
   ],
   "cam": [

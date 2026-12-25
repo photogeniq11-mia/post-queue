@@ -2449,6 +2449,24 @@
    "prompt": "rough concrete wall with cracked chunks and flying debris frozen in the air, dramatic urban backdrop",
    "group": "室内",
    "line": "壁ごと、ぶっ飛ばす"
+  },
+  {
+   "name": "暗い青緑の部屋と黒い革のソファ",
+   "prompt": "dark teal painted room with a black leather sofa, moody quiet interior",
+   "group": "室内",
+   "line": "青い部屋で、静かな夜"
+  },
+  {
+   "name": "大きな葉と流木の南の島の砂浜",
+   "prompt": "tropical island beach with large bright green leaves and weathered driftwood, white sand, dappled sunlight",
+   "group": "海・プール",
+   "line": "葉っぱの影が、ゆらゆら"
+  },
+  {
+   "name": "木枠のすりガラスの窓辺（庭の緑）",
+   "prompt": "bright window nook with wooden frames and frosted glass panes, garden greenery outside, a white wooden chair",
+   "group": "室内",
+   "line": "窓の外は、庭の緑"
   }
  ]
 }
