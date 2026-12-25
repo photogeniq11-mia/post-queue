@@ -8114,6 +8114,38 @@
    {
     "name": "両腕を頭の上で組み、目を閉じて横を向く",
     "prompt": "both arms folded above her head, eyes closed, face turned to the side, relaxed in the breeze"
+   },
+   {
+    "name": "膝立ち正面：両手をももにそろえ、まっすぐ見る",
+    "prompt": "kneeling upright facing the camera, knees together, back straight, both hands resting lightly on her thighs, calm direct gaze"
+   },
+   {
+    "name": "膝立ち正面：片手で髪を耳にかける",
+    "prompt": "kneeling upright facing the camera, knees together, one hand tucking her hair behind her ear, the other arm relaxed at her side, soft gaze at the camera"
+   },
+   {
+    "name": "膝立ち正面：両手を後ろで組み、首をかしげる",
+    "prompt": "kneeling upright facing the camera, knees together, hands clasped behind her back, head tilted slightly, gentle look at the camera"
+   },
+   {
+    "name": "膝立ち正面：片手を腰に、あごを少し上げる",
+    "prompt": "kneeling upright facing the camera, knees together, one hand on her waist, chin slightly raised, confident gaze at the camera"
+   },
+   {
+    "name": "膝立ち振り返り：背中を見せて肩ごしに見る",
+    "prompt": "kneeling upright with her back to the camera, back straight, knees together, face turned to look back over her shoulder at the camera, face clearly visible, arms relaxed at her sides"
+   },
+   {
+    "name": "膝立ち振り返り：髪を片側に寄せて振り向く",
+    "prompt": "kneeling upright seen from behind at a three-quarter angle, knees together, one hand gathering her hair over one shoulder, face turned back to the camera, soft gaze"
+   },
+   {
+    "name": "膝立ち振り返り：斜め後ろから、片手を肩にそえる",
+    "prompt": "kneeling upright seen from a three-quarter back view, knees together, one hand resting on her own shoulder, face turned back toward the camera, quiet gaze"
+   },
+   {
+    "name": "膝立ち振り返り：背すじをのばして、ほほえんで振り返る",
+    "prompt": "kneeling upright with her body turned away, back straight, knees together, hands resting on her thighs, looking back at the camera with a gentle smile"
    }
   ],
   "cam": [
