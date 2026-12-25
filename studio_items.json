@@ -4670,6 +4670,26 @@
    {
     "name": "藍と生成りのグラデのざっくりニットカーデ＋白T",
     "prompt": "indigo, ecru and light blue ombre chunky open-knit cardigan over a plain white t-shirt, light blue jeans"
+   },
+   {
+    "name": "白いふわふわのファーコート＋白タートル",
+    "prompt": "fluffy white faux fur coat closed at the front over a white turtleneck sweater, white wide trousers"
+   },
+   {
+    "name": "モカのリブニット（クルーネック）",
+    "prompt": "mocha brown ribbed knit crew neck sweater, fitted, long sleeves"
+   },
+   {
+    "name": "グレーの長袖スポーツトップ＋レギンス",
+    "prompt": "heather grey long-sleeve fitted sports top and matching grey leggings, plain with no logos"
+   },
+   {
+    "name": "紺×金のふちどりのチャイナ風ミディワンピ",
+    "prompt": "navy blue mandarin-collar qipao-inspired midi dress with long sleeves and thin gold piping trim, side frog buttons, knee-covering hem"
+   },
+   {
+    "name": "黄色×黒の警告テープ柄のストリートジャケット＋黒パンツ",
+    "prompt": "oversized streetwear bomber jacket with bold yellow and black hazard-stripe panels, zipped, black cargo pants"
    }
   ],
   "light": [
@@ -5148,6 +5168,26 @@
    {
     "name": "夜の部屋の暖かい間接光",
     "prompt": "warm soft indirect lighting in a room at night, cozy amber glow, gentle shadows"
+   },
+   {
+    "name": "遠くの街灯の玉ボケ（夜）",
+    "prompt": "night scene lit by distant street lamps, soft round bokeh lights behind her, cool dark tones"
+   },
+   {
+    "name": "雪の夜に下からの暖かい光",
+    "prompt": "warm glow lighting her face from below on a blue snowy night, contrast of warm skin and cool background"
+   },
+   {
+    "name": "朝日の逆光（髪のふちが光る）",
+    "prompt": "early morning sunlight streaming in from behind, glowing rim light on her hair, soft haze"
+   },
+   {
+    "name": "上からの金色のスポットライト",
+    "prompt": "single golden spotlight from above in a dark space, dramatic glow"
+   },
+   {
+    "name": "目元だけに差す細い金の光",
+    "prompt": "a thin band of golden light falling across her eyes only, the rest of her face in deep shadow"
    }
   ],
   "pose": [
@@ -7962,6 +8002,30 @@
    {
     "name": "カーデの前を両手で合わせて座り、首をかしげる",
     "prompt": "sitting with knees together, holding the front of her cardigan closed with both hands, head tilted, soft gaze"
+   },
+   {
+    "name": "顔をすっと横に向けた静かな横顔",
+    "prompt": "standing still, face turned sharply to the side in clean profile, calm quiet mood"
+   },
+   {
+    "name": "雪の中で、少し見下ろすように見つめる",
+    "prompt": "standing in falling snow, chin slightly raised, looking down at the camera with a calm gaze, snowflakes in her hair"
+   },
+   {
+    "name": "首をかしげて明るく笑う（髪を片側に）",
+    "prompt": "head tilted, bright open smile, hair swept over one shoulder, upper body"
+   },
+   {
+    "name": "片腕を上げて体を横に伸ばすストレッチ",
+    "prompt": "standing side stretch with one arm raised overhead, body bending sideways, relaxed focused expression"
+   },
+   {
+    "name": "下から見上げる、腰に手の堂々とした立ち姿",
+    "prompt": "standing tall with hands on her hips, confident powerful stance, seen from a low angle"
+   },
+   {
+    "name": "こぶしをカメラに突き出して笑う（遠近）",
+    "prompt": "throwing a playful punch toward the camera, fist close to the lens in strong wide-angle perspective, big open-mouth grin"
    }
   ],
   "cam": [
@@ -8382,6 +8446,10 @@
    {
     "name": "視線を横に外したしずかな表情",
     "prompt": "calm quiet expression, eyes looking away to the side, lips softly closed"
+   },
+   {
+    "name": "少し見下ろす落ち着いた目線",
+    "prompt": "calm slightly downward gaze at the camera, serene confident expression"
    }
   ]
  }

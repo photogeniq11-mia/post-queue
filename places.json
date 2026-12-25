@@ -2431,6 +2431,24 @@
    "prompt": "bright room with a white painted brick wall, potted tropical plants and warm wood furniture",
    "group": "室内",
    "line": "白いレンガと、緑と"
+  },
+  {
+   "name": "遠くの街灯がにじむ夜の道",
+   "prompt": "dark quiet street at night with distant street lamps blurred into soft round bokeh",
+   "group": "街",
+   "line": "遠くの灯りだけが、ぼんやり"
+  },
+  {
+   "name": "雪の降る青い夜の街角",
+   "prompt": "snowy street corner on a deep blue night with snowflakes falling softly",
+   "group": "街",
+   "line": "雪の夜、音がしない"
+  },
+  {
+   "name": "崩れかけたコンクリートの壁の前",
+   "prompt": "rough concrete wall with cracked chunks and flying debris frozen in the air, dramatic urban backdrop",
+   "group": "室内",
+   "line": "壁ごと、ぶっ飛ばす"
   }
  ]
 }
