@@ -8325,7 +8325,7 @@
    },
    {
     "name": "膝立ち正面：両手を髪の後ろへ、顔を横に向けて目をふせる",
-    "prompt": "kneeling upright facing the camera, knees together, both hands raised behind her head gathering her hair, face turned to the side with eyes lowered, backlit silhouette against the window"
+    "prompt": "kneeling upright facing the camera, knees together, back straight with hips stacked over her knees, both elbows raised high and both hands behind her head gathering her hair, head turned to the side in profile, eyes lowered, chin slightly down, full body seen from slightly below eye level"
    },
    {
     "name": "革のソファにもたれ、両手を髪と首もとに",
@@ -8333,15 +8333,39 @@
    },
    {
     "name": "膝立ち振り返り：ソファに片手をつき、肩ごしに見る",
-    "prompt": "kneeling on a sofa with her back to the camera, one hand resting on the cushion beside her, turning her head to look over her shoulder, focus on her eyes and the line of her shoulders and back, framed from the waist up"
+    "prompt": "kneeling on the seat with her back to the camera, sitting back toward her heels, torso twisted toward the camera, one arm straight down with the hand planted flat on the cushion in front of her, turning her head to look back over her shoulder with her chin near her shoulder, camera at shoulder height slightly behind her, framed from the waist up, focus on her eyes and the line of her shoulder blades and back"
    },
    {
     "name": "波打ちぎわで振り返り、片手で髪にふれて笑う",
-    "prompt": "standing at the water's edge with her back half turned, looking back over her shoulder with a big bright smile, one hand touching her hair, framed from the waist up"
+    "prompt": "standing with her back three-quarters to the camera, looking back over her shoulder with a big bright smile, one hand raised touching the top of her hair, the other arm relaxed at her side, camera at chest height, framed from the waist up, focus on her face and the line of her shoulders"
    },
    {
     "name": "お店の席で、腕をのばした距離からまっすぐ見る",
     "prompt": "sitting in a restaurant booth, very close framing at arm's length from slightly above, long straight hair falling over her shoulders, lips softly closed, looking straight into the lens"
+   },
+   {
+    "name": "膝立ち正面：床で両手を髪の後ろへ、横を向いて目をふせる",
+    "prompt": "kneeling upright on the floor facing the camera, knees together, back straight with hips stacked over her knees, both elbows raised high and both hands behind her head gathering her hair, head turned to the side in profile, eyes lowered, chin slightly down, full body seen from slightly below eye level"
+   },
+   {
+    "name": "膝立ち正面：砂の上で両手を髪の後ろへ、横を向いて目をふせる",
+    "prompt": "kneeling upright on the sand facing the camera, knees together, back straight with hips stacked over her knees, both elbows raised high and both hands behind her head gathering her hair, head turned to the side in profile, eyes lowered, chin slightly down, full body seen from slightly below eye level"
+   },
+   {
+    "name": "膝立ち振り返り：ベッドに片手をつき、肩ごしに見る",
+    "prompt": "kneeling on the bed with her back to the camera, sitting back toward her heels, torso twisted toward the camera, one arm straight down with the hand planted flat on the sheets in front of her, turning her head to look back over her shoulder with her chin near her shoulder, camera at shoulder height slightly behind her, framed from the waist up, focus on her eyes and the line of her shoulder blades and back"
+   },
+   {
+    "name": "膝立ち振り返り：砂浜に片手をつき、肩ごしに見る",
+    "prompt": "kneeling on the sand with her back to the camera, sitting back toward her heels, torso twisted toward the camera, one arm straight down with the hand planted flat on the sand in front of her, turning her head to look back over her shoulder with her chin near her shoulder, camera at shoulder height slightly behind her, framed from the waist up, focus on her eyes and the line of her shoulder blades and back"
+   },
+   {
+    "name": "振り返り：片手で髪にふれ、肩ごしに笑う（街）",
+    "prompt": "standing with her back three-quarters to the camera, looking back over her shoulder with a big bright smile, one hand raised touching the top of her hair, the other arm relaxed at her side, camera at chest height, framed from the waist up, focus on her face and the line of her shoulders"
+   },
+   {
+    "name": "振り返り：窓辺で片手で髪にふれ、肩ごしに見る",
+    "prompt": "standing with her back three-quarters to the camera, looking back over her shoulder with a calm gentle gaze, one hand raised touching the top of her hair, the other arm relaxed at her side, camera at chest height, framed from the waist up, focus on her face and the line of her shoulders, by a bright window"
    }
   ],
   "cam": [
