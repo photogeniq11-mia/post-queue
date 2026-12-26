@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "items": {
   "outfit": [
    {
@@ -4758,6 +4758,38 @@
    {
     "name": "水色×白パイピングの三角ビキニ",
     "prompt": "light blue triangle bikini with white piping trim, sporty classic cut, opaque fabric"
+   },
+   {
+    "name": "nagi の仕事：サーフショップの店員",
+    "prompt": "plain black crew-neck staff t-shirt tucked into faded straight jeans, small key ring on her belt loop, surf shop staff"
+   },
+   {
+    "name": "nagi の仕事：ボードを直すエプロン",
+    "prompt": "dark gray canvas work apron over a black t-shirt, loose work trousers, a little white dust on the apron, surfboard repair craftsperson"
+   },
+   {
+    "name": "nagi の仕事：夜のバーテンダー",
+    "prompt": "fitted black vest buttoned over a crisp black shirt with rolled-up sleeves, black trousers, bartender"
+   },
+   {
+    "name": "nagi の仕事：ライブハウスのスタッフ",
+    "prompt": "oversized black t-shirt, black cargo trousers, staff pass on a lanyard, small flashlight on her belt"
+   },
+   {
+    "name": "nagi の仕事：水族館の飼育スタッフ",
+    "prompt": "navy polo shirt and navy waterproof work trousers, rubber boots, aquarium keeper"
+   },
+   {
+    "name": "nagi の仕事：オーバーサイズの黒ジャケット",
+    "prompt": "oversized black tailored blazer over a plain white t-shirt, wide black trousers, silver chain necklace"
+   },
+   {
+    "name": "nagi の仕事：バイク便",
+    "prompt": "black nylon riding jacket zipped up, black slim trousers, large messenger bag across her back, motorcycle courier"
+   },
+   {
+    "name": "nagi の仕事：整備士のつなぎ",
+    "prompt": "dark gray mechanic coveralls zipped up to the chest over a black t-shirt, sleeves rolled up"
    }
   ],
   "light": [
