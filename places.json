@@ -2521,6 +2521,30 @@
    "prompt": "bright room with a glass block window wall, soft diffused daylight",
    "group": "室内",
    "line": "ガラスブロックの窓、やわらかい光"
+  },
+  {
+   "name": "白いカーテンの大きな窓辺のベッド",
+   "prompt": "bedroom with a big window covered by white curtains, navy and brown bedding",
+   "group": "室内",
+   "line": "白いカーテンが光ってる"
+  },
+  {
+   "name": "窓の影が落ちる革のソファの部屋",
+   "prompt": "room with a tufted brown leather sofa, window shadows on the white wall",
+   "group": "室内",
+   "line": "革のソファでひとやすみ"
+  },
+  {
+   "name": "レースのカーテンとえんじのソファ",
+   "prompt": "room with lace curtains, a deep red sofa and gold patterned cushions, vintage mood",
+   "group": "室内",
+   "line": "レースごしの夕方"
+  },
+  {
+   "name": "からし色の壁のお店の席",
+   "prompt": "cozy restaurant booth with a mustard yellow textured wall and brown upholstered seat",
+   "group": "室内",
+   "line": "いつものお店の席で"
   }
  ]
 }

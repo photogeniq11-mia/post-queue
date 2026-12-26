@@ -4790,6 +4790,26 @@
    {
     "name": "nagi の仕事：整備士のつなぎ",
     "prompt": "dark gray mechanic coveralls zipped up to the chest over a black t-shirt, sleeves rolled up"
+   },
+   {
+    "name": "紺に白の花の刺しゅうの三角ビキニ（小さなリボン）",
+    "prompt": "navy triangle bikini with white floral embroidery trim and a small bow at the center, classic cut, opaque fabric"
+   },
+   {
+    "name": "赤いサテンのスカジャン（龍の刺しゅう）＋黒のタンク",
+    "prompt": "red satin souvenir jacket with white dragon embroidery and striped ribbed cuffs, worn open over a black tank top and black shorts"
+   },
+   {
+    "name": "えんじ色のサテンのキャミワンピ",
+    "prompt": "deep burgundy satin slip dress, knee length, opaque fabric, elegant"
+   },
+   {
+    "name": "白×青のにじみ柄のひもビキニ",
+    "prompt": "white and blue watercolor tie-dye print string bikini, classic cut, opaque fabric"
+   },
+   {
+    "name": "こげ茶のリブのタートルネック＋太いシルバーチェーン",
+    "prompt": "dark brown ribbed turtleneck sweater with a chunky silver chain necklace with a small red accent bead"
    }
   ],
   "light": [
@@ -5328,6 +5348,18 @@
    {
     "name": "ガラスブロック越しのやわらかい光",
     "prompt": "soft diffused daylight through a glass block window, bright and airy"
+   },
+   {
+    "name": "窓の影が落ちる昼の光",
+    "prompt": "clear daylight through a window casting crisp window-frame shadows on the wall"
+   },
+   {
+    "name": "レースのカーテンごしの夕方の光",
+    "prompt": "warm golden late-afternoon sun filtering through lace curtains, glowing haze and soft flare"
+   },
+   {
+    "name": "お店のあたたかい明かり",
+    "prompt": "warm dim indoor restaurant lighting, soft and cozy"
    }
   ],
   "pose": [
@@ -8290,6 +8322,26 @@
    {
     "name": "体勢：ひざを抱えて座り、あごをのせる",
     "prompt": "sitting on the floor hugging her knees together to her chest, chin resting on her knees, looking at the camera"
+   },
+   {
+    "name": "膝立ち正面：両手を髪の後ろへ、顔を横に向けて目をふせる",
+    "prompt": "kneeling upright facing the camera, knees together, both hands raised behind her head gathering her hair, face turned to the side with eyes lowered, backlit silhouette against the window"
+   },
+   {
+    "name": "革のソファにもたれ、両手を髪と首もとに",
+    "prompt": "reclining back into a brown leather sofa, knees together, both hands lifted to touch her hair and the side of her neck, chin slightly down, looking at the camera from under her lashes"
+   },
+   {
+    "name": "膝立ち振り返り：ソファに片手をつき、肩ごしに見る",
+    "prompt": "kneeling on a sofa with her back to the camera, one hand resting on the cushion beside her, turning her head to look over her shoulder, focus on her eyes and the line of her shoulders and back, framed from the waist up"
+   },
+   {
+    "name": "波打ちぎわで振り返り、片手で髪にふれて笑う",
+    "prompt": "standing at the water's edge with her back half turned, looking back over her shoulder with a big bright smile, one hand touching her hair, framed from the waist up"
+   },
+   {
+    "name": "お店の席で、腕をのばした距離からまっすぐ見る",
+    "prompt": "sitting in a restaurant booth, very close framing at arm's length from slightly above, long straight hair falling over her shoulders, lips softly closed, looking straight into the lens"
    }
   ],
   "cam": [
