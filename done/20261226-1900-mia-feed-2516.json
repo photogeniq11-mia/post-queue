@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-26T19:00:00+09:00",
+  "folder": "20261226-1900-mia-feed-2516",
   "type": "carousel",
-  "media": [
-    "01.jpg",
-    "02.jpg"
-  ],
+  "when": "2026-12-26T19:00:00+09:00",
   "caption": "この日の写真、もう少しだけ📸 夜の神社、しんとしてた\n\n#mia_tokyo #フリーランス #東京 #フリーランスの日常 #AIモデル",
-  "ai_label": true,
   "repost": true,
   "tags": {
     "場所": "夜の神社の大きな賽銭箱の前（朱塗りの扉）",
@@ -15,5 +11,14 @@
     "光": "神社の夜、横からの暖かいスポット",
     "表情": "やわらかい笑顔",
     "アングル": "全身（顔がぶれやすい）"
-  }
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18198237508407174",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhaF6W9FYwV"
+  },
+  "ok": true,
+  "media_id": "18108304271546945",
+  "permalink": "https://www.instagram.com/p/DhaF3I-mvQ0/",
+  "posted_at": "2026-12-26T10:02:48.428706+00:00"
 }
