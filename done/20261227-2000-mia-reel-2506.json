@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-27T20:00:00+09:00",
+  "folder": "20261227-2000-mia-reel-2506",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2026-12-27T20:00:00+09:00",
   "caption": "古い喫茶店、時間がゆっくり☕ みんなは何を頼む派？\n\n#mia_tokyo #フリーランス #東京 #フリーランスの日常 #AIモデル",
-  "ai_label": true,
-  "story": true,
   "tags": {
     "場所": "古い木のテーブルの喫茶店（緑のソファ）",
     "服": "ベージュニット＋ワイドパンツ",
@@ -15,5 +11,18 @@
     "表情": "驚いた顔",
     "アングル": "寄り・上半身",
     "テロップ": "古い喫茶店、\n時間がゆっくり"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "18124411130019116"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "17961187989300289",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/Dhcx361MM4v"
+  },
+  "ok": true,
+  "media_id": "18039460994855785",
+  "permalink": "https://www.instagram.com/reel/Dhcxp5yhYrF/",
+  "posted_at": "2026-12-27T11:05:46.011537+00:00"
 }
