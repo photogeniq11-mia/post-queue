@@ -4842,6 +4842,14 @@
    {
     "name": "色まじりの透かし編みニット＋グリーンのキャミ＋デニム",
     "prompt": "loose open-knit sweater in white with pink and mint confetti flecks, layered over a green camisole top, blue jeans"
+   },
+   {
+    "name": "紺のサテンのスリップドレス（刺しゅうの縁）",
+    "prompt": "navy satin slip dress with delicate embroidered neckline trim, midi length, opaque fabric"
+   },
+   {
+    "name": "ピンク〜紺のグラデーションの三角ビキニ＋薄いグレーの羽織り",
+    "prompt": "pink to navy ombre triangle bikini, classic cut, opaque fabric, with a light gray loose cover-up shirt slipped down to her elbows"
    }
   ],
   "light": [
@@ -5408,6 +5416,10 @@
    {
     "name": "ロフトの明るい自然光",
     "prompt": "bright natural daylight in a white loft studio"
+   },
+   {
+    "name": "縦長のランプの金色の逆光（夜）",
+    "prompt": "warm golden backlight from a tall floor lamp at night, soft glow on her hair and shoulders"
    }
   ],
   "pose": [
@@ -8446,6 +8458,14 @@
    {
     "name": "ニットの袖を持ち上げ、首をかしげて笑う",
     "prompt": "standing with one arm raised so the loose knit sleeve drapes down, other hand at her collar, head tilted, playful smile at the camera, framed from the waist up"
+   },
+   {
+    "name": "ベッドでひざを立てて座り、片手を後ろにつく",
+    "prompt": "sitting on the bed facing the camera, knees drawn up together and tilted to one side, one hand planted on the bed behind her, the other resting on her knee, leaning back slightly, hair falling over one shoulder, lips softly parted, calm gaze"
+   },
+   {
+    "name": "両手を開いて手をふる（足を交差した全身）",
+    "prompt": "standing facing the camera, both hands raised open at shoulder height waving, ankles crossed, big bright smile, full body"
    }
   ],
   "cam": [

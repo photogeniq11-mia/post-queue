@@ -2569,6 +2569,12 @@
    "prompt": "studio box lined with brushed silver metal walls and a reflective metal floor",
    "group": "室内",
    "line": "銀色の箱のなかで"
+  },
+  {
+   "name": "夜のホテルの部屋（縦長のランプとカーテン）",
+   "prompt": "hotel room at night with patterned curtains and a tall glowing floor lamp beside the bed",
+   "group": "室内",
+   "line": "夜、ランプだけつけて"
   }
  ]
 }
