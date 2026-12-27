@@ -2545,6 +2545,30 @@
    "prompt": "cozy restaurant booth with a mustard yellow textured wall and brown upholstered seat",
    "group": "室内",
    "line": "いつものお店の席で"
+  },
+  {
+   "name": "白い壁と木の扉の部屋",
+   "prompt": "simple room with a plain white wall and a dark wooden door",
+   "group": "室内",
+   "line": "白い壁の前で、ちょっと照れる"
+  },
+  {
+   "name": "新緑が見えるテラスの籐のソファ",
+   "prompt": "glass-railed terrace with a rattan-framed sofa, fresh green forest behind",
+   "group": "街",
+   "line": "新緑の風がきもちいい"
+  },
+  {
+   "name": "緑のソファと白い壁",
+   "prompt": "olive green fabric sofa against a plain white wall, soft window light",
+   "group": "室内",
+   "line": "緑のソファでくつろぐ"
+  },
+  {
+   "name": "銀色の金属の壁と床のスタジオ",
+   "prompt": "studio box lined with brushed silver metal walls and a reflective metal floor",
+   "group": "室内",
+   "line": "銀色の箱のなかで"
   }
  ]
 }

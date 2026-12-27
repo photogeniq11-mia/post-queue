@@ -4810,6 +4810,38 @@
    {
     "name": "こげ茶のリブのタートルネック＋太いシルバーチェーン",
     "prompt": "dark brown ribbed turtleneck sweater with a chunky silver chain necklace with a small red accent bead"
+   },
+   {
+    "name": "赤×白ギンガムの三角ビキニ（青の縁取り・さくらんぼの飾り）",
+    "prompt": "red and white gingham triangle bikini with bright blue trim and a small cherry charm at the center, classic cut, opaque fabric"
+   },
+   {
+    "name": "ピンク〜ピーチのグラデーションのニットの三角ビキニ",
+    "prompt": "pink to peach ombre knit triangle bikini, halter ties, classic cut, opaque fabric"
+   },
+   {
+    "name": "虹色ボーダーのニットの三角ビキニ",
+    "prompt": "multicolor rainbow striped knit triangle bikini in purple, teal and orange stripes, classic cut, opaque fabric"
+   },
+   {
+    "name": "白い長袖ブラウス（ハイネック）＋白のロングスカート＋小花の髪飾り",
+    "prompt": "white high-neck blouse with long full bishop sleeves, white long skirt, delicate lilac flower headpiece, romantic"
+   },
+   {
+    "name": "白のかぎ針編みの三角ビキニ（裏地つき）",
+    "prompt": "white crochet triangle bikini, fully lined, classic cut, opaque fabric"
+   },
+   {
+    "name": "青みグレーのモヘアカーディガン＋グレーのリブタンク",
+    "prompt": "fluffy bluish gray mohair cardigan worn over a gray ribbed tank top, cozy"
+   },
+   {
+    "name": "ブロンズのメタリックの三角ビキニ",
+    "prompt": "bronze metallic triangle bikini with thin halter ties, classic cut, opaque fabric"
+   },
+   {
+    "name": "色まじりの透かし編みニット＋グリーンのキャミ＋デニム",
+    "prompt": "loose open-knit sweater in white with pink and mint confetti flecks, layered over a green camisole top, blue jeans"
    }
   ],
   "light": [
@@ -5360,6 +5392,22 @@
    {
     "name": "お店のあたたかい明かり",
     "prompt": "warm dim indoor restaurant lighting, soft and cozy"
+   },
+   {
+    "name": "夏の昼のプールの光",
+    "prompt": "bright summer midday sunlight on a pool, clear turquoise water reflections"
+   },
+   {
+    "name": "新緑ごしのやわらかい昼の光",
+    "prompt": "soft daylight filtered by fresh green trees, gentle and airy"
+   },
+   {
+    "name": "金属に映る白い光",
+    "prompt": "clean white studio light reflecting off brushed metal walls"
+   },
+   {
+    "name": "ロフトの明るい自然光",
+    "prompt": "bright natural daylight in a white loft studio"
    }
   ],
   "pose": [
@@ -8366,6 +8414,38 @@
    {
     "name": "振り返り：窓辺で片手で髪にふれ、肩ごしに見る",
     "prompt": "standing with her back three-quarters to the camera, looking back over her shoulder with a calm gentle gaze, one hand raised touching the top of her hair, the other arm relaxed at her side, camera at chest height, framed from the waist up, focus on her face and the line of her shoulders, by a bright window"
+   },
+   {
+    "name": "片手であごを支え、片手を首すじに、まっすぐ見る（寄り）",
+    "prompt": "both hands raised near her face, one hand cupping her chin, the other fingertips resting on the side of her neck, chin slightly down, calm direct gaze at the camera, framed from the shoulders up"
+   },
+   {
+    "name": "プールで水につかり、濡れた髪で静かに見る",
+    "prompt": "standing waist-deep in a sunny pool, arms relaxed down in the water, wet hair, soft closed-lip smile, looking at the camera, framed from the waist up"
+   },
+   {
+    "name": "白い壁を背に、手を前で組んではにかむ",
+    "prompt": "standing with her back against a white wall beside a wooden door, hands loosely clasped in front of her waist, head tilted, shy closed-lip smile"
+   },
+   {
+    "name": "籐のソファで片手を頭にのせ、もう片手をひざに",
+    "prompt": "sitting on a terrace sofa with knees together, one hand resting on top of her head, the other hand on her knee, calm gaze at the camera"
+   },
+   {
+    "name": "緑のソファにもたれ、片腕を頭の後ろ、片手を壁へ",
+    "prompt": "sitting back on a green sofa with knees together, one arm bent behind her head, the other hand lifted against the white wall, bright open smile"
+   },
+   {
+    "name": "カーディガンを肩にかけ、目をふせて物思い",
+    "prompt": "sitting with a fluffy cardigan draped around her shoulders, arms crossed loosely in front holding the cardigan closed, eyes lowered in thought, quiet mood, framed from the waist up"
+   },
+   {
+    "name": "銀の床に横たわり、両腕で上体を起こして見る",
+    "prompt": "lying on her side on a reflective metal floor, legs together and extended, upper body propped up on both straight arms, hands flat on the floor, looking at the camera with a slight smile"
+   },
+   {
+    "name": "ニットの袖を持ち上げ、首をかしげて笑う",
+    "prompt": "standing with one arm raised so the loose knit sleeve drapes down, other hand at her collar, head tilted, playful smile at the camera, framed from the waist up"
    }
   ],
   "cam": [
