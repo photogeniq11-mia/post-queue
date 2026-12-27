@@ -2575,6 +2575,36 @@
    "prompt": "hotel room at night with patterned curtains and a tall glowing floor lamp beside the bed",
    "group": "室内",
    "line": "夜、ランプだけつけて"
+  },
+  {
+   "name": "花とキャンドルのテーブルの夜景テラス",
+   "prompt": "high-rise terrace at night with a small table of flowers and candles, city lights below",
+   "group": "街",
+   "line": "夜景とキャンドル"
+  },
+  {
+   "name": "黒い壁に落書きアートの部屋",
+   "prompt": "room with a matte black wall covered in white and neon graffiti art",
+   "group": "室内",
+   "line": "落書きの壁の前で"
+  },
+  {
+   "name": "ランタンとつたの納屋（木の樽と牛乳缶）",
+   "prompt": "rustic barn with hanging lanterns, ivy, wooden barrels and old milk cans, warm and cozy",
+   "group": "室内",
+   "line": "古い納屋で、ランタンの灯り"
+  },
+  {
+   "name": "淡い緑がかった朝の寝室",
+   "prompt": "calm bedroom in soft pale green morning light, white bedding, plants by the window",
+   "group": "室内",
+   "line": "緑がかった朝の部屋"
+  },
+  {
+   "name": "白い大理石の壁と床の部屋",
+   "prompt": "bright room with white marble walls and a polished marble floor",
+   "group": "室内",
+   "line": "白い大理石の部屋"
   }
  ]
 }

@@ -4850,6 +4850,30 @@
    {
     "name": "ピンク〜紺のグラデーションの三角ビキニ＋薄いグレーの羽織り",
     "prompt": "pink to navy ombre triangle bikini, classic cut, opaque fabric, with a light gray loose cover-up shirt slipped down to her elbows"
+   },
+   {
+    "name": "くすみピンクの大判ストール＋黒のロングワンピース",
+    "prompt": "dusty pink oversized wrap shawl draped over a black long-sleeve maxi dress, elegant"
+   },
+   {
+    "name": "水彩柄の三角ビキニ（ターコイズのビーズと金のチェーン）",
+    "prompt": "watercolor print triangle bikini with turquoise beads and a fine gold chain detail, classic cut, opaque fabric"
+   },
+   {
+    "name": "オレンジのハイビスカス柄のフリルビキニ",
+    "prompt": "orange hibiscus print bikini with soft ruffle trim, classic cut, opaque fabric"
+   },
+   {
+    "name": "水色×ピンクのパステルのビキニ＋花飾りのパレオ",
+    "prompt": "pastel light blue and pink bikini with a floral-trimmed matching sarong tied at the hip, opaque fabric"
+   },
+   {
+    "name": "ベージュのモヘアカーディガン（ボタンを留める）＋白のインナー",
+    "prompt": "fluffy beige mohair cardigan buttoned up over a white top, cozy, modest"
+   },
+   {
+    "name": "グレーのリブキャミ＋白いシャツを羽織る",
+    "prompt": "gray ribbed camisole top with an open white shirt worn over it, casual"
    }
   ],
   "light": [
@@ -5420,6 +5444,18 @@
    {
     "name": "縦長のランプの金色の逆光（夜）",
     "prompt": "warm golden backlight from a tall floor lamp at night, soft glow on her hair and shoulders"
+   },
+   {
+    "name": "水面の光の網目（透明な浅瀬）",
+    "prompt": "bright sun on clear shallow water, shimmering caustic light patterns on the sand and skin"
+   },
+   {
+    "name": "ランタンの暖かい灯り",
+    "prompt": "warm amber glow of hanging lanterns, cozy shadows"
+   },
+   {
+    "name": "緑がかった朝のやわらかい光",
+    "prompt": "soft pale green-tinted morning window light, calm and quiet"
    }
   ],
   "pose": [
@@ -8466,6 +8502,62 @@
    {
     "name": "両手を開いて手をふる（足を交差した全身）",
     "prompt": "standing facing the camera, both hands raised open at shoulder height waving, ankles crossed, big bright smile, full body"
+   },
+   {
+    "name": "グレーの背景で横顔、片手で髪を耳にかける",
+    "prompt": "seen in profile against a plain gray backdrop, one hand tucking her hair behind her ear to show a glowing teardrop earring, calm expression, framed from the chest up"
+   },
+   {
+    "name": "テーブルのそばに立ち、ストールを肩にかけ直す",
+    "prompt": "standing beside a candlelit table, both hands pulling a large shawl around her shoulders, glancing at the camera with a soft smile"
+   },
+   {
+    "name": "浅瀬に立ち、濡れた髪をかき上げる",
+    "prompt": "standing knee-deep in clear shallow water, both hands sweeping her wet hair back from her face, eyes half closed, sunlit"
+   },
+   {
+    "name": "ヤシの下で両手を髪にやり、空を見上げて笑う",
+    "prompt": "standing under palm trees, both hands lifted into her hair, face tilted up toward the sky with a bright laugh, seen from a low diagonal angle"
+   },
+   {
+    "name": "ベッドに座って、カーディガンの袖を口もとに",
+    "prompt": "sitting on the edge of the bed with knees together, both hands in long cardigan sleeves held up near her mouth, sleepy soft smile"
+   },
+   {
+    "name": "頬に手をそえて見つめる（顔のアップ）",
+    "prompt": "face close-up, one hand resting softly against her cheek, head slightly tilted, glossy lips, rosy cheeks, gentle direct gaze"
+   },
+   {
+    "name": "羽織りを両腕に落として広げて立つ",
+    "prompt": "standing facing the camera, a large shawl slipped down off her shoulders and held open along both arms like wings, soft smile"
+   },
+   {
+    "name": "浅瀬にひざ立ちで、両手を腰に当てる",
+    "prompt": "kneeling upright in clear shallow water with knees together, both hands on her hips, shoulders back, bright confident smile at the camera"
+   },
+   {
+    "name": "砂浜で片ひざを立て、片手を砂に、片手を髪へ",
+    "prompt": "sitting on the sand with one knee raised and the other leg folded down, one hand planted on the sand behind her, the other hand in her hair, looking at the camera"
+   },
+   {
+    "name": "水の中をこちらへ歩いてくる",
+    "prompt": "walking toward the camera through waist-deep water, arms relaxed at her sides, water rippling around her, natural smile"
+   },
+   {
+    "name": "ベッドにあぐらで座り、両手を前で軽く重ねる",
+    "prompt": "sitting cross-legged on the bed, both hands resting lightly together in her lap, relaxed shoulders, gentle smile at the camera"
+   },
+   {
+    "name": "頬づえをついて、指先を口もとにそえる",
+    "prompt": "resting her chin on one hand with fingertips lightly touching her lips, elbow on a surface, soft gaze at the camera, framed from the chest up"
+   },
+   {
+    "name": "床にうつぶせで頬づえをつき、カメラを見る（顔が主役の寄り）",
+    "prompt": "lying on her stomach on the floor, propped on her elbows with her chin resting in both hands, legs relaxed behind her, looking up at the camera, close framing on her face and shoulders"
+   },
+   {
+    "name": "ラグに正座をくずして座り、手をひざに、首をかしげる",
+    "prompt": "sitting on a rug with her legs folded to one side, both hands resting on her knees, head slightly tilted, soft smile"
    }
   ],
   "cam": [
