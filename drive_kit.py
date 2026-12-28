@@ -243,16 +243,17 @@ def sheet_rows(ins):
         typ = {"reel": "リール", "carousel": "フィード", "image": "フィード", "story": "ストーリー"}.get(d.get("type", ""), d.get("type", ""))
         # 印がなくても、19:00 のフィードは再投稿とみなす
         repost = d.get("repost") is True or (typ == "フィード" and f"{when:%H:%M}" == "19:00")
-        if not repost and typ != "ストーリー" and not state.startswith("❌"):
+        extra = d.get("extra") is True  # いつもの新作に足した動画。その日の新作には数えない
+        if not repost and not extra and typ != "ストーリー" and not state.startswith("❌"):
             new_days.add(when.date())
         cap = (d.get("caption") or "").split("\n\n#")[0].replace("\n", " ")
         rec = ins.get("posts", {}).get(name, {}) if state.startswith("✅") else {}
         if state.startswith("✅"):
-            posts.append({"キャラ": who or "不明", "新作／再投稿": "再投稿" if repost else "新作", "種類": typ,
+            posts.append({"キャラ": who or "不明", "新作／再投稿": "再投稿" if repost else "追加" if extra else "新作", "種類": typ,
                           "時刻": f"{when:%H}時台", "場所": (d.get("tags") or {}).get("場所") or "不明",
                           "服": (d.get("tags") or {}).get("服") or "不明", "7d": rec.get("7d")})
         rows.append([state, f"{when:%m/%d}({WD[when.weekday()]})", f"{when:%H:%M}", who, typ,
-                     "再投稿" if repost else "新作",
+                     "再投稿" if repost else "追加" if extra else "新作",
                      len(d.get("media", [])) or "", cap, d.get("permalink", ""), d.get("error", d.get("last_error", ""))[:120]]
                     + [(d.get("tags") or {}).get(k, "") for k in TAG_COLS]
                     + [rec.get(s, {}).get(k, "") for s, _ in SLOTS for k, _ in NUMS] + [when.isoformat()])
