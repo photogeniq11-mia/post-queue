@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-29T08:00:00+09:00",
+  "folder": "20261229-0800-mia-reel-6462",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2026-12-29T08:00:00+09:00",
   "caption": "朝からごめん、夕日です🌇 みんなは朝日派？夕日派？\n\n#mia_tokyo #夕日 #海 #ビキニ #AIモデル",
-  "ai_label": true,
-  "story": true,
   "extra": true,
   "movie": "seed-duskwalk",
   "tags": {
@@ -16,5 +12,18 @@
     "光": "夕日の逆光",
     "表情": "静かな表情から笑顔",
     "アングル": "ひざ下から胸上まで近づく"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "17966638953296222"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18129072136928190",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/Dhgqv2svPhg"
+  },
+  "ok": true,
+  "media_id": "17925226341245392",
+  "permalink": "https://www.instagram.com/reel/DhgqhFwATIC/",
+  "posted_at": "2026-12-28T23:20:27.914009+00:00"
 }
