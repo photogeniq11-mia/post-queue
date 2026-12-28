@@ -1,0 +1,33 @@
+name: movie-preview
+# movie フォルダの大きい動画から、Claude が見られる軽い写しを作ってドライブに置く（movie_preview.py）
+on:
+  schedule:
+    - cron: "12,42 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: movie-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: check
+        id: check
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python movie_preview.py --check
+      - name: install
+        if: steps.check.outputs.work == '1'
+        run: pip install -q -r requirements-kit.txt
+      - name: make
+        if: steps.check.outputs.work == '1'
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python movie_preview.py
