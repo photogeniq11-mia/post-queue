@@ -5,6 +5,8 @@
   ドライブの movie フォルダ（TensorArt の動画の保存先）を見て、6秒の動画だけを投稿にする。
   ・動画のファイルに残っている生成の文と、movie_posts.json に登録した文を見くらべて、どの動画かを決める
   ・9:16 に切る → 露出チェック →（設定で「文字を入れる」が true のときだけ文字）→ 次に空いている朝8時に予約（早くても翌朝）
+  ・movie_posts.json の「保留」が true の文は、日にちが決まるまで予約しない。「保留」を消して「日」（2027-01-05 の形）を
+    足すと、次の見回りでその日の朝8時に予約する（「日」がなければ、次に空いている朝8時）
   ・登録のない6秒動画、露出チェックで止まった動画は、予約せずにお知らせだけ送る
   ・同じ文で作り直したら、投稿前なら新しいほうに差しかえる（日時はそのまま）
   ・6秒以外（15秒の MV など）は何もしない
@@ -61,14 +63,16 @@ def find_jobs(dr, now):
     fid = MC.get("フォルダのid")
     if not fid:
         return []
-    seen = read_json(STATE)
+    seen, posts = read_json(STATE), read_json(POSTS)
     wait = datetime.timedelta(minutes=int(MC.get("入れてから待つ分", 5)))
     jobs = []
     for f in dr.children(fid):
         if not f["name"].lower().endswith(".mp4") or not int(f.get("size", 0)):
             continue
         s = seen.get(f["id"])
-        if s and not (s["結果"] == "エラー" and s.get("版") != VER):
+        again = s and ((s["結果"] == "エラー" and s.get("版") != VER)
+                       or (s["結果"] == "日にち待ち" and not posts.get(s["登録"], {}).get("保留")))
+        if s and not again:
             continue
         if now - datetime.datetime.fromisoformat(f["createdTime"].replace("Z", "+00:00")) < wait:
             print(f"movie：{f['name']} は保存したばかりなので、次の見回りで")
@@ -85,11 +89,13 @@ def queued(pid):
     return None
 
 
-def next_slot(now):
-    """次に空いている朝8時（早くても翌朝）"""
+def next_slot(now, first=None):
+    """次に空いている朝8時（早くても翌朝）。first（2027-01-05 の形）があれば、その日から探す"""
     t = MC.get("投稿時間", "08:00")
     used = {read_json(p).get("when", "")[:16] for p in list(QUEUE.glob("*/post.json")) + list(DONE.glob("*.json"))}
     day = now.astimezone(JST).date() + datetime.timedelta(days=1)
+    if first:
+        day = max(day, datetime.date.fromisoformat(first))
     while f"{day}T{t}" in used:
         day += datetime.timedelta(days=1)
     return day, t
@@ -181,6 +187,8 @@ def process(f, src, now):
                 f"movie フォルダの `{f['name']}` は、どの文の動画かわからなかったので、予約していません。\n\n"
                 "**やること**：投稿したい動画なら、このお知らせを Claude に見せてください。試しの動画なら、そのままで大丈夫です。", False)
     e = posts[pid]
+    if e.get("保留"):
+        return {"結果": "日にち待ち", "登録": pid}, None, None, True
     old = queued(pid)
     if not old and any(read_json(p).get("movie") == pid for p in DONE.glob("*.json")):
         return ({"結果": "投稿ずみの文", "登録": pid}, f"相談：「{e['名前']}」はもう投稿ずみです",
@@ -198,7 +206,7 @@ def process(f, src, now):
         when = datetime.datetime.fromisoformat(read_json(old / "post.json")["when"])
         tag, title = old.name, f"差しかえました：{e['名前']}"
     else:
-        day, t = next_slot(now)
+        day, t = next_slot(now, e.get("日"))
         when = datetime.datetime.fromisoformat(f"{day}T{t}:00+09:00")
         tag, title = f"{day:%Y%m%d}-{t.replace(':', '')}-{e['キャラ']}-reel-{random.randint(1000, 9999)}", f"予約しました：{e['名前']}"
         d = QUEUE / tag
