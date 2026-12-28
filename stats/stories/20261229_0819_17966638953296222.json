@@ -1,0 +1,19 @@
+{
+  "id": "17966638953296222",
+  "media_type": "VIDEO",
+  "permalink": "https://www.instagram.com/stories/mia.tokyo.freelancer/4062434563186871097",
+  "posted_jst": "2026-12-29 08:19",
+  "weekday": "火",
+  "checked_jst": "2026-12-29 08:21",
+  "metrics": {},
+  "errors": {
+    "reach": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZ_faSa7XNgMdOLDQx4BDy7\"}}",
+    "views": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7mXhzlQo0R9zuLBifCSWHm\"}}",
+    "replies": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbiMYWXgmoBeZagjg3vpRNi\"}}",
+    "shares": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXjm2-19_etuxuxY9muVwoQ\"}}",
+    "total_interactions": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvUSnAIw88yChx6d0GARUYI\"}}",
+    "follows": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKGEi_3k9Kr9TWyXUyHondm\"}}",
+    "profile_visits": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aj8hxcNshSJFjQ5SuyM0GgN\"}}",
+    "navigation": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Af_w1ow1ZGM5-tPVRz8fvQK\"}}"
+  }
+}
