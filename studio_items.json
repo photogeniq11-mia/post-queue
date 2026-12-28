@@ -5086,6 +5086,14 @@
    {
     "name": "レトロな赤のプリーツロングドレス",
     "prompt": "red 1970s pleated evening gown, long bishop sleeves, high neckline, gold belt, floor-length, fully lined opaque fabric"
+   },
+   {
+    "name": "赤×紺の柄のひもビキニ（紺の縁取り）",
+    "prompt": "red and navy patterned string bikini with navy piping trim, classic cut, opaque fabric"
+   },
+   {
+    "name": "白いニットワンピ＋頭に大きなピンクのサテンリボン",
+    "prompt": "cozy white knit sweater dress, big pink satin bow worn in her hair, winter"
    }
   ],
   "light": [
@@ -5676,6 +5684,10 @@
    {
     "name": "横からの硬い光（コンクリート）",
     "prompt": "hard directional side light raking across a concrete wall, strong shadows"
+   },
+   {
+    "name": "お菓子の国の暖かい光",
+    "prompt": "warm glowing light on a colorful candy set, soft and dreamy"
    }
   ],
   "pose": [
@@ -8794,6 +8806,22 @@
    {
     "name": "夜のプールで水につかり、ウインクする",
     "prompt": "kneeling waist-deep in a night pool, leaning slightly toward the camera, arms relaxed down in the water, playful wink and smile, wet glossy skin"
+   },
+   {
+    "name": "ひざにひじをついて座り、指先を口もとに",
+    "prompt": "sitting on a low seat with knees together, leaning forward with one elbow resting on her knee, fingertip touching her lips, playful look at the camera"
+   },
+   {
+    "name": "片手を頭の後ろ、片手を腰に、明るく笑う",
+    "prompt": "standing facing the camera, one hand behind her head, the other hand on her hip, weight on one leg, bright open smile"
+   },
+   {
+    "name": "開いた扉のそばで振り返り、笑う",
+    "prompt": "standing by an open wooden door in the snow, turning back over her shoulder with a warm smile, snowflakes in her hair"
+   },
+   {
+    "name": "石の壁にもたれて、横目でこちらを見る",
+    "prompt": "leaning one shoulder against a stone wall, arms loosely crossed, chin slightly down, glancing sideways at the camera, cool calm expression, framed from the waist up"
    }
   ],
   "cam": [

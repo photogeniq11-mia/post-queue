@@ -2623,6 +2623,24 @@
    "prompt": "bare concrete wall with exposed pipes and an old switch box, industrial",
    "group": "室内",
    "line": "配管むき出しの壁の前"
+  },
+  {
+   "name": "お菓子の国（大きなロリポップとカラフルな玉）",
+   "prompt": "whimsical candy land set with giant swirl lollipops and colorful candy balls, pastel and bright",
+   "group": "室内",
+   "line": "お菓子の国にまよいこんだ"
+  },
+  {
+   "name": "雪の夜、木の扉の玄関（灯りをまとった木）",
+   "prompt": "snowy night at the open wooden front door of a house, an evergreen tree wrapped in warm lights beside it",
+   "group": "街",
+   "line": "雪の夜、おかえり"
+  },
+  {
+   "name": "灰色の石の壁と黒い枠のガラス",
+   "prompt": "modern space with a gray stone wall and large black-framed glass windows",
+   "group": "室内",
+   "line": "石の壁と黒い窓わく"
   }
  ]
 }
