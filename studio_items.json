@@ -4882,6 +4882,18 @@
    {
     "name": "グレー×ターコイズ×青の競泳風ワンピース水着",
     "prompt": "gray, turquoise and royal blue color-block athletic one-piece swimsuit, scoop neck, full coverage, opaque fabric"
+   },
+   {
+    "name": "白×紺の縁取りのひもビキニ",
+    "prompt": "white string triangle bikini with navy blue contrast trim edging along every edge, white halter and side-tie strings, fully lined opaque fabric"
+   },
+   {
+    "name": "白のワッフル地×紺の縁取りビキニ",
+    "prompt": "white waffle-textured triangle bikini with navy blue piping trim and navy blue side-tie strings"
+   },
+   {
+    "name": "白×青の縁取りのひもビキニ",
+    "prompt": "white string triangle bikini with royal blue contrast trim edging along every edge, white halter and side-tie strings, fully lined opaque fabric"
    }
   ],
   "light": [
