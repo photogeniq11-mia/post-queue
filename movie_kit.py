@@ -4,7 +4,7 @@
 
   ドライブの movie フォルダ（TensorArt の動画の保存先）を見て、6秒の動画だけを投稿にする。
   ・動画のファイルに残っている生成の文と、movie_posts.json に登録した文を見くらべて、どの動画かを決める
-  ・9:16 に切る → 露出チェック → 文字を入れる → 次に空いている朝8時に予約（早くても翌朝）
+  ・9:16 に切る → 露出チェック →（設定で「文字を入れる」が true のときだけ文字）→ 次に空いている朝8時に予約（早くても翌朝）
   ・登録のない6秒動画、露出チェックで止まった動画は、予約せずにお知らせだけ送る
   ・同じ文で作り直したら、投稿前なら新しいほうに差しかえる（日時はそのまま）
   ・6秒以外（15秒の MV など）は何もしない
@@ -128,6 +128,14 @@ def make(src, dst, telop):
     # 終わりは顔の寄りなので、文字はあごのすぐ下（首から鎖骨）に置く。顔が見つからないときは決めた高さ
     end_pos = min(max(max(chins) + 0.03, 0.4), 0.6) if chins else MC.get("終わりの文字の高さ", 0.765)
 
+    base = f"[0:v]crop={cw}:{ch}:{x}:{y},scale=1080:1920:flags=lanczos,setsar=1"
+    enc = ["-map", "[o]", "-map", "0:a:0?", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
+           "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(dst)]
+    if not telop:
+        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(src),
+                        "-filter_complex", base + ",format=yuv420p[o]", *enc], check=True)
+        return True
+
     work = Path(tempfile.mkdtemp())
     lines = telop.split("\n")
     size0 = min(int(MC.get("文字の大きさ", 104)), 900 // max(len(s) for s in lines))
@@ -140,13 +148,12 @@ def make(src, dst, telop):
         cv2.imwrite(str(work / f"{name}.png"), layer)
     K.CONF.update(keep)
     t1, t2 = 2.6, sec - 1.6  # はじめの約3秒と、最後の約1.6秒に文字を出す
-    fc = (f"[0:v]crop={cw}:{ch}:{x}:{y},scale=1080:1920:flags=lanczos,setsar=1[v];"
+    fc = (f"{base}[v];"
           f"[1:v]format=rgba,fade=out:st={t1}:d=0.3:alpha=1[a];[2:v]format=rgba,fade=in:st={t2:.2f}:d=0.25:alpha=1[b];"
           f"[v][a]overlay=enable='lt(t,{t1 + 0.35})'[x];[x][b]overlay=enable='gte(t,{t2:.2f})':shortest=1,format=yuv420p[o]")
     img = lambda p: ["-loop", "1", "-framerate", f"{fps}", "-t", f"{sec + 0.5:.2f}", "-i", str(p)]
     subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(src), *img(work / "a.png"), *img(work / "b.png"),
-                    "-filter_complex", fc, "-map", "[o]", "-map", "0:a:0?", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(dst)], check=True)
+                    "-filter_complex", fc, *enc], check=True)
     shutil.rmtree(work, ignore_errors=True)
     return True
 
@@ -180,7 +187,8 @@ def process(f, src, now):
                 f"`{f['name']}` は、もう投稿した動画と同じ文で作られているので、予約していません。\n\n"
                 "**やること**：もう一度出したいときだけ、このお知らせを Claude に見せてください。", False)
     out = Path(src).with_name("reel.mp4")
-    if not make(src, out, e["画面の文字"]):
+    telop = e.get("画面の文字", "") if MC.get("文字を入れる", False) else ""
+    if not make(src, out, telop):
         return ({"結果": "露出チェック", "登録": pid}, "⚠ 6秒動画が露出チェックで止まりました",
                 f"`{f['name']}`（{e['名前']}）は、露出チェックに引っかかったコマがあったので、予約していません。"
                 + ("\n\n前に予約した動画は、そのまま残っています。" if old else "")
@@ -198,10 +206,10 @@ def process(f, src, now):
         shutil.copy2(out, d / "reel.mp4")
         write_json(d / "post.json", {"when": when.isoformat(), "type": "reel", "media": ["reel.mp4"], "caption": e["キャプション"],
                                      "ai_label": CONF.get("AIラベル", True), "story": True, "extra": True, "movie": pid,
-                                     "tags": dict(e.get("材料") or {}, テロップ=e["画面の文字"])})
+                                     "tags": dict(e.get("材料") or {}, **({"テロップ": telop} if telop else {}))})
     return ({"結果": "予約", "登録": pid, "予約": tag}, title,
             f"- {when:%m/%d}（{'月火水木金土日'[when.weekday()]}） {when:%H:%M} 動画リール（{e['キャラ']}、{sec:.1f}秒）\n"
-            f"- 画面の文字：{e['画面の文字']}\n\nキャプション：\n> " + e["キャプション"].replace("\n", "\n> "), True)
+            f"- 画面の文字：{telop or 'なし'}\n\nキャプション：\n> " + e["キャプション"].replace("\n", "\n> "), True)
 
 
 def run(dr, jobs, now):
