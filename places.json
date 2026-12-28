@@ -2611,6 +2611,18 @@
    "prompt": "bright room with white marble walls and a polished marble floor",
    "group": "室内",
    "line": "白い大理石の部屋"
+  },
+  {
+   "name": "暗いアンティークの部屋（クリスタルのランプと革のソファ）",
+   "prompt": "dark antique room with a crystal-fringed table lamp, ornate carved furniture, a tufted leather sofa and a fur rug",
+   "group": "室内",
+   "line": "アンティークの部屋で"
+  },
+  {
+   "name": "コンクリートと配管の壁",
+   "prompt": "bare concrete wall with exposed pipes and an old switch box, industrial",
+   "group": "室内",
+   "line": "配管むき出しの壁の前"
   }
  ]
 }

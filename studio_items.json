@@ -4874,6 +4874,14 @@
    {
     "name": "グレーのリブキャミ＋白いシャツを羽織る",
     "prompt": "gray ribbed camisole top with an open white shirt worn over it, casual"
+   },
+   {
+    "name": "薄い水色のシャツ（肩に落とす）＋白のキャミ",
+    "prompt": "pale blue oversized button shirt worn loosely slipping off her shoulders over a white camisole top, soft and casual"
+   },
+   {
+    "name": "グレー×ターコイズ×青の競泳風ワンピース水着",
+    "prompt": "gray, turquoise and royal blue color-block athletic one-piece swimsuit, scoop neck, full coverage, opaque fabric"
    }
   ],
   "light": [
@@ -5456,6 +5464,14 @@
    {
     "name": "緑がかった朝のやわらかい光",
     "prompt": "soft pale green-tinted morning window light, calm and quiet"
+   },
+   {
+    "name": "クリスタルのランプの暖かい明かり",
+    "prompt": "warm amber glow from a crystal-fringed lamp in a dark room, rich shadows"
+   },
+   {
+    "name": "横からの硬い光（コンクリート）",
+    "prompt": "hard directional side light raking across a concrete wall, strong shadows"
    }
   ],
   "pose": [
@@ -8558,6 +8574,22 @@
    {
     "name": "ラグに正座をくずして座り、手をひざに、首をかしげる",
     "prompt": "sitting on a rug with her legs folded to one side, both hands resting on her knees, head slightly tilted, soft smile"
+   },
+   {
+    "name": "膝立ち正面：ラグの上で片手を頭の後ろへ、まっすぐ見る",
+    "prompt": "kneeling upright on a fur rug facing the camera, knees together, one arm raised with her hand behind her head, the other hand resting on her thigh, calm confident gaze, full body"
+   },
+   {
+    "name": "シャツを肩から落とし、首をかしげて笑う",
+    "prompt": "seated, loose shirt slipping off both shoulders, arms relaxed in front, head tilted with a bright open smile, framed from the chest up"
+   },
+   {
+    "name": "片ひざを椅子にのせて立ち、指先を口もとに",
+    "prompt": "standing against a wall with one knee resting up on a chair beside her, one hand on the chair back, fingertips of the other hand near her lips, sultry calm gaze"
+   },
+   {
+    "name": "夜のプールで水につかり、ウインクする",
+    "prompt": "kneeling waist-deep in a night pool, leaning slightly toward the camera, arms relaxed down in the water, playful wink and smile, wet glossy skin"
    }
   ],
   "cam": [
