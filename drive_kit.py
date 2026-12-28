@@ -598,6 +598,8 @@ def process(dr, ids, job, work):
     swim = any(K.is_swim(x["prompt"]) for x, _, _ in ok)
     plan = planned(day, who)  # 先に決めてある投稿文（リールの文字にも使う）
     cap = plan.get("新作") or K.caption(who, swim, prompt0)
+    # 写真に文字は重ねない。文字があると話が伝わる日だけ、投稿文に「"文字": true」を付ける
+    hook = K.hook_text(cap) if plan.get("文字") else ""
     if ok:
         jpgs = []
         for i, (x, img, face) in enumerate(ok[:int(DC.get("カルーセルの最大枚数", 10))], 1):
@@ -607,13 +609,13 @@ def process(dr, ids, job, work):
             jpgs.append(p)
         frames = [K.finish(K.smooth_skin(K.crop_to(img, 9 / 16, face), strength), (1080, 1920)) for _, img, face in ok[:int(DC.get("リールに使う枚数", 6))]]
         reel = out / "リール_9x16.mp4"
-        bgm = K.make_reel(frames, reel, sec=2.5 if len(frames) > 1 else 5.0, hook=K.hook_text(cap))
+        bgm = K.make_reel(frames, reel, sec=2.5 if len(frames) > 1 else 5.0, hook=hook)
         if bgm:
             print(f"BGM：{bgm}")
         ft = DC.get("フィードの時間", t)
         fcap = plan.get("再投稿") or K.caption(who, swim, prompt0, avoid=cap)
         tags = K.tags_of(prompt0)
-        queue_post(day, t, who, "reel", [reel], cap, tags=dict(tags, テロップ=K.hook_text(cap)) if tags else None)
+        queue_post(day, t, who, "reel", [reel], cap, tags=(dict(tags, テロップ=hook) if hook else tags) or None)
         queue_post(feed_day, ft, who, "feed", jpgs, fcap, repost=True, tags=tags or None)
         posts += [f"{label(day, t)} リール（写真{len(frames)}枚から）", f"{label(feed_day, ft)} フィード（写真{len(jpgs)}枚、再投稿）"]
         made += [p.name for p in jpgs] + [reel.name]

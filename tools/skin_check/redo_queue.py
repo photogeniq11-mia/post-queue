@@ -123,7 +123,7 @@ def main():
                 frames.append(new)
                 pairs.append((fr, new, f"{s:.3f} {c['name'][:40]}"))
             tags = post.get("tags") if isinstance(post.get("tags"), dict) else {}
-            hook = tags.get("テロップ") or K.hook_text(post["caption"])
+            hook = tags.get("テロップ") or ""  # 記録に文字がなければ、文字なしで作る
             K.CONF["リールのBGM"] = False
             tmp = o / "reel_noaudio.mp4"
             K.make_reel(frames, tmp, sec=2.5 if len(frames) > 1 else 5.0, hook=hook)
