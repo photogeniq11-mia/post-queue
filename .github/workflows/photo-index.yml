@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
+    inputs:
+      tidy:
+        description: 使っていない古い写しを片づける
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -31,3 +36,8 @@ jobs:
         env:
           GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
         run: python photo_index.py
+      - name: tidy
+        if: inputs.tidy
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python photo_index.py --tidy
