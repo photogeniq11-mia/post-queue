@@ -1,0 +1,33 @@
+name: photo-index
+# Photo Studio の「写真」タブ用に、ドライブの写真の小さい写しと一覧を作る（photo_index.py）
+on:
+  schedule:
+    - cron: "3,18,33,48 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: photo-index
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: check
+        id: check
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python photo_index.py --check
+      - name: install
+        if: steps.check.outputs.work == '1'
+        run: pip install -q pillow
+      - name: make
+        if: steps.check.outputs.work == '1'
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python photo_index.py
