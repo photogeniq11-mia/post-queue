@@ -103,7 +103,7 @@ def make(src, dst, telop):
     K.set_conf(CONF)
     cap = cv2.VideoCapture(str(src))
     fps, n = cap.get(cv2.CAP_PROP_FPS), int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-    faces, i, size = [], 0, None
+    faces, chins, i, size = [], [], 0, None
     while True:
         ok, fr = cap.read()
         if not ok:
@@ -115,6 +115,8 @@ def make(src, dst, telop):
                 return False
             if face:
                 faces.append(face[0])
+                if i >= n - 1.6 * fps:  # 終わりの文字を出すあいだの、あごの位置（画面の高さに対する割合）
+                    chins += [(b["box"][1] + b["box"][3]) / fr.shape[0] for b in K._detector.detect(fr) if b["class"].startswith("FACE")]
         i += 1
     h, w = size
     sec = i / fps
@@ -123,11 +125,14 @@ def make(src, dst, telop):
     cx = sorted(faces)[len(faces) // 2] if faces else w / 2
     x, y = int(min(max(cx - cw / 2, 0), w - cw)), 0
 
+    # 終わりは顔の寄りなので、文字はあごのすぐ下（首から鎖骨）に置く。顔が見つからないときは決めた高さ
+    end_pos = min(max(max(chins) + 0.03, 0.4), 0.6) if chins else MC.get("終わりの文字の高さ", 0.765)
+
     work = Path(tempfile.mkdtemp())
     lines = telop.split("\n")
     size0 = min(int(MC.get("文字の大きさ", 104)), 900 // max(len(s) for s in lines))
     keep = {k: K.CONF.get(k) for k in ("リールの文字の大きさ", "リールの文字の高さ")}
-    for name, pos in (("a", MC.get("はじめの文字の高さ", 0.62)), ("b", MC.get("終わりの文字の高さ", 0.765))):
+    for name, pos in (("a", MC.get("はじめの文字の高さ", 0.62)), ("b", end_pos)):
         K.CONF.update({"リールの文字の大きさ": size0, "リールの文字の高さ": pos})
         layer = K._hook_layer(telop, 1080, 1920)
         if layer is None:
