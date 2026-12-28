@@ -8,6 +8,7 @@
   ・同じキャラは全部で1本にまとめる。違うキャラが混ざっていたら投稿せずに相談のお知らせ
   ・できあがりはドライブの「できあがり」、元の画像は「済み」、露出で外れたものは「要確認」へ
   ・予約は queue/ に置く（投稿は publish.py の役目）
+  ・movie フォルダの6秒動画は、朝8時の追加の1本として予約する（movie_kit.py）
 
   python drive_kit.py --check   … 仕事があるかだけ調べる（ライブラリ不要）
   python drive_kit.py           … 仕上げて予約する
@@ -16,6 +17,7 @@
 import os, sys, json, time, random, re, hashlib, shutil, tempfile, datetime, subprocess
 import urllib.request, urllib.parse, urllib.error
 from pathlib import Path
+import movie_kit
 
 ROOT = Path(__file__).resolve().parent
 CONF = json.loads((ROOT / "kit_settings.json").read_text(encoding="utf-8"))
@@ -700,16 +702,21 @@ def main():
     redo(dr, ids)
     now = datetime.datetime.now(datetime.timezone.utc)
     jobs = find_jobs(dr, ids, now)
+    try:  # 6秒動画の都合で、曜日フォルダの写真を止めない
+        movies = movie_kit.find_jobs(dr, now)
+    except Exception as e:
+        print(f"movie フォルダを見られませんでした：{e}")
+        movies = []
 
     if "--check" in sys.argv:
         out = os.environ.get("GITHUB_OUTPUT")
         if out:
             with open(out, "a") as f:
-                f.write(f"work={'1' if jobs else '0'}\n")
-        print("仕事あり" if jobs else "仕事なし")
+                f.write(f"work={'1' if jobs or movies else '0'}\n")
+        print("仕事あり" if jobs or movies else "仕事なし")
         return
 
-    if not jobs:
+    if not jobs and not movies:
         print("仕事なし")
         return
     state = load_state()
@@ -745,7 +752,10 @@ def main():
         done.append((f"{w}曜 {res['who']}", body))
         log.append(log_entry(w, res, lines))
     save_state(state)
+    notes = movie_kit.run(dr, movies, now) if movies else []
     git_push("ドライブから投稿を予約")
+    for title, body, close in notes:
+        notify(title, body, close)
     for title, body in done:
         notify(f"予約しました：{title}", body)
     if log:

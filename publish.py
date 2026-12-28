@@ -150,6 +150,9 @@ def main():
         rec = {"folder": d.name, "type": post["type"], "when": post["when"], "caption": post.get("caption", "")}
         if post.get("repost") is True:
             rec["repost"] = True  # 投稿一覧で新作と区別するため
+        for k in ("extra", "movie"):  # いつもの新作に足した動画（movie_kit.py）
+            if post.get(k):
+                rec[k] = post[k]
         if post.get("tags"):
             rec["tags"] = post["tags"]  # 投稿の材料（数字と結びつけるため）
         try:
