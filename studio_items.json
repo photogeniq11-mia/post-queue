@@ -4481,27 +4481,27 @@
    },
    {
     "name": "柄タイツ：黒の網タイツ＋レザーミニ",
-    "prompt": "fitted black turtleneck, black leather mini skirt, black fishnet tights, black ankle boots"
+    "prompt": "black fishnet tights with a clearly visible wide diamond net on both legs from hips to ankles, fitted black turtleneck, black leather mini skirt, black ankle boots"
    },
    {
     "name": "柄タイツ：ドット柄タイツ＋ツイードワンピ",
-    "prompt": "beige tweed mini dress, black polka-dot patterned tights, black pumps"
+    "prompt": "semi-sheer black tights with evenly spaced large black polka dots all over both legs, beige tweed mini dress, black pumps"
    },
    {
     "name": "柄タイツ：ダイヤ柄タイツ＋グレーのスーツ",
-    "prompt": "charcoal tailored blazer and matching mini skirt, white blouse, black diamond-pattern tights, black pumps"
+    "prompt": "semi-sheer black tights with a bold black diamond lattice pattern repeating evenly over both legs, charcoal tailored blazer and matching mini skirt, white blouse, black pumps"
    },
    {
     "name": "柄タイツ：ラインストーンのタイツ＋黒ミニドレス",
-    "prompt": "little black dress, black tights with a tiny sparkling rhinestone pattern, black heels"
+    "prompt": "black tights scattered all over with small sparkling silver rhinestones on both legs, little black dress, black heels"
    },
    {
     "name": "柄タイツ：アーガイル柄タイツ＋キャメルコート",
-    "prompt": "camel wool coat over a cream knit mini dress, argyle patterned tights, brown loafers"
+    "prompt": "full-length argyle tights in brown, cream and navy with large argyle diamonds covering both legs from hips to ankles, camel wool coat over a cream knit mini dress, brown heeled ankle boots"
    },
    {
     "name": "柄タイツ：バックシームタイツ＋タイトスカート",
-    "prompt": "white silk blouse, black pencil skirt, black back-seam stockings, black heels"
+    "prompt": "sheer black tights with one straight bold black seam line running down the back of each leg down to the heel, white silk blouse, black pencil skirt, black heels"
    },
    {
     "name": "夜の街：黒のトレンチコート＋ハイヒール",
@@ -8688,6 +8688,18 @@
    {
     "name": "濡れたガラスごし",
     "prompt": "shot through a rain-wet window, water droplets on the glass in the foreground, soft focus behind, upper body"
+   },
+   {
+    "name": "脚まで全身：斜め45度",
+    "prompt": "three-quarter view, full body"
+   },
+   {
+    "name": "脚まで全身：横から、顔はカメラへ",
+    "prompt": "from side, full body, head turned to look at the camera"
+   },
+   {
+    "name": "脚まで全身：後ろから、肩ごし",
+    "prompt": "from behind, full body, looking back over her shoulder"
    }
   ],
   "expr": [
