@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-28T19:00:00+09:00",
+  "folder": "20261228-1900-mia-feed-4441",
   "type": "carousel",
-  "media": [
-    "01.jpg",
-    "02.jpg"
-  ],
+  "when": "2026-12-28T19:00:00+09:00",
   "caption": "クリスマスのサンタ写真、もう一回🎅 仕事納めの今日も、このジャグジーに戻りたい♨️ みんな、今年もおつかれさま\n\n#mia_tokyo #フリーランス #東京 #AIモデル",
-  "ai_label": true,
   "repost": true,
   "tags": {
     "場所": "露天のジャグジー",
@@ -15,5 +11,14 @@
     "光": "大雪",
     "表情": "上目づかい",
     "アングル": "寄り・上半身"
-  }
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18460439689123175",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhfPukLFv4u"
+  },
+  "ok": true,
+  "media_id": "18119003849177741",
+  "permalink": "https://www.instagram.com/p/DhfPrbLjFGU/",
+  "posted_at": "2026-12-28T10:04:46.998902+00:00"
 }
