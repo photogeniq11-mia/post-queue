@@ -1930,6 +1930,12 @@
   },
   {
    "name": "窓ぎわのダイニング（焼き菓子と紅茶）",
+   "prompt": "sunny dining table by the window with a homemade fruit tart, a teapot and cups, linen tablecloth",
+   "group": "室内",
+   "line": "焼きたてのタルト、いっしょにどうですか？"
+  },
+  {
+   "name": "窓ぎわのダイニング（焼き菓子と紅茶）",
    "prompt": "sunny dining table by the window with homemade tarts and madeleines, a teapot and cups, linen tablecloth",
    "group": "室内",
    "line": "焼きたてのタルト、いっしょにどうですか？"
