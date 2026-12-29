@@ -102,7 +102,7 @@ def next_slot(now, first=None):
 
 
 # ---------- 仕上げ ----------
-def make(src, dst, telop):
+def make(src, dst, telop, sound=None):
     """9:16 に切って文字を入れる。露出チェックで1コマでも引っかかったら False"""
     import cv2, imageio_ffmpeg
     import kit_core as K
@@ -140,6 +140,8 @@ def make(src, dst, telop):
     if not telop:
         subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(src),
                         "-filter_complex", base + ",format=yuv420p[o]", *enc], check=True)
+        if sound:
+            swap_sound(dst, sound, sec)
         return True
 
     work = Path(tempfile.mkdtemp())
@@ -161,7 +163,19 @@ def make(src, dst, telop):
     subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(src), *img(work / "a.png"), *img(work / "b.png"),
                     "-filter_complex", fc, *enc], check=True)
     shutil.rmtree(work, ignore_errors=True)
+    if sound:
+        swap_sound(dst, sound, sec)
     return True
+
+
+def swap_sound(mp4, sound, sec):
+    """できた動画の音を、sounds/ の音にまるごと入れかえる（終わりの0.6秒で静かに消す）"""
+    import imageio_ffmpeg
+    tmp = Path(mp4).with_name("sound.mp4")
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(mp4), "-i", str(sound),
+                    "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-af", f"apad,afade=out:st={max(sec - 0.6, 0):.2f}:d=0.6",
+                    "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-t", f"{sec:.3f}", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(mp4)
 
 
 def seconds(path):
@@ -196,7 +210,8 @@ def process(f, src, now):
                 "**やること**：もう一度出したいときだけ、このお知らせを Claude に見せてください。", False)
     out = Path(src).with_name("reel.mp4")
     telop = e.get("画面の文字", "") if MC.get("文字を入れる", False) else ""
-    if not make(src, out, telop):
+    sound = Path(__file__).resolve().parent / "sounds" / e["音"] if e.get("音") else None
+    if not make(src, out, telop, sound):
         return ({"結果": "露出チェック", "登録": pid}, "⚠ 6秒動画が露出チェックで止まりました",
                 f"`{f['name']}`（{e['名前']}）は、露出チェックに引っかかったコマがあったので、予約していません。"
                 + ("\n\n前に予約した動画は、そのまま残っています。" if old else "")
