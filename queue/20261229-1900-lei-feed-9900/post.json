@@ -16,5 +16,7 @@
     "光": "カウンターのペンダントライトひとつ",
     "表情": "lei：少しだけ寂しそう",
     "アングル": "顔のアップ"
-  }
+  },
+  "tries": 1,
+  "last_error": "403 {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"コミュニティを守るため、特定のアクティビティは禁止されています。このブロックが何らかの間違いであると思われる場合はお知らせください。\",\"error_user_title\":\"アクションがブロックされました\",\"fbtrace_id\":\"A35WROn1KKJBF48nU2xC-mP\"}}"
 }
