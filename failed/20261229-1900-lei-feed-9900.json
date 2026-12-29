@@ -1,0 +1,17 @@
+{
+  "folder": "20261229-1900-lei-feed-9900",
+  "type": "carousel",
+  "when": "2026-12-29T19:00:00+09:00",
+  "caption": "最後の一杯は、自分に。\n\n#lei_tokyo #クールビューティー #バリスタ #黒髪ロング #AIモデル",
+  "repost": true,
+  "tags": {
+    "場所": "閉店後のカフェのカウンター",
+    "服": "黒シャツ＋ソムリエエプロン（早番のバリスタ）",
+    "ポーズ": "カップを手に視線だけ向ける",
+    "光": "カウンターのペンダントライトひとつ",
+    "表情": "lei：少しだけ寂しそう",
+    "アングル": "顔のアップ"
+  },
+  "ok": false,
+  "error": "403 {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"コミュニティを守るため、特定のアクティビティは禁止されています。このブロックが何らかの間違いであると思われる場合はお知らせください。\",\"error_user_title\":\"アクションがブロックされました\",\"fbtrace_id\":\"A1r-bgzc0nKIEyP62k5kHDL\"}}"
+}
