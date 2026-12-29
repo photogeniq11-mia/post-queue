@@ -5094,6 +5094,18 @@
    {
     "name": "白いニットワンピ＋頭に大きなピンクのサテンリボン",
     "prompt": "cozy white knit sweater dress, big pink satin bow worn in her hair, winter"
+   },
+   {
+    "name": "ライムグリーンの三角ビキニ（ひも・無地）",
+    "prompt": "plain lime green string triangle bikini with halter ties, solid color, classic cut, opaque fabric"
+   },
+   {
+    "name": "コバルトブルーの三角ビキニ（ホルター・無地）",
+    "prompt": "plain cobalt blue halter triangle bikini, solid color, classic cut, opaque fabric"
+   },
+   {
+    "name": "白地に水色の小花柄ビキニ（水色の縁取り）",
+    "prompt": "white bikini with a tiny pale blue floral print and light blue piping trim, classic cut, opaque fabric"
    }
   ],
   "light": [
@@ -5688,6 +5700,10 @@
    {
     "name": "お菓子の国の暖かい光",
     "prompt": "warm glowing light on a colorful candy set, soft and dreamy"
+   },
+   {
+    "name": "障子ごしの昼の光と行灯",
+    "prompt": "soft white daylight through shoji paper doors mixed with the warm glow of a paper andon lantern, calm and gentle"
    }
   ],
   "pose": [
@@ -8822,6 +8838,18 @@
    {
     "name": "石の壁にもたれて、横目でこちらを見る",
     "prompt": "leaning one shoulder against a stone wall, arms loosely crossed, chin slightly down, glancing sideways at the camera, cool calm expression, framed from the waist up"
+   },
+   {
+    "name": "プールの中に立ち、片手を縁について横を見る",
+    "prompt": "standing waist-deep in the pool, body angled three-quarters, one hand resting on the pool edge behind her, shoulders relaxed, quiet calm gaze off to the side"
+   },
+   {
+    "name": "両手を首の後ろに、ウインクして笑う",
+    "prompt": "upper body, both hands raised behind her neck with elbows out, head tilted slightly, winking with a big bright smile"
+   },
+   {
+    "name": "畳に横座りして、行灯のほうへ振り返る",
+    "prompt": "sitting sideways on tatami with her legs folded to one side, knees together, one hand on the mat, turning back over her shoulder toward the lantern, soft gentle look"
    }
   ],
   "cam": [

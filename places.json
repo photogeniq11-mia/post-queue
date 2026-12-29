@@ -2641,6 +2641,12 @@
    "prompt": "modern space with a gray stone wall and large black-framed glass windows",
    "group": "室内",
    "line": "石の壁と黒い窓わく"
+  },
+  {
+   "name": "障子と行灯のある畳の和室（昼）",
+   "prompt": "bright traditional Japanese tatami room in the daytime, sliding shoji paper doors, a glowing paper andon lantern on a low wooden alcove",
+   "group": "室内",
+   "line": "障子と行灯の和室で"
   }
  ]
 }
