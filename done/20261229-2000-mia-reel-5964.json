@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-29T20:00:00+09:00",
+  "folder": "20261229-2000-mia-reel-5964",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2026-12-29T20:00:00+09:00",
   "caption": "コンクリートのプールで、ひと泳ぎ🌿 こういう時間、けっこう好き\n\n#mia_tokyo #フリーランス #東京 #フリーランスの日常 #AIモデル",
-  "ai_label": true,
-  "story": true,
   "tags": {
     "場所": "コンクリート打ちっぱなしの屋内プール",
     "服": "黒×金リング",
@@ -14,5 +10,18 @@
     "光": "水の光の網（青緑と金）",
     "表情": "やわらかい笑顔",
     "アングル": "正面・太ももから上"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "18140806078740941"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "17966226735271901",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/Dhh7qYSKK7Y"
+  },
+  "ok": true,
+  "media_id": "17931652155310171",
+  "permalink": "https://www.instagram.com/reel/Dhh7biyB-Kf/",
+  "posted_at": "2026-12-29T11:07:33.522021+00:00"
 }
