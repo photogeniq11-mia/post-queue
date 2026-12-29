@@ -53,6 +53,54 @@ def url_of(folder, name):
     return f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/queue/{urllib.parse.quote(folder)}/{urllib.parse.quote(name)}"
 
 
+class Unsure(RuntimeError):
+    """投稿の命令はエラーになり、出たかどうかも確かめられなかったとき。もう一度出すと二重投稿になりうるので、やり直さない"""
+
+
+def _key(text):
+    return "".join((text or "").split())
+
+
+def find_live(cap, since, story=False):
+    """since（UTC）よりあとに Instagram に出た、同じキャプションの投稿を探す。なければ None"""
+    path = f"{UID}/stories" if story else f"{UID}/media"
+    res = api("GET", path, {"fields": "id,caption,timestamp,permalink", "limit": 15})
+    hits = []
+    for m in res.get("data", []):
+        t = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if t >= since and (story or _key(m.get("caption")) == _key(cap)):
+            hits.append((t, m))
+    return min(hits, key=lambda x: x[0])[1] if hits else None
+
+
+def push_out(cid, cap, story=False):
+    """公開する。エラーが返っても実際には出ていることがある（12/29 に同じ投稿が3つ並んだ）ので、出たかを確かめてから失敗にする"""
+    since = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(minutes=1)
+    try:
+        return api("POST", f"{UID}/media_publish", {"creation_id": cid}).get("id", "")
+    except Exception as e:
+        err = e
+    print(f"  エラーが返りました。出ているか確かめます：{err}")
+    checked = False
+    for wait in (10, 20, 40):
+        time.sleep(wait)
+        try:
+            live = find_live(cap, since, story)
+            code = api("GET", cid, {"fields": "status_code"}).get("status_code")
+            checked = True
+        except Exception as e:
+            print(f"  確かめられませんでした：{e}")
+            continue
+        if live:
+            print("  エラーでしたが、投稿は出ていました")
+            return live["id"]
+        if code == "PUBLISHED":
+            raise Unsure(f"投稿ずみの印はあるが、一覧に見つからない：{err}")
+    if not checked:
+        raise Unsure(f"出たかどうか確かめられない：{err}")
+    raise err
+
+
 def publish(folder, post):
     ai = "true" if post.get("ai_label", True) else "false"
     cap = post.get("caption", "")
@@ -61,7 +109,7 @@ def publish(folder, post):
         key = "video_url" if media[0].lower().endswith((".mp4", ".mov")) else "image_url"
         cid = api("POST", f"{UID}/media", {"media_type": "STORIES", key: url_of(folder, media[0])})["id"]
         wait_ready(cid, 600 if key == "video_url" else 120)
-        return api("POST", f"{UID}/media_publish", {"creation_id": cid}).get("id", ""), "", None
+        return push_out(cid, "", story=True), "", None
     if kind == "reel":
         cid = api("POST", f"{UID}/media", {"media_type": "REELS", "video_url": url_of(folder, media[0]),
                                             "caption": cap, "share_to_feed": "true", "is_ai_generated": ai})["id"]
@@ -79,8 +127,7 @@ def publish(folder, post):
         cid = api("POST", f"{UID}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
                                             "caption": cap, "is_ai_generated": ai})["id"]
         wait_ready(cid, 120)
-    res = api("POST", f"{UID}/media_publish", {"creation_id": cid})
-    mid = res.get("id", "")
+    mid = push_out(cid, cap)
     link = ""
     try:
         link = api("GET", mid, {"fields": "permalink"}).get("permalink", "")
@@ -92,7 +139,7 @@ def publish(folder, post):
         try:
             sid = api("POST", f"{UID}/media", {"media_type": "STORIES", "video_url": url_of(folder, media[0])})["id"]
             wait_ready(sid, 600)
-            story = {"ok": True, "media_id": api("POST", f"{UID}/media_publish", {"creation_id": sid}).get("id", "")}
+            story = {"ok": True, "media_id": push_out(sid, "", story=True)}
             print("  ストーリーズにも出しました")
         except Exception as e:
             story = {"ok": False, "error": str(e)[:800]}
@@ -156,7 +203,14 @@ def main():
         if post.get("tags"):
             rec["tags"] = post["tags"]  # 投稿の材料（数字と結びつけるため）
         try:
-            mid, link, story = publish(d.name, post)
+            # やり直しの前に、前の回で本当は出ていなかったかを見る
+            live = find_live(post.get("caption", ""), datetime.datetime.fromisoformat(post["first_try"])) \
+                if post.get("first_try") and post["type"] != "story" else None
+            if live:
+                print("  前の回で、もう出ていました")
+                mid, link, story = live["id"], live.get("permalink", ""), None
+            else:
+                mid, link, story = publish(d.name, post)
             if story is not None:
                 rec["story"] = story
             if post["type"] != "story" and time.time() - START < 15 * 60:  # 時間切れで記録を残せず二重投稿になるのを防ぐ
@@ -172,8 +226,9 @@ def main():
         except Exception as e:
             post["tries"] = post.get("tries", 0) + 1
             post["last_error"] = str(e)[:1500]
+            post.setdefault("first_try", (now - datetime.timedelta(minutes=1)).isoformat())
             print(f"  失敗（{post['tries']}回目）：{e}")
-            if post["tries"] >= MAX_TRY:
+            if post["tries"] >= MAX_TRY or isinstance(e, Unsure):  # わからないときは、出しなおさずに知らせる
                 FAILED.mkdir(exist_ok=True)
                 rec.update(ok=False, error=post["last_error"])
                 (FAILED / f"{d.name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")

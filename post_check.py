@@ -57,7 +57,7 @@ def check_today(now):
     if not late and not bad:
         return None
     lines = [f"- {when_of(d):%H:%M} {kind_of(n, d)}：まだ投稿されていません（予約の箱に残っています）" for n, d in late]
-    lines += [f"- {when_of(d):%H:%M} {kind_of(n, d)}：3回失敗して failed に移りました" for n, d in bad]
+    lines += [f"- {when_of(d):%H:%M} {kind_of(n, d)}：" + ("出たかどうか確かめられませんでした。二重にならないよう、出しなおしていません。Instagram を見てください" if "確かめられない" in d.get("error", "") or "見つからない" in d.get("error", "") else "3回失敗して failed に移りました") for n, d in bad]
     return ("🚨 今日の投稿が出ていません",
             f"{today:%m/%d}（{WD[today.weekday()]}）の投稿で、出ていないものがあります。\n\n" + "\n".join(lines) +
             "\n\n**やること**：GitHub の Actions で autopost のいちばん新しい実行を開き、何が起きているかを見てください。"
