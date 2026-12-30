@@ -7,7 +7,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["queue/**", "done/**", "failed/**", "calendar_index.py", ".github/workflows/calendar.yml"]
+    paths: ["queue/**", "done/**", "failed/**", "kit_settings.json", "movie_posts.json", "calendar_index.py", ".github/workflows/calendar.yml"]
   workflow_dispatch:
 permissions:
   contents: read

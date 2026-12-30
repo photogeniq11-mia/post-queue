@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-FOLDER_NAME, VER = "カレンダー用", "1"
+FOLDER_NAME, VER = "カレンダー用", "2"
 JST = timezone(timedelta(hours=9))
 ROW_DAYS, THUMB_DAYS, WIDTH = 120, 42, 280
 
@@ -46,6 +46,23 @@ def row(state, name, d):
             "ch": ps[2] if len(ps) > 2 else "", "ty": {"reel": "リール", "story": "ストーリー"}.get(typ, "フィード"), "rep": rep,
             "cap": (d.get("caption") or "").strip(), "sc": tags.get("場所") or "", "o": tags.get("服") or "",
             "u": d.get("permalink") or "", "er": str(err)[:200] if state == "失敗" and err else ""}
+
+
+def registered(first):
+    """まだ投稿になっていない、登録ずみの文 → 予定に出すもの（kit_settings.json の「日ごとの投稿文」と、movie_posts.json の「日」）"""
+    out = []
+    conf = json.loads((ROOT / "kit_settings.json").read_text(encoding="utf-8")).get("日ごとの投稿文") or {}
+    for key, x in conf.items():
+        m = re.fullmatch(r"(\d{4}-\d\d-\d\d) (\w+)", key)
+        if m and m[1] >= first and isinstance(x, dict):
+            out.append({"k": m[1], "s": "20", "ch": m[2], "ti": "", "sc": "", "o": "", "cap": x.get("新作") or "", "rcap": x.get("再投稿") or ""})
+    mv = ROOT / "movie_posts.json"
+    for x in (json.loads(mv.read_text(encoding="utf-8")) if mv.exists() else {}).values():
+        if isinstance(x, dict) and str(x.get("日") or "") >= first:
+            ch, z = x.get("キャラ") or "", x.get("材料") or {}
+            out.append({"k": x["日"], "s": "08", "ch": ch, "ti": re.sub(rf"^{re.escape(ch)}\s+", "", x.get("名前") or ""),
+                        "sc": z.get("場所") or "", "o": z.get("服") or "", "cap": x.get("キャプション") or "", "rcap": ""})
+    return sorted(out, key=lambda r: (r["k"], r["s"], r["ch"]))
 
 
 def git(*a):
@@ -136,7 +153,12 @@ def main():
     pairs = [(row(*e), e[1], e[2]) for e in entries()]
     pairs = sorted((p for p in pairs if p[0] and p[0]["k"] >= first), key=lambda p: (p[0]["k"], p[0]["t"], p[0]["f"]))
     rows = [p[0] for p in pairs]
-    sig = hashlib.sha256((VER + json.dumps(rows, ensure_ascii=False, sort_keys=True)).encode()).hexdigest()[:16]
+    try:
+        reg = registered(first)
+    except Exception as e:  # 登録の書き方が変わっても、予約ずみ・投稿ずみは出す
+        print("登録ずみの文を読めませんでした：", type(e).__name__)
+        reg = []
+    sig = hashlib.sha256((VER + json.dumps([rows, reg], ensure_ascii=False, sort_keys=True)).encode()).hexdigest()[:16]
     same = store.read("calendar.json").get("sig") == sig
     print(f"一覧 {len(rows)}件・" + ("前と同じ" if same else "変わりました"))
     if check:
@@ -167,7 +189,7 @@ def main():
             else:
                 miss += 1
     store.write("calendar_thumbs.json", {"sig": sig, "t": th})
-    store.write("calendar.json", {"v": 1, "sig": sig, "at": now.isoformat(timespec="seconds"), "rows": rows})
+    store.write("calendar.json", {"v": 1, "sig": sig, "at": now.isoformat(timespec="seconds"), "rows": rows, "reg": reg})
     print(f"書きました：一覧 {len(rows)}件・写真 {len(th)}枚・写真なし {miss}件")
 
 
