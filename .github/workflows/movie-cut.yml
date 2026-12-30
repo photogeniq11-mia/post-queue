@@ -1,0 +1,24 @@
+name: movie-cut
+# movie フォルダの動画を、もとの画質のまま切ってつなぐ（movie_cut.py）。手で動かすときだけ
+on:
+  workflow_dispatch:
+    inputs:
+      cut:
+        description: '{"名前": "…", "切る": [["動画のid", 0, 7], …]}'
+        required: true
+permissions:
+  contents: read
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q imageio-ffmpeg numpy pillow
+      - run: python movie_cut.py
+        env:
+          CUT: ${{ inputs.cut }}
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
