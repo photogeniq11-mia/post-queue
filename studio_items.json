@@ -5122,6 +5122,14 @@
    {
     "name": "水色チェックのシャーリング三角ひもビキニ",
     "prompt": "light blue plaid smocked shirred triangle string bikini with side ties, opaque fabric"
+   },
+   {
+    "name": "ベージュのリブニットのカシュクール（脇で結ぶ）＋白いデニム",
+    "prompt": "beige ribbed knit wrap top tied at the side, modest neckline, high-waisted white denim jeans"
+   },
+   {
+    "name": "黒に白の縁取りの三角ビキニ",
+    "prompt": "black triangle bikini with crisp white piping trim, sporty classic cut, opaque fabric"
    }
   ],
   "light": [
@@ -5724,6 +5732,14 @@
    {
     "name": "窓枠の影が落ちる強い日差し",
     "prompt": "strong bright sunlight through tall windows casting crisp window-frame shadows across the tiled floor, clean summer light"
+   },
+   {
+    "name": "住宅街の午後のやわらかい日差し",
+    "prompt": "soft warm afternoon sunlight in a quiet neighborhood lane, gentle dappled shadows"
+   },
+   {
+    "name": "水面がきらめく逆光ぎみの日差し",
+    "prompt": "bright summer sunlight from behind, sparkling pool water, glowing rim light on her hair and shoulders"
    }
   ],
   "pose": [
@@ -8894,6 +8910,18 @@
    {
     "name": "頬に人差し指をあてて笑う",
     "prompt": "upper body, index finger lightly touching her cheek, head tilted, sweet bright smile at the camera"
+   },
+   {
+    "name": "坂道に立ち、少し上からのカメラを見上げて明るく笑う",
+    "prompt": "shot from slightly above, standing on a sloping lane, looking up at the camera with a big bright smile, shoulders relaxed, arms down at her sides, face focus"
+   },
+   {
+    "name": "籐の長椅子に浅く腰かけ、伏し目で静かに",
+    "prompt": "sitting on the front edge of a wicker settee, knees together, hands resting on the seat beside her, eyes cast down, calm quiet expression, eye-level camera"
+   },
+   {
+    "name": "プールサイドで両手をおなかの前に重ね、横を見てほほえむ",
+    "prompt": "standing at the poolside, body angled, both hands lightly resting on her stomach, looking off to the side with a soft shy smile, wet skin glistening"
    }
   ],
   "cam": [

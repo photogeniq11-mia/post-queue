@@ -2677,6 +2677,24 @@
    "prompt": "weathered white wooden plank wall covered with climbing green ivy, sunny garden",
    "group": "街",
    "line": "つたの白い板壁"
+  },
+  {
+   "name": "石垣と生け垣の住宅街の細い坂道（花）",
+   "prompt": "narrow sloping lane in a quiet Japanese residential neighborhood, old stone retaining wall and green hedges with small pink flowers",
+   "group": "街",
+   "line": "石垣の坂道で"
+  },
+  {
+   "name": "白木の板壁とシダ柄のパネルの部屋（深緑の籐の長椅子）",
+   "prompt": "calm room with pale whitewashed wood plank walls, tall framed blue-green fern print panels and a dark green wicker settee",
+   "group": "室内",
+   "line": "シダ柄のパネルと籐の長椅子"
+  },
+  {
+   "name": "古びたコンクリートの壁の屋外プール（奥に芝生）",
+   "prompt": "sunny outdoor swimming pool with a weathered concrete wall, sparkling water and a green lawn in the background",
+   "group": "街",
+   "line": "日差しのプールサイドで"
   }
  ]
 }
