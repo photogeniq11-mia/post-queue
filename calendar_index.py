@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-FOLDER_NAME, VER = "カレンダー用", "3"
+FOLDER_NAME, VER = "カレンダー用", "4"
 MONTH_FILE = r"calendar_thumbs_(\d{4}-\d\d)\.json"
 JST = timezone(timedelta(hours=9))
 ROW_DAYS, REG_DAYS, WIDTH = 1500, 120, 260
@@ -67,6 +67,32 @@ def registered(first):
     return sorted(out, key=lambda r: (r["k"], r["s"], r["ch"]))
 
 
+def tiktok(now):
+    """TikTok の予約（読むだけ） → ([(行, 名前, 中身)], [予定])。
+    tiktok/posts.json と state.json は Buffer に送る分（tiktok_buffer.py）、hand.json は TikTok の画面で手で予約した分。
+    手で予約した分は公開されたかを読めないので、時刻を過ぎたら「過」（未確認）にする。Buffer の分も、丸1日たって公開の記録がなければ「過」"""
+    base, rows, reg = ROOT / "tiktok", [], []
+    get = lambda n, z: json.loads((base / n).read_text(encoding="utf-8")) if (base / n).exists() else z
+    state = get("state.json", {})
+    for hand, posts in ((False, get("posts.json", [])), (True, get("hand.json", []))):
+        for p in posts:
+            st = state.get(p["動画"]) or {}
+            if p.get("取り消し") or st.get("取り消しずみ"):
+                continue
+            t, cap = datetime.fromisoformat(p["日時"]).replace(tzinfo=JST), (p.get("文") or "").strip()
+            k, ch = t.strftime("%Y-%m-%d"), p.get("キャラ") or "mia"
+            title = p.get("題") or cap.split("\n")[0]
+            if not hand and not st:  # まだ Buffer に送っていない
+                reg.append({"k": k, "s": "tt", "ch": ch, "ti": title, "sc": "", "o": "", "cap": cap, "rcap": ""})
+                continue
+            link = p.get("公開") if hand else st.get("公開")
+            late = now > t + timedelta(minutes=0 if hand else 1440)
+            r = {"f": "tt-" + Path(p["動画"]).stem, "k": k, "t": t.strftime("%H:%M"), "s": "tt", "st": "済" if link else "過" if late else "予約",
+                 "ch": ch, "ty": "TikTok", "rep": False, "cap": cap, "sc": title, "o": "", "u": link if isinstance(link, str) else "", "er": ""}
+            rows.append((r, r["f"], {"file": "tiktok/" + (p.get("絵") or p["動画"])}))
+    return rows, reg
+
+
 def git(*a):
     return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True)
 
@@ -77,8 +103,11 @@ def media(name, d, tmp):
         p = ROOT / "queue" / name / m
         if p.exists():
             return p
-    names = git("log", "--all", "--name-only", "--format=", "--", f"queue/{name}/").stdout.decode("utf-8", "replace").split("\n")
-    hit = sorted({n for n in names if re.search(r"/(reel\.mp4|01\.(jpg|jpeg|png))$", n)})
+    one = d.get("file")  # TikTok の動画
+    if one and (ROOT / one).exists():
+        return ROOT / one
+    names = git("log", "--all", "--name-only", "--format=", "--", one or f"queue/{name}/").stdout.decode("utf-8", "replace").split("\n")
+    hit = sorted({n for n in names if n and (n == one or re.search(r"/(reel\.mp4|01\.(jpg|jpeg|png))$", n))})
     if not hit:
         return None
     rev = git("log", "--all", "--diff-filter=AM", "-1", "--format=%H", "--", hit[0]).stdout.decode().strip()
@@ -150,6 +179,22 @@ class Local:
         return {m[1]: p.name for p in self.d.iterdir() if (m := re.fullmatch(MONTH_FILE, p.name))}
 
 
+def share(th, pairs):
+    """再投稿は、3日前の新作と同じ写真。同じファイルに新作があれば「=新作の名前」だけにして軽くする"""
+    new = {(r["k"], r["ch"]): r["f"] for r, _, _ in pairs if r["s"] == "20" and r["ty"] != "ストーリー"}
+    out = dict(th)
+    for r, _, _ in pairs:
+        if r["rep"] and r["f"] in th:
+            o = new.get(((datetime.fromisoformat(r["k"]) - timedelta(days=3)).strftime("%Y-%m-%d"), r["ch"]))
+            if o in th:
+                out[r["f"]] = "=" + o
+    return out
+
+
+def unshare(t):
+    return {k: t.get(v[1:]) if v[:1] == "=" else v for k, v in t.items()}
+
+
 def month_hash(names):
     return hashlib.sha256((VER + "|".join(sorted(names))).encode()).hexdigest()[:12]
 
@@ -161,9 +206,9 @@ def keep_months(store, pairs, get, prev):
         mine = [p for p in pairs if p[0]["k"][:7] == mon and p[0]["st"] != "予約"]
         h, name, was = month_hash([p[0]["f"] for p in mine]), f"calendar_thumbs_{mon}.json", prev.get(mon) or {}
         if was.get("h") != h or mon not in store.months():
-            old = store.read(name).get("t", {}) if was.get("v") == VER else {}
+            old = unshare(store.read(name).get("t", {})) if was.get("v") == VER else {}
             t = {p[0]["f"]: old.get(p[0]["f"]) or get(*p) for p in mine}
-            store.write(name, {"t": {k: v for k, v in t.items() if v}})
+            store.write(name, {"t": share({k: v for k, v in t.items() if v}, mine)})
             print(f"{mon} の写真を書きました：{len(t)}件")
         out[mon] = {"id": store.months()[mon], "h": h, "v": VER}
     return out
@@ -178,13 +223,19 @@ def main():
     now = datetime.fromisoformat(os.environ["CAL_NOW"]) if "--out" in sys.argv and os.environ.get("CAL_NOW") else datetime.now(JST)
     first = (now - timedelta(days=ROW_DAYS)).strftime("%Y-%m-%d")
     pairs = [(row(*e), e[1], e[2]) for e in entries()]
-    pairs = sorted((p for p in pairs if p[0] and p[0]["k"] >= first), key=lambda p: (p[0]["k"], p[0]["t"], p[0]["f"]))
+    try:
+        tt, tt_reg = tiktok(now)
+    except Exception as e:  # TikTok の記録の書き方が変わっても、Instagram の分は出す
+        print("TikTok の予約を読めませんでした：", type(e).__name__)
+        tt, tt_reg = [], []
+    pairs = sorted((p for p in pairs + tt if p[0] and p[0]["k"] >= first), key=lambda p: (p[0]["k"], p[0]["t"], p[0]["f"]))
     rows = [p[0] for p in pairs]
     try:
         reg = registered((now - timedelta(days=REG_DAYS)).strftime("%Y-%m-%d"))
     except Exception as e:  # 登録の書き方が変わっても、予約ずみ・投稿ずみは出す
         print("登録ずみの文を読めませんでした：", type(e).__name__)
         reg = []
+    reg += tt_reg
     sig = hashlib.sha256((VER + json.dumps([rows, reg], ensure_ascii=False, sort_keys=True)).encode()).hexdigest()[:16]
     prev = store.read("calendar.json")
     same = prev.get("sig") == sig
@@ -198,7 +249,7 @@ def main():
         return
     since = (now - timedelta(days=now.weekday())).strftime("%Y-%m-%d")
     before = store.read("calendar_thumbs.json")
-    old, made = before.get("t", {}) if before.get("v") == VER else {}, {}
+    old, made = unshare(before.get("t", {})) if before.get("v") == VER else {}, {}
     with tempfile.TemporaryDirectory() as tmp:
         def get(r, name, d):
             f = r["f"]
@@ -221,7 +272,7 @@ def main():
         except Exception as e:  # 月の写真を書けなくても、一覧は出す（次に変わったときに、また書く）
             print("月ごとの写真を書けませんでした：", type(e).__name__)
             mt = prev.get("mt") or {}
-    store.write("calendar_thumbs.json", {"v": VER, "sig": sig, "t": th})
+    store.write("calendar_thumbs.json", {"v": VER, "sig": sig, "t": share(th, pairs)})
     store.write("calendar.json", {"v": 1, "sig": sig, "at": now.isoformat(timespec="seconds"), "rows": rows, "reg": reg, "mt": mt})
     print(f"書きました：一覧 {len(rows)}件・最近の写真 {len(th)}枚・写真なし {miss}件")
 

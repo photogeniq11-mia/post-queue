@@ -3,11 +3,11 @@ name: calendar
 # 予約（drive-kit）か投稿（autopost）が終わるたびに動く。投稿のしくみは読むだけで、ここが失敗しても投稿は止まらない
 on:
   workflow_run:
-    workflows: [drive-kit, autopost]
+    workflows: [drive-kit, autopost, tiktok]
     types: [completed]
   push:
     branches: [main]
-    paths: ["queue/**", "done/**", "failed/**", "kit_settings.json", "movie_posts.json", "calendar_index.py", ".github/workflows/calendar.yml"]
+    paths: ["queue/**", "done/**", "failed/**", "kit_settings.json", "movie_posts.json", "tiktok/*.json", "calendar_index.py", ".github/workflows/calendar.yml"]
   workflow_dispatch:
   schedule:   # 当番（shift）がいない時間の控え。当番が呼んだ drive-kit・autopost の完了では、workflow_run が動かないため
     - cron: "3,13,23,33,43,53 * * * *"
