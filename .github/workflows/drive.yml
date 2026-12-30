@@ -33,7 +33,13 @@ jobs:
         run: pip install -r requirements-kit.txt
       - name: fonts
         if: steps.check.outputs.work == '1'
-        run: sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || true
+        # ふだんは30秒以内。12/30 に5分以上止まったので、90秒で切って3回までやり直す
+        run: |
+          for i in 1 2 3; do
+            sudo timeout -k 10 90 apt-get install -y -qq fonts-noto-cjk > /dev/null && break
+            echo "文字の道具が入りませんでした（$i 回目）"
+            sudo dpkg --configure -a || true
+          done
       - name: make
         if: steps.check.outputs.work == '1'
         env:
