@@ -1,0 +1,20 @@
+{
+  "when": "2027-01-08T08:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "風が気持ちよすぎて、帰りたくないやつ⛵ 船の上で朝ごはん、あこがれない？\n\nThe wind out here is too good. I don't want to go back.\n\n#mia_tokyo #海 #ヨット #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "movie": "seed-yachtwind",
+  "tags": {
+    "場所": "朝の白いヨットのデッキ",
+    "服": "無地の緑のビキニ",
+    "ポーズ": "女の子すわりで肩ごしにふり返り、髪を耳にかける（動画6秒）",
+    "光": "朝の横からの光",
+    "表情": "やわらかい笑顔",
+    "アングル": "斜め後ろの全身から顔と肩へ近づく"
+  }
+}
