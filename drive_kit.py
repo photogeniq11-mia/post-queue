@@ -5,6 +5,7 @@
   ドライブの「mia投稿／月〜日」フォルダを見て、入れてから10分たったものを投稿にする。
   ・その曜日の 20:00 にリール、3日後の 20:00 にフィード（写真のとき）
   ・当日は 19:00 までに入れたら当日、それより後は翌週
+  ・ファイル名に「@20270108」の形で日にちを入れると、その日の投稿になる（曜日の合うフォルダに。先の日を早めに予約したいとき）
   ・同じキャラは全部で1本にまとめる。違うキャラが混ざっていたら投稿せずに相談のお知らせ
   ・できあがりはドライブの「できあがり」、元の画像は「済み」、露出で外れたものは「要確認」へ
   ・予約は queue/ に置く（投稿は publish.py の役目）
@@ -177,6 +178,20 @@ def target_day(wd_index, put_at_jst):
     if delta == 0 and put_at_jst.time() >= hm(DC.get("当日の締め切り", "19:00")):
         delta = 7
     return d + datetime.timedelta(days=delta)
+
+
+def named_day(files, wd_index, today):
+    """ファイル名の「@20270108」で投稿日を決める（全部のファイルが同じ日で、曜日が合い、今日より先のときだけ）。なければ None"""
+    days = {(re.search(r"@(\d{8})(?!\d)", f["name"]) or [None, None])[1] for f in files}
+    if days == {None}:
+        return None
+    try:
+        d = datetime.datetime.strptime(days.pop() if len(days) == 1 else "", "%Y%m%d").date()
+    except ValueError:
+        d = None
+    if d is None or d.weekday() != wd_index or d <= today:
+        raise ValueError("ファイル名の「@日付」が、そろっていないか、曜日と合わないか、今日より先ではありません")
+    return d
 
 
 def order_key(f):
@@ -570,7 +585,7 @@ def process(dr, ids, job, work):
     for x in local:
         x["who"] = who  # キャラ不明の動画などは、同じフォルダのキャラに合わせる
 
-    day = target_day(job["wi"], job["put_at"])
+    day = named_day(files, job["wi"], datetime.datetime.now(JST).date()) or target_day(job["wi"], job["put_at"])
     feed_day = day + datetime.timedelta(days=int(DC.get("フィードは何日後", 3)))
     imgs = [x for x in local if not x["video"]]
     vids = [x for x in local if x["video"]]
