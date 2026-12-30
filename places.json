@@ -2647,6 +2647,36 @@
    "prompt": "bright traditional Japanese tatami room in the daytime, sliding shoji paper doors, a glowing paper andon lantern on a low wooden alcove",
    "group": "室内",
    "line": "障子と行灯の和室で"
+  },
+  {
+   "name": "昭和レトロな応接間（金のベルベットのソファと額の風景画）",
+   "prompt": "Showa-era retro Japanese parlor room with a tufted gold brocade velvet sofa, round button cushions and a framed landscape painting on the wall",
+   "group": "室内",
+   "line": "昭和レトロな応接間で"
+  },
+  {
+   "name": "白いタイルの壁と木の床のスタジオ",
+   "prompt": "bright airy studio with white subway tile walls and warm wooden floorboards",
+   "group": "室内",
+   "line": "白いタイルと木の床のスタジオ"
+  },
+  {
+   "name": "曲面のガラス窓の屋内プール脇（白いタイル）",
+   "prompt": "white-tiled walkway beside an indoor pool with a long curved wall of glass windows looking out on green hillside",
+   "group": "室内",
+   "line": "ガラス張りの屋内プールで"
+  },
+  {
+   "name": "赤い壁紙とシャンデリアのクラシックな部屋",
+   "prompt": "opulent classic room with red damask wallpaper, a crystal chandelier and ornate white framed mirrors",
+   "group": "室内",
+   "line": "赤い壁紙とシャンデリアの部屋"
+  },
+  {
+   "name": "つたのからまる白い板壁",
+   "prompt": "weathered white wooden plank wall covered with climbing green ivy, sunny garden",
+   "group": "街",
+   "line": "つたの白い板壁"
   }
  ]
 }

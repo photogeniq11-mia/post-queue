@@ -5106,6 +5106,22 @@
    {
     "name": "白地に水色の小花柄ビキニ（水色の縁取り）",
     "prompt": "white bikini with a tiny pale blue floral print and light blue piping trim, classic cut, opaque fabric"
+   },
+   {
+    "name": "うすいグレーのジップパーカー（前を閉める）＋デニムショーパン",
+    "prompt": "light heather gray zip-up hoodie zipped up to the collarbone, denim shorts, cozy casual"
+   },
+   {
+    "name": "白のローゲージニット＋ベージュのワイドパンツ",
+    "prompt": "chunky white low-gauge knit sweater with dense opaque stitches, beige wide-leg trousers"
+   },
+   {
+    "name": "クリーム地に青い縦縞のリブの三角ビキニ",
+    "prompt": "cream ribbed triangle bikini with thin blue vertical stripes, classic cut, opaque fabric"
+   },
+   {
+    "name": "水色チェックのシャーリング三角ひもビキニ",
+    "prompt": "light blue plaid smocked shirred triangle string bikini with side ties, opaque fabric"
    }
   ],
   "light": [
@@ -5704,6 +5720,10 @@
    {
     "name": "障子ごしの昼の光と行灯",
     "prompt": "soft white daylight through shoji paper doors mixed with the warm glow of a paper andon lantern, calm and gentle"
+   },
+   {
+    "name": "窓枠の影が落ちる強い日差し",
+    "prompt": "strong bright sunlight through tall windows casting crisp window-frame shadows across the tiled floor, clean summer light"
    }
   ],
   "pose": [
@@ -8850,6 +8870,30 @@
    {
     "name": "畳に横座りして、行灯のほうへ振り返る",
     "prompt": "sitting sideways on tatami with her legs folded to one side, knees together, one hand on the mat, turning back over her shoulder toward the lantern, soft gentle look"
+   },
+   {
+    "name": "あごを少し引いて、まっすぐ見つめる（上半身）",
+    "prompt": "upper body, shoulders squared, chin slightly down, steady direct gaze into the lens, lips softly closed"
+   },
+   {
+    "name": "窓辺で首をかしげ、静かな真顔で見つめる（寄り）",
+    "prompt": "close-up by a bright window, head tilted slightly, calm expressionless face, quiet direct gaze"
+   },
+   {
+    "name": "片腕を頭の上にあげ、片手を肩に、にっこり笑う",
+    "prompt": "upper body, one arm raised over her head with the elbow bent, the other hand resting on her shoulder, warm bright smile"
+   },
+   {
+    "name": "ベッドの端に座り、横を向いて目線を流す",
+    "prompt": "sitting on the edge of a bed with knees together, body facing the camera, face turned to the side, eyes glancing sideways, cool composed look"
+   },
+   {
+    "name": "板壁の前を歩きながら、横を見て笑う",
+    "prompt": "walking past a wooden wall mid-stride, arms swinging loosely, looking off to the side with a cheerful smile, hair moving"
+   },
+   {
+    "name": "頬に人差し指をあてて笑う",
+    "prompt": "upper body, index finger lightly touching her cheek, head tilted, sweet bright smile at the camera"
    }
   ],
   "cam": [
