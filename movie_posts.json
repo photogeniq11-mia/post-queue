@@ -192,50 +192,50 @@
     }
   },
   "seed-watervow": {
-    "名前": "mia お水で宣言（落差A 朝）",
+    "名前": "mia お水と朝日（落差A 朝）",
     "キャラ": "mia",
-    "文": "292283d089d6fdd1a9d81c2c",
+    "文": "15c917fc69032d3edbcd3168",
     "画面の文字": "",
-    "キャプション": "お水と運動。今年はこれでいく💧\n…いま、いい匂いしなかった？\n続きは、今夜8時。\n\nWater and workouts. That's the plan this year 💧\n...Did you smell that just now?\nTo be continued, 8pm tonight.\n\n#mia_tokyo #腹筋 #新年の抱負 #ビキニ #AIモデル",
+    "キャプション": "お水と運動。今年はこれでいく💧\n続きは、今夜8時。\nみんなの今年の目標、ひとつ教えて。\n\nWater and workouts. That's the plan this year 💧\nTo be continued, 8pm tonight.\nWhat's your one goal?\n\n#mia_tokyo #腹筋 #新年の抱負 #ビキニ #AIモデル",
     "保留": true,
     "材料": {
       "場所": "朝の海辺のウッドデッキ",
       "服": "白地に紺の縁取りの三角ビキニ",
-      "ポーズ": "お水をひと口、目が泳いでごまかし笑い（動画6秒）",
+      "ポーズ": "お水をひと口、朝日を見てから笑う（動画6秒）",
       "光": "朝の横からの光",
-      "表情": "得意げな顔からごまかし笑い",
+      "表情": "自信のある笑顔",
       "アングル": "ひざ上から腰上へ近づく"
     }
   },
   "seed-winterwave": {
-    "名前": "mia 冬の海、平気なふり（落差B 朝）",
+    "名前": "mia 冬の海、ぜんぜん平気（落差B 朝）",
     "キャラ": "mia",
-    "文": "2ff5f60c8457a028ad2f652d",
+    "文": "4e9db167e022fa373f3193a2",
     "画面の文字": "",
-    "キャプション": "冬の海？ ぜんぜん平気🌊\n…いまの、見てないよね？\n\nWinter sea? Not cold at all 🌊\n...You didn't see that, right?\n\n#mia_tokyo #冬の海 #海 #ビキニ #AIモデル",
+    "キャプション": "冬の海？ ぜんぜん平気🌊\nみんなは、寒いの得意？\n\nWinter sea? Not cold at all 🌊\nAre you good with the cold?\n\n#mia_tokyo #冬の海 #海 #ビキニ #AIモデル",
     "保留": true,
     "材料": {
       "場所": "冬の朝の砂浜の波打ちぎわ",
       "服": "無地の黒の三角ビキニ",
-      "ポーズ": "両手を広げる→冷たい波にびくっ→平気なふり（動画6秒）",
+      "ポーズ": "両手を広げる→波にも動じず髪をかき上げる（動画6秒）",
       "光": "朝のやわらかい光",
-      "表情": "余裕の顔からがまんの笑顔",
+      "表情": "余裕の笑顔",
       "アングル": "全身から腰上へ近づく"
     }
   },
   "seed-dawnrun": {
     "名前": "mia 朝日の浜辺をラン（落差C 朝）",
     "キャラ": "mia",
-    "文": "6420b3c616b87eb379735499",
+    "文": "2b2bb186b8fd430285e6295a",
     "画面の文字": "",
-    "キャプション": "早起きって、気持ちいいね☀️\n毎朝走ってます。…って言える人になりたい。\nみんなは今朝、何時に起きた？\n\nEarly mornings feel so good ☀️\nI run every day. ...is what I'd love to say.\nWhat time did you wake up?\n\n#mia_tokyo #朝活 #ランニング #ビキニ #AIモデル",
+    "キャプション": "早起きって、気持ちいいね☀️\n走ったあとの海、いちばんきれい。\nみんなは今朝、何時に起きた？\n\nEarly mornings feel so good ☀️\nThe sea looks best right after a run.\nWhat time did you wake up?\n\n#mia_tokyo #朝活 #ランニング #ビキニ #AIモデル",
     "保留": true,
     "材料": {
       "場所": "朝日の砂浜",
       "服": "無地の紺の三角ビキニ",
-      "ポーズ": "軽いラン→止まって髪を耳に→あくびをかくす（動画6秒）",
+      "ポーズ": "軽いラン→髪を耳に→両手を上に伸ばす（動画6秒）",
       "光": "左からの低い朝日",
-      "表情": "さわやかな笑顔から照れ笑い",
+      "表情": "さわやかな笑顔",
       "アングル": "全身から腰上へ近づく"
     }
   },
