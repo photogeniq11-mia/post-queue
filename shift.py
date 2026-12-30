@@ -42,6 +42,7 @@ def main():
     while datetime.datetime.now(JST) < end:
         t = datetime.datetime.now(JST)
         print(f"{t:%H:%M} 見回り：drive {dispatch('drive.yml')} / post {dispatch('post.yml')}")
+        print(f"  カレンダー {dispatch('calendar.yml')}")  # 当番が呼んだ見回りの完了では calendar が動かないので、ここで呼ぶ
         time.sleep(EVERY)
     print("当番おわり")
 
