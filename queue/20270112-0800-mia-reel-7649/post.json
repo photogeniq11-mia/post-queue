@@ -1,0 +1,20 @@
+{
+  "when": "2027-01-12T08:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "冬の海？ ぜんぜん平気🌊\nみんなは、寒いの得意？\n\nWinter sea? Not cold at all 🌊\nAre you good with the cold?\n\n#mia_tokyo #冬の海 #海 #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "movie": "seed-winterwave",
+  "tags": {
+    "場所": "冬の朝の砂浜の波打ちぎわ",
+    "服": "無地の黒の三角ビキニ",
+    "ポーズ": "両手を広げる→波がざぶっ→腕を組んで余裕の笑顔（動画6秒）",
+    "光": "朝のやわらかい光",
+    "表情": "余裕の笑顔",
+    "アングル": "全身から腰上へ近づく"
+  }
+}
