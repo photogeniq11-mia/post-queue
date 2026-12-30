@@ -5142,6 +5142,22 @@
    {
     "name": "紺×白ギンガムの三角ビキニ（黄色いレースの縁取り・細い肩ひも）",
     "prompt": "navy and white gingham check triangle bikini with scalloped yellow lace trim along the edges, thin gingham spaghetti straps, low-rise bottoms with matching yellow lace trim, opaque fabric"
+   },
+   {
+    "name": "グレーのリブカーディガン（スナップを上まで留める）＋グレーのリブパンツ",
+    "prompt": "charcoal gray ribbed knit cardigan with metal snap buttons fastened all the way up to the collarbone, matching gray ribbed knit trousers, opaque"
+   },
+   {
+    "name": "生成り地にひまわり柄の浴衣（えりもとをきちんと合わせる）",
+    "prompt": "cream yukata with a large sunflower print, collar neatly closed and overlapped high at the chest, patterned obi sash, worn properly"
+   },
+   {
+    "name": "白のリブカーディガン（ボタンを上まで留める）",
+    "prompt": "cream white ribbed knit cardigan buttoned all the way up, fitted, opaque"
+   },
+   {
+    "name": "ピンク×白ボーダーのかぎ針編みビキニ（リボン飾り・裏地つき）",
+    "prompt": "pink and white striped crochet triangle bikini with a small pink bow, fully lined opaque, side ties"
    }
   ],
   "light": [
@@ -5752,6 +5768,10 @@
    {
     "name": "水面がきらめく逆光ぎみの日差し",
     "prompt": "bright summer sunlight from behind, sparkling pool water, glowing rim light on her hair and shoulders"
+   },
+   {
+    "name": "暗い背景に斜め上からのやわらかい光",
+    "prompt": "soft directional light from above at an angle against a dark black background, gentle falloff, glowing skin"
    }
   ],
   "pose": [
@@ -8954,6 +8974,18 @@
    {
     "name": "台所の台に片手をつき、髪をさわって目線を外す",
     "prompt": "standing at a kitchen counter, one hand resting flat on the countertop, the other hand touching her long hair, hips slightly turned, looking away to the side with a soft gaze"
+   },
+   {
+    "name": "体を斜めに傾け、目線を横へ外す（上半身）",
+    "prompt": "upper body, torso leaning diagonally across the frame, shoulders angled, face turned away, eyes glancing off to the side, lips softly parted"
+   },
+   {
+    "name": "斜め上を見上げる、静かな横顔（上半身）",
+    "prompt": "upper body, head tilted back slightly, gazing up and off to the side, calm dreamy expression, three-quarter face"
+   },
+   {
+    "name": "首をかしげて横目で見る、口もとだけほほえむ（上半身）",
+    "prompt": "upper body, head tilted, eyes glancing sideways at the camera, faint closed-lip smile, long hair falling over her shoulders"
    }
   ],
   "cam": [
