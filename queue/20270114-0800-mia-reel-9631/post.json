@@ -1,0 +1,20 @@
+{
+  "when": "2027-01-14T08:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "早起きって、気持ちいいね☀️\n走ったあとの海、いちばんきれい。\nみんなは今朝、何時に起きた？\n\nEarly mornings feel so good ☀️\nThe sea looks best right after a run.\nWhat time did you wake up?\n\n#mia_tokyo #朝活 #ランニング #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "movie": "seed-dawnyawn",
+  "tags": {
+    "場所": "朝日の砂浜",
+    "服": "無地の紺の三角ビキニ",
+    "ポーズ": "軽いラン→あくびをかくす（動画6秒）",
+    "光": "左からの低い朝日",
+    "表情": "さわやかな笑顔から照れ笑い",
+    "アングル": "全身から腰上へ近づく"
+  }
+}
