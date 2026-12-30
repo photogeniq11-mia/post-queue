@@ -12,3 +12,13 @@ for m in publish.api("GET", f"{publish.UID}/media", {"fields": "id,caption,times
     print(f"{t:%m/%d %H:%M:%S} {m['media_type']} いいね{m.get('like_count')} コメント{m.get('comments_count')} {m['id']} {m['permalink']} {(m.get('caption') or '')[:24]!r}")
 dup = [v for v in seen.values() if len(v) > 1]
 print("同じ文の重なり：", [[x["permalink"] for x in v] for v in dup] or "なし")
+
+# 使った回数：24時間の投稿の上限と、問い合わせの使用率（返事のヘッダー）
+import json, urllib.parse, urllib.request
+try:
+    print("投稿の上限：", json.dumps(publish.api("GET", f"{publish.UID}/content_publishing_limit", {"fields": "config,quota_usage"})))
+    q = urllib.parse.urlencode({"fields": "id", "access_token": publish.TOKEN})
+    with urllib.request.urlopen(f"{publish.HOST}/{publish.UID}?{q}", timeout=30) as r:
+        print("使用率：", {k: v for k, v in r.headers.items() if "usage" in k.lower()} or "ヘッダーなし")
+except Exception as e:
+    print("回数は確かめられませんでした：", str(e).replace(publish.TOKEN, "***")[:300])
