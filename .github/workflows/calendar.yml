@@ -1,0 +1,42 @@
+name: calendar
+# 投稿カレンダーのページ用に、予約ずみ・投稿ずみの一覧をドライブに書き出す（calendar_index.py）
+# 予約（drive-kit）か投稿（autopost）が終わるたびに動く。投稿のしくみは読むだけで、ここが失敗しても投稿は止まらない
+on:
+  workflow_run:
+    workflows: [drive-kit, autopost]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["queue/**", "done/**", "failed/**", "calendar_index.py", ".github/workflows/calendar.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: calendar
+  cancel-in-progress: false
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0       # 投稿ずみの写真を、履歴から取り出すため
+          filter: blob:none    # 履歴の写真は、要るものだけを取る
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: check
+        id: check
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python calendar_index.py --check
+      - name: install
+        if: steps.check.outputs.work == '1'
+        run: pip install -q imageio-ffmpeg
+      - name: make
+        if: steps.check.outputs.work == '1'
+        env:
+          GDRIVE_AUTH: ${{ secrets.GDRIVE_AUTH }}
+        run: python calendar_index.py
