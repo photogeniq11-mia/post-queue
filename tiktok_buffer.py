@@ -127,8 +127,23 @@ def main():
         state[k]["取り消しずみ"] = True
         save()
         print(f"{k}｜取り消しました")
+    # posts.json の文を直したら、同じ予約の文だけを書きかえる（予約は作り直さないので、二重にならない）
+    now_have = {n["id"]: n for n in posts(org, ch)}
+    for p in plan:
+        k = p["動画"]
+        n = now_have.get(state.get(k, {}).get("id"))
+        if not n or state[k].get("取り消しずみ") or n["status"] != "scheduled" or same(p, n):
+            continue
+        r = gql("""mutation($i: EditPostInput!) { editPost(input: $i) { __typename
+            ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""", i={
+            "id": n["id"], "text": p["文"], "metadata": {"tiktok": {"isAiGenerated": True}}})["editPost"]
+        if r.get("post"):
+            print(f"{k}｜文を直しました")
+        else:
+            bad.append(f"{k}：文を直せませんでした（{r.get('message')}）")
     # Buffer にある本物を読み直して、日時・AI の表示・自動かどうかを確かめる
     now_have = {n["id"]: n for n in posts(org, ch)}
+    print(f"Buffer の予約：{sum(n['status'] == 'scheduled' for n in now_have.values())} 件")
     for p in plan:
         k = p["動画"]
         if k not in state or state[k].get("公開") or state[k].get("取り消しずみ"):
@@ -147,6 +162,10 @@ def main():
             bad.append(f"{k}：公開に失敗（{(n['error'] or {}).get('message')}）")
         elif due and due < now - dt.timedelta(minutes=15):
             bad.append(f"{k}：時刻を過ぎても公開されていません（{n['status']}）")
+        if n["status"] == "scheduled" and not same(p, n):
+            bad.append(f"{k}：Buffer の文が posts.json とちがいます")
+        if n["status"] == "scheduled" and due != when(p):
+            bad.append(f"{k}：日時が posts.json とちがいます")
         if not ai:
             bad.append(f"{k}：AI生成の表示がオフです")
         if n["schedulingType"] != "automatic":
