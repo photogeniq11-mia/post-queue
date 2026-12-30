@@ -5134,6 +5134,10 @@
    {
     "name": "パールホワイトの三角ビキニ（裏地つき）",
     "prompt": "pearl white triangle bikini with a soft lustrous pearly sheen, fully lined opaque fabric, clean bright white clearly distinct from skin tone, classic cut"
+   },
+   {
+    "name": "紺の三角ビキニ＋ゆったりした縞のワイドパンツ",
+    "prompt": "navy triangle bikini top with loose high-waisted blue and white pinstripe wide-leg trousers, relaxed casual, opaque fabric"
    }
   ],
   "light": [
@@ -8926,6 +8930,26 @@
    {
     "name": "プールサイドで両手をおなかの前に重ね、横を見てほほえむ",
     "prompt": "standing at the poolside, body angled, both hands lightly resting on her stomach, looking off to the side with a soft shy smile, wet skin glistening"
+   },
+   {
+    "name": "低い台に座り両手をひざに重ね、上のカメラを見上げる",
+    "prompt": "sitting on a low wooden platform with knees together, both hands resting on her knees, tilting her face up to look at the camera above, calm parted lips"
+   },
+   {
+    "name": "首をかしげ、こめかみの髪に指をそえて見つめる（上半身）",
+    "prompt": "upper body, head tilted, fingertips touching the hair at her temple, faint knowing smile, steady gaze at the camera"
+   },
+   {
+    "name": "台に横向きに座り、両手をひざに置いて肩ごしにこちらを見る",
+    "prompt": "sitting sideways on a low bench, knees together, both hands on her knees, back straight, turning her head to look over her shoulder at the camera, cool calm expression"
+   },
+   {
+    "name": "カメラへ片手のひらをぐっと伸ばし、見下ろす（あおりの広角）",
+    "prompt": "reaching one open palm toward the camera so the hand looms large in the foreground, other hand at her waist, looking down into the lens with a cool expression, long hair falling"
+   },
+   {
+    "name": "台所の台に片手をつき、髪をさわって目線を外す",
+    "prompt": "standing at a kitchen counter, one hand resting flat on the countertop, the other hand touching her long hair, hips slightly turned, looking away to the side with a soft gaze"
    }
   ],
   "cam": [

@@ -2695,6 +2695,12 @@
    "prompt": "sunny outdoor swimming pool with a weathered concrete wall, sparkling water and a green lawn in the background",
    "group": "街",
    "line": "日差しのプールサイドで"
+  },
+  {
+   "name": "山が見える大きな窓のモダンなキッチン",
+   "prompt": "modern dark kitchen with a stone countertop and a large window looking out on green mountains under a clear sky",
+   "group": "室内",
+   "line": "山の見えるキッチンで"
   }
  ]
 }
