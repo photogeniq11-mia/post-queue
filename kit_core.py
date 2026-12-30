@@ -494,16 +494,6 @@ def scene_keys(x):
     return own, [k for k in group if k in old][:1] or group[-1:]
 
 
-def from_line(line, again):
-    """Studio の一言から、mia の口調の短いキャプションをいくつか作る（again は同じ写真の再投稿）"""
-    line, out = line.strip(), []
-    for f in CONF.get("一言の形", {}).get("再投稿" if again else "はじめて", []) or ["{一言}"]:
-        if not re.search(r"[\w）」]$", line):  # 一言が絵文字や句点で終わるときは、絵文字を重ねない
-            f = re.sub(r"(?<=\{一言\})[^\w\s]+", "", f)
-        out.append(f.replace("{一言}", line))
-    return out
-
-
 def scene_pool(who, swim, keys):
     """keys の順に探して、最初に見つかった場所のキャプション。水着のときは「場所_水着」→「場所」の順"""
     place = CONF.get("キャプション_場所", {}).get(who, {})
@@ -517,24 +507,69 @@ def scene_pool(who, swim, keys):
     return []
 
 
+def words_en():
+    """captions_en.json（自動の文に付ける英語と、足す質問）。読めなければ空にして、日本語だけで続ける"""
+    try:
+        return json.loads((Path(__file__).resolve().parent / "captions_en.json").read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"英語の文が読めません（日本語だけで続けます）：{str(e)[:100]}")
+        return {}
+
+
+def place_group(x, prompt):
+    """英語と質問を選ぶための、場所の大きな分け方。x は places.json の場所（なければ None）"""
+    if x:
+        return x.get("group") or "その他"
+    s = (old_scenes(prompt)[:1] or [""])[0]
+    for g, names in {"海・プール": ["海", "プール", "夜の桟橋", "ヤシの庭のテラス", "山の見えるプールサイド"], "大自然": ["大自然"],
+                     "街": ["街", "夜の街", "白い壁ぎわのタイルの小道"], "室内": ["カフェ", "部屋", "こたつ", "コンクリート壁のロフト"]}.items():
+        if s in names:
+            return g
+    return "その他"
+
+
+def dress(line, who, group, own_line=False, avoid=""):
+    """日本語の1文 → 日本語（質問がなければ足す）＋空行＋その子の口調の英語。own_line は Studio の一言。
+    lei・nagi は言葉が少ない子なので質問は足さない。英語がない文は日本語だけ"""
+    W = words_en()
+    pick = lambda t: (t.get(who) or {}).get(group) or (t.get(who) or {}).get("その他") or []
+    en = W.get("文", {}).get(who, {}).get(line, "")
+    if not en and own_line:
+        c = pick(W.get("場所の英語", {}))
+        en = random.choice([e for e in c if e not in avoid] or c or [""])
+    ja = line
+    if own_line:  # 一言が絵文字や句点で終わらないときだけ、絵文字を付ける
+        ja += "📸" if re.search(r"[\w）」]$", line) else ""
+    if line in avoid and who == "mia":  # 再投稿で同じ文しかないとき
+        ja = "この日の写真、もう少しだけ。\n" + ja
+    if not re.search(r"[？?]|教えて", line):
+        c = pick(W.get("質問", {}))
+        c = [q for q in c if q[0] not in avoid] or c
+        if c:
+            q = random.choice(c)
+            ja += "\n" + q[0]
+            en += "\n" + q[1] if en else ""
+    return ja + ("\n\n" + en if en else "")
+
+
 def caption(who, swim, prompt="", avoid=""):
     caps, tags = CONF["キャプション"], CONF["ハッシュタグ"]
+    x, own_line = place_of(prompt), False
     if who != "mia" and CONF.get("lei_hina_はmiaの口調", False):
         pool = caps.get("mia_から_" + who, [])
         tg = tags["mia"][:1] + tags.get(who, [])[:1] + tags["mia"][1:]
     else:
-        x = place_of(prompt)
         if x:
             own, group = scene_keys(x)
             pool = scene_pool(who, swim, own)
             if not pool and who == "mia" and (x.get("line") or "").strip():  # 一言は mia の口調なので、ほかのキャラには使わない
-                pool = from_line(x["line"], again=bool(avoid))
+                pool, own_line = [x["line"].strip()], True
             pool = pool or scene_pool(who, swim, group)
         else:
             pool = scene_pool(who, swim, old_scenes(prompt)[:1])
         pool = pool or (caps.get(who + "_水着", []) if swim else []) or caps.get(who, [])
         tg = tags.get(who, [])
-    cand = [x for x in pool if x.split("\n")[0] != (avoid or "").split("\n")[0]] or pool
+    cand = [p for p in pool if p not in (avoid or "")] or pool
     line = random.choice(cand) if cand else ""
     limit = int(CONF.get("ハッシュタグの上限", 5))
     own = list(dict.fromkeys(tg))
@@ -543,4 +578,4 @@ def caption(who, swim, prompt="", avoid=""):
         keep_c = common[:1] if limit > 1 else []
         own = own[:limit - len(keep_c)]
         common = keep_c
-    return line + "\n\n" + " ".join(own + common)
+    return dress(line, who, place_group(x, prompt), own_line, avoid or "") + "\n\n" + " ".join(own + common)
