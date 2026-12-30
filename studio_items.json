@@ -5158,6 +5158,10 @@
    {
     "name": "ピンク×白ボーダーのかぎ針編みビキニ（リボン飾り・裏地つき）",
     "prompt": "pink and white striped crochet triangle bikini with a small pink bow, fully lined opaque, side ties"
+   },
+   {
+    "name": "ビビッドピンクのキャミ型ワンピース水着",
+    "prompt": "vivid hot pink one-piece swimsuit with thin camisole straps and a straight neckline, opaque fabric"
    }
   ],
   "light": [
@@ -8986,6 +8990,14 @@
    {
     "name": "首をかしげて横目で見る、口もとだけほほえむ（上半身）",
     "prompt": "upper body, head tilted, eyes glancing sideways at the camera, faint closed-lip smile, long hair falling over her shoulders"
+   },
+   {
+    "name": "砂に横座りで片手をつき、目の横でピースして笑う",
+    "prompt": "sitting on the sand with her legs folded together to one side, knees together, one hand planted on the sand, the other hand making a peace sign beside her eye, bright smile at the camera"
+   },
+   {
+    "name": "海の中で額に手をかざして敬礼、大きな笑顔（上半身）",
+    "prompt": "upper body, standing waist-deep in the sea, one hand raised to her forehead in a playful salute, big open smile, wet windblown hair"
    }
   ],
   "cam": [
