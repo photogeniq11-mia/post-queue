@@ -86,7 +86,7 @@ def main():
     have, now, bad = posts(org, ch), dt.datetime.now(JST), []
     for p in plan:
         k = p["動画"]
-        if not p.get("予約") or k in state:
+        if not p.get("予約") or p.get("取り消し") or k in state:
             continue
         old = next((n for n in have if same(p, n)), None)   # 送ったあとで記録に失敗したとき、二重にしない
         if old:
@@ -109,11 +109,29 @@ def main():
         state[k] = {"id": r["post"]["id"]}
         save()
         time.sleep(3)
+    # 「取り消し」が true の動画は、まだ公開前なら Buffer から消す（差しかえは、新しいほうを予約できてから）
+    for p in plan:
+        k = p["動画"]
+        if not p.get("取り消し") or k not in state or state[k].get("取り消しずみ") or bad:
+            continue
+        n = next((n for n in posts(org, ch) if n["id"] == state[k]["id"]), None)
+        if n and n["status"] != "scheduled":
+            bad.append(f"{k}：もう取り消せません（{n['status']}）")
+            continue
+        if n:
+            r = gql("""mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename
+                ... on DeletePostSuccess { id } ... on MutationError { message } } }""", i={"id": n["id"]})["deletePost"]
+            if not r.get("id"):
+                bad.append(f"{k}：取り消せませんでした（{r.get('message')}）")
+                continue
+        state[k]["取り消しずみ"] = True
+        save()
+        print(f"{k}｜取り消しました")
     # Buffer にある本物を読み直して、日時・AI の表示・自動かどうかを確かめる
     now_have = {n["id"]: n for n in posts(org, ch)}
     for p in plan:
         k = p["動画"]
-        if k not in state or state[k].get("公開"):
+        if k not in state or state[k].get("公開") or state[k].get("取り消しずみ"):
             continue
         n = now_have.get(state[k]["id"])
         if not n:
