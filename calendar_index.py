@@ -5,7 +5,8 @@ Muse Calendar（投稿カレンダーのページ）用に、予約ずみ・投�
   ・queue/・done/・failed/ を読むだけ。投稿のしくみには何も書かない
   ・ドライブの Studio の中の「カレンダー用」に置く。ページはこれを読む
       calendar.json        … 一覧（日・時刻・キャラ・場面・キャプション・状態）
-      calendar_thumbs.json … 小さい写真（投稿のフォルダ名ごと）
+      calendar_thumbs.json … 今週の月曜から先の小さい写真（開いたときに読む分。軽くするため、これだけ）
+      calendar_thumbs_2026-12.json … 月ごとの、投稿ずみの小さい写真（その月を見たときだけ読む。id は calendar.json の mt）
   ・中身が前と同じなら何もしない。投稿が終わって queue から消えた写真は、前に作ったものか git の履歴から作る
 使い方： python calendar_index.py [--check]    試すとき： python calendar_index.py --out <フォルダ>
 """
@@ -14,9 +15,10 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-FOLDER_NAME, VER = "カレンダー用", "2"
+FOLDER_NAME, VER = "カレンダー用", "3"
+MONTH_FILE = r"calendar_thumbs_(\d{4}-\d\d)\.json"
 JST = timezone(timedelta(hours=9))
-ROW_DAYS, THUMB_DAYS, WIDTH = 120, 42, 280
+ROW_DAYS, REG_DAYS, WIDTH = 1500, 120, 260
 
 
 def entries():
@@ -90,11 +92,11 @@ def media(name, d, tmp):
 
 def shot(src, tmp):
     import imageio_ffmpeg
-    o = Path(tmp) / "t.jpg"
+    o = Path(tmp) / "t.webp"
     o.unlink(missing_ok=True)
     seek = ["-ss", "0.3"] if src.suffix == ".mp4" else []
     r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", *seek, "-i", str(src), "-frames:v", "1",
-                        "-vf", f"scale={WIDTH}:-2", "-q:v", "5", str(o)], capture_output=True)
+                        "-vf", f"scale={WIDTH}:-2", "-c:v", "libwebp", "-quality", "54", "-compression_level", "6", str(o)], capture_output=True)
     return base64.b64encode(o.read_bytes()).decode() if r.returncode == 0 and o.exists() else None
 
 
@@ -126,6 +128,9 @@ class Drive_:
             p.write_bytes(raw)
             self.ids[name] = self.dr.upload(p, self.fid, name, "application/json")
 
+    def months(self):
+        return {m[1]: i for n, i in self.ids.items() if (m := re.fullmatch(MONTH_FILE, n))}
+
 
 class Local:
     ok = True
@@ -141,6 +146,28 @@ class Local:
     def write(self, name, obj):
         (self.d / name).write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
 
+    def months(self):
+        return {m[1]: p.name for p in self.d.iterdir() if (m := re.fullmatch(MONTH_FILE, p.name))}
+
+
+def month_hash(names):
+    return hashlib.sha256((VER + "|".join(sorted(names))).encode()).hexdigest()[:12]
+
+
+def keep_months(store, pairs, get, prev):
+    """投稿ずみの写真を、月ごとのファイルに分けて残す。中身が変わった月だけ書く → {月: {id, h}}"""
+    out = {}
+    for mon in sorted({r["k"][:7] for r, _, _ in pairs if r["st"] != "予約"}):
+        mine = [p for p in pairs if p[0]["k"][:7] == mon and p[0]["st"] != "予約"]
+        h, name, was = month_hash([p[0]["f"] for p in mine]), f"calendar_thumbs_{mon}.json", prev.get(mon) or {}
+        if was.get("h") != h or mon not in store.months():
+            old = store.read(name).get("t", {}) if was.get("v") == VER else {}
+            t = {p[0]["f"]: old.get(p[0]["f"]) or get(*p) for p in mine}
+            store.write(name, {"t": {k: v for k, v in t.items() if v}})
+            print(f"{mon} の写真を書きました：{len(t)}件")
+        out[mon] = {"id": store.months()[mon], "h": h, "v": VER}
+    return out
+
 
 def main():
     check = "--check" in sys.argv
@@ -148,18 +175,19 @@ def main():
     if not store.ok:
         print("GDRIVE_AUTH が Secrets にないので、何もしません")
         return
-    now = datetime.now(JST)
+    now = datetime.fromisoformat(os.environ["CAL_NOW"]) if "--out" in sys.argv and os.environ.get("CAL_NOW") else datetime.now(JST)
     first = (now - timedelta(days=ROW_DAYS)).strftime("%Y-%m-%d")
     pairs = [(row(*e), e[1], e[2]) for e in entries()]
     pairs = sorted((p for p in pairs if p[0] and p[0]["k"] >= first), key=lambda p: (p[0]["k"], p[0]["t"], p[0]["f"]))
     rows = [p[0] for p in pairs]
     try:
-        reg = registered(first)
+        reg = registered((now - timedelta(days=REG_DAYS)).strftime("%Y-%m-%d"))
     except Exception as e:  # 登録の書き方が変わっても、予約ずみ・投稿ずみは出す
         print("登録ずみの文を読めませんでした：", type(e).__name__)
         reg = []
     sig = hashlib.sha256((VER + json.dumps([rows, reg], ensure_ascii=False, sort_keys=True)).encode()).hexdigest()[:16]
-    same = store.read("calendar.json").get("sig") == sig
+    prev = store.read("calendar.json")
+    same = prev.get("sig") == sig
     print(f"一覧 {len(rows)}件・" + ("前と同じ" if same else "変わりました"))
     if check:
         if os.environ.get("GITHUB_OUTPUT"):
@@ -168,29 +196,34 @@ def main():
         return
     if same:
         return
-    since = (now - timedelta(days=THUMB_DAYS)).strftime("%Y-%m-%d")
-    old, th, miss = store.read("calendar_thumbs.json").get("t", {}), {}, 0
+    since = (now - timedelta(days=now.weekday())).strftime("%Y-%m-%d")
+    before = store.read("calendar_thumbs.json")
+    old, made = before.get("t", {}) if before.get("v") == VER else {}, {}
     with tempfile.TemporaryDirectory() as tmp:
-        for r, name, d in pairs:
-            if r["k"] < since:
-                continue
-            if r["st"] != "予約" and old.get(r["f"]):  # 予約中は、写真が入れかわることがあるので作り直す
-                th[r["f"]] = old[r["f"]]
-                continue
+        def get(r, name, d):
+            f = r["f"]
+            if f in made:
+                return made[f]
+            t = old.get(f) if r["st"] != "予約" else None  # 予約中は、写真が入れかわることがあるので作り直す
             try:
-                src = media(name, d, tmp)
-                t = shot(src, tmp) if src else None
+                src = None if t else media(name, d, tmp)
+                t = t or (shot(src, tmp) if src else None)
             except Exception as e:  # 写真が作れなくても、一覧は出す
                 print("小さい写真を作れない投稿が1件：", type(e).__name__)
-                t = None
-            t = t or old.get(r["f"])
-            if t:
-                th[r["f"]] = t
-            else:
-                miss += 1
-    store.write("calendar_thumbs.json", {"sig": sig, "t": th})
-    store.write("calendar.json", {"v": 1, "sig": sig, "at": now.isoformat(timespec="seconds"), "rows": rows, "reg": reg})
-    print(f"書きました：一覧 {len(rows)}件・写真 {len(th)}枚・写真なし {miss}件")
+            made[f] = t or old.get(f)
+            return made[f]
+
+        th = {p[0]["f"]: get(*p) for p in pairs if p[0]["k"] >= since}
+        miss = sum(not v for v in th.values())
+        th = {k: v for k, v in th.items() if v}
+        try:
+            mt = keep_months(store, pairs, get, prev.get("mt") or {})
+        except Exception as e:  # 月の写真を書けなくても、一覧は出す（次に変わったときに、また書く）
+            print("月ごとの写真を書けませんでした：", type(e).__name__)
+            mt = prev.get("mt") or {}
+    store.write("calendar_thumbs.json", {"v": VER, "sig": sig, "t": th})
+    store.write("calendar.json", {"v": 1, "sig": sig, "at": now.isoformat(timespec="seconds"), "rows": rows, "reg": reg, "mt": mt})
+    print(f"書きました：一覧 {len(rows)}件・最近の写真 {len(th)}枚・写真なし {miss}件")
 
 
 if __name__ == "__main__":
