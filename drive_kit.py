@@ -630,6 +630,8 @@ def process(dr, ids, job, work):
         ft = DC.get("フィードの時間", t)
         fcap = plan.get("再投稿") or K.caption(who, swim, prompt0, avoid=cap)
         tags = K.tags_of(prompt0)
+        if plan.get("場所"):   # 登録した場所を先に使う（川沿いの街が「大自然」になるなど、プロンプトからの見分けは大まかなため）
+            tags = dict(tags, 場所=plan["場所"])
         queue_post(day, t, who, "reel", [reel], cap, tags=(dict(tags, テロップ=hook) if hook else tags) or None)
         queue_post(feed_day, ft, who, "feed", jpgs, fcap, repost=True, tags=tags or None)
         posts += [f"{label(day, t)} リール（写真{len(frames)}枚から）", f"{label(feed_day, ft)} フィード（写真{len(jpgs)}枚、再投稿）"]

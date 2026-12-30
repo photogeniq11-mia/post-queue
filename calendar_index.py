@@ -57,7 +57,7 @@ def registered(first):
     for key, x in conf.items():
         m = re.fullmatch(r"(\d{4}-\d\d-\d\d) (\w+)", key)
         if m and m[1] >= first and isinstance(x, dict):
-            out.append({"k": m[1], "s": "20", "ch": m[2], "ti": "", "sc": "", "o": "", "cap": x.get("新作") or "", "rcap": x.get("再投稿") or ""})
+            out.append({"k": m[1], "s": "20", "ch": m[2], "ti": "", "sc": x.get("場所") or "", "o": "", "cap": x.get("新作") or "", "rcap": x.get("再投稿") or ""})
     mv = ROOT / "movie_posts.json"
     for x in (json.loads(mv.read_text(encoding="utf-8")) if mv.exists() else {}).values():
         if isinstance(x, dict) and str(x.get("日") or "") >= first:
