@@ -5130,6 +5130,10 @@
    {
     "name": "黒に白の縁取りの三角ビキニ",
     "prompt": "black triangle bikini with crisp white piping trim, sporty classic cut, opaque fabric"
+   },
+   {
+    "name": "パールホワイトの三角ビキニ（裏地つき）",
+    "prompt": "pearl white triangle bikini with a soft lustrous pearly sheen, fully lined opaque fabric, clean bright white clearly distinct from skin tone, classic cut"
    }
   ],
   "light": [
