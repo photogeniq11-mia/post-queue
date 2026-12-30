@@ -1,0 +1,18 @@
+{
+  "when": "2027-01-12T20:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "さむい。むり。\n\nToo cold. Can't.\n\n#mia_tokyo #こたつ #みかん #寒がり #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "tags": {
+    "場所": "mia の部屋、夜のこたつ",
+    "服": "",
+    "ポーズ": "",
+    "光": "",
+    "表情": "",
+    "アングル": ""
+  }
+}

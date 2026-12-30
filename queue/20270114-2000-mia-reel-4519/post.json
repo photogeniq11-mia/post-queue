@@ -1,0 +1,18 @@
+{
+  "when": "2027-01-14T20:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "今朝の、うそです。\n起きたの、11時。\n走ってきた人の顔、してたでしょ。\nみんなの「ほんとは」も、教えて。\n\nAbout this morning. I lied.\nI woke up at 11.\nYour turn. What's the truth?\n\n#mia_tokyo #朝寝坊 #二度寝 #パジャマ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "tags": {
+    "場所": "mia の部屋、昼前のベッド",
+    "服": "",
+    "ポーズ": "",
+    "光": "",
+    "表情": "",
+    "アングル": ""
+  }
+}
