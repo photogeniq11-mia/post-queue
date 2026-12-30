@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-30T20:00:00+09:00",
+  "folder": "20261230-2000-mia-reel-5467",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2026-12-30T20:00:00+09:00",
   "caption": "明日はもう大晦日なのに、まだ1年をふりかえれてない🌙 今年いちばんの写真、みんなはどれ？\n\n#mia_tokyo #おうち時間 #年末 #AIモデル",
-  "ai_label": true,
-  "story": true,
   "tags": {
     "場所": "mia の部屋",
     "服": "ピンクのもこもこルームウェア",
@@ -14,5 +10,18 @@
     "光": "ランプの暖かい灯り（夜の部屋）",
     "表情": "遠くを見る",
     "アングル": "横から・上半身"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "17950743000384597"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18114675863654298",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhkgRjFtuMh"
+  },
+  "ok": true,
+  "media_id": "18123777737084618",
+  "permalink": "https://www.instagram.com/reel/DhkgH7GhxN8/",
+  "posted_at": "2026-12-30T11:05:54.459288+00:00"
 }
