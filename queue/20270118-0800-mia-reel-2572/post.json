@@ -1,0 +1,20 @@
+{
+  "when": "2027-01-18T08:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "お水と運動。今年はこれでいく💧\n続きは、今夜8時。\nみんなの今年の目標、ひとつ教えて。\n\nWater and workouts. That's the plan this year 💧\nTo be continued, 8pm tonight.\nWhat's your one goal?\n\n#mia_tokyo #腹筋 #新年の抱負 #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "movie": "seed-watervow",
+  "tags": {
+    "場所": "朝の海辺のウッドデッキ",
+    "服": "白地に紺の縁取りの三角ビキニ",
+    "ポーズ": "お水をひと口、朝日を見てから笑う（動画6秒）",
+    "光": "朝の横からの光",
+    "表情": "自信のある笑顔",
+    "アングル": "ひざ上から腰上へ近づく"
+  }
+}
