@@ -1,13 +1,8 @@
 {
-  "when": "2026-12-30T19:00:00+09:00",
+  "folder": "20261230-1900-mia-feed-6345",
   "type": "carousel",
-  "media": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg"
-  ],
+  "when": "2026-12-30T19:00:00+09:00",
   "caption": "お気に入りだから、もう一回のせる✨ 古い喫茶店、時間がゆっくり\n\n#mia_tokyo #フリーランス #東京 #フリーランスの日常 #AIモデル",
-  "ai_label": true,
   "repost": true,
   "tags": {
     "場所": "古い木のテーブルの喫茶店（緑のソファ）",
@@ -16,5 +11,14 @@
     "光": "窓からの斜めの日差し（顔に影）",
     "表情": "驚いた顔",
     "アングル": "寄り・上半身"
-  }
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18125598244991389",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhkZTciEcO1"
+  },
+  "ok": true,
+  "media_id": "18119207258623757",
+  "permalink": "https://www.instagram.com/p/DhkZNbzJMhX/",
+  "posted_at": "2026-12-30T10:04:41.086327+00:00"
 }
