@@ -1,0 +1,48 @@
+name: tiktok
+# mia の TikTok を Buffer に予約し、公開されたかを毎晩確かめる（tiktok_buffer.py）
+on:
+  push:
+    branches: [main]
+    paths: ["tiktok/posts.json", "tiktok_buffer.py", ".github/workflows/tiktok.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "37 12 * * *"   # 21:37 JST
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: tiktok
+  cancel-in-progress: false
+jobs:
+  tiktok:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.BUFFER_API_KEY != ''   # 鍵が入るまでは何もしない
+        with:
+          ref: main
+      - name: 予約と確認
+        if: env.BUFFER_API_KEY != ''
+        run: python3 tiktok_buffer.py
+      - name: 記録を残す
+        if: always() && env.BUFFER_API_KEY != ''
+        run: |
+          git config user.name "tiktok"
+          git config user.email "actions@users.noreply.github.com"
+          [ -f tiktok/state.json ] || exit 0
+          git add tiktok/state.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "TikTok の予約の記録"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
+      - name: 問題をメールで知らせる
+        if: failure() && env.BUFFER_API_KEY != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "@${{ github.repository_owner }}"; echo; cat tiktok_problem.txt 2>/dev/null || echo "くわしくは実行の記録を見てください。"; } > body.txt
+          n=$(gh issue list --state open --search "TikTok の自動予約 in:title" --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" -F body.txt; else gh issue create -t "TikTok の自動予約で問題" -F body.txt; fi
