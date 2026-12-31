@@ -5174,6 +5174,10 @@
    {
     "name": "白のフリル縁ビキニ（花模様カットワークの長そで羽織り）",
     "prompt": "white triangle bikini with small ruffled trim edging and thin straps, fully lined opaque fabric, worn under an open white cotton long-sleeve cover-up with floral eyelet cutwork embroidery and scalloped cuffs"
+   },
+   {
+    "name": "生成りのかぎ針編みビキニ（カーキのカーゴパンツ・ピンクのバンダナ・緑のキャップ）",
+    "prompt": "ecru crochet-knit triangle bikini top, fully lined opaque fabric, loose washed khaki green cargo pants, a pink paisley bandana scarf tied around the waist as a belt, plain faded sage green baseball cap with no lettering"
    }
   ],
   "light": [
@@ -9038,6 +9042,10 @@
    {
     "name": "両手を顔の横へ軽く上げ、静かにまっすぐ見つめる（上半身）",
     "prompt": "upper body, standing, both hands raised lightly beside her face with relaxed curled fingers, elbows bent, calm steady gaze straight into the camera, lips softly closed"
+   },
+   {
+    "name": "キャップのつばに手をかけ、もう片手を頭の後ろへ、大きく笑う",
+    "prompt": "standing facing the camera, wearing a plain baseball cap, one hand holding the brim of her cap, the other hand behind her head, both elbows out wide, big open-mouthed laugh, loose strands of hair in the breeze"
    }
   ],
   "cam": [

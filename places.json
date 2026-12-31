@@ -2719,6 +2719,12 @@
    "prompt": "sunlit garden in front of a lush green bottlebrush shrub full of fluffy red brush-like flowers, softly blurred leaves",
    "group": "街",
    "line": "赤い花の前で、ひなたぼっこ"
+  },
+  {
+   "name": "松の丘が見える広い白い砂浜（濃い青空）",
+   "prompt": "wide empty white sand beach with a gentle curve of turquoise surf, low green hills with dark pine trees in the distance, deep blue sky",
+   "group": "街",
+   "line": "空が濃くて、砂がまぶしい"
   }
  ]
 }
