@@ -195,7 +195,7 @@ def process(f, src, now):
         return {"結果": "対象外", "秒": round(sec, 1)}, None, None, True
     posts = read_json(POSTS)
     keys = {key_of(p) for p in prompts_in(Path(src).read_bytes())}
-    pid = next((k for k, v in posts.items() if v["文"] in keys), None)
+    pid = next((k for k, v in posts.items() if v["文"] in keys or v.get("前の文") in keys), None)
     if not pid:
         return ({"結果": "登録なし"}, "相談：6秒動画の文が登録されていません",
                 f"movie フォルダの `{f['name']}` は、どの文の動画かわからなかったので、予約していません。\n\n"
