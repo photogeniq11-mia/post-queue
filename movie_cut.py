@@ -88,8 +88,12 @@ def main():
             join_with([(*c, 1.0) if len(c) == 3 else c for c in cuts], audio, full)
         else:
             join(cuts, full)
-        shrink(full, small)
         dr.upload(full, dr.folder(OUT_NAME, fid), f"{name}.mp4", "video/mp4")
+        if audio:   # 1分ほどの動画は、ふつうの写しの作り方では10MBに収まらない
+            run(["-i", str(full), "-vf", "scale=480:-2", "-c:v", "libx264", "-b:v", "850k", "-maxrate", "1000k",
+                 "-bufsize", "2000k", "-preset", "fast", "-c:a", "copy", "-movflags", "+faststart", str(small)])
+        else:
+            shrink(full, small)
         dr.upload(small, dr.folder(FOLDER_NAME, fid), f"{name}_見る用.mp4", "video/mp4")
         print(f"置きました（{full.stat().st_size / 1e6:.1f}MB、写し {small.stat().st_size / 1e6:.1f}MB）")
 
