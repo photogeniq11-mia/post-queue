@@ -1,12 +1,8 @@
 {
-  "when": "2026-12-31T20:00:00+09:00",
+  "folder": "20261231-2000-mia-reel-1231",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2026-12-31T20:00:00+09:00",
   "caption": "「誘えばいいのに」って言うから、誘ってみた🥂\n最後の1枚、lei さんが声を出して笑ってる。今年いちばんの1枚です。\nみんな、今年もありがとう。よいお年を🔔\n\n#mia_tokyo #lei_tokyo #大晦日 #ドレス #AIモデル",
-  "ai_label": true,
-  "story": true,
   "tags": {
     "場所": "花火が見える、シャンデリアの夜会",
     "服": "黒のベルベットのロングドレス（mia・lei）",
@@ -15,5 +11,18 @@
     "表情": "声を出して笑う",
     "アングル": "2人・全身",
     "テロップ": "「誘えばいいのに」って\n言うから、誘ってみた"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "18113198684256113"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18103864133395044",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhnE8-bBQxH"
+  },
+  "ok": true,
+  "media_id": "18138941206707690",
+  "permalink": "https://www.instagram.com/reel/DhnE0KutbhP/",
+  "posted_at": "2026-12-31T11:04:53.127944+00:00"
 }
