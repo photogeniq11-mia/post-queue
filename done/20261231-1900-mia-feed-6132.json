@@ -1,13 +1,8 @@
 {
-  "when": "2026-12-31T19:00:00+09:00",
+  "folder": "20261231-1900-mia-feed-6132",
   "type": "carousel",
-  "media": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg"
-  ],
+  "when": "2026-12-31T19:00:00+09:00",
   "caption": "今年いちばん長くいた場所、たぶんここ🌃 1年おつかれさまでした\n\n#mia_tokyo #フリーランス #東京 #フリーランスの日常 #AIモデル",
-  "ai_label": true,
   "repost": true,
   "tags": {
     "場所": "夜のオフィス",
@@ -16,5 +11,14 @@
     "光": "夜景の光",
     "表情": "目を閉じて風を感じる",
     "アングル": "正面・太ももから上"
-  }
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "17968357650280920",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/Dhm9-ZjERxZ"
+  },
+  "ok": true,
+  "media_id": "18055554509823945",
+  "permalink": "https://www.instagram.com/p/Dhm94a6EVNV/",
+  "posted_at": "2026-12-31T10:03:31.078470+00:00"
 }
