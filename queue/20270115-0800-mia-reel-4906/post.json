@@ -1,0 +1,20 @@
+{
+  "when": "2027-01-15T08:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "びっくりした🥤 …でも、もうちょっとこのまま\nThat was freezing 🥤 ...okay, five more minutes\n\n#mia_tokyo #夏 #海 #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "movie": "seed-coldcan",
+  "tags": {
+    "場所": "真夏の白い砂浜",
+    "服": "紺×白ギンガムに黄色いレースのビキニ",
+    "ポーズ": "冷たい缶をほっぺにあてて「つめたっ。」（動画6秒）",
+    "光": "真昼の強い日ざし",
+    "表情": "びっくり→とろける笑顔",
+    "アングル": "太ももから胸上へ近づく"
+  }
+}
