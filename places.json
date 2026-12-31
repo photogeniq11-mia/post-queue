@@ -2713,6 +2713,12 @@
    "prompt": "quiet room by a window with sheer white lace curtains and heavy taupe drapes pulled to one side, light wood slatted furniture",
    "group": "室内",
    "line": "カーテン越しの、しずかな朝"
+  },
+  {
+   "name": "赤いブラシノキの花の茂みの前（日なたの庭）",
+   "prompt": "sunlit garden in front of a lush green bottlebrush shrub full of fluffy red brush-like flowers, softly blurred leaves",
+   "group": "街",
+   "line": "赤い花の前で、ひなたぼっこ"
   }
  ]
 }

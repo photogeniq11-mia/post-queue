@@ -5170,6 +5170,10 @@
    {
     "name": "あざやかな紫の三角ビキニ（細い首ひも）",
     "prompt": "plain vivid purple triangle bikini with thin purple halter neck ties, classic cut with full coverage, fully lined opaque fabric"
+   },
+   {
+    "name": "白のフリル縁ビキニ（花模様カットワークの長そで羽織り）",
+    "prompt": "white triangle bikini with small ruffled trim edging and thin straps, fully lined opaque fabric, worn under an open white cotton long-sleeve cover-up with floral eyelet cutwork embroidery and scalloped cuffs"
    }
   ],
   "light": [
@@ -9030,6 +9034,10 @@
    {
     "name": "砂浜で片手を額にかざし、風の中で口を閉じて小さく笑う（上半身）",
     "prompt": "upper body, standing on the beach, one hand raised to her brow shading her eyes from the sun, elbow out to the side, wind blowing loose strands of hair across her face, small closed-lip smile, looking at the camera"
+   },
+   {
+    "name": "両手を顔の横へ軽く上げ、静かにまっすぐ見つめる（上半身）",
+    "prompt": "upper body, standing, both hands raised lightly beside her face with relaxed curled fingers, elbows bent, calm steady gaze straight into the camera, lips softly closed"
    }
   ],
   "cam": [
