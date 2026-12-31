@@ -2701,6 +2701,18 @@
    "prompt": "modern dark kitchen with a stone countertop and a large window looking out on green mountains under a clear sky",
    "group": "室内",
    "line": "山の見えるキッチンで"
+  },
+  {
+   "name": "白い砂浜とターコイズの波打ちぎわ（ピンクのパラソル）",
+   "prompt": "powdery white sand beach by turquoise surf with soft white foam, a pink and white beach parasol at the edge of the frame, blue sky with small clouds",
+   "group": "街",
+   "line": "波の音と、ピンクのパラソル"
+  },
+  {
+   "name": "レースと茶色の厚手カーテンの窓辺の部屋（木の家具）",
+   "prompt": "quiet room by a window with sheer white lace curtains and heavy taupe drapes pulled to one side, light wood slatted furniture",
+   "group": "室内",
+   "line": "カーテン越しの、しずかな朝"
   }
  ]
 }

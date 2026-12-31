@@ -5162,6 +5162,14 @@
    {
     "name": "ビビッドピンクのキャミ型ワンピース水着",
     "prompt": "vivid hot pink one-piece swimsuit with thin camisole straps and a straight neckline, opaque fabric"
+   },
+   {
+    "name": "ピンクに白い星柄の三角ビキニ（白い縁取り）",
+    "prompt": "hot pink triangle bikini with small white star print and white trim edging, thin hot pink halter straps, fully lined opaque fabric"
+   },
+   {
+    "name": "あざやかな紫の三角ビキニ（細い首ひも）",
+    "prompt": "plain vivid purple triangle bikini with thin purple halter neck ties, classic cut with full coverage, fully lined opaque fabric"
    }
   ],
   "light": [
@@ -9018,6 +9026,10 @@
    {
     "name": "膝立ち正面：ベッドの上で、片手を首すじに、まっすぐ見る",
     "prompt": "kneeling upright on the bed facing the camera, knees together sinking into the sheets, one hand resting on the side of her neck, the other hand on her thigh, quiet gaze straight at the camera"
+   },
+   {
+    "name": "砂浜で片手を額にかざし、風の中で口を閉じて小さく笑う（上半身）",
+    "prompt": "upper body, standing on the beach, one hand raised to her brow shading her eyes from the sun, elbow out to the side, wind blowing loose strands of hair across her face, small closed-lip smile, looking at the camera"
    }
   ],
   "cam": [
