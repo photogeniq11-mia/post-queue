@@ -57,6 +57,9 @@ def posts(org, ch):
         after = r["pageInfo"]["endCursor"]
 
 
+LIMIT = 10   # 無料の Buffer に入れておける予約の数
+
+
 def upload(path, org):
     b = lambda s: base64.b64encode(s.encode()).decode()
     data = path.read_bytes()
@@ -95,6 +98,12 @@ def main():
             continue
         if when(p) < now + dt.timedelta(minutes=10):
             bad.append(f"{k}：予約の時刻を過ぎています")
+            continue
+        full = sum(n["status"] == "scheduled" for n in posts(org, ch)) >= LIMIT
+        if full:   # 無料の Buffer は10件まで。空いたら、毎晩の見回りが入れる
+            print(f"{k}｜枠待ち（Buffer の予約が {LIMIT} 件）")
+            if when(p) < now + dt.timedelta(days=2):
+                bad.append(f"{k}：公開まで2日を切りましたが、Buffer の枠が空いていません")
             continue
         asset = upload(DIR / k, org)
         r = gql("""mutation($i: CreatePostInput!) { createPost(input: $i) { __typename
