@@ -8998,6 +8998,26 @@
    {
     "name": "海の中で額に手をかざして敬礼、大きな笑顔（上半身）",
     "prompt": "upper body, standing waist-deep in the sea, one hand raised to her forehead in a playful salute, big open smile, wet windblown hair"
+   },
+   {
+    "name": "膝立ち正面：両手を髪に入れ、まっすぐ見る",
+    "prompt": "kneeling upright facing the camera, knees together, back straight, both hands running through her long hair at the sides of her head, elbows out, steady gaze straight at the camera"
+   },
+   {
+    "name": "膝立ち正面：片手を腰に、片手で髪をかき上げる",
+    "prompt": "kneeling upright facing the camera, knees together, hips shifted slightly to one side, one hand on her waist, the other hand sweeping her hair back from her forehead, looking straight at the camera"
+   },
+   {
+    "name": "膝立ち正面：両手を前で軽く組み、ほほえむ",
+    "prompt": "kneeling upright facing the camera, knees together, back straight, both hands loosely clasped in front of her thighs, shoulders relaxed, soft smile straight at the camera"
+   },
+   {
+    "name": "膝立ち正面：両手を頭の上で組んで伸びをし、笑う",
+    "prompt": "kneeling upright facing the camera, knees together, body stretched tall, both arms raised with fingers interlaced above her head, happy smile straight at the camera"
+   },
+   {
+    "name": "膝立ち正面：ベッドの上で、片手を首すじに、まっすぐ見る",
+    "prompt": "kneeling upright on the bed facing the camera, knees together sinking into the sheets, one hand resting on the side of her neck, the other hand on her thigh, quiet gaze straight at the camera"
    }
   ],
   "cam": [
