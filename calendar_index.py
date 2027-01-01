@@ -42,7 +42,7 @@ def row(state, name, d):
     ps = name.split("-")
     typ = d.get("type")
     rep = bool(d.get("repost") or (typ not in ("reel", "story") and dt.hour == 19))
-    slot = "19" if rep else "08" if dt.hour < 11 else "20"
+    slot = "19" if rep else "08" if dt.hour < 11 else "12" if typ == "reel" and dt.hour < 15 else "20"  # 12＝TikTok の動画を翌日の昼にインスタへ出す分
     err = d.get("error")
     return {"f": d.get("folder") or name, "k": dt.strftime("%Y-%m-%d"), "t": dt.strftime("%H:%M"), "s": slot, "st": state,
             "ch": ps[2] if len(ps) > 2 else "", "ty": {"reel": "リール", "story": "ストーリー"}.get(typ, "フィード"), "rep": rep,
