@@ -1,0 +1,17 @@
+{
+  "when": "2027-01-11T12:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "雪の中で目を閉じたら、夜の海にいた🌙 あと3秒だけ、起こさないで\nClosed my eyes in the snow and found the sea 🌙 Three more seconds, please.\n\n#mia_tokyo #雪 #夜の海 #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "tiktok": "0110_snow_sea_dream.mp4",
+  "tags": {
+    "場所": "雪の街 → 夜の海 → 雪の街",
+    "服": "キャメルのコート → 赤白青のしまのビキニ",
+    "ポーズ": "変身の動画（雪の東京 → 夜の海 → 雪）"
+  }
+}

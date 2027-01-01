@@ -1,0 +1,17 @@
+{
+  "when": "2027-01-10T12:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "朝日と夕日で、こんなに変わる🌅 きょう会うなら、どっちのわたし？\nSunrise me, sunset me 🌅 Which one are you meeting today?\n\n#mia_tokyo #振袖 #夕日 #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "tiktok": "0109_kimono_sunset.mp4",
+  "tags": {
+    "場所": "朝日の海辺 → 夕日の海",
+    "服": "青の振袖 → 赤の三角ビキニ",
+    "ポーズ": "変身の動画（振袖の朝日 → ビキニの夕日）"
+  }
+}
