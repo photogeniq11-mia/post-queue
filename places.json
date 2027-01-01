@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "places": [
   {
    "name": "南国のビーチ",
@@ -2725,6 +2725,18 @@
    "prompt": "wide empty white sand beach with a gentle curve of turquoise surf, low green hills with dark pine trees in the distance, deep blue sky",
    "group": "街",
    "line": "空が濃くて、砂がまぶしい"
+  },
+  {
+   "name": "白い布を敷いた白壁のスタジオ",
+   "prompt": "quiet studio corner with a plain off-white wall and soft rumpled white cotton fabric spread over the floor",
+   "group": "室内",
+   "line": "白い布の上で、ぼんやりする時間"
+  },
+  {
+   "name": "継ぎ目のない真っ白な背景のスタジオ",
+   "prompt": "seamless plain white studio backdrop flowing into a white floor, clean and empty",
+   "group": "室内",
+   "line": "まっしろな背景で、ちょっと背すじをのばして"
   }
  ]
 }

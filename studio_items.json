@@ -1,6 +1,6 @@
 {
  "source": "MLHNK Studio",
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "items": {
   "outfit": [
    {
@@ -5178,6 +5178,22 @@
    {
     "name": "生成りのかぎ針編みビキニ（カーキのカーゴパンツ・ピンクのバンダナ・緑のキャップ）",
     "prompt": "ecru crochet-knit triangle bikini top, fully lined opaque fabric, loose washed khaki green cargo pants, a pink paisley bandana scarf tied around the waist as a belt, plain faded sage green baseball cap with no lettering"
+   },
+   {
+    "name": "黒の立ち襟のロングドレス（青い蝶の刺しゅう）",
+    "prompt": "black matte knit floor-length dress with a high stand collar and long slim sleeves, a row of small ornamental toggle clasps down the front, wide A-line skirt with one side panel of black tulle embroidered with small blue butterflies and thin branches over a solid black lining, black ankle boots, fully lined opaque fabric"
+   },
+   {
+    "name": "赤のリブの三角ビキニ（首ひも・サイドひも）",
+    "prompt": "red fine-ribbed triangle halter bikini tied at the neck, matching bottoms with side-tie bows, fully lined opaque fabric"
+   },
+   {
+    "name": "深緑のサテンのフリルビキニ（細い肩ひも）",
+    "prompt": "deep emerald green satin bikini top with small ruffled trim and thin shoulder straps, matching bottoms with thin sides, fully lined opaque fabric"
+   },
+   {
+    "name": "オレンジの大輪の花×赤紫の市松の着物（レースの帯）",
+    "prompt": "formal long kimono with large orange poppy flowers over a magenta and white checkerboard pattern, neatly closed white collar, long sleeves, hem reaching her ankles, wide ivory and gold obi with white lace trim and a small antique brass picture-frame shaped obi ornament"
    }
   ],
   "light": [
@@ -9046,6 +9062,22 @@
    {
     "name": "キャップのつばに手をかけ、もう片手を頭の後ろへ、大きく笑う",
     "prompt": "standing facing the camera, wearing a plain baseball cap, one hand holding the brim of her cap, the other hand behind her head, both elbows out wide, big open-mouthed laugh, loose strands of hair in the breeze"
+   },
+   {
+    "name": "長いスカートのすそを片手で持ち上げて立ち、横へ目を向ける",
+    "prompt": "standing at a three-quarter angle, one hand gathering and lifting the side of her long skirt, the other arm relaxed at her side, skirt flaring wide in the breeze, head turned to the side with a cool distant gaze"
+   },
+   {
+    "name": "目もとの横でピース、もう片手は軽くにぎって肩の高さに",
+    "prompt": "upper body leaning slightly to one side, peace sign held sideways beside her eye, the other hand loosely closed and raised at shoulder height, head tilted, bright open smile at the camera"
+   },
+   {
+    "name": "床に横向きに寝て片ひじで支え、静かに遠くを見る",
+    "prompt": "lying on her side on the floor, propped up on one elbow, the other hand resting on her hip, legs together, face turned to the side, calm gaze into the distance"
+   },
+   {
+    "name": "正座で両手をひざに重ね、小首をかしげてまっすぐ見る",
+    "prompt": "sitting in formal seiza on the floor facing the camera, knees together, back straight, both hands layered neatly on her lap, head slightly tilted, calm direct gaze, lips gently closed"
    }
   ],
   "cam": [
