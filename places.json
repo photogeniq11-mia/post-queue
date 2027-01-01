@@ -2737,6 +2737,24 @@
    "prompt": "seamless plain white studio backdrop flowing into a white floor, clean and empty",
    "group": "室内",
    "line": "まっしろな背景で、ちょっと背すじをのばして"
+  },
+  {
+   "name": "冬晴れの海沿いの遊歩道（手すり）",
+   "prompt": "seaside promenade on a clear winter afternoon, a railing behind her shoulder, blue sea with small white waves, clear horizon, pale blue sky, no other people",
+   "group": "街",
+   "line": "風つめたいけど、海の色がきれい"
+  },
+  {
+   "name": "冬の午後のパン屋の角（中目黒）",
+   "prompt": "quiet Nakameguro street corner in Tokyo on a winter afternoon, a small bakery with a glass window and warm lights inside, plain blank wooden sign, bare street trees, the sidewalk leading into the distance, no other people",
+   "group": "街",
+   "line": "パンのいい匂いにつられた"
+  },
+  {
+   "name": "日が落ちた川沿いの遊歩道（街の灯り）",
+   "prompt": "riverside walkway in Tokyo on a winter evening just after sunset, a railing behind her shoulder, deep blue sky, city lights reflected on the water, no other people",
+   "group": "街",
+   "line": "川に映る灯りがきれいだった"
   }
  ]
 }

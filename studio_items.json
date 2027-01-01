@@ -5194,6 +5194,18 @@
    {
     "name": "オレンジの大輪の花×赤紫の市松の着物（レースの帯）",
     "prompt": "formal long kimono with large orange poppy flowers over a magenta and white checkerboard pattern, neatly closed white collar, long sleeves, hem reaching her ankles, wide ivory and gold obi with white lace trim and a small antique brass picture-frame shaped obi ornament"
+   },
+   {
+    "name": "水色のスエードジャケット（ボアのえりと袖）＋赤いマフラー＋白デニム",
+    "prompt": "pale ice blue suede jacket with ivory fluffy boa collar and cuffs, zipped up over a thick grey sweatshirt, a deep red wool scarf wrapped around her neck, ivory full-length jeans, long sleeves, thick opaque winter fabrics"
+   },
+   {
+    "name": "白いボアのジャケット（ピンクのファスナー）＋ボーダーの長袖＋太めパンツ",
+    "prompt": "oversized cream white boa fleece jacket with a pink zipper and a pink nylon chest pocket, a navy and white striped long sleeve top under it, charcoal grey wide full-length trousers, a small black crossbody bag, long sleeves, thick opaque winter fabrics"
+   },
+   {
+    "name": "黒のロングコート＋チャコールのタートル＋黒パンツ",
+    "prompt": "long black wool coat buttoned up over a thick charcoal grey turtleneck sweater, black full-length trousers, long sleeves down to her wrists, thick opaque wool"
    }
   ],
   "light": [
@@ -5808,6 +5820,18 @@
    {
     "name": "暗い背景に斜め上からのやわらかい光",
     "prompt": "soft directional light from above at an angle against a dark black background, gentle falloff, glowing skin"
+   },
+   {
+    "name": "冬の海のやわらかい日差し",
+    "prompt": "soft winter sunlight from one side, gentle light reflected from the sea on her face"
+   },
+   {
+    "name": "冬の午後の光とパン屋の灯り",
+    "prompt": "soft winter afternoon light, warm light from the bakery window reflected on her cheek"
+   },
+   {
+    "name": "日没後の青い光と街灯",
+    "prompt": "cool blue evening light with a soft warm street lamp on her face"
    }
   ],
   "pose": [
@@ -9078,6 +9102,18 @@
    {
     "name": "正座で両手をひざに重ね、小首をかしげてまっすぐ見る",
     "prompt": "sitting in formal seiza on the floor facing the camera, knees together, back straight, both hands layered neatly on her lap, head slightly tilted, calm direct gaze, lips gently closed"
+   },
+   {
+    "name": "インカメ：笑いながら、袖で口もとをかくす",
+    "prompt": "caught mid-laugh, her other hand raised with her long sleeve softly covering her mouth, only her fingertips peeking out of the sleeve, smiling eyes looking into the lens, head tilted a little"
+   },
+   {
+    "name": "インカメ：パンの袋を見せて、得意げ",
+    "prompt": "her other hand holding up a small plain brown paper bakery bag beside her face, lips closed with slightly puffed cheeks, playful proud look into the lens"
+   },
+   {
+    "name": "インカメ：目線だけそらして、髪を耳にかける",
+    "prompt": "face toward the camera but only her eyes glancing away to the side, shy and not used to selfies, lips closed, the faintest hint of a smile, her other hand tucking her long hair behind one ear"
    }
   ],
   "cam": [
@@ -9220,6 +9256,10 @@
    {
     "name": "脚まで全身：後ろから、肩ごし",
     "prompt": "from behind, full body, looking back over her shoulder"
+   },
+   {
+    "name": "インカメ自撮り（少し上から）",
+    "prompt": "casual selfie taken from slightly above her eye level at arm's length, waist up, slightly tilted frame, whole head inside the frame, one arm reaching toward the camera and cut off at the bottom edge of the frame"
    }
   ],
   "expr": [
