@@ -1,12 +1,8 @@
 {
-  "when": "2027-01-02T08:00:00+09:00",
+  "folder": "20270102-0800-mia-reel-0102",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2027-01-02T08:00:00+09:00",
   "caption": "寒すぎて、心だけ夏の海🌊\n波が足にかかると、それだけで笑っちゃう。\nみんなは夏派？冬派？\n\nMy body's in January. My heart's at the beach 🌊\nOne wave on my feet and I'm already laughing.\nTeam summer or team winter?\n\n#mia_tokyo #海 #ビキニ #夏が恋しい #AIモデル",
-  "ai_label": true,
-  "story": true,
   "extra": true,
   "movie": "seed-beachwalk",
   "tags": {
@@ -16,5 +12,18 @@
     "光": "昼の明るい日差し",
     "表情": "笑顔、最後に両目をつぶって笑う",
     "アングル": "全身から胸上まで近づく"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "18111057074527860"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18158589352556986",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/Dhq-U6zNgaW"
+  },
+  "ok": true,
+  "media_id": "18099562895694983",
+  "permalink": "https://www.instagram.com/reel/Dhq-L9sBe_J/",
+  "posted_at": "2027-01-01T23:23:57.051448+00:00"
 }
