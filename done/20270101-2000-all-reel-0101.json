@@ -1,12 +1,8 @@
 {
-  "when": "2027-01-01T20:00:00+09:00",
+  "folder": "20270101-2000-all-reel-0101",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2027-01-01T20:00:00+09:00",
   "caption": "去年の今ごろは、この4人でお正月を過ごすなんて思ってなかったな。\n今年も、4人そろってよろしくね🎍\nみんなは誰と過ごしてる？\n\nThis time last year, I never pictured spending New Year's with these three.\nHere's to another year, all four of us 🎍\nWho are you spending it with?\n\n#mia_tokyo #謹賀新年 #お正月 #振袖 #AIモデル",
-  "ai_label": true,
-  "story": true,
   "tags": {
     "場所": "元日の夜、金の屏風がある旅館の座敷",
     "服": "振袖（mia 青、lei 黒と水色、hina 桃色、nagi 深い緑）",
@@ -14,5 +10,18 @@
     "光": "行灯のやわらかい明かり",
     "表情": "やわらかい笑顔、nagi は真顔",
     "アングル": "4人・全身"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "18209784004383915"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18486261937137053",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhppliuBodk"
+  },
+  "ok": true,
+  "media_id": "18004557500826055",
+  "permalink": "https://www.instagram.com/reel/DhppceQhmSm/",
+  "posted_at": "2027-01-01T11:03:26.605152+00:00"
 }
