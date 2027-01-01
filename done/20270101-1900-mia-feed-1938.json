@@ -1,13 +1,8 @@
 {
-  "when": "2027-01-01T19:00:00+09:00",
+  "folder": "20270101-1900-mia-feed-1938",
   "type": "carousel",
-  "media": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg"
-  ],
+  "when": "2027-01-01T19:00:00+09:00",
   "caption": "あけましておめでとう🎍\n今年は泳いで体力つけるのが目標。三日坊主になりそうだから、ここで宣言しとく。\nみんなの目標は？\n\nNew year, new goal: swim more 🎍\nSaying it here so I can't quit by day three.\nWhat's yours?\n\n#mia_tokyo #フリーランス #東京 #フリーランスの日常 #AIモデル",
-  "ai_label": true,
   "repost": true,
   "tags": {
     "場所": "コンクリート打ちっぱなしの屋内プール",
@@ -16,5 +11,14 @@
     "光": "水の光の網（青緑と金）",
     "表情": "やわらかい笑顔",
     "アングル": "正面・太ももから上"
-  }
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18087235157735494",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhpinSKG7pv"
+  },
+  "ok": true,
+  "media_id": "17975025240215798",
+  "permalink": "https://www.instagram.com/p/DhpihrYDlVC/",
+  "posted_at": "2027-01-01T10:02:12.147508+00:00"
 }
