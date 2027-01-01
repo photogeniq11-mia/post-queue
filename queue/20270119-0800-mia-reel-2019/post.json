@@ -1,0 +1,20 @@
+{
+  "when": "2027-01-19T08:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "くるっ🎀 …ちょっと目が回った。お返事、待ってるね\nOne spin and I'm dizzy 🎀 Still waiting for your answer\n\n#mia_tokyo #海 #水玉 #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "movie": "seed-pinktwirl",
+  "tags": {
+    "場所": "明るい白い砂浜と大きな雲",
+    "服": "ピンクの水玉、緑のひものビキニ",
+    "ポーズ": "くるっと1回転して「ねぇ、似合う？」（動画6秒）",
+    "光": "雲ごしのやわらかい日ざし",
+    "表情": "はにかみ→うれしそうな笑顔",
+    "アングル": "太ももから胸上へ近づく"
+  }
+}

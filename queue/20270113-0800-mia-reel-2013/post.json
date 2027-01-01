@@ -1,0 +1,20 @@
+{
+  "when": "2027-01-13T08:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "指のカメラ、よく撮れるよ📷 次はだれを撮ろうかな\nMy finger camera never misses 📷 Who's next?\n\n#mia_tokyo #海 #青空 #ビキニ #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "extra": true,
+  "movie": "seed-fingerframe",
+  "tags": {
+    "場所": "朝の波打ちぎわ",
+    "服": "水色の三角ビキニ",
+    "ポーズ": "指で四角い窓を作って「はい、いい顔。」（動画6秒）",
+    "光": "朝の澄んだ光",
+    "表情": "得意げな笑顔",
+    "アングル": "ひざ上から、ほぼ止まったまま"
+  }
+}
