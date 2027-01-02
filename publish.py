@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent
 QUEUE, DONE, FAILED = ROOT / "queue", ROOT / "done", ROOT / "failed"
 HOST = "https://graph.instagram.com" if TOKEN.startswith("IG") else "https://graph.facebook.com"
 MAX_TRY = 3
+EXACT_WAIT = 12  # 「きっかり」の予約は exact.py が出す。この分だけ過ぎても残っていたら、いつもの投稿役が代わりに出す
 START = time.time()
 
 
@@ -101,7 +102,8 @@ def push_out(cid, cap, story=False):
     raise err
 
 
-def publish(folder, post):
+def publish(folder, post, gate=None):
+    """gate があれば、メディアの準備が終わってから公開の直前に呼ぶ（exact.py が時刻まで待つため）"""
     ai = "true" if post.get("ai_label", True) else "false"
     cap = post.get("caption", "")
     kind, media = post["type"], post["media"]
@@ -127,6 +129,8 @@ def publish(folder, post):
         cid = api("POST", f"{UID}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
                                             "caption": cap, "is_ai_generated": ai})["id"]
         wait_ready(cid, 120)
+    if gate:
+        gate()
     mid = push_out(cid, cap)
     link = ""
     try:
@@ -178,6 +182,62 @@ def apply_fixes():
     return changed
 
 
+def run_one(d, post, now, gate=None):
+    """1件を投稿して、done/ か failed/ に記録する。失敗したら queue に残して次の回でやり直す"""
+    pj = d / "post.json"
+    print(f"投稿します：{d.name}")
+    rec = {"folder": d.name, "type": post["type"], "when": post["when"], "caption": post.get("caption", "")}
+    if post.get("repost") is True:
+        rec["repost"] = True  # 投稿一覧で新作と区別するため
+    for k in ("extra", "movie"):  # いつもの新作に足した動画（movie_kit.py）
+        if post.get(k):
+            rec[k] = post[k]
+    if post.get("tags"):
+        rec["tags"] = post["tags"]  # 投稿の材料（数字と結びつけるため）
+    try:
+        # やり直しの前に、前の回で本当は出ていなかったかを見る
+        live = find_live(post.get("caption", ""), datetime.datetime.fromisoformat(post["first_try"])) \
+            if post.get("first_try") and post["type"] != "story" else None
+        if live:
+            print("  前の回で、もう出ていました")
+            mid, link, story = live["id"], live.get("permalink", ""), None
+        else:
+            mid, link, story = publish(d.name, post, gate)
+        if story is not None:
+            rec["story"] = story
+        if post["type"] != "story" and time.time() - START < 15 * 60:  # 時間切れで記録を残せず二重投稿になるのを防ぐ
+            th = threads_post.send(post, [url_of(d.name, m) for m in post["media"]])
+            if th is not None:
+                rec["threads"] = th
+        rec.update(ok=True, media_id=mid, permalink=link,
+                   posted_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
+        DONE.mkdir(exist_ok=True)
+        (DONE / f"{d.name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
+        shutil.rmtree(d)
+        print(f"  できました：{link}")
+    except Exception as e:
+        post["tries"] = post.get("tries", 0) + 1
+        post["last_error"] = str(e)[:1500]
+        post.setdefault("first_try", (now - datetime.timedelta(minutes=1)).isoformat())
+        print(f"  失敗（{post['tries']}回目）：{e}")
+        if post["tries"] >= MAX_TRY or isinstance(e, Unsure):  # わからないときは、出しなおさずに知らせる
+            FAILED.mkdir(exist_ok=True)
+            rec.update(ok=False, error=post["last_error"])
+            (FAILED / f"{d.name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
+            shutil.rmtree(d)
+        else:
+            pj.write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def commit():
+    subprocess.run(["git", "config", "user.name", "post-bot"], check=True)
+    subprocess.run(["git", "config", "user.email", "post-bot@users.noreply.github.com"], check=True)
+    subprocess.run(["git", "add", "-A"], check=True)
+    subprocess.run(["git", "commit", "-m", "投稿の記録"], check=False)
+    subprocess.run(["git", "pull", "--rebase"], check=False)
+    subprocess.run(["git", "push"], check=True)
+
+
 def main():
     if not TOKEN or not UID:
         print("IG_TOKEN / IG_USER_ID が Secrets にありません")
@@ -193,59 +253,19 @@ def main():
         if when > now:
             print(f"まだ：{d.name}（{post['when']}）")
             continue
-        print(f"投稿します：{d.name}")
-        rec = {"folder": d.name, "type": post["type"], "when": post["when"], "caption": post.get("caption", "")}
-        if post.get("repost") is True:
-            rec["repost"] = True  # 投稿一覧で新作と区別するため
-        for k in ("extra", "movie"):  # いつもの新作に足した動画（movie_kit.py）
-            if post.get(k):
-                rec[k] = post[k]
-        if post.get("tags"):
-            rec["tags"] = post["tags"]  # 投稿の材料（数字と結びつけるため）
-        try:
-            # やり直しの前に、前の回で本当は出ていなかったかを見る
-            live = find_live(post.get("caption", ""), datetime.datetime.fromisoformat(post["first_try"])) \
-                if post.get("first_try") and post["type"] != "story" else None
-            if live:
-                print("  前の回で、もう出ていました")
-                mid, link, story = live["id"], live.get("permalink", ""), None
-            else:
-                mid, link, story = publish(d.name, post)
-            if story is not None:
-                rec["story"] = story
-            if post["type"] != "story" and time.time() - START < 15 * 60:  # 時間切れで記録を残せず二重投稿になるのを防ぐ
-                th = threads_post.send(post, [url_of(d.name, m) for m in post["media"]])
-                if th is not None:
-                    rec["threads"] = th
-            rec.update(ok=True, media_id=mid, permalink=link,
-                       posted_at=datetime.datetime.now(datetime.timezone.utc).isoformat())
-            DONE.mkdir(exist_ok=True)
-            (DONE / f"{d.name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
-            shutil.rmtree(d)
-            print(f"  できました：{link}")
-        except Exception as e:
-            post["tries"] = post.get("tries", 0) + 1
-            post["last_error"] = str(e)[:1500]
-            post.setdefault("first_try", (now - datetime.timedelta(minutes=1)).isoformat())
-            print(f"  失敗（{post['tries']}回目）：{e}")
-            if post["tries"] >= MAX_TRY or isinstance(e, Unsure):  # わからないときは、出しなおさずに知らせる
-                FAILED.mkdir(exist_ok=True)
-                rec.update(ok=False, error=post["last_error"])
-                (FAILED / f"{d.name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
-                shutil.rmtree(d)
-            else:
-                pj.write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
+        if post.get("きっかり"):
+            if now < when + datetime.timedelta(minutes=EXACT_WAIT):
+                print(f"exact.py が出します：{d.name}")
+                continue
+            # exact.py が出したのに記録だけ残せなかったときに、二重に出さない
+            post.setdefault("first_try", (when - datetime.timedelta(minutes=2)).isoformat())
+        run_one(d, post, now)
         changed = True
     if changed:
         if os.environ.get("GITHUB_OUTPUT"):  # 変わったときだけ、workflow の最後で投稿一覧を書きかえる
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                 f.write("changed=1\n")
-        subprocess.run(["git", "config", "user.name", "post-bot"], check=True)
-        subprocess.run(["git", "config", "user.email", "post-bot@users.noreply.github.com"], check=True)
-        subprocess.run(["git", "add", "-A"], check=True)
-        subprocess.run(["git", "commit", "-m", "投稿の記録"], check=False)
-        subprocess.run(["git", "pull", "--rebase"], check=False)
-        subprocess.run(["git", "push"], check=True)
+        commit()
 
 
 if __name__ == "__main__":

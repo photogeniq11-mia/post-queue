@@ -1,0 +1,36 @@
+name: exact
+# 「きっかり」の予約（mia のスマホの夜中 1:41 など）を、時刻ちょうどに出す（exact.py）
+on:
+  schedule:   # 定時は遅れることがあるので、早めに何度か起きる。出すものがなければ、すぐ終わる
+    - cron: "11 13-15 * * *"   # 22:11・23:11・0:11 JST（夜中 1:41 の前）
+    - cron: "11 20-22 * * *"   # 5:11・6:11・7:11 JST（朝 8:52 の前）
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 試し（公開しない）。queue のフォルダ名
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: exact
+  cancel-in-progress: false
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: exact
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          DRY: ${{ inputs.dry }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          if [ -n "$DRY" ]; then python exact.py --dry "$DRY" 3; else python exact.py; fi
