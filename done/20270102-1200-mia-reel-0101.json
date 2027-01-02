@@ -1,17 +1,25 @@
 {
-  "when": "2027-01-02T12:00:00+09:00",
+  "folder": "20270102-1200-mia-reel-0101",
   "type": "reel",
-  "media": [
-    "reel.mp4"
-  ],
+  "when": "2027-01-02T12:00:00+09:00",
   "caption": "東京で振り向いたら、南の島にいた🏝️ 今年も寒がりです\nTurned around in Tokyo, ended up on an island 🏝️ Still can't handle the cold this year.\n\n#mia_tokyo #冬の東京 #南の島 #ビキニ #AIモデル",
-  "ai_label": true,
-  "story": true,
   "extra": true,
-  "tiktok": "0101_winter_island.mp4",
   "tags": {
     "場所": "雪のネオン街 → 南の島のテラス",
     "服": "黒コートに赤いマフラー → 白地に紺の縁取りのビキニ",
     "ポーズ": "変身の動画（冬の東京 → 南の島）"
-  }
+  },
+  "story": {
+    "ok": true,
+    "media_id": "18113339908955880"
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "18131986430474834",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhrXYByvsza"
+  },
+  "ok": true,
+  "media_id": "18075972491790147",
+  "permalink": "https://www.instagram.com/reel/DhrXO4fsW7i/",
+  "posted_at": "2027-01-02T03:02:49.612365+00:00"
 }
