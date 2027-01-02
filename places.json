@@ -2755,6 +2755,24 @@
    "prompt": "riverside walkway in Tokyo on a winter evening just after sunset, a railing behind her shoulder, deep blue sky, city lights reflected on the water, no other people",
    "group": "街",
    "line": "川に映る灯りがきれいだった"
+  },
+  {
+   "name": "石の階段（太い柱と紫の影）",
+   "prompt": "old stone staircase with tall columns, a single hard beam of light, deep violet shadows",
+   "group": "街",
+   "line": "石の階段、足音まで響く"
+  },
+  {
+   "name": "小さな劇場の舞台（深緑の幕）",
+   "prompt": "retro theater stage, heavy dark green curtain, one hard spotlight from above",
+   "group": "変わった場所",
+   "line": "幕の前に立つと、背すじがのびる"
+  },
+  {
+   "name": "夕方の防波堤（深い青緑の空）",
+   "prompt": "concrete breakwater by the sea, strong late afternoon sun, long shadow on the ground, deep teal sky",
+   "group": "海・プール",
+   "line": "夕方の防波堤、影が長い"
   }
  ]
 }

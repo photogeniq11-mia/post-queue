@@ -5206,6 +5206,30 @@
    {
     "name": "黒のロングコート＋チャコールのタートル＋黒パンツ",
     "prompt": "long black wool coat buttoned up over a thick charcoal grey turtleneck sweater, black full-length trousers, long sleeves down to her wrists, thick opaque wool"
+   },
+   {
+    "name": "青いロングコート（襟立て）＋黒タートル＋黒パンツ",
+    "prompt": "long cobalt blue coat with the collar turned up, black turtleneck sweater, straight black trousers, black leather boots"
+   },
+   {
+    "name": "黒の肩の強いパンツスーツ＋黒タートル＋金のチェーンベルト",
+    "prompt": "sharp black pantsuit with strong shoulders, black turtleneck, gold chain belt, pointed black heels"
+   },
+   {
+    "name": "深紅のベルベットのパンツスーツ＋黒のハイネック",
+    "prompt": "deep red velvet tailored suit with wide flared trousers, black high-neck blouse, black heels"
+   },
+   {
+    "name": "黒の革ジャン＋紫のワイドカーゴパンツ",
+    "prompt": "black leather jacket zipped up, purple wide cargo trousers, chunky black boots"
+   },
+   {
+    "name": "からし色のボンバージャケット＋白のストレートパンツ",
+    "prompt": "mustard yellow bomber jacket zipped up, white straight trousers, white high-top sneakers"
+   },
+   {
+    "name": "ピンク×黒のスタジャン＋黒Tシャツ＋黒のカーゴパンツ",
+    "prompt": "oversized pink and black varsity jacket, black t-shirt tucked into baggy black cargo trousers, chunky sneakers"
    }
   ],
   "light": [
@@ -5832,6 +5856,10 @@
    {
     "name": "日没後の青い光と街灯",
     "prompt": "cool blue evening light with a soft warm street lamp on her face"
+   },
+   {
+    "name": "強い一方向の光と濃い色",
+    "prompt": "hard directional light, deep shadows, strong contrast, rich saturated color"
    }
   ],
   "pose": [
@@ -9114,6 +9142,30 @@
    {
     "name": "インカメ：目線だけそらして、髪を耳にかける",
     "prompt": "face toward the camera but only her eyes glancing away to the side, shy and not used to selfies, lips closed, the faintest hint of a smile, her other hand tucking her long hair behind one ear"
+   },
+   {
+    "name": "ジョジョ：腰を突き出して、まっすぐ指さす",
+    "prompt": "standing sideways with her feet planted wide, hips pushed forward, upper body leaning back, head turned to the camera, one arm stretched straight out pointing her index finger at the camera, the other hand deep in her trouser pocket, chin down, fierce stare"
+   },
+   {
+    "name": "ジョジョ：腰をひねり、顔に手をかざして指の間から見る",
+    "prompt": "standing with her weight on one leg, hip thrown far out to the side, shoulders tilted the opposite way, one hand spread open in front of her face with one eye looking out between the fingers, the other arm bent behind her with the elbow pointing out, low angle from near the floor"
+   },
+   {
+    "name": "ジョジョ：大きくのけぞり、片腕を頭の上へ",
+    "prompt": "leaning her whole upper body far back in a deep arch, knees bent forward, feet planted wide on tiptoe, one arm curved high above her head with the wrist bent, the other hand pressed flat to her chest, face turned to the camera over her shoulder, looking down at the camera"
+   },
+   {
+    "name": "ジョジョ：深く踏みこみ、顔の前で腕を交差",
+    "prompt": "deep wide lunge, body twisted at the waist, chest turned to the camera while the hips face sideways, both arms crossed at the wrists in front of her face with fingers spread, eyes glaring just above her crossed wrists"
+   },
+   {
+    "name": "ジョジョ：低くしゃがみ、片手を地面に、片腕を後ろへ",
+    "prompt": "low crouch with one knee bent sharply and the other leg stretched straight out to the side, one palm planted on the ground, the other arm thrown up behind her with the fingers spread, torso twisted toward the camera, head tilted, expressionless stare"
+   },
+   {
+    "name": "ジョジョ：背中を反らせて振り返り、指をこめかみに",
+    "prompt": "standing with her back half turned, spine arched, legs crossed one in front of the other, face turned back to the camera, one hand on her hip with the elbow pushed sharply back, the other arm bent up with two fingers touching her temple, chin raised, confident smirk"
    }
   ],
   "cam": [
@@ -9260,6 +9312,10 @@
    {
     "name": "インカメ自撮り（少し上から）",
     "prompt": "casual selfie taken from slightly above her eye level at arm's length, waist up, slightly tilted frame, whole head inside the frame, one arm reaching toward the camera and cut off at the bottom edge of the frame"
+   },
+   {
+    "name": "ジョジョ立ち（全身）",
+    "prompt": "full body shot from head to toe, head and face fully in frame, feet in frame"
    }
   ],
   "expr": [
