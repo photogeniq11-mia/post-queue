@@ -51,7 +51,11 @@ def main():
         a = sys.argv[sys.argv.index("--dry") + 1:]
         d, when = P.QUEUE / a[0], utc() + datetime.timedelta(minutes=float(a[1]) if len(a) > 1 else 3)
         post = json.loads((d / "post.json").read_text(encoding="utf-8"))
-        P.push_out = lambda *x, **k: sys.exit("試しなので、公開はしていません")
+
+        def stop(*x, **k):
+            print("試しなので、公開はしていません")
+            sys.exit(0)
+        P.push_out = stop
         return P.publish(d.name, post, gate(when))
     done = set()
     while todo := [x for x in find(utc()) if x not in done]:
