@@ -1,0 +1,18 @@
+{
+  "when": "2027-01-11T20:00:00+09:00",
+  "type": "reel",
+  "media": [
+    "reel.mp4"
+  ],
+  "caption": "nagi ちゃん、成人の日は海にいて、振袖を着てないらしい。\nだから今日、4人でやり直した🌸\nずっと真顔だったのに、最後だけ笑ったの、見えた？\n新成人のみんな、おめでとう。\n4人のなかで、だれの振袖が好き？\n\nNagi spent her Coming of Age Day in the ocean. No kimono, no photos.\nSo today, the four of us gave her a do-over 🌸\nStraight face the whole time. Did you catch that smile at the end?\nCongrats to all the new adults!\nWhose kimono is your favorite?\n\n#mia_tokyo #成人の日 #振袖 #kimono #AIモデル",
+  "ai_label": true,
+  "story": true,
+  "tags": {
+    "場所": "冬晴れの昼、白い洋館の石の階段",
+    "服": "振袖と白いショール（mia 赤、lei 白銀、hina ラベンダー、nagi 黒に金の波）",
+    "光": "冬の晴れた日ざし",
+    "アングル": "4人・全身",
+    "ポーズ": "階段で記念写真 → ならんで下りてくる",
+    "表情": "笑顔、nagi は真顔から最後に笑う"
+  }
+}
