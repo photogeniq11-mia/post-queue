@@ -1,13 +1,8 @@
 {
-  "when": "2027-01-02T19:00:00+09:00",
+  "folder": "20270102-1900-mia-feed-2230",
   "type": "carousel",
-  "media": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg"
-  ],
+  "when": "2027-01-02T19:00:00+09:00",
   "caption": "お正月も、もこもこのまま寝落ちしそう🎍\n今日やったこと：起きた、食べた、また横になった。\nみんなは寝正月？それともお出かけ？\n\nFalling asleep in my fluffy pajamas, New Year's edition 🎍\nToday I got up, ate, and lay back down.\nStaying in or going out?\n\n#mia_tokyo #おうち時間 #お正月 #AIモデル",
-  "ai_label": true,
   "repost": true,
   "tags": {
     "場所": "mia の部屋",
@@ -16,5 +11,14 @@
     "光": "ランプの暖かい灯り（夜の部屋）",
     "表情": "遠くを見る",
     "アングル": "横から・上半身"
-  }
+  },
+  "threads": {
+    "ok": true,
+    "media_id": "17995993632086411",
+    "permalink": "https://www.threads.com/@mia.tokyo.freelancer/post/DhsHoHHm5mz"
+  },
+  "ok": true,
+  "media_id": "17956931565359183",
+  "permalink": "https://www.instagram.com/p/DhsHiRMigMI/",
+  "posted_at": "2027-01-02T10:04:03.549397+00:00"
 }
